@@ -1,118 +1,137 @@
 {
-  "generato_il": "2026-11-24",
+  "generato_il": "2026-11-29",
   "notizie": [
     {
-      "titolo": "Spotify testa un bottone per saltare le pubblicità dei podcast, tranne le sue",
-      "fonte": "Podnews (podnews.net/article/spotify-threat-ad-skipping) e pagina di supporto ufficiale Spotify per i creator, confermato da Semafor, TechRadar, Android Authority e Digital Music News",
-      "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-08-04",
-      "mercato": "Internazionale",
-      "brief": "Spotify ha introdotto, per alcuni abbonati Premium in mercati selezionati come USA e UK, un pulsante \"Skip ahead\" che fa saltare con un solo tap interi blocchi pubblicitari, intro e sponsorizzazioni dirette dentro gli episodi. Il pulsante non si applica alle inserzioni vendute direttamente da Spotify, che restano non saltabili anche per i Premium: una scelta che l'industria ha definito una minaccia concreta per chi vive di sponsor diretti. Spotify dichiara che è un test e che raccoglie feedback da editori e inserzionisti.",
-      "angoli_contenuto": [
-        "Perché affidarsi solo alla pubblicità per monetizzare un podcast oggi è più fragile di un anno fa",
-        "Cosa cambia tra un annuncio venduto da Spotify e una sponsorizzazione diretta nel tuo episodio",
-        "Diversificare le entrate (membership, affiliazioni, prodotti propri): perché non puoi dipendere da un solo canale"
-      ],
-      "hook_tiktok": [
-        "Hai passato ore a scrivere il copy perfetto per lo sponsor del tuo episodio? Su Spotify c'è un bottone nuovo che lo salta con un tap solo, a meno che la pubblicità non la venda Spotify stessa. Indovina chi ci guadagna.",
-        "Vivi di sponsorizzazioni dirette nel tuo podcast? Spotify ha appena reso più facile ignorarle del tutto per chi ascolta, mentre le sue pubblicità restano intoccabili. Capito l'andazzo?",
-        "Pensavi che il problema del tuo podcast fosse la qualità audio? Forse, ma ora c'è pure un bottone che fa sparire la tua pubblicità in un secondo. Parliamone prima che tu scopra i numeri in calo."
-      ]
-    },
-    {
-      "titolo": "Spotify lancia le Memberships in 34 mercati: ai creator resta il 90% degli incassi",
-      "fonte": "Spotify Newsroom/Creators (creators.spotify.com/resources/news/investor-day-2026) e GSMArena, PPC Land, Digital Trends, Betanews",
-      "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-10-20",
-      "mercato": "Internazionale",
-      "brief": "Il 20 ottobre 2026 Spotify ha avviato il rollout globale delle Memberships, un abbonamento diretto fan-to-creator in stile Patreon integrato nell'app, disponibile in 34 mercati. Chi aderisce trattiene il 90% dei ricavi generati dagli iscritti, e lo strumento si affianca a pubblicità, sponsorizzazioni dirette e Spotify Partner Program come ulteriore fonte di reddito per chi fa podcast.",
-      "angoli_contenuto": [
-        "Come funzionano davvero le Memberships di Spotify e a chi convengono rispetto a Patreon",
-        "90% a chi crea contenuti: perché questa percentuale è più generosa della media del settore",
-        "Pubblicità, sponsor o membership: come scegliere la fonte di reddito giusta in base al tuo pubblico"
-      ],
-      "hook_tiktok": [
-        "Hai sempre avuto paura a chiedere soldi direttamente ai tuoi ascoltatori più fedeli? Spotify ha appena messo uno strumento per farlo dentro l'app, e tiene per sé solo il 10%. Il resto resta tuo.",
-        "Ti sei sempre chiesto se aprire un Patreon per il podcast ne valesse la pena? Ora la domanda cambia, perché lo stesso meccanismo esiste già dentro Spotify, in 34 paesi, con una commissione bassissima.",
-        "Pensi che solo i podcast enormi possano chiedere un abbonamento ai fan? Spotify ha appena abbassato la soglia d'ingresso per tutti: la domanda vera è se il tuo pubblico è pronto a pagarti direttamente."
-      ]
-    },
-    {
-      "titolo": "Maono lancia il PD500W, microfono ibrido wireless per chi registra video podcast in giro",
-      "fonte": "Notebookcheck (notebookcheck.net), confermato da NewsShooter, TVBEurope e MusicTech",
+      "titolo": "Sky lancia Sky Voices, il primo canale italiano dedicato interamente ai video podcast",
+      "fonte": "Sky TG24 (tg24.sky.it), Sky Sport (sport.sky.it), Sorrisi.com, Napolike.it, Il Post (ilpost.it)",
       "affidabilita": "Secondaria",
       "voto_in_target": 5,
-      "data_fatto": "2026-11-09",
-      "mercato": "Internazionale",
-      "brief": "Dopo una campagna Kickstarter che ha più che raddoppiato l'obiettivo di raccolta, il microfono Maono PD500W è diventato disponibile a livello globale all'inizio di novembre 2026. Registra in 32-bit float, supporta connessione USB-C, XLR e wireless 2,4GHz, e il ricevitore può gestire due microfoni insieme, pensato per interviste o conversazioni in movimento.",
+      "data_fatto": "2026-11-02",
+      "mercato": "Italia",
+      "brief": "Dal 2 novembre 2026 è attivo Sky Voices (canale 118 e su NOW), il primo canale televisivo italiano dedicato interamente ai video podcast, annunciato il 20 ottobre. Il palinsesto nasce dalla collaborazione tra Sky e player digitali come Corax, OnePodcast, Vois e BSMT, con conduttori come Pablo Trincia, Mia Ceran, Mariangela Pira e Stefania Andreoli.",
       "angoli_contenuto": [
-        "32-bit float su un microfono accessibile: perché questa tecnologia ti salva da un audio clippato per sempre",
-        "Microfono wireless vs cablato per registrare fuori studio: quando ha senso l'investimento",
-        "Prima di comprare un microfono nuovo, chiediti se il problema è davvero il microfono"
+        "Il video podcast sbarca in TV lineare: cosa cambia per chi lo registra da una cameretta",
+        "Come 'sembrare da canale Sky' anche se registri in salotto: luci, inquadratura, audio",
+        "Da nicchia a palinsesto TV: cosa dice questo lancio sul futuro del formato in Italia"
       ],
       "hook_tiktok": [
-        "Hai rovinato una registrazione perché l'ospite ha riso troppo forte e il microfono ha clippato tutto? Il 32-bit float esiste apposta per quello, e ora arriva anche su un microfono wireless pensato per chi gira fuori dallo studio.",
-        "Fai interviste in giro e sei stufo dei cavi che si impigliano ovunque? È uscito un microfono che fa wireless, USB-C e XLR insieme, con due capsule che si sincronizzano se parlano due persone insieme.",
-        "Prima di aggiungere un altro microfono al cassetto di quelli che non usi mai, guarda questo: registrazione a prova di errore anche se qualcuno ti urla dentro il microfono."
+        "Hai sempre pensato che il video podcast fosse 'roba da YouTuber'? Sky ci ha appena fatto un canale TV intero.",
+        "Se registri ancora solo in audio nel 2026, forse ti stai perdendo il pezzo più grosso della torta.",
+        "Non serve uno studio come quello di Sky per fare un video podcast decente: ti dico cosa copiare gratis."
       ]
     },
     {
-      "titolo": "Il mercato globale dei podcast vale 9,2 miliardi di dollari: la crescita arriva soprattutto dal video",
-      "fonte": "Owl & Co., 2025 Global Podcast Economy Report, ripreso da Podnews, Bloomberg, Tubefilter e Barrett Media",
+      "titolo": "In Italia 18,5 milioni di persone hanno ascoltato almeno un podcast nell'ultimo anno",
+      "fonte": "ItaliaOggi (italiaoggi.it), QdS.it, MilanoFinanza.it — dati NielsenIQ per Audible 2026 presentati al Festival del Podcasting di Milano",
       "affidabilita": "Secondaria",
       "voto_in_target": 6,
-      "data_fatto": "2026-05-20",
-      "mercato": "Internazionale",
-      "brief": "Il report annuale di Owl & Co. stima i ricavi globali del settore podcast a 9,2 miliardi di dollari nel 2025, +23% sul 2024 (7,5 miliardi). La pubblicità diretta resta la voce principale (5,3 miliardi, +28%), ma secondo l'analisi di Bloomberg il 73% della crescita del mercato USA nel 2025 è arrivata da ricavi legati al video. In Europa, Medio Oriente e Africa il podcast pesa invece solo circa il 2% della spesa pubblicitaria digitale totale.",
-      "angoli_contenuto": [
-        "Perché il video sta diventando la parte che cresce di più nei ricavi podcast, e cosa significa se fai solo audio",
-        "Il podcast come business è ancora piccolo rispetto alla pubblicità digitale totale: aspettative realistiche sui guadagni",
-        "Pubblicità diretta vs programmatica: dove vanno davvero i soldi nel settore oggi"
-      ],
-      "hook_tiktok": [
-        "Pensi che il video podcast sia solo una moda per chi ha tempo da perdere con la telecamera? Nei dati del settore, quasi tre quarti della crescita dei ricavi passa proprio da lì.",
-        "Ti aspettavi di vivere di solo podcast entro un anno? I numeri del settore dicono che il business esiste e cresce, ma resta ancora piccolissimo rispetto alla pubblicità digitale in generale. Gestisci le aspettative.",
-        "Fai ancora solo audio e pensi che basti? I dati globali sui ricavi podcast raccontano un'altra storia, e la differenza la fa quasi sempre chi ha anche una telecamera puntata addosso."
-      ]
-    },
-    {
-      "titolo": "Il Festival del Podcasting festeggia dieci anni a Milano, tra industry e creator",
-      "fonte": "Sky TG24 (tg24.sky.it), Il Sole 24 Ore, ItaliaOggi e MilanoFinanza, confermato dal comunicato ufficiale ripreso da Podnews",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 5,
       "data_fatto": "2026-10-02",
       "mercato": "Italia",
-      "brief": "Il 2 e 3 ottobre 2026 Milano ha ospitato la decima edizione del Festival del Podcasting, diretto da Ester Memeo e organizzato da Podstar, a Cascina Triulza (MIND): Industry Day il venerdì per brand, piattaforme e produttori, Creator Day il sabato aperto a chi fa podcast. Tra gli sponsor figurano Acast, Audible, Steady e Yamaha Pro Audio, con Sony come sponsor tecnico; nell'occasione è stata presentata anche la nuova ricerca NielsenIQ per Audible sulle abitudini d'ascolto in Italia.",
+      "brief": "Al Festival del Podcasting di Milano (2-3 ottobre 2026) è stato presentato il monitoraggio NielsenIQ per Audible: 18,5 milioni di italiani hanno ascoltato almeno un podcast nell'ultimo anno (+3% sul 2025, +80% dal 2018). La frequenza media è di 5 ascolti al mese, con sessioni da 26,9 minuti, e i social sono ormai il primo canale di scoperta di nuovi podcast.",
       "angoli_contenuto": [
-        "Perché andare a un evento di settore conviene anche se il tuo podcast è piccolissimo",
-        "Cosa dicono le marche audio pro (Yamaha, Sony) quando sponsorizzano un festival di podcast",
-        "Networking reale vs gruppi Facebook: cosa ti porti a casa da due giorni pensati solo per chi fa podcast"
+        "18,5 milioni di italiani ascoltano podcast: perché è il momento di iniziare, non di aspettare",
+        "I social battono le app podcast nella scoperta di nuovi show: come ottimizzare le tue clip",
+        "Cosa significa davvero '26,9 minuti a sessione' per la lunghezza ideale dei tuoi episodi"
       ],
       "hook_tiktok": [
-        "Fai podcast da casa e pensi che gli eventi di settore siano solo per chi ha già successo? A Milano da dieci anni esiste un festival nato apposta per metterti nella stessa stanza di chi i podcast li fa per lavoro.",
-        "Ti senti solo mentre monti il tuo episodio alle due di notte? In Italia c'è un festival dedicato interamente a questo, con una giornata pensata solo per i creator come te, non solo per i brand.",
-        "Pensi che il podcasting italiano sia ancora un hobby di nicchia? Un festival dedicato è arrivato alla decima edizione, con sponsor come Yamaha e Sony che ci mettono la faccia. Qualcosa vorrà dire."
+        "Pensi che in Italia 'nessuno ascolta i podcast'? Sono 18 milioni e mezzo, aggiornati i dati in testa.",
+        "Hai paura che il mercato sia già saturo? I numeri dicono il contrario, te lo spiego in 30 secondi.",
+        "Se il tuo podcast non lo trova nessuno, il problema non sono gli ascoltatori: sono i tuoi social."
       ]
     },
     {
-      "titolo": "Spreaker aggiunge la distribuzione con un tocco e rende gratuito per tutti il tool di registrazione da browser",
-      "fonte": "Spreaker/iHeartMedia (news.spreaker.com)",
+      "titolo": "Spotify avvia Memberships: abbonamenti a pagamento per i fan dei podcast in 34 mercati",
+      "fonte": "Spotify Newsroom / Creators (newsroom.spotify.com, creators.spotify.com), confermato da ppc.land",
       "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-10-12",
-      "mercato": "Italia",
-      "brief": "Spreaker, piattaforma di hosting podcast nata in Italia e oggi parte di iHeartMedia, ha aggiunto il 12 ottobre 2026 la distribuzione con un solo tocco nella sua app mobile. La novità arriva dopo che, già a giugno 2026, era stato reso gratuito per tutti \"Spreaker Create for Web\": uno strumento da browser per registrare la voce, aggiungere musica di sottofondo, fare montaggi rapidi ed esportare l'episodio senza installare software.",
+      "voto_in_target": 7,
+      "data_fatto": "2026-10-20",
+      "mercato": "Internazionale",
+      "brief": "Dal 20 ottobre 2026 Spotify ha avviato in 34 mercati il rollout di Memberships, abbonamenti a pagamento riservati ai fan dei podcast, lasciando ai creator il 90% dei ricavi in quei mercati. Lo strumento affianca il Partner Program, già esteso ad oltre 35 nuovi mercati da settembre 2026, e a metà novembre Spotify ha pubblicato un nuovo round dei suoi Creator Milestone Awards.",
       "angoli_contenuto": [
-        "Registrare e pubblicare un episodio senza installare niente: cosa puoi fare davvero solo dal browser",
-        "Distribuzione con un tocco: quanto tempo risparmi rispetto al caricamento manuale su ogni piattaforma",
-        "Spreaker non è solo l'app finita nello scandalo dei feed copiati: cosa offre oggi a chi parte da zero"
+        "Monetizzare senza sponsor: cosa significa davvero il 90% di revenue share promesso da Spotify",
+        "Prima degli abbonamenti dei fan: hai già una community che pagherebbe per ascoltarti?",
+        "Partner Program vs Memberships: due strade diverse per guadagnare, spiegate semplici"
       ],
       "hook_tiktok": [
-        "Hai rimandato il primo episodio solo perché non sapevi quale software di registrazione scaricare? Ora puoi registrare, montare ed esportare direttamente dal browser, gratis, senza installare niente.",
-        "Passi più tempo a caricare lo stesso episodio su cinque piattaforme diverse che a scriverlo? Una delle app più usate dai podcaster italiani ha appena aggiunto la distribuzione con un tap solo.",
-        "Pensi che per iniziare un podcast serva uno studio pieno di roba? Il tool gratuito che registra dal browser dice il contrario, e ora ha reso anche la pubblicazione un gesto solo."
+        "Spotify ti lascia il 90% se i tuoi ascoltatori pagano per seguirti, ma prima devi avere ascoltatori veri.",
+        "Hai 50 ascoltatori fissi e pensi già agli abbonamenti premium? Rallenta, ti spiego l'ordine giusto.",
+        "Il problema non è se Spotify ti fa guadagnare di più, è se hai un pubblico che aspetta il tuo episodio."
+      ]
+    },
+    {
+      "titolo": "Apple inizia a testare una sezione gratuita per i video podcast nell'app Apple TV",
+      "fonte": "iPhoneinCanada.ca, TheDesk.net, NewsBytesApp.com",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-11-16",
+      "mercato": "Internazionale",
+      "brief": "Dal 16 novembre 2026 Apple ha iniziato a testare in beta, tra gli sviluppatori, una sezione gratuita dedicata ai video podcast nell'app Apple TV, accessibile anche senza abbonamento Apple TV+. La riproduzione sarà sincronizzata con Apple Podcasts e il lancio completo è atteso con un prossimo aggiornamento software, dopo che a febbraio 2026 Apple aveva già introdotto i video podcast in formato HLS su Apple Podcasts.",
+      "angoli_contenuto": [
+        "Apple spinge ancora sul video podcast: un altro motivo per non fermarsi al solo audio",
+        "Dove verrà visto il tuo podcast nel 2027? Una mappa rapida delle piattaforme che contano",
+        "Audio-first non significa audio-only: come preparare un episodio 'video-ready' senza stravolgere il workflow"
+      ],
+      "hook_tiktok": [
+        "Hai un podcast solo audio e pensi che vada bene così? Anche Apple ti sta dicendo che il video conta.",
+        "Se non hai mai acceso una telecamera per il tuo episodio, stai per perdere un'altra vetrina gratis.",
+        "Non devi diventare un youtuber, ma la telecamera accesa ormai te la chiede anche Apple TV."
+      ]
+    },
+    {
+      "titolo": "Descript aggiorna la ricerca interna e sostituisce i template con le 'skills'",
+      "fonte": "Descript — changelog ufficiale (descript.com/blog, feedback.descript.com/changelog)",
+      "affidabilita": "Primaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-11-03",
+      "mercato": "Internazionale",
+      "brief": "Il changelog di Descript, aggiornato al 3 novembre 2026, introduce una funzione di ricerca che trova clip e momenti precisi dentro i progetti digitando una frase a memoria. Lo stesso changelog annuncia che dal 30 novembre i modelli di prompt salvati (templates) vengono sostituiti dalle 'skills', convertibili dalle Impostazioni, insieme a novità per i team enterprise su registrazioni senza coordinare calendari e voci AI che mantengono l'accento dell'utente.",
+      "angoli_contenuto": [
+        "Smetti di scorrere ore di registrazione: la ricerca di Descript che fa risparmiare tempo in editing",
+        "Se usi i template di Descript, hai pochi giorni prima che cambino formato: cosa sapere",
+        "Le funzioni AI per la voce stanno cambiando il montaggio: dove sta andando davvero l'editing"
+      ],
+      "hook_tiktok": [
+        "Hai perso 20 minuti a cercare 'quella frase' nella registrazione? Descript ora te la trova scrivendola.",
+        "Se usi i template di Descript, segnati questa data o a fine mese ti cambiano le carte in tavola.",
+        "L'editing lento spesso non è colpa tua: è che non sai ancora che il tuo programma ha questa funzione."
+      ]
+    },
+    {
+      "titolo": "Spreaker rende gratuito l'editing da browser e aggiunge la distribuzione in un clic",
+      "fonte": "Spreaker — blog ufficiale (news.spreaker.com)",
+      "affidabilita": "Primaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-10-12",
+      "mercato": "Italia e Internazionale",
+      "brief": "Spreaker ha completato il rollout gratuito della versione web di 'Create', il suo strumento per registrare, aggiungere musica, montare rapidamente ed esportare un episodio (già disponibile su iOS dal 2024 e su Android dal 2025). Il 12 ottobre 2026 ha inoltre aggiunto, nell'app mobile Spreaker Podcasts, la distribuzione con un clic verso le principali piattaforme di ascolto.",
+      "angoli_contenuto": [
+        "Niente scuse sull'attrezzatura: con Spreaker Create registri, monti e pubblichi gratis dal browser",
+        "Pubblicare un episodio non deve essere un calvario: cosa cambia con la distribuzione in un clic",
+        "Confronto pratico: cosa puoi fare gratis con Spreaker Create prima di investire in altri strumenti"
+      ],
+      "hook_tiktok": [
+        "Hai rimandato il tuo podcast perché 'non hai il programma giusto'? Ora è gratis, dal browser, zero scuse.",
+        "Se pubblicare un episodio ti sembra più complicato che registrarlo, questa novità è per te.",
+        "Non ti serve comprare niente per iniziare: basta il browser e dieci minuti, parola di Spreaker."
+      ]
+    },
+    {
+      "titolo": "Podnews segnala migliaia di podcast duplicati e un codice di pratica contro i 'copycat'",
+      "fonte": "Podnews (podnews.net)",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-10-27",
+      "mercato": "Internazionale",
+      "brief": "Podnews ha pubblicato un Codice di Pratica per le migrazioni di podcast tra piattaforme di hosting, sottoscritto da Spreaker, RSS.com, Transistor e RedCircle. Lo stesso report segnala che, al 27 ottobre 2026, su Spreaker sono stati individuati 1.778 podcast duplicati (feed copiati di show esistenti), un fenomeno noto come 'copycat podcasts'.",
+      "angoli_contenuto": [
+        "Il tuo feed RSS può essere copiato: cosa controllare per non perdere il tuo archivio episodi",
+        "Cambiare host del podcast senza sapere come si fa può costarti tutto il tuo lavoro",
+        "Perché conviene scegliere un hosting che ha firmato codici di pratica seri, non solo il più economico"
+      ],
+      "hook_tiktok": [
+        "Sapevi che qualcuno può clonare il tuo podcast con un feed copiato? Succede più spesso di quanto pensi.",
+        "Se stai per cambiare hosting, fermati un secondo: c'è un modo giusto e uno che ti fa perdere tutto.",
+        "Il tuo podcast non è al sicuro solo perché è online: ecco una truffa di cui nessuno ti parla."
       ]
     }
   ]

@@ -1,47 +1,54 @@
 {
-  "generato_il": "2026-11-24",
+  "generato_il": "2026-11-29",
   "notizie": [
     {
-      "titolo": "CQ World Wide DX Contest CW 2026 al via il weekend del 28-29 novembre",
-      "fonte": "CQWW (cqww.com, regolamento ufficiale 2026) e ContestCalendar.com",
+      "titolo": "CQ World Wide DX Contest CW 2026 in corso nel weekend del 28-29 novembre",
+      "fonte": "cqww.com (regolamento ufficiale 2026), DXZone",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-28",
-      "brief": "Il regolamento ufficiale pubblicato da CQWW fissa l'edizione CW del CQ World Wide DX Contest 2026 dalle 0000 UTC di sabato 28 novembre alle 2359 UTC di domenica 29 novembre. La data è confermata in modo indipendente anche da un calendario contest di terze parti (ContestCalendar.com), quindi è una scadenza imminente e certa per chi opera in HF nei prossimi giorni."
+      "brief": "L'edizione CW del CQ WW DX Contest 2026 si svolge da sabato 28 novembre 0000 UTC a domenica 29 novembre 2359 UTC, cioè proprio nelle ultime 48 ore. Scambio RST + zona CQ; potenza massima 1500 W per la categoria high power; vietati spotting e decodifica automatica per i monooperatore."
     },
     {
-      "titolo": "DXpedition da Lesotho attiva in queste ore, ma con sigla incerta tra 7P8EA e 7P9EA",
-      "fonte": "DXZone.com, pagine evento DXpedition",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-24",
-      "brief": "DXZone riporta un'attivazione in corso da Lesotho da parte dell'operatore HB9CCS, in CW/SSB, con fine operazioni indicata al 25 novembre 2026. Due pagine dello stesso sito indicano però sigle diverse (7P8EA e 7P9EA) con QSL route differenti, quindi il dato non è verificato in modo indipendente: da confermare tramite il bollettino 425 DX News o l'annuncio originale dell'operatore."
-    },
-    {
-      "titolo": "DXpedition C8K da Mozambico conclusa il 20 novembre",
-      "fonte": "cq.sk, pagina evento DXpedition",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-20",
-      "brief": "La pagina dedicata di cq.sk indica per l'operazione C8K dal Mozambico un arrivo del team il 9 novembre e una partenza il 20 novembre 2026, quindi l'attivazione risulta terminata pochi giorni fa. Il DXCC resta comunque di interesse per chi non avesse ancora effettuato il collegamento nella finestra operativa."
-    },
-    {
-      "titolo": "NOAA: dopo il G1 minore del 17-18 novembre, condizioni geomagnetiche tornate quiete",
-      "fonte": "NOAA Space Weather Prediction Center (mirror SpaceWeatherLive/Watchers.news)",
+      "titolo": "DX-pedition VK9XY a Christmas Island attiva fino al 4 dicembre, con focus sui giovani operatori (YOTA)",
+      "fonte": "Wireless Institute of Australia (comunicato 27 luglio 2026), 425 DX News #1844",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-19",
-      "brief": "NOAA aveva emesso un'allerta per tempeste geomagnetiche minori G1 (Kp previsto 4.67) tra la sera del 17 e la mattina del 18 novembre, causate da un flusso da buco coronale e da un possibile effetto marginale di una CME. La previsione a 3 giorni emessa il 19 novembre per la finestra 20-22 novembre indicava invece un ritorno a condizioni quiete, con Kp massimo atteso di 3.67 e nessuna tempeta G1 prevista: utile contesto per chi valuta le aperture HF nei giorni scorsi la settimana del contest CQWW."
+      "data_fatto": "2026-11-16",
+      "brief": "Il Pacific Islands DXpedition Group, in collaborazione con Youth on the Air, opera come VK9XY da Christmas Island dal 16 novembre al 4 dicembre 2026, quindi l'attività è in corso nelle ultime 48 ore. Previsti 30-40 giovani operatori coinvolti anche da remoto tramite la rete NexGenRiB2."
     },
     {
-      "titolo": "eBay limita la vendita di apparati radio trasmittenti dopo le nuove regole FCC",
-      "fonte": "ARRL (arrl.org), notizia del 16 ottobre 2026",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-16",
-      "brief": "Secondo ARRL, eBay ha introdotto restrizioni sulle inserzioni di apparati radio trasmittenti in risposta a nuove regole FCC, esentando però gli apparati che operano esclusivamente sulle bande radioamatoriali. La notizia non è delle ultime 48 ore ma resta rilevante per chi compra o vende transceiver di seconda mano online, essendo tuttora in vigore."
-    },
-    {
-      "titolo": "Hamlib 4.7.2 corregge una vulnerabilità di sicurezza in rigctld",
-      "fonte": "Note di rilascio del progetto Hamlib (mailing list SourceForge, ripresa dal port FreeBSD)",
+      "titolo": "ARRL November Sweepstakes (fonia) conclusa il 23 novembre; evento speciale W3A per l'anniversario degli Articoli della Confederazione",
+      "fonte": "ARRL Letter (edizione del 12 novembre 2026)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-06-21",
-      "brief": "La versione 4.7.2 della libreria Hamlib, usata da molti software di controllo rig (CAT), corregge un bug di scrittura fuori dai limiti nel comando send_raw di rigctld, catalogato come CVE-2026-54634. Non è una novità delle ultimissime ore, ma è il più recente aggiornamento di sicurezza verificabile del progetto e resta pertinente per chi non abbia ancora aggiornato il proprio software di stazione."
+      "data_fatto": "2026-11-23",
+      "brief": "Il weekend SSB dell'ARRL November Sweepstakes si è svolto dal 21 novembre (2100 UTC) al 23 novembre 2026 (0259 UTC), quindi è terminato pochi giorni prima della finestra delle 48 ore. In parallelo l'ARRL segnala anche la stazione speciale W3A attiva dall'11 al 18 novembre da Towamencin Township, Pennsylvania."
+    },
+    {
+      "titolo": "Attività geomagnetica in calo dopo l'allerta G1 di metà novembre: previsione NOAA SWPC del 21 novembre indica condizioni quiete/instabili",
+      "fonte": "NOAA Space Weather Prediction Center (3-day forecast emesso il 21 novembre 2026), watchers.news",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-21",
+      "brief": "L'ultimo bollettino NOAA reperito (emesso il 21/11, valido 21-23 novembre) prevede condizioni da quiete a instabili con Kp massimo di circa 4.00 nella finestra 12-15 UTC del 23 novembre, senza soglie di tempesta (Kp>=5). Questo segue l'allerta G1 (Kp previsto 4.67) diffusa per il 17-18 novembre per un CME, poi rientrata. Non ho trovato bollettini ufficiali più recenti (27-29 novembre); le fonti disponibili più fresche restano quelle citate."
+    },
+    {
+      "titolo": "Hamlib premiato come miglior software amatoriale 2026; versione 4.7.2 in distribuzione, Hamlib 5.0 ancora senza data",
+      "fonte": "Amateur Radio Software Award (comunicato maggio 2026), ICQ Podcast, ARNewsline, Hamlib mailing list (SourceForge)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-05-01",
+      "brief": "Hamlib è stato indicato come vincitore del Amateur Radio Software Award 2026. L'ultima release stabile individuata è la 4.7.2 (giugno 2026, con revisione per una correzione di sicurezza CVE-2026-54634). Il maintainer ha dichiarato a maggio che una Hamlib 5.0 (con rottura di API/ABI) non ha ancora una data, ma è ritenuta possibile entro un anno."
+    },
+    {
+      "titolo": "IARU in allerta per l'uso della banda 430-440 MHz da parte dei satelliti AST SpaceMobile autorizzati dalla FCC",
+      "fonte": "IARU (comunicato 29 aprile 2026), Wireless Institute of Australia, ARRL",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-04-29",
+      "brief": "La FCC ha autorizzato operazioni satellitari di tracking/controllo per i satelliti AST SpaceMobile nella banda amatoriale 430-440 MHz invocando l'articolo 4.4 del Regolamento Radio ITU. La IARU ha espresso formale disaccordo e ha invitato i radioamatori a segnalare interferenze ai rispettivi enti regolatori nazionali; la questione resta aperta in vista della preparazione alla WRC-27."
+    },
+    {
+      "titolo": "Kenwood lancia i nuovi mobili dual-band TM-D750 / TM-D750S con D-STAR direct mode via Wi-Fi integrato",
+      "fonte": "Comunicato stampa JVCKENWOOD/Kenwood (30 luglio 2026), presentazione a Ham Fair 2026 (Tokyo, 29-30 agosto)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-07-30",
+      "brief": "JVCKENWOOD ha annunciato i transceiver veicolari digitali dual-band 144/430 MHz TM-D750S e TM-D750, con supporto APRS, D-STAR e modulo Wi-Fi integrato per la modalità D-STAR diretta; le vendite in Giappone sono iniziate a fine agosto 2026. Non è stata trovata una conferma ufficiale in inglese né una variante europea (TM-D750E) confermata, citata solo da fonte slovacca (cq.sk) come non confermata."
     }
   ]
 }

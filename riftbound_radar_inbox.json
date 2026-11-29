@@ -1,45 +1,53 @@
 {
-  "generato_il": "2026-11-24",
+  "generato_il": "2026-11-29",
   "notizie": [
     {
-      "titolo": "riftbound.gg pubblica le prime previsioni sul metagame dopo i ban: Ezreal, LeBlanc e Rengar indicati come possibili vincitori",
-      "fonte": "riftbound.gg (\"Early Post-Ban Metagame Possibilities\")",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-23",
-      "brief": "Subito dopo l'entrata in vigore del ban del 23 novembre, riftbound.gg ha pubblicato un'analisi speculativa su come potrebbe evolvere il meta Standard: Ezreal avrebbe più margine nelle partite lunghe senza la pressione di Riven, mentre LeBlanc e Rengar potrebbero risalire grazie alla minore presenza del dominio Chaos. L'autore stesso definisce queste ipotesi previsioni, non dati di torneo verificati, e segnala che altri analisti hanno letture diverse.",
-      "rilevanza": "Offre ai giocatori competitivi le prime indicazioni (non confermate) su quali legend provare nella settimana immediatamente successiva al ban, prima che arrivino i primi risultati reali di torneo nel nuovo formato."
-    },
-    {
-      "titolo": "La CCS Riftbound Qualifier 5 letta a ritroso come indizio del metagame post-ban",
-      "fonte": "riftbound.gg (\"What does the CCS Riftbound Qualifier 5 tell us about the post-ban metagame\")",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-23",
-      "brief": "Un secondo articolo di riftbound.gg torna sui risultati della CCS Riftbound Qualifier 5, giocata prima dei ban, per individuare quali archetipi stavano già guadagnando terreno indipendentemente da Riven e che potrebbero quindi emergere più rapidamente ora che le carte bandite sono fuori rotazione. Non è stato possibile verificare l'analisi con una seconda fonte indipendente.",
-      "rilevanza": "Utile a chi si prepara agli eventi di dicembre: offre uno spunto, ancora non verificato da un torneo realmente giocato post-ban, su quali mazzi testare con il nuovo pool di carte legali."
-    },
-    {
-      "titolo": "Riot chiarisce i dettagli tecnici del ban: colpita anche l'alternate art di Riven, Corea e Cina Tradizionale esentate per ora",
-      "fonte": "playriftbound.com (annuncio ufficiale \"Radiance Ban List Updates\"), confermato da cardgamer.com e copertura di settore aggregata",
+      "titolo": "Riot pubblica il nuovo ban list di Radiance: Riven e altre 9 carte fuori dallo Standard",
+      "fonte": "playriftbound.com (annuncio ufficiale \"Radiance Ban List Updates\"), riftbound.gg, GamesRadar, ICv2",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "brief": "Riot ha precisato che il ban su Riven - Broken Blade riguarda tutte le stampe della carta, incluse le versioni alternate art, perché un ban si applica per nome carta e non per singola stampa. Le fonti indicano inoltre che Corea e la regione di Cina Tradizionale non sono toccate dalla nuova lista finché Riftbound: Radiance non uscirà anche in quei mercati.",
-      "rilevanza": "Per i collezionisti è una precisazione concreta: anche le copie più costose e da vetrina di Riven perdono l'uso competitivo ovunque il ban sia attivo, mentre chi gioca in Corea o Cina Tradizionale resta temporaneamente escluso dal cambiamento."
+      "brief": "Riot ha aggiunto al ban list di Standard e 2v2 Constructed la carta Riven, Broken Blade insieme ad altre carte (tra cui Zhonya's Hourglass, Stellacorn Herder, Nocturne, Horrifying, Rhasa the Sunderer, Brynhir Thundersong, Dazzling Aurora, Baited Hook) e due battlefield (Emperor's Dais, Star Spring). Le fonti riportano conteggi leggermente diversi sul numero esatto di carte coinvolte, ma confermano tutte Riven come bersaglio principale.",
+      "rilevanza": "E' il secondo ban wave nella storia di Riftbound e il primo dopo l'uscita del set Radiance: chi gioca a livello competitivo deve rifare i mazzi Standard/2v2, e chi colleziona Riven Broken Blade vede la carta uscire dal formato attivo."
     },
     {
-      "titolo": "Il mercato secondario reagisce: i prezzi di Riven e delle altre carte colpite continuano a scendere su TCGplayer",
-      "fonte": "GamesRadar, Polkastarter (che cita un'inchiesta precedente di TheGamer sul crollo di prezzo di Riven - Broken Blade alternate art)",
-      "affidabilita": "Secondaria",
+      "titolo": "Riot cambia politica: da ora ban list separati per circuito competitivo",
+      "fonte": "playriftbound.com (comunicazione ufficiale del Game Director Dave Guskin), riftbound.gg, Dot Esports",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "brief": "Diverse fonti di settore segnalano che il valore di Riven - Broken Blade sul mercato secondario, già in calo nelle settimane precedenti in previsione del ban, ha continuato a scendere nei giorni immediatamente successivi all'annuncio del 23 novembre. Le cifre esatte del post-ban non sono state confermate da fonti indipendenti, quindi il dato va preso come tendenza e non come valore puntuale verificato.",
-      "rilevanza": "Chi colleziona o specula sulle carte Riftbound deve sapere che un ban competitivo si riflette quasi subito sul prezzo di mercato delle carte coinvolte, anche per le versioni più rare e costose."
+      "brief": "Il Game Director Dave Guskin ha annunciato, insieme al ban di novembre, che Riftbound non avra' piu' un ban list globale unico: da questo momento esisteranno liste distinte per i diversi circuiti competitivi (es. Standard vs 2v2 Constructed). Guskin ha anche ammesso pubblicamente su X che il timing del ban \"non e' ideale\" per alcuni giocatori, pur ritenendolo necessario per la salute del meta.",
+      "rilevanza": "Cambia le regole del gioco competitivo in modo permanente: i giocatori dovranno seguire piu' liste di carte vietate in base al formato che praticano, con impatto diretto su deckbuilding e acquisti mirati di carte."
     },
     {
-      "titolo": "Perché proprio quelle carte: emergono i dettagli tecnici dietro le scelte di ban di Riot",
-      "fonte": "cardgamer.com, GamesRadar",
+      "titolo": "Riven dominava il 43% del field all'European Regional Championship di Stoccarda",
+      "fonte": "Polkastarter (basato su dati TheGamer), riftbound.gg (tier list meta settimanale)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-23",
-      "brief": "Oltre all'elenco ufficiale, la stampa di settore ha aggiunto dettagli sul perché specifiche carte secondarie siano state bandite insieme a Riven: Stellacorn Herder viene citata come problematica perché permette ai mazzi Riven di autosostituirsi con grande efficienza, rendendo il motore della carta ancora più consistente. Non tutte le fonti concordano sui dettagli di ogni singola carta della lista.",
-      "rilevanza": "Per chi gioca a livello competitivo capire la logica dietro ogni singolo ban aiuta a prevedere quali altre combinazioni di carte Riot potrebbe considerare a rischio nei prossimi aggiornamenti."
+      "data_fatto": "2026-11-08",
+      "brief": "All'European Regional Championship di Stoccarda (6-8 novembre 2026) i mazzi basati su Riven hanno rappresentato circa il 43% degli iscritti e occupato 3 delle prime 4 posizioni finali. Una tier list riftbound.gg basata sui torneo del 30 ottobre-4 novembre collocava Riven da sola in Tier S.",
+      "rilevanza": "Spiega il motivo competitivo dietro il ban del 23 novembre: la dominanza di Riven nei tornei europei e' la causa diretta citata da Riot per l'intervento sul ban list."
+    },
+    {
+      "titolo": "Riftbound: Legacy, sesto set e primo draft-focused del 2027, in anteprima a Convergence Fest",
+      "fonte": "playriftbound.com (\"Products and Sets into 2027\"), cardcosmos.de, Nerdsnack, StarCityGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-20",
+      "brief": "Riftbound: Legacy, sesto set e primo set del 2027, uscira' il 29 gennaio 2027 con Pre-Rift dal 22 al 28 gennaio; le prime anteprime di carte partiranno durante Convergence Fest (evento congiunto TFT/Riftbound a dicembre 2026, con date riportate in modo leggermente discordante tra l'11-13 e il 13-15 dicembre dalle diverse fonti). E' il primo set pensato per il draft: ogni booster avra' uno slot dedicato a Leggenda o Battlefield al posto di una carta comune. Leggende confermate finora: Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere e Vladimir (per quest'ultimo sara' la prima carta Riftbound).",
+      "rilevanza": "E' la prossima grande uscita per collezionisti e giocatori: cambia la struttura dei booster (6 comuni invece di 7) e introduce il draft come formato supportato, con conseguenze su value delle box e strategie di apertura."
+    },
+    {
+      "titolo": "Mercato secondario: le varianti Overnumbered/Signature continuano a guidare i prezzi più alti",
+      "fonte": "Crypto.com (guida ai prezzi Riftbound), TCGIndex.io",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-12",
+      "brief": "Al 12 novembre 2026 la carta piu' costosa di Riftbound per market price su TCGplayer risultava la stampa Signature di Ahri, Nine-Tailed Fox (set Origins), intorno ai 3.711 dollari. I tracker segnalano forte volatilita' sulle varianti rare: una stampa di Riven era passata da circa 548 dollari (presale, 21 ottobre) a circa 152 dollari (12 novembre), prima ancora del ban del 23 novembre.",
+      "rilevanza": "Utile a chi investe o colleziona: mostra che il valore e' concentrato nelle varianti rare (Signature/Overnumbered) piu' che nella \"playability\" della carta, e che i prezzi possono muoversi rapidamente anche prima di decisioni ufficiali di balance."
+    },
+    {
+      "titolo": "Riftbound presente a DreamHack Stoccolma (27-29 novembre 2026)",
+      "fonte": "Riftbound 2026 Roadmap (playriftbound.com), dreamhack.com",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-11-27",
+      "brief": "Il roadmap ufficiale di Riftbound elenca DreamHack Stoccolma, alla Stockholmsmassan di Alvsjo, come evento in cui il gioco sara' presente dal 27 al 29 novembre 2026 (oggi e' l'ultimo giorno). Non sono stati trovati report o cronache specifiche sui contenuti Riftbound effettivamente proposti sul posto.",
+      "rilevanza": "Segnalazione di un evento di community/fiera in corso proprio in questi giorni, utile per chi e' in zona o segue le attivita' promozionali di Riot, anche se mancano ancora conferme dettagliate sui contenuti."
     }
   ]
 }

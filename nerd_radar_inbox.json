@@ -1,45 +1,61 @@
 {
-  "generato_il": "2026-11-24",
+  "generato_il": "2026-11-29",
   "notizie": [
     {
-      "titolo": "G-STAR 2026 chiude a Busan con 1.237 aziende da 41 paesi",
-      "fonte": "The Korea Times (koreatimes.co.kr), Inven Global (invenglobal.com), The Korea Herald (heraldcorp.com)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-22",
-      "brief": "G-STAR 2026, la principale fiera videoludica della Corea del Sud, si è svolta dal 19 al 22 novembre al BEXCO di Busan con 1.237 aziende da 41 paesi su oltre 3.400 stand complessivi tra area B2C e B2B. La notizia è confermata da più testate coreane e internazionali di settore.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "G-STAR 2026 parte senza i grandi publisher coreani Nexon, NCSoft e Netmarble",
-      "fonte": "Korea JoongAng Daily (koreajoongangdaily.com)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-19",
-      "brief": "All'apertura dell'edizione 2026 di G-STAR, a Busan, sono risultati assenti per la prima volta i tre maggiori publisher coreani Nexon, NCSoft e Netmarble, segno di un peso decrescente della fiera verso i colossi domestici. La notizia, ripresa anche da altra stampa coreana di settore, segnala un cambio di strategia promozionale dei grandi gruppi verso fiere internazionali come gamescom.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Capcom, Koei Tecmo, Sega, NetEase e CD Projekt Red tra gli espositori internazionali di G-STAR 2026",
-      "fonte": "Inven Global (invenglobal.com), Khan Sports (sports.khan.co.kr)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-19",
-      "brief": "Nonostante l'assenza dei big coreani, G-STAR 2026 ha ospitato stand di publisher internazionali come Capcom, Koei Tecmo, Sega, NetEase e CD Projekt Red, confermando l'appeal della fiera di Busan per l'industria globale. I dettagli della mappa espositiva e dei contenuti presentati sono stati confermati da più testate di settore coreane prima e durante l'evento.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "BGG.CON 2026 si chiude a Dallas dopo cinque giorni",
-      "fonte": "tabletop.events (piattaforma ufficiale dell'evento), RPGGeek (rpggeek.com)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-22",
-      "brief": "Si è conclusa il 22 novembre a Dallas, all'Hyatt Regency, l'edizione 2026 di BGG.CON, una delle convention di giochi da tavolo più seguite negli Stati Uniti, iniziata il 18 novembre. L'evento resta un punto di riferimento per publisher ed editori indipendenti che presentano novità e prototipi direttamente ai giocatori.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Milan Games Week & Cartoomics 2026: programma e ospiti confermati per il 27-29 novembre",
-      "fonte": "Il Sole 24 Ore (ilsole24ore.com), Multiplayer.it (multiplayer.it), AnimeClick (animeclick.it)",
-      "affidabilita": "Secondaria",
+      "titolo": "Milan Games Week & Cartoomics 2026 chiude oggi a Fiera Milano Rho",
+      "fonte": "Multiplayer.it, Il Sole 24 Ore, AnimeClick, Ticketone",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-11-27",
-      "brief": "La sesta edizione di Milan Games Week & Cartoomics si terrà dal 27 al 29 novembre a Fiera Milano Rho su quattro padiglioni, con tema l'acqua. Tra gli ospiti confermati figurano l'illustratrice Posuka Demizu (autrice del poster ufficiale) e il cast della serie live-action di One Piece, mentre per i giochi da tavolo l'area Unplugged ospiterà editori come Asmodee, Need Games e Boose.",
+      "brief": "La fiera si svolge dal 27 al 29 novembre 2026 a Fiera Milano (Rho), sesta edizione della formula combinata Games Week + Cartoomics, estesa su quattro padiglioni con il tema dell'acqua. Tra gli ospiti il cast della serie live-action di One Piece e l'artista Posuka Demizu, autrice del poster ufficiale; Sergio Bonelli Editore porta una mostra su Dylan Dog per i 40 anni del personaggio.",
       "tipo": "fiera"
+    },
+    {
+      "titolo": "Lucca Comics & Games chiude l'edizione del 60° anniversario e annuncia le date 2027",
+      "fonte": "SenalNews, Multiplayer.it, AnimeClick",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-02",
+      "brief": "L'edizione \"Diamond\"/\"Legacy\" di Lucca Comics & Games (60° anniversario) si è chiusa con circa 800.000 visitatori; l'organizzazione ha annunciato che la prossima edizione si terrà dal 28 ottobre al 1° novembre 2027. Durante la manifestazione è stato firmato un accordo tra Ministero della Cultura, Regione Toscana e Comune di Lucca per la fondazione che realizzerà il futuro Museo Internazionale del Fumetto in città.",
+      "tipo": "fiera"
+    },
+    {
+      "titolo": "The Game Awards 2026: svelate le nomination, show confermato per il 10 dicembre",
+      "fonte": "KeenGamer, Insider Gaming, Multiplayer.it, PSU.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-17",
+      "brief": "Geoff Keighley ha svelato le nomination della 13ª edizione dei The Game Awards il 17 novembre 2026; la cerimonia, già confermata nei mesi precedenti, si terrà il 10 dicembre 2026 al Peacock Theater di Los Angeles.",
+      "tipo": "videogioco"
+    },
+    {
+      "titolo": "Halo: Campaign Evolved - The Board Game arriva al dettaglio",
+      "fonte": "ICv2, Zatu Games",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-14",
+      "brief": "Il gioco da tavolo cooperativo/solitario di Mantic Games ambientato nell'universo di Halo, annunciato a giugno 2026, ha raggiunto gli scaffali dei negozi il 14 novembre 2026. È pensato per 1-2 giocatori dai 13 anni in su.",
+      "tipo": "gioco da tavolo"
+    },
+    {
+      "titolo": "The Lord of the Rings: Circle of Conflict debutta nei negozi",
+      "fonte": "Asmodee (store ufficiale), PCGames.de, Wargamer",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-06",
+      "brief": "Circle of Conflict, gioco di dadi per 2-4 giocatori firmato Office Dog (studio interno di Asmodee) e ambientato nella Terza Era della Terra di Mezzo, è uscito a inizio novembre 2026 (alcuni rivenditori riportano una disponibilità effettiva spostata di qualche giorno). Permette di comandare contemporaneamente le armate dell'Ombra e dei Popoli Liberi.",
+      "tipo": "gioco da tavolo"
+    },
+    {
+      "titolo": "Essen Spiel 2027: le date circolano ma non sono ancora confermate dall'organizzatore",
+      "fonte": "showsbee.com, cantonfair.net, spiel-essen.de",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-11-20",
+      "brief": "Diversi siti di settore indicano il 21-24 ottobre 2027 come date della prossima edizione di SPIEL Essen, ma il sito ufficiale spiel-essen.de mostra ancora l'edizione 2026 (22-25 ottobre) e segnala che le registrazioni per gli espositori 2027 apriranno solo a fine gennaio 2027. Da trattare come informazione non confermata fino ad annuncio ufficiale.",
+      "tipo": "fiera"
+    },
+    {
+      "titolo": "Nuove uscite indie e minori per PC/Xbox nell'ultima settimana di novembre",
+      "fonte": "games.gg",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-28",
+      "brief": "Tra le uscite segnalate per Xbox Series X|S, Xbox One e PC nella settimana del 24-28 novembre 2026 figurano titoli come Terminator 2D: No Fate, Kill it with Fire! 2, Project Motor Racing, Garten of Banban 8: Anti Devil e Bee Simulator: The Hive, a chiusura del mese.",
+      "tipo": "videogioco"
     }
   ]
 }
