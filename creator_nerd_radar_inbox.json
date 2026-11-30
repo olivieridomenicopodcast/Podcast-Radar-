@@ -1,53 +1,45 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-11-30",
   "notizie": [
     {
-      "titolo": "Milan Games Week & Cartoomics 2026 nel weekend conclusivo, con una \"Creators World\" dedicata ai content creator italiani",
-      "fonte": "Multiplayer.it, Sky TG24, Affaritaliani, Sisal News, Techprincess",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-27",
-      "brief": "Milan Games Week & Cartoomics 2026 si svolge dal 27 al 29 novembre a Fiera Milano Rho (oggi 29 novembre è l'ultimo giorno), su quattro padiglioni con il tema dell'acqua. Il programma prevede, oltre a videogiochi, fumetti e giochi da tavolo, un'area \"Creators World\" pensata per l'incontro tra content creator del web e i loro follower, con panel, meet & greet e cosplay.",
-      "rilevanza": "È il principale evento italiano di cultura pop/nerd dell'anno e per tre giorni concentra fisicamente gran parte della community italiana di videogiochi, fumetti e giochi da tavolo, incluso uno spazio strutturato per i creator."
-    },
-    {
-      "titolo": "Il content creator Poldo protagonista della sessione \"Meet the Content Creator\" a Cartoomics 2026",
-      "fonte": "Sky TG24, PopcorNerd, A6 Fanzine (copertura del programma ufficiale MGW&Cartoomics 2026)",
+      "titolo": "Il content creator Poldo incontra i fan sul Level Stage di Milan Games Week & Cartoomics 2026",
+      "fonte": "Sky TG24, KotaWorld.it, TechPrincess (programma ufficiale MGW&Cartoomics 2026)",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-11-28",
-      "brief": "Il programma ufficiale di Milan Games Week & Cartoomics 2026, pubblicato dalla stampa italiana il 28 novembre, include una sessione dedicata chiamata \"Meet the Content Creator\" con il creator italiano Poldo, pensata per l'incontro diretto con il pubblico in fiera.",
-      "rilevanza": "Mostra come i grandi eventi fieristici italiani stiano formalizzando lo spazio per i creator nerd, dando loro un palco ufficiale al pari di autori ed editori."
+      "brief": "Il programma ufficiale di Milan Games Week & Cartoomics 2026, incrociato su più testate, indica che sabato 28 novembre alle 10:00 il content creator italiano Poldo è stato protagonista di un incontro con il pubblico sul Level Stage, il palco della fiera di Fiera Milano Rho dedicato a creator e videogiochi.",
+      "rilevanza": "Confermare orario e palco esatti mostra come i grandi eventi italiani di cultura pop stiano dando ai creator nerd nazionali uno spazio strutturato e paritario rispetto ad autori ed ospiti internazionali."
     },
     {
-      "titolo": "Kurolily tra i volti \"Open Mic\" di Milan Games Week & Cartoomics 2026",
-      "fonte": "Copertura stampa del programma MGW&Cartoomics 2026 (es. RadioK55, A6 Fanzine); profilo pregresso su Fuorisalone.it",
+      "titolo": "La giornalista e divulgatrice videoludica Fabrizia Malgieri guida il pubblico nel \"Tempio dell'Acqua\" di Zelda a Cartoomics 2026",
+      "fonte": "Sky TG24, KotaWorld.it (programma ufficiale MGW&Cartoomics 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-27",
+      "brief": "Venerdì 27 novembre alle 13:45, sul Level Stage di Milan Games Week & Cartoomics 2026, Fabrizia Malgieri - giornalista di Corriere della Sera e docente di game studies all'Università IULM di Milano - ha accompagnato il pubblico in un approfondimento dedicato al \"Tempio dell'Acqua\" di The Legend of Zelda: Ocarina of Time, in linea con il tema \"acqua\" scelto per l'edizione 2026.",
+      "rilevanza": "Mostra come la divulgazione videoludica italiana, fatta da professioniste conosciute dalla community, trovi uno spazio ufficiale e dedicato nei grandi eventi nerd nazionali, accanto ai content creator più seguiti."
+    },
+    {
+      "titolo": "Davide Soliani e lo studio italiano Day4Night presentano in un panel il nuovo gioco Bradley the Badger a Milan Games Week 2026",
+      "fonte": "KotaWorld.it (programma dell'evento); Multiplayer.it (copertura del progetto e dello studio)",
       "affidabilita": "Segnale debole",
       "data_fatto": "2026-11-28",
-      "brief": "Tra le presenze segnalate nel programma 2026 dell'evento figura Kurolily, content creator/presentatrice già nota per aver condotto palchi a Lucca Comics & Games, con slot di tipo \"Open Mic\" durante la manifestazione. La notizia è ricostruita da più fonti di cronaca sul programma, ma non è stata verificata su una pagina ufficiale dedicata.",
-      "rilevanza": "Conferma la crescita di creator italiani che si muovono tra i principali festival nerd nazionali (Lucca, Milano) assumendo ruoli di conduzione ufficiale."
+      "brief": "Secondo il programma dell'evento, sabato 28 novembre alle 16:00 il Level Stage di Milan Games Week & Cartoomics 2026 ha ospitato una presentazione di Bradley the Badger, platform descritto da Multiplayer.it come \"satirico e italiano\", sviluppato dallo studio Day4Night fondato da Davide Soliani (ex Ubisoft, creatore di Mario + Rabbids Kingdom Battle). I nomi dei relatori sul palco, riportati da una sola fonte di cronaca, non sono stati riscontrati su un comunicato ufficiale dedicato.",
+      "rilevanza": "Segnala la crescente visibilità, sui palchi pensati per i creator, di team di sviluppo indie italiani guidati da nomi noti all'industria videoludica internazionale, un tema caro alla community gaming nazionale."
     },
     {
-      "titolo": "Il content creator ZW Jackson racconta a Cartoomics 2026 il percorso dai video su FIFA alla presidenza del club Zeta Milano",
-      "fonte": "Copertura stampa del programma MGW&Cartoomics 2026",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-28",
-      "brief": "Secondo il programma 2026 dell'evento riportato da testate italiane, il content creator ZW Jackson, noto per i video dedicati a FIFA, interviene in fiera per raccontare il proprio percorso fino alla presidenza del club Zeta Milano. Il dettaglio non è stato riscontrato su una fonte primaria indipendente.",
-      "rilevanza": "Esempio concreto di come alcuni creator italiani di videogiochi sportivi stiano trasformando il seguito online in progetti imprenditoriali/sportivi reali, tema di interesse per la community gaming italiana."
+      "titolo": "Una parata cosplay a tema Star Wars chiude Milan Games Week & Cartoomics 2026",
+      "fonte": "KotaWorld.it (copertura del programma MGW&Cartoomics 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-29",
+      "brief": "Domenica 29 novembre, ultimo giorno della manifestazione, alle ore 12:00 è partita dalla Porta Est di Fiera Milano Rho una parata cosplay dedicata a Star Wars, tra i momenti clou della chiusura di Milan Games Week & Cartoomics 2026.",
+      "rilevanza": "Il cosplay è uno dei linguaggi più condivisi dalla community nerd italiana, e le parate dei grandi eventi sono tradizionalmente materiale privilegiato per i video, i reel e i contenuti social realizzati da creator e cosplayer presenti in fiera."
     },
     {
-      "titolo": "Sergio Bonelli Editore porta a Cartoomics 2026 una mostra per i 40 anni di Dylan Dog",
-      "fonte": "Il Sole 24 Ore, Il Giorno, Sisal News",
+      "titolo": "One Piece, God of War e GTA sul palco di Milan Games Week & Cartoomics 2026: Emily Rudd, Taz Skylar, Christopher Judge e Steven Ogg incontrano il pubblico italiano",
+      "fonte": "Il Sole 24 Ore, KotaWorld.it, Sky TG24",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-11-27",
-      "brief": "Nell'ambito di Milan Games Week & Cartoomics 2026, l'editore italiano Sergio Bonelli Editore allestisce un'esposizione dedicata a Dylan Dog in occasione del 40° anniversario del personaggio, uno dei fumetti italiani più longevi e seguiti.",
-      "rilevanza": "Notizia di fumetto italiano che intercetta direttamente la community nerd nazionale e offre materiale di discussione per creator e canali italiani dedicati al fumetto."
-    },
-    {
-      "titolo": "Posuka Demizu (The Promised Neverland) ospite di Cartoomics 2026, annuncio dato dall'editrice italiana J-POP Manga",
-      "fonte": "AnimeClick.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-27",
-      "brief": "L'artista giapponese Posuka Demizu, autrice di The Promised Neverland, è ospite di Milan Games Week & Cartoomics 2026 e ha realizzato il poster ufficiale della manifestazione. L'annuncio in conferenza stampa è stato dato da Georgia Cocchi Pontalti per Edizioni BD - J-POP Manga, editore italiano di manga.",
-      "rilevanza": "Rilevante per la community manga italiana perché la presenza dell'autrice passa attraverso un editore italiano di riferimento (J-POP Manga), generatore naturale di contenuti e reazioni per i canali e i creator specializzati in manga."
+      "brief": "Tra gli ospiti di punta di Milan Games Week & Cartoomics 2026 ci sono stati Emily Rudd e Taz Skylar (Nami e Sanji nel live action Netflix di One Piece, presenti dal 27 al 29 novembre), Christopher Judge (voce di Kratos in God of War, il 29 novembre) e Steven Ogg (Trevor in GTA V, il 29 novembre), con sessioni di meet & greet, foto e autografi distribuite nei tre giorni dell'evento a Fiera Milano Rho.",
+      "rilevanza": "Presenze internazionali di questo calibro generano una grande quantità di contenuti - video, reaction, foto e racconti in diretta - da parte di creator e cosplayer italiani presenti in fiera, alimentando per settimane la conversazione nella community nerd nazionale."
     }
   ]
 }

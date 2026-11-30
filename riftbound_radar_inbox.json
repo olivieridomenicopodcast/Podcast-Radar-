@@ -1,53 +1,45 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-11-30",
   "notizie": [
     {
-      "titolo": "Riot pubblica il nuovo ban list di Radiance: Riven e altre 9 carte fuori dallo Standard",
-      "fonte": "playriftbound.com (annuncio ufficiale \"Radiance Ban List Updates\"), riftbound.gg, GamesRadar, ICv2",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-23",
-      "brief": "Riot ha aggiunto al ban list di Standard e 2v2 Constructed la carta Riven, Broken Blade insieme ad altre carte (tra cui Zhonya's Hourglass, Stellacorn Herder, Nocturne, Horrifying, Rhasa the Sunderer, Brynhir Thundersong, Dazzling Aurora, Baited Hook) e due battlefield (Emperor's Dais, Star Spring). Le fonti riportano conteggi leggermente diversi sul numero esatto di carte coinvolte, ma confermano tutte Riven come bersaglio principale.",
-      "rilevanza": "E' il secondo ban wave nella storia di Riftbound e il primo dopo l'uscita del set Radiance: chi gioca a livello competitivo deve rifare i mazzi Standard/2v2, e chi colleziona Riven Broken Blade vede la carta uscire dal formato attivo."
+      "titolo": "Riftbound: The Reckoning, il settimo set, apre i preordini: confermate le prime cinque Leggende",
+      "fonte": "icv2.com (articolo di Jeffrey Dohm-Sanchez, 5 novembre 2026), riftbound.gg, cardcosmos.de",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-05",
+      "brief": "UVS Games e Riot hanno aperto i preordini per The Reckoning, settimo set di Riftbound in uscita il 30 aprile 2027 a livello mondiale, con il tema 'Awaken the Ancients' dedicato a campioni leggendari risvegliati. Sono state confermate cinque Leggende (Aurelion Sol, Cho'Gath, Shyvana, Vayne, Zilean), con altre quattro ancora da annunciare; le fonti divergono sul numero totale di carte, indicando cifre comprese tra 250 e 264.",
+      "rilevanza": "E' il secondo set del 2027 dopo Legacy: chi pianifica acquisti e preorder a lungo termine ha ora una finestra temporale (aprile 2027) e un roster parziale di Leggende su cui basare le decisioni di investimento."
     },
     {
-      "titolo": "Riot cambia politica: da ora ban list separati per circuito competitivo",
-      "fonte": "playriftbound.com (comunicazione ufficiale del Game Director Dave Guskin), riftbound.gg, Dot Esports",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-23",
-      "brief": "Il Game Director Dave Guskin ha annunciato, insieme al ban di novembre, che Riftbound non avra' piu' un ban list globale unico: da questo momento esisteranno liste distinte per i diversi circuiti competitivi (es. Standard vs 2v2 Constructed). Guskin ha anche ammesso pubblicamente su X che il timing del ban \"non e' ideale\" per alcuni giocatori, pur ritenendolo necessario per la salute del meta.",
-      "rilevanza": "Cambia le regole del gioco competitivo in modo permanente: i giocatori dovranno seguire piu' liste di carte vietate in base al formato che praticano, con impatto diretto su deckbuilding e acquisti mirati di carte."
+      "titolo": "Gift of the Rift Bundle, cofanetto per il primo anniversario di Riftbound, verso il lancio del 4 dicembre",
+      "fonte": "NerdSnack (rilevazione prezzi TCGplayer al 19 ottobre 2026), Midwest Cards e Miniature Market (listini rivenditori), playriftbound.com (contenuti ufficiali del bundle)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-19",
+      "brief": "Il Gift of the Rift Bundle, prodotto celebrativo del primo anno di Riftbound con 16 booster dei primi cinque set, la promo alt-art 'Ramen Akali', sleeve dedicate e Rainbow Foil Runes, resta confermato in uscita il 4 dicembre 2026. Al 19 ottobre NerdSnack rilevava un prezzo di mercato intorno ai 275-288 dollari su TCGplayer, nonostante il solo contenuto in booster valga a listino circa 134 dollari; altri rivenditori mostrano cifre piu' basse (circa 250 dollari), segno di un prezzo ufficiale non ancora del tutto stabilizzato.",
+      "rilevanza": "E' il prossimo prodotto sigillato in uscita, a pochi giorni di distanza: il forte premio sul prezzo di preordine rispetto al valore dei soli booster interessa chi valuta se acquistarlo per collezione o per apertura."
     },
     {
-      "titolo": "Riven dominava il 43% del field all'European Regional Championship di Stoccarda",
-      "fonte": "Polkastarter (basato su dati TheGamer), riftbound.gg (tier list meta settimanale)",
+      "titolo": "Kennen, non Riven, vince l'European Regional Championship di Stoccarda nonostante la dominanza nel field",
+      "fonte": "Analisi riprese da riftbound.gg e da testate di settore sui risultati dell'European Regional Championship (6-8 novembre 2026)",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-11-08",
-      "brief": "All'European Regional Championship di Stoccarda (6-8 novembre 2026) i mazzi basati su Riven hanno rappresentato circa il 43% degli iscritti e occupato 3 delle prime 4 posizioni finali. Una tier list riftbound.gg basata sui torneo del 30 ottobre-4 novembre collocava Riven da sola in Tier S.",
-      "rilevanza": "Spiega il motivo competitivo dietro il ban del 23 novembre: la dominanza di Riven nei tornei europei e' la causa diretta citata da Riot per l'intervento sul ban list."
+      "brief": "Nonostante Riven rappresentasse circa il 43-49% del field all'European Regional Championship di Stoccarda, il mazzo che ha vinto il Top 8 e' stato Kennen, in un Top 8 composto da quattro Riven, tre Kennen e un Kai'Sa. Secondo gli analisti questo dato ha rafforzato la tesi che anche le carte legate a Kennen fossero un bersaglio quasi quanto Riven nel ban list del 23 novembre.",
+      "rilevanza": "Chiarisce perche' il ban di novembre abbia colpito anche carte associate a Kennen oltre a Riven: il torneo non e' stato vinto dal mazzo piu' rappresentato, a conferma che 'piu' giocato' non equivale automaticamente a 'piu' vincente'."
     },
     {
-      "titolo": "Riftbound: Legacy, sesto set e primo draft-focused del 2027, in anteprima a Convergence Fest",
-      "fonte": "playriftbound.com (\"Products and Sets into 2027\"), cardcosmos.de, Nerdsnack, StarCityGames",
+      "titolo": "Riftbound: Legacy avra' uno slot Showcase in ogni booster, ma le fonti non concordano sul numero totale di carte",
+      "fonte": "riftbound.gg, NerdSnack",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-11-20",
-      "brief": "Riftbound: Legacy, sesto set e primo set del 2027, uscira' il 29 gennaio 2027 con Pre-Rift dal 22 al 28 gennaio; le prime anteprime di carte partiranno durante Convergence Fest (evento congiunto TFT/Riftbound a dicembre 2026, con date riportate in modo leggermente discordante tra l'11-13 e il 13-15 dicembre dalle diverse fonti). E' il primo set pensato per il draft: ogni booster avra' uno slot dedicato a Leggenda o Battlefield al posto di una carta comune. Leggende confermate finora: Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere e Vladimir (per quest'ultimo sara' la prima carta Riftbound).",
-      "rilevanza": "E' la prossima grande uscita per collezionisti e giocatori: cambia la struttura dei booster (6 comuni invece di 7) e introduce il draft come formato supportato, con conseguenze su value delle box e strategie di apertura."
+      "brief": "Oltre al nuovo slot booster dedicato a Leggenda o Battlefield al posto di una comune, emergono dettagli su un ulteriore slot 'Showcase' in ogni confezione di Legacy. Sul totale delle carte del set le stime divergono: riftbound.gg indica 346 carte (93 Showcase), NerdSnack ne indica 239 (sempre 93 Showcase). Legacy viene inoltre descritto come crossover con 'League of Legends: Classic' e resta il primo set Riftbound pensato per il draft.",
+      "rilevanza": "La discrepanza sul conteggio carte e' rilevante per chi calcola il valore atteso delle box in preordine: un set da 346 carte comporta probabilita' di pull molto diverse rispetto a uno da 239."
     },
     {
-      "titolo": "Mercato secondario: le varianti Overnumbered/Signature continuano a guidare i prezzi più alti",
-      "fonte": "Crypto.com (guida ai prezzi Riftbound), TCGIndex.io",
+      "titolo": "Convergence Fest, 11-13 dicembre a Las Vegas: il Riftbound North American Regional Championship assegnera' gli slot per il primo Mondiale",
+      "fonte": "icv2.com (annuncio del 13 luglio 2026), StarCityGames, playriftbound.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-12",
-      "brief": "Al 12 novembre 2026 la carta piu' costosa di Riftbound per market price su TCGplayer risultava la stampa Signature di Ahri, Nine-Tailed Fox (set Origins), intorno ai 3.711 dollari. I tracker segnalano forte volatilita' sulle varianti rare: una stampa di Riven era passata da circa 548 dollari (presale, 21 ottobre) a circa 152 dollari (12 novembre), prima ancora del ban del 23 novembre.",
-      "rilevanza": "Utile a chi investe o colleziona: mostra che il valore e' concentrato nelle varianti rare (Signature/Overnumbered) piu' che nella \"playability\" della carta, e che i prezzi possono muoversi rapidamente anche prima di decisioni ufficiali di balance."
-    },
-    {
-      "titolo": "Riftbound presente a DreamHack Stoccolma (27-29 novembre 2026)",
-      "fonte": "Riftbound 2026 Roadmap (playriftbound.com), dreamhack.com",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-27",
-      "brief": "Il roadmap ufficiale di Riftbound elenca DreamHack Stoccolma, alla Stockholmsmassan di Alvsjo, come evento in cui il gioco sara' presente dal 27 al 29 novembre 2026 (oggi e' l'ultimo giorno). Non sono stati trovati report o cronache specifiche sui contenuti Riftbound effettivamente proposti sul posto.",
-      "rilevanza": "Segnalazione di un evento di community/fiera in corso proprio in questi giorni, utile per chi e' in zona o segue le attivita' promozionali di Riot, anche se mancano ancora conferme dettagliate sui contenuti."
+      "data_fatto": "2026-07-13",
+      "brief": "Convergence Fest, l'evento che unisce il TFT Vegas Open e il Riftbound North American Regional Championship, si terra' a Las Vegas dall'11 al 13 dicembre 2026. Il torneo Riftbound si giochera' in formato Standard con le carte del set Radiance e i migliori 8 classificati otterranno l'invito al primo Campionato del Mondo di Riftbound. L'annuncio risale a luglio ma resta particolarmente attuale ora che l'evento e' a meno di due settimane.",
+      "rilevanza": "E' l'ultimo grande appuntamento competitivo del 2026 prima dell'uscita di Legacy: definisce chi si qualifica per i primissimi Mondiali di Riftbound, un traguardo storico per il gioco e un catalizzatore per il meta Standard di dicembre."
     }
   ]
 }

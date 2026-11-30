@@ -1,30 +1,30 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-11-30",
   "citta": "Pesaro",
-  "fonte": "iLMeteo.it, 3BMeteo.com, MeteoPop.it, Meteoeradar.it, Meteo.it; allertameteo.regione.marche.it (portale ufficiale Protezione Civile Regione Marche, verificato tramite ricerca web)",
+  "fonte": "iLMeteo.it, 3BMeteo.com, MeteoPop.it, Meteoeradar.it, Meteo.it, Tempoitalia.it; allertameteo.regione.marche.it (portale ufficiale Protezione Civile Regione Marche, verificato tramite ricerca web)",
   "previsioni": [
-    {
-      "data": "2026-11-29",
-      "temp_min_c": 8,
-      "temp_max_c": 10,
-      "condizioni": "Cielo nuvoloso/poco nuvoloso con nubi sparse, assenza di precipitazioni rilevanti. iLMeteo e 3BMeteo concordi su 8-10°C; MeteoPop riporta un range leggermente più ampio (6,1-10°C) con una probabilità di pioggia dell'8%",
-      "vento": "Debole, raffiche fino a circa 19 km/h secondo MeteoPop; mare previsto molto mosso secondo iLMeteo",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate (ultima allerta nota della Protezione Civile Marche risale al 19-20 novembre 2026, per vento e rischio idrogeologico)"
-    },
     {
       "data": "2026-11-30",
       "temp_min_c": 6,
       "temp_max_c": 8,
-      "condizioni": "Cielo nuvoloso/velature estese, pioggia assente o trascurabile. 3BMeteo indica velature estese 6-9°C, iLMeteo 6-8°C, MeteoPop nuvoloso 5,5-8,7°C con pioggia 0,0 mm e probabilità del 4%: fonti sostanzialmente concordi",
-      "vento": "Debole",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
+      "condizioni": "Cielo nuvoloso/poco nuvoloso, assenza di precipitazioni significative. iLMeteo indica valori tra 6-7°C (min) e 8-9°C (max) in diverse versioni cache della pagina; MeteoPop conferma cielo nuvoloso con pioggia pressoché nulla (0,0 mm): fonti sostanzialmente concordi",
+      "vento": "Moderato da nord-ovest al mattino, tendente a nord/nord-nordovest nel pomeriggio secondo 3BMeteo; mare probabilmente mosso",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate (il bollettino di criticità ufficiale n.221/2026 della Protezione Civile Regione Marche, valido dal 29 novembre 2026, non riporta allerte; l'ultima allerta nota risale al 19-20 novembre 2026, per vento e rischio idrogeologico)"
     },
     {
       "data": "2026-12-01",
       "temp_min_c": 4,
+      "temp_max_c": 7,
+      "condizioni": "Nubi sparse/cielo nuvoloso, pioggia assente o trascurabile. 3BMeteo indica nubi sparse 4-7°C; MeteoPop conferma pioggia quasi nulla con eventuale debole instabilità residua segnalata soprattutto al Sud Italia, non su Pesaro: fonti concordi",
+      "vento": "Debole/moderato, dato puntuale non disponibile su tutte le fonti consultate",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
+    },
+    {
+      "data": "2026-12-02",
+      "temp_min_c": 2,
       "temp_max_c": 8,
-      "condizioni": "Fonti discordanti: MeteoPop e iLMeteo indicano giornata fredda e nuvolosa, 4-8°C, senza pioggia significativa; Meteoeradar riporta temperature più alte (9-10°C) con cielo molto nuvoloso da ovest e probabilità di pioggia 10-50% soprattutto in serata/notte; una pagina di Meteo.it (non recente, dato ritenuto meno affidabile) indicava 10-18°C con pioggia leggera",
-      "vento": "Da ovest/nord-ovest, fino a circa 15 km/h secondo MeteoPop",
+      "condizioni": "Fonti discordanti: MeteoPop indica minima intorno a -1°C e massima 8°C con pioggia quasi nulla (probabilità 2%); iLMeteo riporta 2°C/7°C; Meteoeradar indica cielo molto nuvoloso/nuvoloso con temperature 8-9°C e probabilità di pioggia 10-20%; Tempoitalia prevede un range settimanale 4-11°C con cielo poco nuvoloso per questa giornata. Quadro comune: giornata fredda, nuvolosa, pioggia poco probabile",
+      "vento": "Debole da ovest secondo MeteoPop",
       "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
     }
   ]
