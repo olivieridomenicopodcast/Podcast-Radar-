@@ -1,60 +1,52 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-12-01",
   "notizie": [
     {
-      "titolo": "Milan Games Week & Cartoomics 2026 chiude oggi a Fiera Milano Rho",
-      "fonte": "Multiplayer.it, Il Sole 24 Ore, AnimeClick, Ticketone",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-27",
-      "brief": "La fiera si svolge dal 27 al 29 novembre 2026 a Fiera Milano (Rho), sesta edizione della formula combinata Games Week + Cartoomics, estesa su quattro padiglioni con il tema dell'acqua. Tra gli ospiti il cast della serie live-action di One Piece e l'artista Posuka Demizu, autrice del poster ufficiale; Sergio Bonelli Editore porta una mostra su Dylan Dog per i 40 anni del personaggio.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Lucca Comics & Games chiude l'edizione del 60° anniversario e annuncia le date 2027",
-      "fonte": "SenalNews, Multiplayer.it, AnimeClick",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-02",
-      "brief": "L'edizione \"Diamond\"/\"Legacy\" di Lucca Comics & Games (60° anniversario) si è chiusa con circa 800.000 visitatori; l'organizzazione ha annunciato che la prossima edizione si terrà dal 28 ottobre al 1° novembre 2027. Durante la manifestazione è stato firmato un accordo tra Ministero della Cultura, Regione Toscana e Comune di Lucca per la fondazione che realizzerà il futuro Museo Internazionale del Fumetto in città.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "The Game Awards 2026: svelate le nomination, show confermato per il 10 dicembre",
-      "fonte": "KeenGamer, Insider Gaming, Multiplayer.it, PSU.com",
+      "titolo": "Milan Games Week & Cartoomics 2026 chiude i battenti a Fiera Milano Rho",
+      "fonte": "Multiplayer.it, Milanofree.it, TicketOne, Techprincess, Il Sole 24 Ore",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-17",
-      "brief": "Geoff Keighley ha svelato le nomination della 13ª edizione dei The Game Awards il 17 novembre 2026; la cerimonia, già confermata nei mesi precedenti, si terrà il 10 dicembre 2026 al Peacock Theater di Los Angeles.",
+      "data_fatto": "2026-11-29",
+      "brief": "La fiera si è svolta dal 27 al 29 novembre 2026 nei padiglioni di Fiera Milano Rho, organizzata da Fiera Milano e Fandango Club. L'edizione 2025 aveva registrato oltre 130.000 visitatori con crescita in tutte le giornate; i dati ufficiali di chiusura 2026 non sono ancora stati diffusi dagli organizzatori.",
+      "tipo": "fiera"
+    },
+    {
+      "titolo": "Gears of War: E-Day, al via la Stagione 2 \"Legacy\" per il 20° anniversario della serie",
+      "fonte": "news.xbox.com, TheClick.gg, TechWiser, Xboxygen",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-01",
+      "brief": "The Coalition ha lanciato il 1° dicembre 2026 la Stagione 2, chiamata \"Legacy\", che celebra i 20 anni del franchise riportando mappe, modalità e skin multiplayer storiche, inclusa la skin \"Solemn Memories\" per Dom. Le stagioni successive annunciate si chiamano Infiltration, Pendulum e Devotion; dettagli su mappe e durata non sono ancora confermati dallo studio.",
       "tipo": "videogioco"
     },
     {
-      "titolo": "Halo: Campaign Evolved - The Board Game arriva al dettaglio",
-      "fonte": "ICv2, Zatu Games",
+      "titolo": "Warhammer 40,000: Dawn of War IV, parte l'accesso anticipato della Commander Edition",
+      "fonte": "KitGuru, GameDeveloper.com, Fanatical, Instant-Gaming",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-14",
-      "brief": "Il gioco da tavolo cooperativo/solitario di Mantic Games ambientato nell'universo di Halo, annunciato a giugno 2026, ha raggiunto gli scaffali dei negozi il 14 novembre 2026. È pensato per 1-2 giocatori dai 13 anni in su.",
-      "tipo": "gioco da tavolo"
+      "data_fatto": "2026-11-30",
+      "brief": "KING Art Games ha aperto il 30 novembre 2026 l'accesso anticipato per chi ha acquistato la Commander Edition del gioco, in vista dell'uscita mondiale su Steam fissata per il 3 dicembre 2026. L'edizione include colonna sonora digitale e accesso al Blood Ravens Story Prologue e all'espansione Aftermath.",
+      "tipo": "videogioco"
     },
     {
-      "titolo": "The Lord of the Rings: Circle of Conflict debutta nei negozi",
-      "fonte": "Asmodee (store ufficiale), PCGames.de, Wargamer",
+      "titolo": "GTA 6, rilasciato un nuovo aggiornamento che corregge il meteo e altri problemi",
+      "fonte": "Multiplayer.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-06",
-      "brief": "Circle of Conflict, gioco di dadi per 2-4 giocatori firmato Office Dog (studio interno di Asmodee) e ambientato nella Terza Era della Terra di Mezzo, è uscito a inizio novembre 2026 (alcuni rivenditori riportano una disponibilità effettiva spostata di qualche giorno). Permette di comandare contemporaneamente le armate dell'Ombra e dei Popoli Liberi.",
-      "tipo": "gioco da tavolo"
+      "data_fatto": "2026-11-30",
+      "brief": "Rockstar Games ha distribuito il 30 novembre 2026 un nuovo aggiornamento per Grand Theft Auto VI su PS5 e Xbox Series X|S, con correzioni al sistema meteo dinamico (collegato alla collaborazione con The Weather Channel per la regione di Leonida) e altri miglioramenti minori, senza contenuti aggiuntivi.",
+      "tipo": "videogioco"
     },
     {
-      "titolo": "Essen Spiel 2027: le date circolano ma non sono ancora confermate dall'organizzatore",
-      "fonte": "showsbee.com, cantonfair.net, spiel-essen.de",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-20",
-      "brief": "Diversi siti di settore indicano il 21-24 ottobre 2027 come date della prossima edizione di SPIEL Essen, ma il sito ufficiale spiel-essen.de mostra ancora l'edizione 2026 (22-25 ottobre) e segnala che le registrazioni per gli espositori 2027 apriranno solo a fine gennaio 2027. Da trattare come informazione non confermata fino ad annuncio ufficiale.",
+      "titolo": "PlayStation Partner Awards 2026 Japan/Asia: la 32ª edizione si terrà il 3 dicembre",
+      "fonte": "Instant-Gaming, VGChartz, Gematsu, GameWith",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-03",
+      "brief": "Sony ha confermato che la cerimonia, trasmessa in streaming, premierà i titoli giapponesi e asiatici con le vendite più alte nel periodo 1 ottobre 2025-30 settembre 2026; tra i candidati al Grand Award figurano PRAGMATA, Resident Evil Requiem, PUBG: Battlegrounds e Satisfactory. Introdotte tre nuove categorie di premio, per un totale di sette.",
       "tipo": "fiera"
     },
     {
-      "titolo": "Nuove uscite indie e minori per PC/Xbox nell'ultima settimana di novembre",
-      "fonte": "games.gg",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-28",
-      "brief": "Tra le uscite segnalate per Xbox Series X|S, Xbox One e PC nella settimana del 24-28 novembre 2026 figurano titoli come Terminator 2D: No Fate, Kill it with Fire! 2, Project Motor Racing, Garten of Banban 8: Anti Devil e Bee Simulator: The Hive, a chiusura del mese.",
+      "titolo": "Goeland: Seagull Adventure rinviato a gennaio 2027 (notizia da fonte unica, non confermata)",
+      "fonte": "SimulationDaily (roundup del 30 novembre 2026)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-11-30",
+      "brief": "Il piccolo studio Maarti Games avrebbe rinviato il gioco sandbox di esplorazione dal 2 dicembre 2026 al 13 gennaio 2027, citando tempi più lunghi del previsto per l'approvazione su Steam. Notizia riportata da una sola fonte individuata, non ancora confermata da altri siti di settore.",
       "tipo": "videogioco"
     }
   ]

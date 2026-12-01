@@ -1,137 +1,137 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-12-01",
   "notizie": [
     {
-      "titolo": "Sky lancia Sky Voices, il primo canale italiano dedicato interamente ai video podcast",
-      "fonte": "Sky TG24 (tg24.sky.it), Sky Sport (sport.sky.it), Sorrisi.com, Napolike.it, Il Post (ilpost.it)",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 5,
+      "titolo": "Audacity 4.0.2: la patch che ripara i crash dopo il grande redesign",
+      "fonte": "Muse Group (changelog ufficiale audacityteam.org), Ubuntu Handbook, PCWorld, BetaNews",
+      "affidabilita": "Primaria",
+      "voto_in_target": 7,
       "data_fatto": "2026-11-02",
-      "mercato": "Italia",
-      "brief": "Dal 2 novembre 2026 è attivo Sky Voices (canale 118 e su NOW), il primo canale televisivo italiano dedicato interamente ai video podcast, annunciato il 20 ottobre. Il palinsesto nasce dalla collaborazione tra Sky e player digitali come Corax, OnePodcast, Vois e BSMT, con conduttori come Pablo Trincia, Mia Ceran, Mariangela Pira e Stefania Andreoli.",
+      "mercato": "Internazionale",
+      "brief": "Il 2 novembre 2026 Muse Group ha rilasciato Audacity 4.0.2, patch correttiva che risolve crash e corruzioni di progetto emerse dopo il passaggio dell'interfaccia a Qt6 (versione 4.0 uscita il 3 settembre 2026). Ripristina il salvataggio automatico durante la registrazione e alcune scorciatoie da tastiera perse nel redesign; le funzioni ancora mancanti arriveranno con la 4.1.",
       "angoli_contenuto": [
-        "Il video podcast sbarca in TV lineare: cosa cambia per chi lo registra da una cameretta",
-        "Come 'sembrare da canale Sky' anche se registri in salotto: luci, inquadratura, audio",
-        "Da nicchia a palinsesto TV: cosa dice questo lancio sul futuro del formato in Italia"
+        "Se usi Audacity: cosa risolve questa patch e perché aggiornarla subito",
+        "Perché conviene aspettare le versioni .x prima di aggiornare software gratuito 'in produzione'",
+        "Checklist pre-registrazione dopo un aggiornamento software importante"
       ],
       "hook_tiktok": [
-        "Hai sempre pensato che il video podcast fosse 'roba da YouTuber'? Sky ci ha appena fatto un canale TV intero.",
-        "Se registri ancora solo in audio nel 2026, forse ti stai perdendo il pezzo più grosso della torta.",
-        "Non serve uno studio come quello di Sky per fare un video podcast decente: ti dico cosa copiare gratis."
+        "Usi Audacity e ti si è corrotto un progetto dal nulla? Non sei tu, è il software: ecco la patch che lo risolve.",
+        "Prima regola del podcast editor pigro: non aggiornare mai il software il giorno prima di una puntata importante. Te lo dimostro con Audacity.",
+        "Hai aggiornato Audacity e ora ti manca mezza interfaccia? Calma, c'è già una patch apposta."
       ]
     },
     {
-      "titolo": "In Italia 18,5 milioni di persone hanno ascoltato almeno un podcast nell'ultimo anno",
-      "fonte": "ItaliaOggi (italiaoggi.it), QdS.it, MilanoFinanza.it — dati NielsenIQ per Audible 2026 presentati al Festival del Podcasting di Milano",
+      "titolo": "Sky lancia Voices, il primo canale TV italiano tutto dedicato ai video podcast",
+      "fonte": "Sorrisi e Canzoni, Sky TG24, stampa TV italiana",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 7,
+      "data_fatto": "2026-11-02",
+      "mercato": "Italia",
+      "brief": "Dal 2 novembre 2026 è attivo Sky Voices, nuovo canale Sky (numero 118) disponibile anche in streaming su NOW, interamente dedicato ai video podcast. È il primo canale della tv generalista italiana pensato apposta per questo formato, segno che il video podcast viene trattato come contenuto autonomo e non solo come clip per i social.",
+      "angoli_contenuto": [
+        "Cosa significa per un podcaster italiano poter 'arrivare in tv' tramite un canale come Sky Voices",
+        "Dove sta andando la distribuzione del video podcast in Italia oltre YouTube",
+        "Come pensare un video podcast per essere 'broadcast-ready' da subito"
+      ],
+      "hook_tiktok": [
+        "Pensavi che il tuo video podcast potesse finire solo su YouTube? Da novembre in Italia c'è un canale Sky tutto dedicato.",
+        "Se registri il podcast pensando solo a TikTok, ti stai perdendo un pezzo: ora la tv italiana ha un canale solo per i video podcast.",
+        "Hai mai pensato che il tuo podcast potesse finire in tv senza passare per un talk show? Sky Voices dice che si può."
+      ]
+    },
+    {
+      "titolo": "Spotify Partner Program è ufficialmente attivo in Italia: così i podcaster possono monetizzare",
+      "fonte": "Spotify for Creators (newsroom e pagine di supporto ufficiali), Smartworld, RouteNote",
+      "affidabilita": "Primaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-10-20",
+      "mercato": "Italia",
+      "brief": "Dopo l'annuncio dell'espansione a oltre 35 nuovi mercati (17 settembre 2026), Spotify ha reso disponibile il Partner Program anche in Italia dal 20 ottobre 2026: i creator idonei ottengono il 50% dei ricavi pubblicitari generati da Spotify sui propri episodi, tengono il 100% dei ricavi da sponsorizzazioni dirette inserite da loro, e possono guadagnare anche dai ricavi dei video Premium. Serve candidarsi, essere approvati e attivare Spotify Payouts.",
+      "angoli_contenuto": [
+        "Guida pratica: come verificare se il tuo podcast è idoneo al Partner Program in Italia",
+        "Monetizzare un podcast in Italia nel 2026: cosa cambia davvero con Spotify",
+        "Perché può valere la pena provare il formato video anche solo per i ricavi Premium"
+      ],
+      "hook_tiktok": [
+        "Fai un podcast in italiano e pensi che monetizzare sia impossibile? Da un mese Spotify ti dà una strada in più.",
+        "Hai un podcast e non sai che ora puoi chiedere a Spotify di pagarti per gli ascolti in Italia? Te lo spiego in 30 secondi.",
+        "Prima di lamentarti che il podcast 'non paga', controlla se sei dentro al programma giusto: in Italia ora esiste."
+      ]
+    },
+    {
+      "titolo": "In Italia i media puntano tutto sui videopodcast: Chora&Will ha già convertito due terzi della produzione",
+      "fonte": "Il Post, ItaliaOggi",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-10-23",
+      "mercato": "Italia",
+      "brief": "Un'inchiesta del Post del 23 ottobre 2026 descrive la corsa dei media italiani al video podcast: Chora&Will Media ha trasformato in video circa due terzi della propria produzione podcast nell'ultimo anno, mentre Sky ha appena lanciato il canale dedicato Sky Voices. Il formato audio-only resta diffuso ma non è più la scelta di default per chi produce contenuti a livello professionale in Italia.",
+      "angoli_contenuto": [
+        "Devi girare in video il tuo podcast anche se non vuoi fare un 'talk show'? Ecco cosa impone davvero il mercato",
+        "Come trasformare un podcast audio già esistente in video senza ripartire da zero",
+        "I rischi di inseguire il video podcast senza un piano: qualità vs quantità"
+      ],
+      "hook_tiktok": [
+        "Hai ancora un podcast solo audio e pensi vada bene così? In Italia le grandi produzioni stanno già passando quasi tutte al video.",
+        "Non sei pigro se resisti al video podcast: ma guarda cosa stanno facendo le case di produzione italiane prima di farlo per principio.",
+        "Se qualcuno ti dice che il video podcast in Italia è una moda passeggera, mandagli questo dato: due terzi della produzione di un grande media è già video."
+      ]
+    },
+    {
+      "titolo": "Il report Acast 2026: il pubblico non è più fedele a un formato, passa da audio a video senza pensarci",
+      "fonte": "Acast (report ufficiale Podcast Pulse 2026), Podnews, The Media Leader",
+      "affidabilita": "Primaria",
+      "voto_in_target": 7,
+      "data_fatto": "2026-10-28",
+      "mercato": "Internazionale",
+      "brief": "Il report Podcast Pulse 2026 di Acast (survey su 4.300 persone in 13 mercati, condotta ad agosto 2026, pubblicato il 28 ottobre 2026) rileva che il 78% degli ascoltatori globali consuma podcast su almeno due formati diversi, e il 63% inizia un episodio in un formato e lo finisce in un altro (es. audio in auto, poi video a casa). Il CEO Greg Glenday sostiene che la scelta del formato dipende dal contesto d'ascolto, non dalla fedeltà a un formato specifico.",
+      "angoli_contenuto": [
+        "Smetti di scegliere 'audio o video': il tuo pubblico li usa entrambi, nello stesso episodio",
+        "Come progettare un episodio che funzioni bene sia ascoltato che guardato",
+        "Perché inseguire solo le view YouTube ti fa perdere il resto del pubblico"
+      ],
+      "hook_tiktok": [
+        "Ti stai ancora chiedendo se fare il podcast in video o in audio? Secondo un report su 4300 persone, il tuo pubblico li usa entrambi nello stesso giorno.",
+        "Hai mai iniziato un episodio in auto e finito di guardarlo a casa la sera? Sei esattamente nella statistica che ogni podcaster dovrebbe conoscere.",
+        "Litighi ancora con qualcuno su 'meglio audio o video'? Fermati: la domanda giusta è un'altra, e te la dico subito."
+      ]
+    },
+    {
+      "titolo": "Il Festival del Podcasting spegne 10 candeline a Milano e lancia il primo Premio Audioboost per i branded podcast",
+      "fonte": "ItaliaOggi, Il Sole 24 Ore, MenteLocale, Sky TG24",
       "affidabilita": "Secondaria",
       "voto_in_target": 6,
       "data_fatto": "2026-10-02",
       "mercato": "Italia",
-      "brief": "Al Festival del Podcasting di Milano (2-3 ottobre 2026) è stato presentato il monitoraggio NielsenIQ per Audible: 18,5 milioni di italiani hanno ascoltato almeno un podcast nell'ultimo anno (+3% sul 2025, +80% dal 2018). La frequenza media è di 5 ascolti al mese, con sessioni da 26,9 minuti, e i social sono ormai il primo canale di scoperta di nuovi podcast.",
+      "brief": "Il 2-3 ottobre 2026 si è tenuta a Cascina Triulza (MIND, Milano) la decima edizione del Festival del Podcasting, con un Industry Day dedicato al dialogo tra aziende e creator. Tra le novità, il primo Premio Audioboost per il miglior branded podcast, assegnato per la prima volta a progetti audio e video realizzati da aziende e istituzioni. Tra gli sponsor dell'edizione: Acast, Audible, Yamaha Pro Audio, Steady.",
       "angoli_contenuto": [
-        "18,5 milioni di italiani ascoltano podcast: perché è il momento di iniziare, non di aspettare",
-        "I social battono le app podcast nella scoperta di nuovi show: come ottimizzare le tue clip",
-        "Cosa significa davvero '26,9 minuti a sessione' per la lunghezza ideale dei tuoi episodi"
+        "Cosa si impara anche solo seguendo i recap di un festival di settore come questo",
+        "Il branded podcast come nicchia da coltivare per chi fa consulenza o editing per aziende",
+        "Perché un evento come questo vale più di diversi corsi online se fai podcast coaching"
       ],
       "hook_tiktok": [
-        "Pensi che in Italia 'nessuno ascolta i podcast'? Sono 18 milioni e mezzo, aggiornati i dati in testa.",
-        "Hai paura che il mercato sia già saturo? I numeri dicono il contrario, te lo spiego in 30 secondi.",
-        "Se il tuo podcast non lo trova nessuno, il problema non sono gli ascoltatori: sono i tuoi social."
+        "Pensi che i festival di podcast siano solo chiacchiere tra creator? A Milano hanno appena premiato per la prima volta i podcast fatti dalle aziende.",
+        "Se lavori (o vorresti lavorare) con aziende che vogliono fare un podcast, c'è un premio nuovo che devi conoscere: si chiama Audioboost.",
+        "Non è che non cresci perché sei scarso: forse non sai che in Italia esiste già un festival apposta per chi fa podcast. Eccolo."
       ]
     },
     {
-      "titolo": "Spotify avvia Memberships: abbonamenti a pagamento per i fan dei podcast in 34 mercati",
-      "fonte": "Spotify Newsroom / Creators (newsroom.spotify.com, creators.spotify.com), confermato da ppc.land",
-      "affidabilita": "Primaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-10-20",
-      "mercato": "Internazionale",
-      "brief": "Dal 20 ottobre 2026 Spotify ha avviato in 34 mercati il rollout di Memberships, abbonamenti a pagamento riservati ai fan dei podcast, lasciando ai creator il 90% dei ricavi in quei mercati. Lo strumento affianca il Partner Program, già esteso ad oltre 35 nuovi mercati da settembre 2026, e a metà novembre Spotify ha pubblicato un nuovo round dei suoi Creator Milestone Awards.",
-      "angoli_contenuto": [
-        "Monetizzare senza sponsor: cosa significa davvero il 90% di revenue share promesso da Spotify",
-        "Prima degli abbonamenti dei fan: hai già una community che pagherebbe per ascoltarti?",
-        "Partner Program vs Memberships: due strade diverse per guadagnare, spiegate semplici"
-      ],
-      "hook_tiktok": [
-        "Spotify ti lascia il 90% se i tuoi ascoltatori pagano per seguirti, ma prima devi avere ascoltatori veri.",
-        "Hai 50 ascoltatori fissi e pensi già agli abbonamenti premium? Rallenta, ti spiego l'ordine giusto.",
-        "Il problema non è se Spotify ti fa guadagnare di più, è se hai un pubblico che aspetta il tuo episodio."
-      ]
-    },
-    {
-      "titolo": "Apple inizia a testare una sezione gratuita per i video podcast nell'app Apple TV",
-      "fonte": "iPhoneinCanada.ca, TheDesk.net, NewsBytesApp.com",
+      "titolo": "Classifiche Podtrac di ottobre: chi cresce (e chi no) tra i grandi network podcast USA",
+      "fonte": "Podtrac (comunicato ufficiale), ppc.land, Podnews",
       "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-11-16",
+      "voto_in_target": 5,
+      "data_fatto": "2026-11-09",
       "mercato": "Internazionale",
-      "brief": "Dal 16 novembre 2026 Apple ha iniziato a testare in beta, tra gli sviluppatori, una sezione gratuita dedicata ai video podcast nell'app Apple TV, accessibile anche senza abbonamento Apple TV+. La riproduzione sarà sincronizzata con Apple Podcasts e il lancio completo è atteso con un prossimo aggiornamento software, dopo che a febbraio 2026 Apple aveva già introdotto i video podcast in formato HLS su Apple Podcasts.",
+      "brief": "Il 9 novembre 2026 Podtrac ha pubblicato le classifiche di ottobre dei principali publisher/network podcast USA e globali. DailyWire ha guadagnato il 20% di audience mese su mese e PRX il 19%; a livello globale Fox Audio Network è salito del 18% in download/plays/visualizzazioni. Nessuno dei primi 5 publisher/network a livello globale ha registrato un aumento, segno che nel mese la crescita è arrivata soprattutto dai player di media taglia.",
       "angoli_contenuto": [
-        "Apple spinge ancora sul video podcast: un altro motivo per non fermarsi al solo audio",
-        "Dove verrà visto il tuo podcast nel 2027? Una mappa rapida delle piattaforme che contano",
-        "Audio-first non significa audio-only: come preparare un episodio 'video-ready' senza stravolgere il workflow"
+        "Perché i grandi network ristagnano mentre i medi crescono: cosa significa per chi fa podcast in proprio",
+        "Lezione di posizionamento: la crescita non è riservata ai colossi dell'audio",
+        "Come leggere una classifica di settore senza farsi ingannare dai numeri assoluti"
       ],
       "hook_tiktok": [
-        "Hai un podcast solo audio e pensi che vada bene così? Anche Apple ti sta dicendo che il video conta.",
-        "Se non hai mai acceso una telecamera per il tuo episodio, stai per perdere un'altra vetrina gratis.",
-        "Non devi diventare un youtuber, ma la telecamera accesa ormai te la chiede anche Apple TV."
-      ]
-    },
-    {
-      "titolo": "Descript aggiorna la ricerca interna e sostituisce i template con le 'skills'",
-      "fonte": "Descript — changelog ufficiale (descript.com/blog, feedback.descript.com/changelog)",
-      "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-11-03",
-      "mercato": "Internazionale",
-      "brief": "Il changelog di Descript, aggiornato al 3 novembre 2026, introduce una funzione di ricerca che trova clip e momenti precisi dentro i progetti digitando una frase a memoria. Lo stesso changelog annuncia che dal 30 novembre i modelli di prompt salvati (templates) vengono sostituiti dalle 'skills', convertibili dalle Impostazioni, insieme a novità per i team enterprise su registrazioni senza coordinare calendari e voci AI che mantengono l'accento dell'utente.",
-      "angoli_contenuto": [
-        "Smetti di scorrere ore di registrazione: la ricerca di Descript che fa risparmiare tempo in editing",
-        "Se usi i template di Descript, hai pochi giorni prima che cambino formato: cosa sapere",
-        "Le funzioni AI per la voce stanno cambiando il montaggio: dove sta andando davvero l'editing"
-      ],
-      "hook_tiktok": [
-        "Hai perso 20 minuti a cercare 'quella frase' nella registrazione? Descript ora te la trova scrivendola.",
-        "Se usi i template di Descript, segnati questa data o a fine mese ti cambiano le carte in tavola.",
-        "L'editing lento spesso non è colpa tua: è che non sai ancora che il tuo programma ha questa funzione."
-      ]
-    },
-    {
-      "titolo": "Spreaker rende gratuito l'editing da browser e aggiunge la distribuzione in un clic",
-      "fonte": "Spreaker — blog ufficiale (news.spreaker.com)",
-      "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-10-12",
-      "mercato": "Italia e Internazionale",
-      "brief": "Spreaker ha completato il rollout gratuito della versione web di 'Create', il suo strumento per registrare, aggiungere musica, montare rapidamente ed esportare un episodio (già disponibile su iOS dal 2024 e su Android dal 2025). Il 12 ottobre 2026 ha inoltre aggiunto, nell'app mobile Spreaker Podcasts, la distribuzione con un clic verso le principali piattaforme di ascolto.",
-      "angoli_contenuto": [
-        "Niente scuse sull'attrezzatura: con Spreaker Create registri, monti e pubblichi gratis dal browser",
-        "Pubblicare un episodio non deve essere un calvario: cosa cambia con la distribuzione in un clic",
-        "Confronto pratico: cosa puoi fare gratis con Spreaker Create prima di investire in altri strumenti"
-      ],
-      "hook_tiktok": [
-        "Hai rimandato il tuo podcast perché 'non hai il programma giusto'? Ora è gratis, dal browser, zero scuse.",
-        "Se pubblicare un episodio ti sembra più complicato che registrarlo, questa novità è per te.",
-        "Non ti serve comprare niente per iniziare: basta il browser e dieci minuti, parola di Spreaker."
-      ]
-    },
-    {
-      "titolo": "Podnews segnala migliaia di podcast duplicati e un codice di pratica contro i 'copycat'",
-      "fonte": "Podnews (podnews.net)",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-10-27",
-      "mercato": "Internazionale",
-      "brief": "Podnews ha pubblicato un Codice di Pratica per le migrazioni di podcast tra piattaforme di hosting, sottoscritto da Spreaker, RSS.com, Transistor e RedCircle. Lo stesso report segnala che, al 27 ottobre 2026, su Spreaker sono stati individuati 1.778 podcast duplicati (feed copiati di show esistenti), un fenomeno noto come 'copycat podcasts'.",
-      "angoli_contenuto": [
-        "Il tuo feed RSS può essere copiato: cosa controllare per non perdere il tuo archivio episodi",
-        "Cambiare host del podcast senza sapere come si fa può costarti tutto il tuo lavoro",
-        "Perché conviene scegliere un hosting che ha firmato codici di pratica seri, non solo il più economico"
-      ],
-      "hook_tiktok": [
-        "Sapevi che qualcuno può clonare il tuo podcast con un feed copiato? Succede più spesso di quanto pensi.",
-        "Se stai per cambiare hosting, fermati un secondo: c'è un modo giusto e uno che ti fa perdere tutto.",
-        "Il tuo podcast non è al sicuro solo perché è online: ecco una truffa di cui nessuno ti parla."
+        "Pensi che per crescere con un podcast devi essere già famoso? Guarda chi sta davvero crescendo questo mese tra i big USA.",
+        "Hai mai guardato una classifica podcast pensando 'sono tutti già arrivati'? I numeri di ottobre dicono il contrario.",
+        "Se il tuo podcast non decolla, forse stai copiando la strategia sbagliata: quella dei colossi che in realtà stanno fermi."
       ]
     }
   ]

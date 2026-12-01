@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-12-01",
   "citta": "Pesaro",
-  "fonte": "iLMeteo.it, 3BMeteo.com, MeteoPop.it, Meteoeradar.it, Meteo.it; allertameteo.regione.marche.it (portale ufficiale Protezione Civile Regione Marche, verificato tramite ricerca web)",
+  "fonte": "iLMeteo.it, MeteoPop.it, Sicilianews24.it (aggregatore meteo regionale), MeteoRadar.it, Allerta Marche - allertameteo.regione.marche.it (Protezione Civile Regione Marche). Nota: l'accesso diretto a questi domini via WebFetch non è risultato possibile nell'ambiente di sessione (errore DNS/rete); i dati sono stati ricostruiti dagli estratti di ricerca web, non da lettura diretta delle pagine. Per il 2026-12-02 i dati sono i meno solidi, con una sola fonte disponibile e nessun dato di vento.",
   "previsioni": [
     {
-      "data": "2026-11-29",
-      "temp_min_c": 8,
-      "temp_max_c": 10,
-      "condizioni": "Cielo nuvoloso/poco nuvoloso con nubi sparse, assenza di precipitazioni rilevanti. iLMeteo e 3BMeteo concordi su 8-10°C; MeteoPop riporta un range leggermente più ampio (6,1-10°C) con una probabilità di pioggia dell'8%",
-      "vento": "Debole, raffiche fino a circa 19 km/h secondo MeteoPop; mare previsto molto mosso secondo iLMeteo",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate (ultima allerta nota della Protezione Civile Marche risale al 19-20 novembre 2026, per vento e rischio idrogeologico)"
-    },
-    {
-      "data": "2026-11-30",
-      "temp_min_c": 6,
-      "temp_max_c": 8,
-      "condizioni": "Cielo nuvoloso/velature estese, pioggia assente o trascurabile. 3BMeteo indica velature estese 6-9°C, iLMeteo 6-8°C, MeteoPop nuvoloso 5,5-8,7°C con pioggia 0,0 mm e probabilità del 4%: fonti sostanzialmente concordi",
-      "vento": "Debole",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
-    },
-    {
       "data": "2026-12-01",
-      "temp_min_c": 4,
+      "temp_min_c": 6,
+      "temp_max_c": 9,
+      "condizioni": "Fonti concordi su cielo nuvoloso/parzialmente nuvoloso con assenza di piogge rilevanti (probabilità pioggia indicata tra il 5% e il 20% secondo le fonti). Discordanza sulle temperature: minima da circa 4°C a 7°C secondo le fonti; massima da circa 8°C a 11°C; iLMeteo indica un range intermedio di 5-8°C.",
+      "vento": "Debole-moderato da ovest/nord-ovest (WNW-NW), raffiche fino a circa 15 km/h secondo le fonti consultate.",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate."
+    },
+    {
+      "data": "2026-12-02",
+      "temp_min_c": 2,
+      "temp_max_c": 7,
+      "condizioni": "Dato parziale: iLMeteo indica cielo sereno/poco nuvoloso nelle ore diurne con un range di 2-7°C. Non è stato possibile reperire un dato indipendente e datato correttamente di altre fonti per questo giorno specifico, quindi il confronto resta incompleto.",
+      "vento": "Dato non reperito con precisione per questo giorno; presumibile continuità con vento debole-moderato da NW/WNW osservato nei giorni adiacenti, non confermato da fonte diretta.",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate."
+    },
+    {
+      "data": "2026-12-03",
+      "temp_min_c": -1,
       "temp_max_c": 8,
-      "condizioni": "Fonti discordanti: MeteoPop e iLMeteo indicano giornata fredda e nuvolosa, 4-8°C, senza pioggia significativa; Meteoeradar riporta temperature più alte (9-10°C) con cielo molto nuvoloso da ovest e probabilità di pioggia 10-50% soprattutto in serata/notte; una pagina di Meteo.it (non recente, dato ritenuto meno affidabile) indicava 10-18°C con pioggia leggera",
-      "vento": "Da ovest/nord-ovest, fino a circa 15 km/h secondo MeteoPop",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
+      "condizioni": "Discordanza tra fonti: una fonte prevede cielo nuvoloso con minima fino a circa -2°C e massima di 8,5°C, nessuna pioggia; iLMeteo indica cielo da sereno a poco nuvoloso con temperature notturne intorno a 1,6-1,7°C. Le fonti concordano sull'assenza di precipitazioni ma discordano sia sulla copertura del cielo (nuvoloso vs sereno/poco nuvoloso) sia sulla minima.",
+      "vento": "Debole da ovest-sudovest (OSO).",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate; l'ultima allerta nota (vento forte/mareggiate) risaliva al 17-20 novembre 2026 ed era già scaduta."
     }
   ]
 }
