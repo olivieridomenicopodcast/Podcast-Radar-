@@ -1,131 +1,59 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-12-02",
   "notizie": [
     {
-      "titolo": "Chaosium ferma lo sviluppo del remake di Forbidden Stars dopo la condanna del designer",
-      "fonte": "BoardGameWire",
+      "titolo": "PAX Unplugged torna a Philadelphia dal 4 al 6 dicembre 2026 con oltre 370 espositori",
+      "fonte": "PAX/ReedPop (paxsite.com), GamingTrend, Bleeding Cool, Pocket Gamer Biz",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-16",
+      "data_fatto": "2026-12-04",
       "paese": "Estero",
-      "categoria": "publisher",
-      "brief": "Chaosium ha sospeso ogni lavoro sul progetto crowdfunded 'Old Ones Origins', remake di Forbidden Stars, dopo che il designer Samuel Bailey è stato condannato per reati di abuso su minori. Il co-fondatore Michael O'Brien ha confermato lo stop allo sviluppo. Per un game designer è un caso-scuola di come la reputazione di un singolo autore possa bloccare un intero progetto editoriale già finanziato."
+      "categoria": "fiera/evento",
+      "brief": "La convention tabletop più seguita della East Coast USA si tiene al Pennsylvania Convention Center di Philadelphia dal 4 al 6 dicembre 2026, con un expo hall di oltre 370 espositori tra cui Wizards of the Coast, Games Workshop, Cephalofair Games e Asmodee, oltre a programmazione dedicata a Magic, Lorcana e un evento per i 10 anni di Clank!. Per un game designer è uno degli ultimi grandi appuntamenti B2B/B2C dell'anno per demo di prototipi e incontri con editori nordamericani."
     },
     {
-      "titolo": "Asmodee punta su più publishing proprietario e su Board Game Arena dopo un trimestre record",
-      "fonte": "BoardGameWire",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-16",
-      "paese": "Estero",
-      "categoria": "publisher",
-      "brief": "Asmodee prepara nuovi investimenti su publishing interno, grandi franchise e sulla piattaforma Board Game Arena, dopo un trimestre con vendite di giochi da tavolo in crescita e un boom delle trading card game. Più di 40% dell'incremento arriva dall'acquisizione di ATM Gaming, finalizzata in aprile. Segnale importante per chi propone prototipi: il colosso del settore sta riallocando budget verso produzione propria."
-    },
-    {
-      "titolo": "Dice Throne cambia assetto europeo: tre accordi con realtà legate ad Asmodee, esce Lucky Duck Games",
-      "fonte": "BoardGameWire, LicenseGlobal, Gus&Co",
+      "titolo": "Maestro Media lancia \"Overture\", apre la sua infrastruttura di crowdfunding e produzione ad altri publisher e designer",
+      "fonte": "BoardGameWire, GamingTrend",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-10",
+      "data_fatto": "2026-09-10",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Dice Throne ha firmato tre accordi distinti: localizzazione francese con Asmodee Francia (dalla seconda metà del 2027), distribuzione retail inglese con Asmodee UK e vendita online in UE tramite Boardgame Select dell'European Player Network. Lucky Duck Games esce dal progetto francese dopo cinque anni di collaborazione. Esempio concreto di come un editore possa frammentare licenza, distribuzione e vendita online per mercato invece di affidarsi a un unico partner."
+      "brief": "Maestro Media (nota per i giochi con licenza Clash Royale/Clash of Clans) ha lanciato \"Overture by Maestro Media\", un programma che offre ad altri editori e autori l'accesso alla propria infrastruttura di sviluppo, licensing, produzione, crowdfunding, vendita diretta e distribuzione retail nordamericana. Un caso utile per i designer che valutano strade alternative al publishing tradizionale per portare un prototipo sul mercato."
     },
     {
-      "titolo": "CD Projekt Red si dota di un team tabletop dedicato, punta a Witcher e Cyberpunk più piccoli",
-      "fonte": "BoardGameWire",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-18",
-      "paese": "Estero",
-      "categoria": "publisher",
-      "brief": "Lo studio videoludico polacco ha creato un team interno dedicato al tabletop, con l'obiettivo di sviluppare giochi più piccoli nell'universo Witcher e Cyberpunk e stringere nuove partnership editoriali, oltre a quelle già esistenti con Go On Board. Segnale di un trend più ampio: publisher videoludici che internalizzano competenze di game design da tavolo invece di limitarsi a concedere licenze."
-    },
-    {
-      "titolo": "PAX Unplugged lancia una vetrina per i giochi 'non pubblicabili'",
-      "fonte": "BoardGameWire",
+      "titolo": "Tycoon Games annuncia Fable Quest, spin-off narrativo cooperativo nell'universo di Arcadia Quest, in arrivo su Gamefound",
+      "fonte": "ICv2",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-20",
-      "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La convention di Philadelphia ospiterà uno showcase dedicato a prototipi considerati troppo costosi da produrre, difficili da distribuire o commercialmente troppo rischiosi per un editore tradizionale. Un'iniziativa che parla direttamente ai designer con progetti 'fuori mercato', offrendo visibilità a idee che normalmente non superano la selezione di un publisher."
-    },
-    {
-      "titolo": "PAX Unplugged 2026: il programma per i professionisti del settore",
-      "fonte": "BoardGameWire",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-24",
-      "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La convention si tiene dal 4 al 6 dicembre 2026 al Pennsylvania Convention Center di Philadelphia. BoardGameWire ha pubblicato un'anteprima dei talk, panel e occasioni di networking pensati per designer, editori e distributori del settore, utile per chi pianifica appuntamenti B2B nelle prossime settimane."
-    },
-    {
-      "titolo": "Restoration Games firma accordo pluriennale con Games Workshop per riportare in vita tre giochi fuori catalogo",
-      "fonte": "God Is A Geek, GamingTrend, Wargamer, Gus&Co",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-05",
+      "data_fatto": "2026-09-29",
       "paese": "Estero",
       "categoria": "catalogo",
-      "brief": "Il primo titolo è 'Devastation in the Dread World', reimplementazione di Chaos in the Old World di Eric Lang (che torna a lavorare sul progetto), ma ambientata in un multiverso invece che nel mondo Warhammer: niente più Chaos Gods. La campagna di crowdfunding è annunciata per l'inizio del 2027; seguiranno nel 2028 Dungeons of Gravemarch: The Card Game e Warrior Knights. Caso interessante di re-tema forzato da vincoli di licenza su un design considerato un classico."
+      "brief": "Tycoon Games, che ha acquisito da CMON i diritti di Arcadia Quest, ha annunciato Fable Quest, gioco di campagna cooperativo a narrazione ramificata su 12 capitoli ambientato nello stesso universo, con lancio previsto su Gamefound. Esempio concreto di come un editore sviluppi un nuovo design partendo da un IP acquisito invece che da zero, un modello di cui un game designer può analizzare le scelte di sistema e di licensing."
     },
     {
-      "titolo": "Osprey Games lascia andare tutto il team dedicato ai giochi da tavolo e annulla lo stand a Essen",
-      "fonte": "BoardGameWire",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-10-16",
-      "paese": "Estero",
-      "categoria": "publisher",
-      "brief": "Bloomsbury, casa madre di Osprey, ha confermato l'uscita di tutti i collaboratori che si occupavano esclusivamente della creazione e produzione dei giochi da tavolo e di carte del marchio. I titoli già pubblicati restano in commercio, ma non sono previste ristampe nel breve periodo. Un segnale da monitorare per chi aveva contratti o proposte in corso con l'etichetta."
-    },
-    {
-      "titolo": "BGG.Con 2026 si svolge a Dallas",
-      "fonte": "BoardGameGeek, BoardGameWire",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-18",
-      "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La convention annuale organizzata da BoardGameGeek si è tenuta dal 18 al 22 novembre all'Hyatt Regency di Dallas. È uno degli appuntamenti nordamericani più rilevanti per playtest pubblici, incontri tra autori ed editori e demo di prototipi, da tenere a mente per chi guarda al mercato USA."
-    },
-    {
-      "titolo": "Premio Archimede 2027: bando aperto per giochi da tavolo inediti, legato a IdeaG Parma",
-      "fonte": "studiogiochi.com (bando ufficiale)",
+      "titolo": "Premio Archimede 2027: bando aperto per prototipi inediti, scadenza 28 febbraio 2027, legato a IdeaG Parma",
+      "fonte": "studiogiochi.com (bando ufficiale Premio Archimede 2027)",
       "affidabilita": "Primaria",
       "data_fatto": "2027-02-28",
       "paese": "Italia",
       "categoria": "fiera/evento",
-      "brief": "Il Premio Archimede 2027, bandito da studiogiochi, è dedicato a prototipi di giochi da tavolo inediti: i materiali devono arrivare entro il 28 febbraio 2027 (pena esclusione), con cerimonia finale prevista a metà settembre 2027 a Venezia. Il vincitore riceve un ingresso gratuito di un giorno a IdeaG, il raduno nazionale degli autori di giochi di SAZ Italia a Parma; stesso premio per il SAZ Italia Trophy e per il Cartamundi Trophy (miglior gioco di carte). Per un designer italiano è uno dei concorsi di riferimento per sottoporre un prototipo a editori e altri autori."
+      "brief": "Le iscrizioni al Premio Archimede 2027, concorso per giochi da tavolo inediti bandito da studiogiochi, sono aperte tramite modulo online; i prototipi completi di regolamento devono essere spediti entro il 28 febbraio 2027 (fa fede la data di spedizione), con cerimonia finale indicativamente a metà settembre 2027 a Venezia. Il vincitore del SAZ Italia Trophy riceve un ingresso gratuito di un giorno a IdeaG Parma, il raduno nazionale degli autori di giochi di SAZ Italia: resta uno dei canali di riferimento per un designer italiano che vuole sottoporre un prototipo a editori e colleghi."
     },
     {
-      "titolo": "Lucca Comics & Games 2026: Rebirth di Reiner Knizia è il Gioco dell'Anno",
-      "fonte": "Gus&Co, SpazioGames",
+      "titolo": "Assogiocattoli: nel mercato giocattoli italiano i giochi da tavolo e di carte pesano il 18% del fatturato",
+      "fonte": "Assogiocattoli (comunicato gennaio 2026), ItaliaOggi, Famiglia Cristiana",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-29",
-      "paese": "Italia",
-      "categoria": "fiera/evento",
-      "brief": "Durante il festival di Lucca (28 ottobre - 1 novembre 2026) è stato premiato come Gioco dell'Anno Rebirth di Reiner Knizia, già Kennerspiel des Jahres nella stessa stagione. Gli altri finalisti in corsa erano Art Society, Bomb Busters, Echoes of Time e Thunder Road Vendetta. La doppia vittoria tedesca-italiana nello stesso anno è un indicatore di cosa stia premiando sia la critica di settore sia il pubblico generalista."
-    },
-    {
-      "titolo": "Gioco dell'Anno e Gioco di Ruolo dell'Anno 2026: 70 titoli di 29 editori in gara a Lucca",
-      "fonte": "SpazioGames",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
-      "categoria": "fiera/evento",
-      "brief": "Alla rassegna 2026 hanno partecipato 70 titoli presentati da 29 editori, divisi tra 50 giochi da tavolo e 20 giochi di ruolo. La giuria del Gioco di Ruolo dell'Anno è presieduta da Daniele Prisco, giurato storico del premio fin dalla sua nascita nel 2013. Per un designer italiano è il termometro più diretto di quanti editori nostrani sono attivi sul mercato dei giochi in italiano ogni anno."
-    },
-    {
-      "titolo": "Debutto mondiale di Defenders of Hogwarts a Lucca Comics & Games, prima della distribuzione nella primavera 2027",
-      "fonte": "SpazioGames",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
-      "categoria": "catalogo",
-      "brief": "Lucca Comics & Games 2026 è stato il primo evento al mondo dove è stato possibile provare Defenders of Hogwarts, con uscita in distribuzione prevista per la primavera 2027. Un esempio di come i grandi licensing su IP pop restino un canale di anteprima importante per i festival italiani, anche quando l'editore non è italiano."
-    },
-    {
-      "titolo": "DV Games e Ghenos Games presentano le novità di catalogo in un evento Mondadori Store",
-      "fonte": "Mondadori Store (pagina evento)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-29",
+      "data_fatto": "2026-01-28",
       "paese": "Italia",
       "categoria": "distribuzione",
-      "brief": "I due editori italiani (gruppo DV Giochi/Ghenos) presentano oggi in un punto vendita Mondadori alcune novità di catalogo, tra cui Taco Gatto Capra Cacio Pizza, Flip 7 e Procioni in cassa. È un evento di retail locale, non una notizia editoriale di peso, ma segnala il canale libreria come punto di contatto diretto tra editore e pubblico per i titoli più 'family/party'."
+      "brief": "Secondo il comunicato di Assogiocattoli sul mercato giocattolo 2025 (fatturato totale +6% a valore, +8% in unità secondo i dati Circana), la categoria \"Games & Puzzle\" (giochi da tavolo e di carte) rappresentava il 18% del fatturato complessivo nel primo semestre, indicata tra i tre comparti che trainano la ripresa insieme a collezionabili e costruzioni. Dato utile a un game designer italiano per capire il peso reale del canale giocattolo rispetto al retail specializzato."
+    },
+    {
+      "titolo": "Lucca Comics & Games 2026: la giuria del Gioco di Ruolo dell'Anno, guidata da Daniele Prisco, annuncia i 5 finalisti",
+      "fonte": "SpazioGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-28",
+      "paese": "Italia",
+      "categoria": "fiera/evento",
+      "brief": "In occasione di Lucca Comics & Games 2026 la giuria del premio Gioco di Ruolo dell'Anno, presieduta da Daniele Prisco (giurato storico dal 2013), ha annunciato i cinque finalisti: Daggerheart, Dreaming Kadath, Legend in the Mist, The House Doesn't Always Win e Vileborn. Per chi progetta giochi di ruolo è un termometro diretto di quali sistemi e meccaniche stiano guadagnando visibilità critica in Italia quest'anno."
     }
   ]
 }

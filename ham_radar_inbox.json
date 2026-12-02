@@ -1,54 +1,47 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-12-02",
   "notizie": [
     {
-      "titolo": "CQ World Wide DX Contest CW 2026 in corso nel weekend del 28-29 novembre",
-      "fonte": "cqww.com (regolamento ufficiale 2026), DXZone",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-28",
-      "brief": "L'edizione CW del CQ WW DX Contest 2026 si svolge da sabato 28 novembre 0000 UTC a domenica 29 novembre 2359 UTC, cioè proprio nelle ultime 48 ore. Scambio RST + zona CQ; potenza massima 1500 W per la categoria high power; vietati spotting e decodifica automatica per i monooperatore."
-    },
-    {
-      "titolo": "DX-pedition VK9XY a Christmas Island attiva fino al 4 dicembre, con focus sui giovani operatori (YOTA)",
-      "fonte": "Wireless Institute of Australia (comunicato 27 luglio 2026), 425 DX News #1844",
+      "titolo": "VK9XY Christmas Island (PIDXG/YOTA) agli ultimi giorni di attivazione",
+      "fonte": "Wireless Institute of Australia (comunicato 27 luglio 2026), 425 DX News",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-16",
-      "brief": "Il Pacific Islands DXpedition Group, in collaborazione con Youth on the Air, opera come VK9XY da Christmas Island dal 16 novembre al 4 dicembre 2026, quindi l'attività è in corso nelle ultime 48 ore. Previsti 30-40 giovani operatori coinvolti anche da remoto tramite la rete NexGenRiB2."
+      "brief": "Il Pacific Islands DXpedition Group, in collaborazione con Youth on the Air, opera come VK9XY da Christmas Island dal 16 novembre al 4 dicembre 2026: oggi l'attività è quindi nei suoi ultimi giorni. Il progetto coinvolge anche 30-40 giovani operatori da remoto tramite la rete NexGenRiB2."
     },
     {
-      "titolo": "ARRL November Sweepstakes (fonia) conclusa il 23 novembre; evento speciale W3A per l'anniversario degli Articoli della Confederazione",
-      "fonte": "ARRL Letter (edizione del 12 novembre 2026)",
+      "titolo": "PJ7EE da Sint Maarten conclude oggi la sua attivazione, dopo il CQWW CW",
+      "fonte": "DXZone, 425 DX News (gruppo Google 425eng)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-18",
+      "brief": "Garry, KC9EE, è attivo come PJ7EE da Sint Maarten dal 18 novembre al 2 dicembre 2026 (oggi, ultimo giorno), con partecipazione al CQ WW DX Contest CW. Nella stessa isola risulta inoltre attivo DL1MGB come PJ7WW dal 23 novembre su 160-10m CW."
+    },
+    {
+      "titolo": "VK9W Willis Island: possibile DXpedition di dicembre, ma date ancora da confermare",
+      "fonte": "DXZone (calendario DXpedition)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-01",
+      "brief": "DXZone indica una finestra stimata 1-31 dicembre 2026 per una nuova attivazione da Willis Island (VK9W), segnata esplicitamente come 'estimated' e senza conferma ufficiale delle date reali. Fonti diverse riportano informazioni tra loro discordanti sul collegamento con la precedente permanenza di VK4WXW come VK9WX, quindi va trattata come indicazione non confermata."
+    },
+    {
+      "titolo": "ARRL 160-Meter Contest, 4-6 dicembre: da venerdì sera a domenica",
+      "fonte": "ARRL (arrl.org/contest-calendar)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-23",
-      "brief": "Il weekend SSB dell'ARRL November Sweepstakes si è svolto dal 21 novembre (2100 UTC) al 23 novembre 2026 (0259 UTC), quindi è terminato pochi giorni prima della finestra delle 48 ore. In parallelo l'ARRL segnala anche la stazione speciale W3A attiva dall'11 al 18 novembre da Towamencin Township, Pennsylvania."
+      "data_fatto": "2026-12-04",
+      "brief": "Il contest ARRL dei 160 metri si svolge dalle 2200 UTC di venerdì 4 alle 1559 UTC di domenica 6 dicembre 2026, nel primo weekend pieno del mese. L'ARRL ricorda che da fine settembre 2026 l'invio dei log per i contest HF ARRL/IARU è accettato solo online."
     },
     {
-      "titolo": "Attività geomagnetica in calo dopo l'allerta G1 di metà novembre: previsione NOAA SWPC del 21 novembre indica condizioni quiete/instabili",
-      "fonte": "NOAA Space Weather Prediction Center (3-day forecast emesso il 21 novembre 2026), watchers.news",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-21",
-      "brief": "L'ultimo bollettino NOAA reperito (emesso il 21/11, valido 21-23 novembre) prevede condizioni da quiete a instabili con Kp massimo di circa 4.00 nella finestra 12-15 UTC del 23 novembre, senza soglie di tempesta (Kp>=5). Questo segue l'allerta G1 (Kp previsto 4.67) diffusa per il 17-18 novembre per un CME, poi rientrata. Non ho trovato bollettini ufficiali più recenti (27-29 novembre); le fonti disponibili più fresche restano quelle citate."
+      "titolo": "ARRL 10-Meter Contest, 12-13 dicembre: in arrivo il secondo weekend del mese",
+      "fonte": "ARRL (arrl.org/contest-calendar), DXZone",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-12",
+      "brief": "Il contest ARRL dei 10 metri (CW e fonia) si terrà da sabato 12 dicembre 0000 UTC a domenica 13 dicembre 2359 UTC 2026, confermato sia dal calendario ufficiale ARRL sia da DXZone."
     },
     {
-      "titolo": "Hamlib premiato come miglior software amatoriale 2026; versione 4.7.2 in distribuzione, Hamlib 5.0 ancora senza data",
-      "fonte": "Amateur Radio Software Award (comunicato maggio 2026), ICQ Podcast, ARNewsline, Hamlib mailing list (SourceForge)",
+      "titolo": "Propagazione HF: ultimo ARRL Solar Update disponibile indicava flusso solare sopra 100 e buona apertura su 17/15 metri",
+      "fonte": "ARRL Solar Update (arrl.org)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-05-01",
-      "brief": "Hamlib è stato indicato come vincitore del Amateur Radio Software Award 2026. L'ultima release stabile individuata è la 4.7.2 (giugno 2026, con revisione per una correzione di sicurezza CVE-2026-54634). Il maintainer ha dichiarato a maggio che una Hamlib 5.0 (con rottura di API/ABI) non ha ancora una data, ma è ritenuta possibile entro un anno."
-    },
-    {
-      "titolo": "IARU in allerta per l'uso della banda 430-440 MHz da parte dei satelliti AST SpaceMobile autorizzati dalla FCC",
-      "fonte": "IARU (comunicato 29 aprile 2026), Wireless Institute of Australia, ARRL",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-04-29",
-      "brief": "La FCC ha autorizzato operazioni satellitari di tracking/controllo per i satelliti AST SpaceMobile nella banda amatoriale 430-440 MHz invocando l'articolo 4.4 del Regolamento Radio ITU. La IARU ha espresso formale disaccordo e ha invitato i radioamatori a segnalare interferenze ai rispettivi enti regolatori nazionali; la questione resta aperta in vista della preparazione alla WRC-27."
-    },
-    {
-      "titolo": "Kenwood lancia i nuovi mobili dual-band TM-D750 / TM-D750S con D-STAR direct mode via Wi-Fi integrato",
-      "fonte": "Comunicato stampa JVCKENWOOD/Kenwood (30 luglio 2026), presentazione a Ham Fair 2026 (Tokyo, 29-30 agosto)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-07-30",
-      "brief": "JVCKENWOOD ha annunciato i transceiver veicolari digitali dual-band 144/430 MHz TM-D750S e TM-D750, con supporto APRS, D-STAR e modulo Wi-Fi integrato per la modalità D-STAR diretta; le vendite in Giappone sono iniziate a fine agosto 2026. Non è stata trovata una conferma ufficiale in inglese né una variante europea (TM-D750E) confermata, citata solo da fonte slovacca (cq.sk) come non confermata."
+      "data_fatto": "2026-11-06",
+      "brief": "L'ultimo ARRL Solar Update reperito (6 novembre 2026) prevedeva flusso solare a 10,7 cm tra 110 e 120 (media 114,2) e indice K planetario medio di 3,0 per la settimana successiva, con propagazione F2 descritta come eccellente su 17 e 15 metri dalla mattina alla sera. Non sono stati trovati bollettini NOAA/ARRL più recenti (fine novembre-inizio dicembre); questo resta il dato più aggiornato disponibile."
     }
   ]
 }

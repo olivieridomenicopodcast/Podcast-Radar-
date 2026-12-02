@@ -1,53 +1,37 @@
 {
-  "generato_il": "2026-11-29",
+  "generato_il": "2026-12-02",
   "notizie": [
     {
-      "titolo": "Milan Games Week & Cartoomics 2026 nel weekend conclusivo, con una \"Creators World\" dedicata ai content creator italiani",
+      "titolo": "Milan Games Week & Cartoomics 2026 si chiude con oltre 130.000 visitatori stimati e la \"Creators World\" dedicata ai content creator",
       "fonte": "Multiplayer.it, Sky TG24, Affaritaliani, Sisal News, Techprincess",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-27",
-      "brief": "Milan Games Week & Cartoomics 2026 si svolge dal 27 al 29 novembre a Fiera Milano Rho (oggi 29 novembre è l'ultimo giorno), su quattro padiglioni con il tema dell'acqua. Il programma prevede, oltre a videogiochi, fumetti e giochi da tavolo, un'area \"Creators World\" pensata per l'incontro tra content creator del web e i loro follower, con panel, meet & greet e cosplay.",
-      "rilevanza": "È il principale evento italiano di cultura pop/nerd dell'anno e per tre giorni concentra fisicamente gran parte della community italiana di videogiochi, fumetti e giochi da tavolo, incluso uno spazio strutturato per i creator."
+      "data_fatto": "2026-11-29",
+      "brief": "Milan Games Week & Cartoomics 2026 si è svolta dal 27 al 29 novembre a Fiera Milano Rho su quattro padiglioni con il tema dell'acqua, confermandosi il principale evento italiano di cultura pop/nerd dell'anno (l'edizione 2025 aveva toccato 130mila visitatori). Nel programma, oltre a videogiochi, fumetti e giochi da tavolo, un'area \"Creators World\" ha ospitato panel, meet & greet e sessioni \"Meet the Content Creator\" con creator italiani come Poldo, Kurolily e ZW Jackson.",
+      "rilevanza": "Confronto diretto per chi segue la scena nerd italiana: i grandi eventi fieristici stanno formalizzando uno spazio stabile per i content creator, equiparandoli ad autori ed editori nel programma ufficiale."
     },
     {
-      "titolo": "Il content creator Poldo protagonista della sessione \"Meet the Content Creator\" a Cartoomics 2026",
-      "fonte": "Sky TG24, PopcorNerd, A6 Fanzine (copertura del programma ufficiale MGW&Cartoomics 2026)",
+      "titolo": "Jyamma Games avrebbe diffidato due content creator, Cyrus e DBG Lelex, per una diretta sulle controversie di Enotria: The Last Song",
+      "fonte": "GameSource.it, Tom's Hardware Italia (tomshw.it), Q-Gin.info, BusinessinGaming (Substack)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-28",
-      "brief": "Il programma ufficiale di Milan Games Week & Cartoomics 2026, pubblicato dalla stampa italiana il 28 novembre, include una sessione dedicata chiamata \"Meet the Content Creator\" con il creator italiano Poldo, pensata per l'incontro diretto con il pubblico in fiera.",
-      "rilevanza": "Mostra come i grandi eventi fieristici italiani stiano formalizzando lo spazio per i creator nerd, dando loro un palco ufficiale al pari di autori ed editori."
+      "data_fatto": "2026-11-03",
+      "brief": "Secondo più testate italiane, lo studio milanese Jyamma Games (Enotria: The Last Song) avrebbe inviato una diffida ai creator YouTube Cyrus e DBG Lelex chiedendo di rimuovere entro 24 ore il video di una diretta che ripercorreva problemi tecnici del gioco, il DLC mai arrivato e presunti mancati pagamenti a collaboratori. I due hanno oscurato il video in attesa di un parere legale; non è stata pubblicata né il testo della diffida né una dichiarazione ufficiale di Jyamma Games.",
+      "rilevanza": "Caso-scuola per chi fa contenuti critici su publisher italiani: mostra il rischio reale di diffide per diffamazione quando un creator parla di controversie industriali, con conseguenze dirette su cosa un canitaliano può o non può raccontare."
     },
     {
-      "titolo": "Kurolily tra i volti \"Open Mic\" di Milan Games Week & Cartoomics 2026",
-      "fonte": "Copertura stampa del programma MGW&Cartoomics 2026 (es. RadioK55, A6 Fanzine); profilo pregresso su Fuorisalone.it",
+      "titolo": "Manovra 2027: tassa sulle sale LAN, IIDEA (associazione videogiochi ed esports) chiede lo stralcio della norma",
+      "fonte": "Open.online, Automoto.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-18",
+      "brief": "L'articolo 25 della legge di bilancio 2027 introduce un prelievo sulle sale LAN (locali per videogiochi e competizioni digitali senza vincite in denaro). Il vicepresidente di IIDEA, Pierluigi Parnofiello, ha definito la norma iniqua e a rischio chiusura per molte sale, contestando le stime del governo: secondo l'associazione in Italia ci sarebbero circa 50 sale operative, di cui solo una decina con le venti postazioni richieste dalla soglia di legge.",
+      "rilevanza": "Tema caldo per la community gaming/esports italiana che segue content creator e tornei: una tassa alle sale LAN impatta direttamente gli eventi e i torneo fisici di cui molti creator fanno copertura."
+    },
+    {
+      "titolo": "Si discute online di una presunta denuncia per diffamazione a Yotobi legata al video sul caso \"Gioventù Ribelle\"",
+      "fonte": "AnimeClick.it, Q-Gin.info (riprendono una discussione nata su Reddit)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-28",
-      "brief": "Tra le presenze segnalate nel programma 2026 dell'evento figura Kurolily, content creator/presentatrice già nota per aver condotto palchi a Lucca Comics & Games, con slot di tipo \"Open Mic\" durante la manifestazione. La notizia è ricostruita da più fonti di cronaca sul programma, ma non è stata verificata su una pagina ufficiale dedicata.",
-      "rilevanza": "Conferma la crescita di creator italiani che si muovono tra i principali festival nerd nazionali (Lucca, Milano) assumendo ruoli di conduzione ufficiale."
-    },
-    {
-      "titolo": "Il content creator ZW Jackson racconta a Cartoomics 2026 il percorso dai video su FIFA alla presidenza del club Zeta Milano",
-      "fonte": "Copertura stampa del programma MGW&Cartoomics 2026",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-28",
-      "brief": "Secondo il programma 2026 dell'evento riportato da testate italiane, il content creator ZW Jackson, noto per i video dedicati a FIFA, interviene in fiera per raccontare il proprio percorso fino alla presidenza del club Zeta Milano. Il dettaglio non è stato riscontrato su una fonte primaria indipendente.",
-      "rilevanza": "Esempio concreto di come alcuni creator italiani di videogiochi sportivi stiano trasformando il seguito online in progetti imprenditoriali/sportivi reali, tema di interesse per la community gaming italiana."
-    },
-    {
-      "titolo": "Sergio Bonelli Editore porta a Cartoomics 2026 una mostra per i 40 anni di Dylan Dog",
-      "fonte": "Il Sole 24 Ore, Il Giorno, Sisal News",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-27",
-      "brief": "Nell'ambito di Milan Games Week & Cartoomics 2026, l'editore italiano Sergio Bonelli Editore allestisce un'esposizione dedicata a Dylan Dog in occasione del 40° anniversario del personaggio, uno dei fumetti italiani più longevi e seguiti.",
-      "rilevanza": "Notizia di fumetto italiano che intercetta direttamente la community nerd nazionale e offre materiale di discussione per creator e canali italiani dedicati al fumetto."
-    },
-    {
-      "titolo": "Posuka Demizu (The Promised Neverland) ospite di Cartoomics 2026, annuncio dato dall'editrice italiana J-POP Manga",
-      "fonte": "AnimeClick.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-27",
-      "brief": "L'artista giapponese Posuka Demizu, autrice di The Promised Neverland, è ospite di Milan Games Week & Cartoomics 2026 e ha realizzato il poster ufficiale della manifestazione. L'annuncio in conferenza stampa è stato dato da Georgia Cocchi Pontalti per Edizioni BD - J-POP Manga, editore italiano di manga.",
-      "rilevanza": "Rilevante per la community manga italiana perché la presenza dell'autrice passa attraverso un editore italiano di riferimento (J-POP Manga), generatore naturale di contenuti e reazioni per i canali e i creator specializzati in manga."
+      "data_fatto": "2026-11-30",
+      "brief": "AnimeClick e Q-Gin riportano, con punti interrogativi e cautela, una discussione circolata su Reddit secondo cui il noto YouTuber italiano Yotobi sarebbe stato denunciato per diffamazione in relazione a un suo video sul caso \"Gioventù Ribelle\". Nessuna fonte ha pubblicato atti giudiziari o una conferma ufficiale; la data esatta del fatto non è verificabile dalle fonti consultate.",
+      "rilevanza": "Da trattare con massima cautela essendo un segnale debole non confermato, ma utile da monitorare perché riguarda uno dei creator italiani più seguiti nell'ambito dei video-documentari su cultura pop e attualità."
     }
   ]
 }
