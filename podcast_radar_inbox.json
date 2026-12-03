@@ -1,114 +1,131 @@
 {
-  "generato_il": "2026-12-02",
+  "generato_il": "2026-12-03",
   "notizie": [
     {
-      "titolo": "Il Partner Program di Spotify arriva ufficialmente in Italia, video podcast italiani quasi raddoppiati in un anno",
-      "fonte": "Spotify Newsroom (newsroom.spotify.com), Spotify Support (support.spotify.com), Smartworld.it, LaVoceDiNewYork.it",
-      "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-10-20",
-      "mercato": "Italia",
-      "brief": "Dal 20 ottobre 2026 il Partner Program di Spotify, con il relativo accesso ai ricavi da Premium video, è disponibile anche in Italia, insieme ad altri 35 nuovi mercati (tra cui Spagna, Polonia, San Marino, Andorra e Malta). I creator ammessi ottengono il 50% dei ricavi riconosciuti dagli annunci Spotify che girano sui loro episodi, dentro e fuori la piattaforma. Spotify lega l'espansione alla crescita del video podcast in Italia, in aumento di circa il 97% in un anno, con il paese tra i primi mercati per adozione del formato video.",
-      "angoli_contenuto": [
-        "Il Partner Program di Spotify è arrivato in Italia: cosa serve davvero per entrarci",
-        "Il video podcast in Italia è quasi raddoppiato in un anno: cosa significa per chi sta iniziando ora",
-        "50% di revenue share: vale la pena inseguirlo da subito o prima serve costruire pubblico"
-      ],
-      "hook_tiktok": [
-        "Hai un podcast in italiano e pensavi che certe monetizzazioni fossero solo per gli americani? Da ottobre non più.",
-        "Se non hai mai pensato al video per il tuo podcast, guarda prima i numeri italiani, poi decidi se scartarlo.",
-        "Non devi diventare uno studio TV: ti serve solo capire se il tuo show rientra nei requisiti, te li spiego subito."
-      ]
-    },
-    {
-      "titolo": "Descript sostituisce i template con le 'Skills' e introduce la ricerca interna per clip e momenti",
-      "fonte": "Descript — blog e changelog ufficiali (descript.com/blog, feedback.descript.com/changelog)",
-      "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-11-03",
-      "mercato": "Internazionale",
-      "brief": "Il 3 novembre 2026 Descript ha pubblicato un aggiornamento con una funzione di ricerca interna che permette di ritrovare clip e momenti precisi dentro un progetto scrivendo a memoria una frase, insieme a 'Animate Text' per titoli animati e ai 'Generative Layouts'. Lo stesso changelog conferma che dal 30 novembre 2026 i modelli di prompt salvati (templates) vengono sostituiti dalle 'Skills', convertibili dalle Impostazioni, e che l'MCP e le API di Descript usano ora di default Claude Sonnet 5.5.",
-      "angoli_contenuto": [
-        "La ricerca per parole dentro Descript che ti fa risparmiare ore di riascolto",
-        "Template addio: cosa cambia davvero con le 'Skills' di Descript",
-        "Perché le funzioni AI stanno spostando il montaggio da 'tagliare' a 'dirigere'"
-      ],
-      "hook_tiktok": [
-        "Hai mai riascoltato un'ora intera di registrazione solo per trovare 'quella frase'? Ora la scrivi e basta.",
-        "Se usi i template di Descript, segnati questa data o a fine mese non li trovi più dove te li aspetti.",
-        "Non devi essere un mago del montaggio: ti basta sapere che il programma ora cerca al posto tuo."
-      ]
-    },
-    {
-      "titolo": "Dieci anni di Festival del Podcasting a Milano: debuttano i premi Audioboost e Pod24",
-      "fonte": "Mentelocale.it, Sky TG24, ItaliaOggi.it, Il Sole 24 Ore (ilsole24ore.com), Il Foglio",
+      "titolo": "Il podcast in Italia tocca 18,5 milioni di ascoltatori nel 2026, in crescita del 3% sul 2025",
+      "fonte": "NielsenIQ per Audible (ricerca 2026), riprese da ItaliaOggi, Libreriamo, Festival del Podcasting, Techprincess",
       "affidabilita": "Primaria",
       "voto_in_target": 6,
-      "data_fatto": "2026-10-02",
+      "data_fatto": "2026-10-01",
       "mercato": "Italia",
-      "brief": "Il 2 e 3 ottobre 2026 si è tenuta a Cascina Triulza (area MIND di Milano) la decima edizione del Festival del Podcasting, diretto da Ester Memeo e organizzato da Podstar, dedicata al dialogo tra industry e creator. Tra le novità del programma, il debutto del Premio Audioboost per il miglior branded podcast e del Premio Pod24 per i podcast indipendenti di inchiesta e reportage, oltre al contest per podcast emergenti e al Premio MediaKey.",
+      "brief": "Secondo la ricerca NielsenIQ per Audible, nel 2026 gli ascoltatori di podcast in Italia salgono a 18,5 milioni, circa 500mila in più (+3%) rispetto al 2025, con il pubblico più coinvolto tra i 24 e i 35 anni. In media si ascoltano 5 podcast al mese, con sessioni da 26,9 minuti, e i social sono ormai il primo canale di scoperta di nuovi show, davanti al passaparola e alle altre piattaforme.",
       "angoli_contenuto": [
-        "Due nuovi premi italiani per i podcast (Audioboost e Pod24): perché guardarli anche se non partecipi",
-        "Dieci anni di Festival del Podcasting: cosa dice della maturità del mercato italiano"
+        "I social hanno superato tutto il resto come modo per scoprire un podcast nuovo: cosa cambia per chi lancia ora uno show",
+        "18,5 milioni di ascoltatori ma pochissimi creator ne vivono: il paradosso del mercato italiano",
+        "26,9 minuti a sessione: quanto deve durare davvero un episodio per non perdere chi ti ascolta"
       ],
       "hook_tiktok": [
-        "Hai mai pensato che in Italia non ci siano premi seri per i podcast? Da quest'anno ne sono arrivati due nuovi.",
-        "Se fai inchieste o reportage in podcast, c'è un premio pensato apposta per te: te ne parlo subito.",
-        "Non serve volare a Los Angeles per essere notato: a Milano il podcasting italiano ha il suo palco."
+        "Hai lanciato il tuo podcast sperando che Spotify ti scoprisse da solo? Da quest'anno non funziona più così.",
+        "Se pensi che in Italia nessuno ascolti podcast, 18 milioni e mezzo di persone non sono d'accordo con te.",
+        "Non ti serve diventare virale su TikTok per far crescere un podcast, ma oggi è lì che la gente lo trova. Te lo dico senza girarci intorno."
       ]
     },
     {
-      "titolo": "Spotify premia 97 podcast con i Creator Milestone Awards dell'autunno 2026",
-      "fonte": "ppc.land (basato su dati Spotify), pagina di supporto Spotify sugli Eligibility Creator Milestone Awards",
+      "titolo": "Il presidente di ASSIPOD: il mercato italiano del podcasting si è ridimensionato dopo la bolla degli investimenti, ma non è morto",
+      "fonte": "Dichiarazioni di Giulio Gaudiano (presidente ASSIPOD) riprese da Il Foglio, QdS.it, in occasione del Festival del Podcasting e del Podcast Summit 2026",
       "affidabilita": "Secondaria",
-      "voto_in_target": 4,
-      "data_fatto": "2026-11-16",
-      "mercato": "Internazionale",
-      "brief": "Il 16 novembre 2026 Spotify ha comunicato il round autunnale dei Creator Milestone Awards, premiando circa 97 podcast divisi per soglie di 'play' (500, 250 e 100 milioni, più una soglia da 50 milioni riservata ai mercati emergenti). Dal giugno 2026 il programma misura i play e non più gli stream, e non richiede l'iscrizione al Partner Program. Il numero esatto di show premiati non è confermato da una comunicazione diretta di Spotify reperita in questa ricerca.",
+      "voto_in_target": 7,
+      "data_fatto": "2026-07-27",
+      "mercato": "Italia",
+      "brief": "In diverse uscite legate al Festival del Podcasting e al Podcast Summit di Roma 2026, il presidente dell'associazione italiana del podcasting ASSIPOD, Giulio Gaudiano, ha descritto un mercato che si è ridimensionato rispetto alla fase di forti investimenti degli anni scorsi, ma tutt'altro che morto, sostenuto da iniziative come la Casa del Podcast a Villa Torlonia (corsi gratuiti per principianti) e il premio Vagone Verde per i podcast su temi di sostenibilità.",
       "angoli_contenuto": [
-        "Perché un premio Spotify non cambia la tua strategia se non hai ancora un pubblico fisso",
-        "Cosa sono davvero i 'play' di Spotify e perché non puoi verificarli dall'esterno"
+        "La bolla dei finanziamenti ai podcast è finita: cosa resta per chi inizia ora senza budget da editore",
+        "Perché un'associazione di categoria che ammette la crisi è un buon segno, non un cattivo segno"
       ],
       "hook_tiktok": [
-        "Hai visto che Spotify premia i podcast con milioni di play e ti sei sentito piccolo? Fermati un attimo.",
-        "Se pensi che servano milioni di ascolti per contare qualcosa, ti sei fatto un'idea sbagliata del podcasting.",
-        "Non ti serve un premio di Spotify per sapere se il tuo show funziona: ti bastano tre ascoltatori che tornano."
+        "Hai sentito dire che il podcasting in Italia è morto? Il presidente della sua associazione di categoria dice una cosa diversa.",
+        "Se hai paura di essere arrivato 'troppo tardi' per iniziare un podcast, questa notizia ti interessa più di quanto pensi.",
+        "Non è finita l'epoca d'oro dei soldi facili sui podcast, è finita l'epoca in cui bastavano i soldi. Ora si lavora sul serio, e va bene così."
       ]
     },
     {
-      "titolo": "Adobe non vende più Adobe Podcast Premium come piano a sé: nuovi utenti indirizzati a Firefly Pro",
-      "fonte": "Adobe — FAQ ufficiale (helpx.adobe.com/podcast/adobe-podcast-premium-plan-change-faq)",
+      "titolo": "Tintoria, il podcast dei comici Tinti e Rapone, apre ai brand italiani dopo anni di crescita organica",
+      "fonte": "Think with Google Italia, Scrolling Infinito (Substack), Internazionale",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 7,
+      "data_fatto": "2025-07-20",
+      "mercato": "Italia",
+      "brief": "Il duo comico Daniele Tinti e Stefano Rapone, con Tintoria (podcast nato nel 2018, oltre 700 video su YouTube), ha progressivamente aperto le porte alle sponsorizzazioni di brand italiani integrando gli spot nel racconto dello show come fossero uno sketch, invece di un break pubblicitario separato. Secondo ricostruzioni di settore i ricavi si dividono in tre parti comparabili: biglietti per gli spettacoli dal vivo, sponsor/branded content, e monetizzazione diretta da YouTube.",
+      "angoli_contenuto": [
+        "Come trasformare uno sponsor in una battuta invece che in un'interruzione, con un esempio vero",
+        "Tre fonti di guadagno invece di una: cosa insegna il modello Tintoria a chi ha un podcast piccolo"
+      ],
+      "hook_tiktok": [
+        "Hai paura che mettere uno sponsor rovini il tuo podcast? Guarda come lo fanno due comici che lo hanno trasformato in uno sketch.",
+        "Se pensi che per vivere di podcast ti basti una sola fonte di guadagno, il caso Tintoria ti dice il contrario.",
+        "Non serve vendere l'anima a un brand per fare pubblicità: scrivila come faresti con una battuta, e funziona meglio."
+      ]
+    },
+    {
+      "titolo": "Descript, changelog di ottobre: recupero progetti cancellati, ricerca per descrizione e supporto ufficiale a Firefox",
+      "fonte": "Descript — changelog ufficiale (feedback.descript.com/changelog)",
+      "affidabilita": "Primaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-10-01",
+      "mercato": "Internazionale",
+      "brief": "Il changelog ufficiale di Descript per ottobre 2026 introduce il recupero di progetti cancellati per errore, una funzione di ricerca che trova momenti precisi dentro video o immagini a partire da una descrizione testuale scritta a memoria, l'esportazione beta di un progetto in formato Premiere (.prproj) e il supporto ufficiale al browser Firefox, dopo essere stato a lungo utilizzabile solo in modo parziale.",
+      "angoli_contenuto": [
+        "La funzione che ti salva quando cancelli per errore un progetto intero: come funziona davvero",
+        "Da Descript a Premiere senza perdere il lavoro fatto: cosa cambia per chi lavora in team"
+      ],
+      "hook_tiktok": [
+        "Hai cancellato per sbaglio un progetto in Descript e hai già fatto il lutto? Da ottobre puoi recuperarlo.",
+        "Se lavori anche su Premiere, adesso Descript ti lascia esportare il progetto senza farti ricominciare da capo.",
+        "Non devi più ricordare a memoria in che minuto hai detto una cosa: ora basta descriverla e la trova lui."
+      ]
+    },
+    {
+      "titolo": "Made on YouTube 2026: nuovi strumenti AI per trasformare i podcast in clip, test dei titoli e Shorts senza penalizzazioni",
+      "fonte": "TechCrunch, Uppbeat.io, Google Blog (evento Made on YouTube, 23 settembre 2026)",
+      "affidabilita": "Primaria",
+      "voto_in_target": 7,
+      "data_fatto": "2026-09-23",
+      "mercato": "Internazionale",
+      "brief": "All'evento Made on YouTube 2026, YouTube ha annunciato strumenti basati su AI per aiutare chi fa video podcast a generare clip e Shorts promozionali, la possibilità di testare fino a tre titoli diversi per lo stesso episodio direttamente in Studio (come già avviene per le miniature), e una modifica alle regole che rende il repurposing in Shorts non più penalizzante per la scopribilità dell'episodio completo.",
+      "angoli_contenuto": [
+        "Hai un podcast in video e passi ore a tagliare le clip? Ecco cosa prova a fare YouTube al posto tuo",
+        "Perché postare Shorts dal tuo episodio non ti danneggia più come prima"
+      ],
+      "hook_tiktok": [
+        "Hai un podcast in video e passi ore a tagliare le clip per i social? YouTube ora ci prova lui per te.",
+        "Se eviti di postare Shorts dal tuo podcast perché temi che danneggino l'episodio intero, quella regola non vale più.",
+        "Non indovinare più quale titolo funziona meglio: ora puoi testarne tre, come già fai con le miniature."
+      ]
+    },
+    {
+      "titolo": "RODECaster Pro II: il nuovo firmware separa i canali wireless da quelli XLR e aggiunge fader virtuali al DUO",
+      "fonte": "RØDE (comunicato ufficiale, update.rode.com/notes/rcp2), B&H Explora",
       "affidabilita": "Primaria",
       "voto_in_target": 6,
-      "data_fatto": "2026-08-30",
+      "data_fatto": "2026-03-11",
       "mercato": "Internazionale",
-      "brief": "Dal 30 agosto 2026 Adobe non propone più Adobe Podcast Premium come abbonamento autonomo ai nuovi utenti: chi si iscrive da quella data viene indirizzato al piano Firefly Pro, che include le funzioni Podcast come Enhance Speech. Secondo la FAQ ufficiale di Adobe, chi era già abbonato a Premium prima di questa data mantiene il piano originale.",
+      "brief": "RØDE ha pubblicato un aggiornamento firmware per RODECaster Pro II che tratta i canali dei microfoni wireless (Wireless GO II, Wireless ME, Wireless PRO) come un tipo separato dai canali XLR, eliminando i conflitti tra i due; il RODECaster DUO guadagna due fader virtuali in più, arrivando a un mixer audio a 9 canali stereo, e viene introdotto RODECaster Sync per controllare i dispositivi RODECaster Video CORE.",
       "angoli_contenuto": [
-        "Cosa succede se il tuo abbonamento Adobe Podcast Premium cambia piano senza che tu lo scelga",
-        "Pulizia audio gratis vs a pagamento: cosa cambia davvero per chi inizia"
+        "Hai un RODECaster Pro II e usi sia XLR che radiomicrofoni? Il firmware nuovo li fa finalmente convivere",
+        "Perché un aggiornamento gratuito via firmware può valere quanto un pezzo di hardware nuovo"
       ],
       "hook_tiktok": [
-        "Usi Adobe Podcast per pulire l'audio? Da fine agosto chi si abbona da zero non trova più lo stesso piano.",
-        "Se stai per abbonarti ad Adobe Podcast Premium, controlla bene cosa ti stanno proponendo davvero.",
-        "Non è una truffa, è solo marketing: Adobe ti sposta su un piano più grande e te lo spiego in 20 secondi."
+        "Hai un RODECaster Pro II e usi sia XLR che radiomicrofoni? Il firmware nuovo finalmente li fa convivere senza litigare.",
+        "Se registri con il DUO e ti sembravano sempre pochi i canali, ora ne hai due in più gratis, via aggiornamento.",
+        "Non serve comprare un mixer nuovo ogni volta che ti serve una funzione: a volte basta scaricare il firmware giusto."
       ]
     },
     {
-      "titolo": "Spotify adotta la tecnologia video di Apple per i podcast, ma a inizio dicembre 2026 ancora senza data di lancio",
-      "fonte": "9to5Mac, MacRumors, Engadget (annuncio di maggio 2026); nessun aggiornamento più recente reperito da fonti Spotify o Apple",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 5,
-      "data_fatto": "2026-05-14",
+      "titolo": "Spotify: le Creator Sponsorships sono live nel Partner Program, mentre le Memberships per i creator arrivano 'presto'",
+      "fonte": "Spotify Newsroom e Spotify for Creators (annunci di gennaio e Investor Day del 21 maggio 2026), Podnews",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-05-21",
       "mercato": "Internazionale",
-      "brief": "A maggio 2026 Spotify ha annunciato che le piattaforme Spotify for Creators e Megaphone adotteranno la tecnologia video HLS di Apple, per permettere ai creator di pubblicare un video podcast una sola volta e distribuirlo sia su Spotify che su Apple Podcasts senza doppio lavoro. Alla data di oggi (2 dicembre 2026) non risulta ancora una data di lancio confermata né da Spotify né da Apple.",
+      "brief": "Dopo un rollout iniziato tra aprile e maggio 2026, le Creator Sponsorships sono ora attive per i creator e publisher iscritti al Partner Program su Spotify for Creators e Megaphone: permettono di pianificare, sostituire e misurare le performance dei segmenti sponsorizzati dentro gli episodi video. All'Investor Day del 21 maggio Spotify ha inoltre annunciato le Memberships, un abbonamento a contenuti esclusivi per creator selezionati (sul modello di Patreon o delle Subscriptions di Apple Podcasts), senza ancora specificare prezzi né una data di lancio.",
       "angoli_contenuto": [
-        "Pubblicare il video una volta e vederlo su Spotify e Apple Podcasts: a che punto siamo davvero",
-        "Perché non conviene riorganizzare il workflow video finché questa integrazione non è live"
+        "Hai un sponsor per il tuo podcast su Spotify e lo gestisci ancora a mano? C'è uno strumento nuovo apposta per quello",
+        "Abbonamenti ai fan più fedeli: cosa sappiamo (poco) delle nuove Memberships di Spotify"
       ],
       "hook_tiktok": [
-        "Ti hanno detto che presto basterà un solo video per Spotify e Apple Podcasts insieme? Vero, ma non è ancora oggi.",
-        "Se stai aspettando questa integrazione per decidere come montare i video, aspetterai ancora un po'.",
-        "Non cambiare il tuo flusso di lavoro per una promessa: a dicembre questa funzione non è ancora partita."
+        "Hai un sponsor per il tuo podcast su Spotify e lo gestisci ancora a mano su un foglio excel? C'è uno strumento nuovo apposta per quello.",
+        "Se sogni un giorno di far pagare un abbonamento ai tuoi ascoltatori più fedeli, Spotify ci sta lavorando pure lui.",
+        "Non aspettarti già i prezzi delle nuove Memberships: per ora Spotify ha solo detto che arrivano, non quanto costeranno."
       ]
     }
   ]
