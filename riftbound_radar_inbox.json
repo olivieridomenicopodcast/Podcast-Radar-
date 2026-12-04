@@ -1,53 +1,61 @@
 {
-  "generato_il": "2026-12-03",
+  "generato_il": "2026-12-04",
   "notizie": [
     {
-      "titolo": "Il Gift of the Rift Bundle, box celebrativo del primo anno di Riftbound, arriva nei negozi il 4 dicembre",
-      "fonte": "playriftbound.com (\"Riftbound's 2026 Drawings\"/\"Products and Sets into 2027\"), Flipside Gaming, Midwest Cards, Nerdsnack, RiftboundGuide.com",
+      "titolo": "Riftbound al PAX Unplugged con eventi giocabili e panel degli sviluppatori",
+      "fonte": "Riot Games - roadmap ufficiale Riftbound",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "Dal 4 dicembre 2026 il Gift of the Rift Bundle arriva via negozi locali e grossi retailer: 16 booster pack divisi tra i cinque set usciti finora (Origins, Spiritforged, Unleashed, Vendetta, Radiance), il promo alternate-art \"Ramen Akali\" (esclusivo della versione inglese), 100 bustine protettive, 36 rune foil arcobaleno e una scatola porta-carte da 2.000 slot. Il prezzo ufficiale Riot è 109 dollari, ma diversi retailer lo listano molto più in alto, anche oltre i 250 dollari.",
-      "rilevanza": "Primo prodotto 'anniversario' del gioco: per i collezionisti è un modo comodo per recuperare pack dei set più vecchi ormai difficili da trovare, mentre il forte scostamento tra prezzo ufficiale e prezzo reale di vendita è un avviso utile prima di un acquisto d'impulso."
+      "brief": "Dal 4 al 6 dicembre 2026 Riftbound e presente al PAX Unplugged di Philadelphia con eventi giocabili aperti ai fan e un panel ufficiale del team di sviluppo, come indicato nella roadmap pubblicata da Riot.",
+      "rilevanza": "E' un'occasione per i giocatori di provare dal vivo nuove carte o novita non ancora annunciate e per ascoltare commenti diretti degli sviluppatori sul futuro del gioco."
     },
     {
-      "titolo": "Convergence Fest a Las Vegas (11-13 dicembre) ospita il Regional Championship Nordamericano sotto la nuova Radiance Ban List",
-      "fonte": "playriftbound.com (\"North American Regional Championship Info\", \"Eyes On Las Vegas\"), ICv2, StarCityGames",
+      "titolo": "Lanciato il bundle 'Gift of the Rift' con booster di tutti i set e promo alternativa di Akali",
+      "fonte": "playriftbound.com / TCGIndex",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Riot ha messo in vendita il 4 dicembre 2026 il bundle 'Gift of the Rift', che raccoglie booster pack dei set Origins, Spiritforged, Unleashed, Vendetta e Radiance insieme a una carta promozionale di Akali in arte alternativa esclusiva.",
+      "rilevanza": "E' un prodotto cross-set pensato per i collezionisti che vogliono completare le proprie raccolte in vista delle feste, e la carta esclusiva di Akali potrebbe diventare un pezzo ricercato sul mercato secondario."
+    },
+    {
+      "titolo": "Convergence Fest a Las Vegas ospitera il Campionato Regionale Nord Americano di Riftbound",
+      "fonte": "Riot Games (playriftbound.com) / ICv2",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-11",
-      "brief": "Il Regional Championship Nordamericano si gioca dall'11 al 13 dicembre 2026 al Las Vegas Convention Center, dentro Convergence Fest, evento congiunto con il TFT Vegas Open. I migliori 64 giocatori usciti dai Regional Qualifier si affrontano in formato Standard (set fino a Radiance incluso) per un posto al Campionato Mondiale; chi si è qualificato può usare l'invito anche per l'evento europeo di Stoccarda già disputato a inizio novembre.",
-      "rilevanza": "Primo grande torneo premier nordamericano giocato interamente sotto la Radiance Ban List entrata in vigore il 23 novembre: i risultati daranno le prime indicazioni concrete su quali leggende abbiano preso il posto delle carte bannate nei mazzi Tier S."
+      "brief": "Dall'11 al 13 dicembre 2026 Las Vegas ospita il Convergence Fest, evento che unisce il TFT Vegas Open e il Campionato Regionale Nord Americano di Riftbound, giocato in formato Standard con carte incluse fino al set Radiance (uscito il 23 ottobre 2026). I primi 8 classificati otterranno l'invito al primo Campionato del Mondo di Riftbound.",
+      "rilevanza": "E' l'evento competitivo piu importante della stagione prima dei Mondiali: determina chi avanza nel circuito ufficiale e offre un banco di prova per il meta post-ban list di novembre."
     },
     {
-      "titolo": "Convergence Fest (11-15 dicembre) apre anche la preview season del sesto set Riftbound: Legacy, crossover 'League of Legends Classic'",
-      "fonte": "riftbound.gg (hub Legacy), playriftbound.com (\"What to Expect During Preview Season\")",
+      "titolo": "Anteprime del sesto set 'Legacy' al Convergence Fest: prima espansione pensata per il draft",
+      "fonte": "riftbound.gg / StarCityGames / playriftbound.com",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-13",
-      "brief": "Le anteprime di Riftbound: Legacy, sesto set e primo del 2027 con estetica a tema 'League of Legends Classic', partono a Convergence Fest (11-15 dicembre secondo le fonti consultate) e continuano fino a gennaio 2027. Leggende confermate finora: Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere e Vladimir, con altre quattro ancora da annunciare; il lancio resta fissato al 29 gennaio 2027.",
-      "rilevanza": "Prima vera finestra di card reveal per Legacy: chi segue il gioco da collezionista vedrà in questi giorni le prime carte ufficiali, utile per pianificare preorder e budget prima dell'uscita di fine gennaio."
+      "brief": "Il sesto set di Riftbound, Legacy, debuttera il 29 gennaio 2027 ed e il primo pensato attorno al draft: nei booster uno slot comune viene sostituito da uno slot dedicato a Leggende e Campi di Battaglia. La stagione di anteprime parte al Convergence Fest (13-15 dicembre 2026) e includera Leggende come Ashe, Garen, Lux, Tryndamere e Vladimir, legate a un crossover con 'League of Legends Classic'.",
+      "rilevanza": "Introduce per la prima volta un formato di tipo draft nel gioco, un cambiamento strutturale importante per chi gioca in modo competitivo e per i collezionisti interessati a nuove dinamiche di apertura dei booster."
     },
     {
-      "titolo": "La Radiance Ban List del 23 novembre introduce liste di ban separate per circuito competitivo",
-      "fonte": "playriftbound.com (\"Radiance Ban List Updates\", \"Announcing Riftbound's First Bans\"), GamesRadar, Dot Esports, riftbound.gg",
+      "titolo": "Aggiornamento della ban list Radiance: banditi 8 carte e 2 campi di battaglia, ban list separate per circuito",
+      "fonte": "playriftbound.com / riftbound.gg / GamesRadar",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "brief": "Dal 23 novembre 2026 è in vigore la Radiance Ban List, che toglie 8 carte e 2 Battlefield dal formato Standard e 2v2 competitivo; Riot ha inoltre introdotto liste differenziate per circuito regionale, così un'area con un meta diverso da quello globale può avere il proprio elenco di ban invece di una lista unica per tutti. La community discute se il colpo peggiore lo abbiano preso le leggende reattive puntate a contenere strategie dominanti come Miracle e Draven.",
-      "rilevanza": "Indica la filosofia di balance che Riot porterà avanti anche dopo Legacy: interventi rapidi e mirati con liste differenziate per formato, invece di patch generali poco frequenti; i torneo di dicembre saranno il primo vero banco di prova del nuovo meta."
+      "brief": "Con effetto dal 23 novembre 2026 Riot ha bandito 8 carte, tra cui Riven Broken Blade, Zhonya's Hourglass e Nocturne, e 2 campi di battaglia dal formato Standard e 2v2 Constructed, introducendo per la prima volta ban list distinte in base al circuito competitivo.",
+      "rilevanza": "Ridisegna il meta competitivo proprio alla vigilia del Campionato Regionale Nord Americano di dicembre: i giocatori devono rivedere i mazzi e alcune carte bandite perdono valore sul mercato secondario."
     },
     {
-      "titolo": "Il mercato secondario resta guidato dalla Origins Booster Display Case, oltre 1.590 dollari su TCGIndex",
-      "fonte": "TCGIndex.io (tracker prezzi sealed Riftbound)",
+      "titolo": "I prezzi sealed di Riftbound continuano a scendere dopo il Black Friday",
+      "fonte": "Shonen TCG / TCGIndex",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-02",
-      "brief": "Il tracker TCGIndex conferma che il prodotto sealed più costoso resta la Display Case di booster del primo set Origins, intorno ai 1.592 dollari, mentre il resto dei box oscilla tra circa 42 e 1.592 dollari; nell'ultimo mese circa 13 dei 48 prodotti sealed tracciati sono saliti di prezzo. Il singolo pack Origins sleeved vale circa 15,4 dollari contro gli 8 di un pack Unleashed o i 7,5 di un pack Vendetta.",
-      "rilevanza": "Confirma che a più di un anno dal lancio il valore di collezione resta concentrato sui prodotti del primo set: utile per chi deve decidere ora cosa conservare sigillato e cosa apre per giocare in vista dell'arrivo di Legacy."
+      "data_fatto": "2026-11-26",
+      "brief": "Secondo dati rilevati a fine novembre 2026, il box di Origins ha un prezzo di mercato di circa 164 dollari su TCGplayer contro i 119,99 dollari di listino Riot, mentre il box di Radiance e sceso a circa 94 dollari. TCGIndex segnala che i prezzi dei set recenti restano vicini al prezzo di vendita al dettaglio e tendono a calare quando il prodotto va fuori stampa.",
+      "rilevanza": "Fornisce ai collezionisti e a chi investe in sealed indicazioni utili su quando comprare o vendere, in un periodo post Black Friday in cui i prezzi sono particolarmente variabili."
     },
     {
-      "titolo": "Local Game Store: il calendario eventi di dicembre prosegue con torneo locali settimanali sotto il nuovo ban list",
-      "fonte": "playriftbound.com (calendario eventi locali ufficiale)",
+      "titolo": "Riven in Tier S nel meta competitivo rilevato nei torneo di fine ottobre-inizio novembre",
+      "fonte": "riftbound.gg (tier list basata su dati torneo)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "brief": "Il calendario eventi ufficiale di Riftbound elenca torneo locali regolari nei negozi partner nella prima settimana di dicembre 2026, tutti giocati con la ban list in vigore da fine novembre, in vista del grande weekend competitivo di Las Vegas dell'11-13 dicembre.",
-      "rilevanza": "Primo giro di eventi locali/community disputato interamente sotto il nuovo ban list prima dei torneo regionali: termometro del meta 'casual' lontano dai grandi eventi premier."
+      "data_fatto": "2026-11-04",
+      "brief": "Un tier list basato su torneo con almeno 64 giocatori disputati tra il 30 ottobre e il 4 novembre 2026 colloca Riven in Tier S con 5 vittorie e 16 top cut, seguita da Kai'Sa e Kennen in Tier 1.",
+      "rilevanza": "Offre un'istantanea del meta immediatamente precedente alla ban list del 23 novembre, utile per capire perche Riven sia poi finita tra le carte bandite e come potrebbe evolvere il meta dopo la sua rimozione."
     }
   ]
 }

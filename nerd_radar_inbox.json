@@ -1,52 +1,60 @@
 {
-  "generato_il": "2026-12-03",
+  "generato_il": "2026-12-04",
   "notizie": [
     {
-      "titolo": "PAX Unplugged Houston: Penny Arcade/ReedPop annunciano un nuovo evento tabletop-only per il giugno 2027",
-      "fonte": "GodIsAGeek, GamingTrend, GamesPress (comunicato ufficiale ReedPop/Penny Arcade)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-01",
-      "brief": "ReedPop e Penny Arcade hanno annunciato PAX Unplugged Houston, nuovo show dedicato esclusivamente al tabletop, in programma dal 25 al 27 giugno 2027 al George R. Brown Convention Center. È il primo nuovo evento PAX dal 2017 ed è pensato per riportare l'offerta PAX anche nell'area che un tempo copriva PAX South.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "PAX Unplugged avrebbe superato Origins come secondo show tabletop più grande degli USA, dietro solo a Gen Con",
-      "fonte": "GodIsAGeek",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "brief": "In un articolo di contesto sull'edizione di Philadelphia (4-6 dicembre, Pennsylvania Convention Center, oltre 370 espositori), GodIsAGeek sostiene che PAX Unplugged abbia ormai superato Origins per dimensioni, diventando la seconda convention tabletop statunitense dopo Gen Con. Il dato non è confermato da numeri ufficiali di affluenza comparati, va quindi preso come stima giornalistica.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Parma Comics & Games 2026: seconda edizione il 5-6 dicembre",
-      "fonte": "Voloscontato.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-05",
-      "brief": "Lo spazio Fiere di Parma ospita il 5 e 6 dicembre 2026 la seconda edizione di Parma Comics & Games, evento nerd dedicato a fumetti, giochi da tavolo, videogiochi e cultura pop. È una delle ultime fiere di settore italiane dell'anno dopo la stagione dei grandi appuntamenti autunnali (Lucca, Milan Games Week).",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Mantic Games porterà in retail l'11 dicembre il gioco da tavolo Assassin's Creed: Animus",
-      "fonte": "ICv2.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Mantic Games pubblica l'11 dicembre 2026 Assassin's Creed: Animus, nuovo gioco da tavolo con licenza ufficiale Ubisoft. È uno dei pochi titoli su licenza videoludica ad arrivare sugli scaffali specializzati proprio nella settimana a cavallo tra novembre e dicembre.",
-      "tipo": "gioco da tavolo"
-    },
-    {
-      "titolo": "Attack on Titan 3: confermata l'uscita del capitolo conclusivo della serie il 10 dicembre",
-      "fonte": "Koei Tecmo America (comunicato ufficiale), AnimeClick.it, Multiplayer.it, Game Informer",
+      "titolo": "PlayStation Partner Awards 2026 in diretta da Tokyo",
+      "fonte": "Instant Gaming News",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Koei Tecmo e lo studio Omega Force confermano che Attack on Titan 3, capitolo che chiude la trilogia action tratta dall'anime/manga, uscirà il 10 dicembre 2026 su PS5, Xbox Series X|S, Nintendo Switch 2 e PC (Steam) a 69,99 dollari, con sottotitoli italiani e possibilità di trasferire i salvataggi dai capitoli precedenti sulla stessa console.",
+      "data_fatto": "2026-12-03",
+      "brief": "La 32esima edizione dei PlayStation Partner Awards, dedicata ai mercati Giappone e Asia, e' andata in diretta giovedi' 3 dicembre 2026. L'evento premia gli sviluppatori e i publisher partner di Sony per i titoli PlayStation piu' rilevanti dell'anno.",
       "tipo": "videogioco"
     },
     {
-      "titolo": "Square Enix annuncia Dragon Quest Monster Shogi: Let's Catch Monsters, in uscita in Giappone il 18 dicembre",
-      "fonte": "Siliconera",
+      "titolo": "Monster Hunter Wilds arriva su Nintendo Switch 2",
+      "fonte": "Nintendo Direct (settembre 2026) / Libero Tecnologia",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-04",
+      "brief": "La versione per Nintendo Switch 2 di Monster Hunter Wilds e' uscita oggi, 4 dicembre 2026, come annunciato durante il Nintendo Direct di settembre. Il titolo porta sulla console hybrid l'action RPG di caccia ai mostri di Capcom.",
+      "tipo": "videogioco"
+    },
+    {
+      "titolo": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition disponibile",
+      "fonte": "Libero Tecnologia",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-03",
+      "brief": "Il 3 dicembre 2026 e' uscita la Nintendo Switch 2 Edition di Xenoblade Chronicles 3, con miglioramenti tecnici per la nuova console Nintendo. L'annuncio era arrivato durante il Nintendo Direct di settembre 2026.",
+      "tipo": "videogioco"
+    },
+    {
+      "titolo": "The Game Awards 2026: GTA VI guida le nomination, cerimonia il 10 dicembre",
+      "fonte": "Game Informer / Dexerto",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-17",
+      "brief": "Le candidature di The Game Awards 2026 sono state rivelate il 17 novembre: Grand Theft Auto VI guida con otto nomination, davanti a Phantom Blade Zero. La cerimonia si terra' il 10 dicembre 2026 al Peacock Theater di Los Angeles, con GTA VI tra i candidati a Game of the Year nonostante non fosse ancora uscito al momento dell'annuncio.",
+      "tipo": "videogioco"
+    },
+    {
+      "titolo": "PAX East 2027: date confermate e biglietti in vendita",
+      "fonte": "Comunicato ufficiale ReedPop/Penny Arcade (gamespress.com)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-11",
+      "brief": "PAX East 2027 si terra' dal 22 al 25 aprile 2027 al Thomas M. Menino Convention & Exhibition Center di Boston. I biglietti early bird sono in vendita dall'11 novembre 2026, insieme ai blocchi hotel ufficiali.",
+      "tipo": "fiera"
+    },
+    {
+      "titolo": "Lucca Comics & Games chiude l'edizione del 60esimo anniversario e annuncia le date 2027",
+      "fonte": "SenalNews / Multiplayer.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-02",
+      "brief": "Lucca Comics & Games ha chiuso la sua edizione 'Diamond' per i 60 anni della manifestazione (28 ottobre - 1 novembre 2026) con numeri record di visitatori. Gli organizzatori hanno annunciato le date della prossima edizione, dal 28 ottobre al 1 novembre 2027, e la nascita di un nuovo Museo Internazionale del Fumetto.",
+      "tipo": "fiera"
+    },
+    {
+      "titolo": "Clash Royale diventa un gioco da tavolo: The Grand Arena su Kickstarter",
+      "fonte": "BoardGameQuest / God Is A Geek",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Square Enix ha annunciato un nuovo gioco da tavolo per principianti dedicato all'universo Dragon Quest, che unisce meccaniche di shogi semplificato alla raccolta dei mostri della saga. Il lancio è fissato in Giappone per il 18 dicembre 2026; non è stata comunicata una data per un'eventuale distribuzione internazionale.",
+      "data_fatto": "2026-10-20",
+      "brief": "Maestro Media, in collaborazione con Supercell, ha lanciato su Kickstarter 'Clash Royale: The Grand Arena', un gioco da tavolo per 2-4 giocatori con battaglie su due corsie ispirate al videogioco mobile. La campagna di crowdfunding e' partita il 20 ottobre 2026.",
       "tipo": "gioco da tavolo"
     }
   ]

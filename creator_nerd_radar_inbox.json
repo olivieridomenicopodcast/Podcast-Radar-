@@ -1,45 +1,45 @@
 {
-  "generato_il": "2026-12-03",
+  "generato_il": "2026-12-04",
   "notizie": [
     {
-      "titolo": "Milan Games Week & Cartoomics 2026 chiude i battenti con la \"Creators World\" confermata come area stabile per i content creator italiani",
-      "fonte": "Multiplayer.it, Sky TG24, Affaritaliani, TechPrincess",
+      "titolo": "Più Libri Più Liberi 2026 apre oggi a Roma: al via la 25esima edizione",
+      "fonte": "Turismo Roma / Notizie.it / Voloscontato.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Da oggi 4 dicembre e fino all'8 dicembre 2026 torna alla Nuvola dell'Eur di Roma la Fiera Nazionale della Piccola e Media Editoria, con 474 editori e oltre 650 appuntamenti in programma. Per questa 25esima edizione l'organizzazione ha scelto di non seguire un tema unico, discostandosi dalle edizioni precedenti.",
+      "rilevanza": "E' uno degli appuntamenti editoriali italiani piu seguiti anche dalla community nerd: negli anni ha ospitato fumettisti-youtuber come Pera Toons e generato dibattiti (vedi i casi Zerocalcare) che i content creator di settore commentano regolarmente sui loro canali."
+    },
+    {
+      "titolo": "Milan Games Week & Cartoomics 2026 chiude con oltre 130.000 visitatori",
+      "fonte": "Il Sole 24 Ore / Sky TG24 / techprincess.it",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-11-29",
-      "brief": "La fiera, svoltasi dal 27 al 29 novembre a Fiera Milano Rho su quattro padiglioni (uno in più rispetto al 2025) con il tema dell'acqua, ha ospitato panel, meet & greet e sessioni \"Meet the Content Creator\" nell'area Creators World, realizzata in collaborazione con Fandango Club Creators. L'edizione 2025 aveva segnato un record di oltre 130.000 visitatori; i dati ufficiali di affluenza del 2026 non risultano ancora pubblicati dagli organizzatori alla data di oggi.",
-      "rilevanza": "Confirma che i grandi eventi fieristici italiani stanno formalizzando uno spazio stabile per i content creator, equiparandoli nel programma ufficiale ad autori ed editori: un trend da monitorare per chi segue la scena nerd/gaming italiana."
+      "brief": "L'edizione 2026 della fiera, svoltasi al Fiera Milano (Rho) dal 27 al 29 novembre, ha superato i 130.000 visitatori in tre giorni, con un record di affluenza nella giornata di venerdi. Tra gli ospiti del programma anche un'intervista allo youtuber Super Eyepatch Wolf e un panel con Bradley the Badger.",
+      "rilevanza": "E' il principale evento italiano che unisce videogiochi, fumetti e cultura pop: i numeri record e la presenza di creator internazionali nel programma confermano quanto la fiera sia diventata un punto di riferimento anche per content creator e streamer italiani che la seguono e la commentano online."
     },
     {
-      "titolo": "Jyamma Games avrebbe diffidato i content creator Cyrus e DBG Lelex per una diretta sulle controversie di Enotria: The Last Song",
-      "fonte": "GameSource.it, Tom's Hardware Italia (tomshw.it), Q-Gin.info, BusinessinGaming (Substack)",
+      "titolo": "YouTube Recap 2026 disponibile da oggi a livello globale, anche in Italia",
+      "fonte": "Smartworld.it / Punto Informatico",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-03",
-      "brief": "Secondo più testate italiane, lo studio milanese Jyamma Games (Enotria: The Last Song) avrebbe inviato una diffida ai creator YouTube Cyrus e DBG Lelex chiedendo di rimuovere entro 24 ore il video di una diretta che ripercorreva problemi tecnici del gioco, il DLC mai arrivato e presunti mancati pagamenti a collaboratori. I due hanno oscurato il video in attesa di un parere legale; non è stata pubblicata né il testo della diffida né una dichiarazione ufficiale di Jyamma Games, e il caso resta senza un seguito pubblico noto a inizio dicembre.",
-      "rilevanza": "Caso-scuola ancora attuale per chi fa contenuti critici su publisher italiani: mostra il rischio concreto di diffide per diffamazione quando un creator parla di controversie industriali, con conseguenze dirette su cosa un creator italiano può raccontare."
+      "data_fatto": "2026-12-01",
+      "brief": "Dal 1 dicembre 2026 e online la nuova edizione di YouTube Recap, il riepilogo annuale in stile 'Spotify Wrapped' con fino a tredici card da esplorare, un quiz a gratta-e-vinci e una timeline che guarda indietro fino a sei anni di cronologia dell'utente.",
+      "rilevanza": "Lo strumento mostra a ogni utente (e quindi anche ai follower italiani di canali gaming, fumetti e cultura pop) quali creator hanno guardato di piu nell'anno, alimentando come ogni dicembre confronti e screenshot condivisi dalla community nerd italiana sui social."
     },
     {
-      "titolo": "Yotobi dichiara di essere stato querelato per diffamazione in relazione al suo video sul caso \"Gioventù Ribelle\"",
-      "fonte": "GameSource.it (titolo \"Yotobi 'querelato' per il video su Gioventù Ribelle, cosa sta succedendo?\"), AnimeClick.it, discussioni riprese da Reddit",
+      "titolo": "The Game Awards 2026 confermati per il 10 dicembre, nomination annunciate il 17 novembre",
+      "fonte": "thegameawards.com / Insider Gaming",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-17",
+      "brief": "Geoff Keighley ha confermato che The Game Awards 2026 si terranno giovedi 10 dicembre 2026 al Peacock Theater di Los Angeles; le nomination per i vari premi sono state rivelate il 17 novembre 2026, con la deadline di eleggibilita fissata al 20 novembre.",
+      "rilevanza": "E' l'evento videoludico piu seguito dell'anno in diretta streaming: i principali creator italiani di gaming (youtuber e streamer Twitch) organizzano tradizionalmente dirette di commento e reaction alla cerimonia, rendendo l'appuntamento del 10 dicembre un momento chiave per la scena nerd italiana."
+    },
+    {
+      "titolo": "Parma Comics and Games 2026 al via con la seconda edizione",
+      "fonte": "Voloscontato.it",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-30",
-      "brief": "Il noto YouTuber torinese Karim Musa, in arte Yotobi, avrebbe dichiarato pubblicamente (in una diretta Twitch) di aver ricevuto una querela per diffamazione legata al suo video del 2024 sul caso \"Gioventù Ribelle\", il videogioco sul Risorgimento sostenuto nel 2011 dal Ministero della Gioventù. Nessuna fonte ha pubblicato atti giudiziari ufficiali o una conferma indipendente dei dettagli della vicenda: la notizia circola finora solo tramite il racconto dello stesso Yotobi e riprese giornalistiche di quel racconto.",
-      "rilevanza": "Da trattare con cautela essendo basata sulle sole dichiarazioni del creator coinvolto, ma rilevante da seguire perché riguarda uno dei nomi più seguiti del video-documentario italiano su cultura pop e attualità, e perché intreccia di nuovo il tema delle conseguenze legali per i contenuti critici."
-    },
-    {
-      "titolo": "IIDEA chiede lo stralcio della norma sulla tassa alle sale LAN nella manovra 2027, ancora in discussione in Parlamento",
-      "fonte": "Open.online, Automoto.it, PMI.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-18",
-      "brief": "L'articolo 25 della legge di bilancio 2027 (approvata dal Consiglio dei ministri il 28 ottobre) introduce un prelievo sulle sale LAN, i locali per videogiochi e competizioni digitali senza vincite in denaro. Il vicepresidente di IIDEA (associazione videogiochi ed esports), Pierluigi Parnofiello, ha definito la norma iniqua e a rischio chiusura per molte sale, contestando le stime del governo: in Italia ci sarebbero circa 50 sale operative, di cui solo una decina con le venti postazioni richieste dalla soglia di legge. Il voto finale sulla manovra è atteso entro il 31 dicembre 2026, quindi la questione resta aperta in questi giorni.",
-      "rilevanza": "Tema caldo per la community gaming/esports italiana che segue content creator e tornei: una tassa alle sale LAN impatterebbe direttamente gli eventi e i torneo fisici di cui molti creator fanno copertura, ed essendo la manovra ancora in iter parlamentare la norma potrebbe ancora cambiare nelle prossime settimane."
-    },
-    {
-      "titolo": "IDNTT lancia su Fortnite \"L'Isola dei Paguri by CiccioGamer89\", primo progetto gaming del gruppo martech italiano con lo youtuber Mirko Alessandrini",
-      "fonte": "Panorama.it, Nasdaq.com (comunicato IDNTT SA), AnimeClick.it, pagina ufficiale dell'isola su fortnite.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-20",
-      "brief": "IDNTT+, divisione del gruppo martech quotato IDNTT SA (Milano/Francoforte), ha pubblicato su Fortnite la sua prima isola creator, \"L'Isola dei Paguri by CiccioGamer89\" (codice 0014-5620-0646), costruita su Unreal Engine 5.3 nello stile e nell'estetica del content creator italiano Mirko Alessandrini, con un atollo diviso in quattro biomi e una valuta di gioco a forma di hamburger, richiamo al suo progetto di ristorazione lanciato nel 2023. La data esatta di pubblicazione non è confermata da un comunicato con timestamp preciso reperito in questa ricerca, ma risulta tra fine novembre e inizio dicembre 2026.",
-      "rilevanza": "Esempio concreto di un creator italiano che diventa IP videoludica a tutti gli effetti, con un partner quotato in borsa a finanziare lo sviluppo: utile per chi segue come i grandi canali italiani stiano monetizzando il proprio brand fuori da YouTube e Twitch."
+      "data_fatto": "2026-12-05",
+      "brief": "Secondo quanto riportato da Voloscontato.it, la seconda edizione di Parma Comics and Games si svolgera il 5 e 6 dicembre 2026 presso l'area Fiere di Parma, descritta come 'l'evento nerd di dicembre' della citta.",
+      "rilevanza": "Fiere locali come questa sono spesso il terreno su cui creator regionali di fumetti, giochi da tavolo e cosplay incontrano il pubblico dal vivo; la notizia arriva da una sola fonte individuata e merita conferma su canali ufficiali o cronaca locale prima di essere ripresa senza verifica."
     }
   ]
 }

@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-03",
+  "generato_il": "2026-12-04",
   "notizie": [
     {
-      "titolo": "ARRL 160-Meter Contest, 4-6 dicembre: il contest CW apre il primo weekend pieno del mese",
-      "fonte": "ARRL (arrl.org/contest-calendar)",
+      "titolo": "ARRL 160-Meter Contest in corso questo fine settimana",
+      "fonte": "arrl.org/contest-calendar",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "Il contest ARRL dei 160 metri (solo CW) si svolge dalle 2200 UTC di venerdì 4 alle 1559 UTC di domenica 6 dicembre 2026, nel primo weekend pieno del mese. Dal settembre 2026 l'ARRL accetta solo invii di log online per i propri contest HF, regola confermata ancora valida per questa edizione."
+      "brief": "Il calendario contest ARRL conferma l'ARRL 160-Meter Contest dal 4 al 6 dicembre 2026, con svolgimento dalle 22:00 UTC di venerdi alle 15:59 UTC di domenica (periodo di 42 ore senza limite di tempo operativo). Le iscrizioni dei log sono accettate solo online, come richiesto da ARRL dal settembre 2026."
     },
     {
-      "titolo": "ARRL 10-Meter Contest, 12-13 dicembre: in arrivo il secondo weekend del mese",
-      "fonte": "ARRL (arrl.org/contest-calendar), DXZone",
+      "titolo": "ARRL 10-Meter Contest annunciato per il 12-13 dicembre 2026",
+      "fonte": "arrl.org/contest-calendar, DXZone",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-12",
-      "brief": "Il contest ARRL dei 10 metri (CW e fonia) si terrà da sabato 12 dicembre 0000 UTC a domenica 13 dicembre 2359 UTC 2026, confermato sia dal calendario ufficiale ARRL sia da DXZone. Resta uno dei pochi contest che può ancora premiare apertura di banda legate all'attività solare residua."
+      "brief": "Il prossimo grande contest HF in calendario e l'ARRL 10-Meter Contest, programmato dalle 00:00 UTC di sabato 12 dicembre alle 23:59 UTC di domenica 13 dicembre 2026. Utile per chi vuole sfruttare eventuali aperture sui 10 metri in questo periodo."
     },
     {
-      "titolo": "ARRL Rookie Roundup CW, 20 dicembre: terzo weekend del mese dedicato ai nuovi operatori",
-      "fonte": "ARRL (arrl.org/contest-calendar)",
-      "affidabilita": "Primaria",
+      "titolo": "Rookie Roundup CW fissato per il 20 dicembre 2026",
+      "fonte": "ARRL contest calendar",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-20",
-      "brief": "Il calendario ufficiale ARRL conferma per domenica 20 dicembre 2026, dalle 1800 alle 2359 UTC, l'edizione CW del Rookie Roundup, contest pensato per chi è diventato radioamatore negli ultimi tre anni: un buon spunto per chi segue contenuti su come muovere i primi passi in contest."
+      "brief": "Una singola fonte nel calendario ARRL indica il Rookie Roundup (modo CW) per il 20 dicembre 2026, evento dedicato ai radioamatori neopatentati. La data non e stata riscontrata su piu fonti, quindi va verificata a ridosso dell'evento."
     },
     {
-      "titolo": "CQ WW DX CW 2026 si è svolto il 28-29 novembre, ma a inizio dicembre i risultati non sono ancora pubblicati",
-      "fonte": "cqww.com (pagina ufficiale risultati), ricerca su archivi contest",
+      "titolo": "DXpedition VK9X a Christmas Island in chiusura",
+      "fonte": "DXZone (listing DXpedition VK9X)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-29",
-      "brief": "Il CQ WW DX Contest in modalità CW si è tenuto il 28-29 novembre 2026; alla data odierna (3 dicembre) sul sito ufficiale non risultano ancora pubblicati i risultati definitivi né i raw scores completi, mentre l'edizione 2025 (pubblicata solo a marzo 2026) aveva fatto segnare un punteggio record oltre 13,3 milioni di punti per il primo classificato. Utile per chi segue la progressione dei grandi contest DX globali."
+      "data_fatto": "2026-12-04",
+      "brief": "La DXpedition VK9XY su Christmas Island, con il supporto operativo di W0GJ e W6IZT, e indicata attiva dal 16 novembre al 4 dicembre 2026, quindi si conclude proprio in questi giorni. La scheda DXZone risultava aggiornata al 27 luglio 2026, quindi il calendario operativo andrebbe confermato con i cluster DX in tempo reale."
     },
     {
-      "titolo": "Propagazione HF: ultimo ARRL Solar Update disponibile (20 novembre) segnala attività solare moderata e possibili brillamenti di classe M",
-      "fonte": "ARRL Solar Update (arrl.org), previsione W3LPL/Daily DX, commento OK1HH",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-20",
-      "brief": "L'ultimo bollettino ARRL reperito (20 novembre 2026) descrive un'attività solare moderata secondo il NOAA Space Weather Prediction Center, con il flusso solare oscillante tra 100 e 130 s.f.u. secondo il commento di OK1HH e possibili brillamenti di classe M; la previsione W3LPL indica propagazione nord-sud ancora attiva su 10 e 12 metri. Non risultano bollettini più recenti pubblicati da ARRL per inizio dicembre."
-    },
-    {
-      "titolo": "Calendario DXpedition di dicembre: Willis Island (VK9W) e Christmas Island (VK9XY) tra le attivazioni segnalate per il mese",
-      "fonte": "DXZone (calendario DXpedition dicembre 2026)",
+      "titolo": "DXpedition VK9W a Willis Island per tutto dicembre, date da confermare",
+      "fonte": "DXZone (listing DXpedition VK9W)",
       "affidabilita": "Segnale debole",
       "data_fatto": "2026-12-01",
-      "brief": "Il calendario DXpedition di DXZone per dicembre 2026 elenca, tra le altre, una possibile attivazione da Willis Island (VK9W) e una da Christmas Island (VK9XY), oltre a un'operazione DX da VK0TBC in Antartide; la pagina non riporta però date precise né conferme operative, quindi i dettagli vanno verificati sui bollettini DX settimanali o sui siti ufficiali delle singole spedizioni prima di darli per certi."
+      "brief": "DXZone riporta un'attivita VK9W su Willis Island dall'1 al 31 dicembre 2026, ma la pagina segnala esplicitamente le date come stimate e risultava aggiornata al 21 luglio 2026. Non e stata trovata una conferma piu recente dell'effettivo inizio operazioni: segnale da verificare sui cluster DX."
     },
     {
-      "titolo": "DX in Guiana Francese: TO2FY annunciato attivo da Kourou tra il 22 dicembre e il 15 gennaio",
-      "fonte": "425 DX News (bollettino di fine 2025/inizio periodo, ripreso in ricerche su archivi DX)",
+      "titolo": "Condizioni di propagazione HF: flusso solare stabile tra 100 e 130 s.f.u.",
+      "fonte": "ARRL Solar Update (edizione n. 50, K7RA)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-22",
-      "brief": "Secondo un bollettino DX ripreso in archivio, l'operatore F4GPK tornerebbe attivo come TO2FY da Kourou, in Guiana Francese, tra il 22 dicembre e il 15 gennaio: la finestra è nel prossimo futuro e non risulta ancora confermata da un bollettino aggiornato a inizio dicembre 2026, quindi va trattata come indicazione da verificare più avanti."
+      "data_fatto": "2026-11-20",
+      "brief": "L'ultimo ARRL Solar Update reperibile (edizione 50, del 20 novembre 2026) descrive un'attivita solare da moderata a bassa, con flusso solare che oscilla generalmente tra 100 e 130 s.f.u. e attivita geomagnetica contenuta. Il dato ha circa due settimane e non rientra nella finestra delle 48-72 ore richieste: va considerato un'indicazione di tendenza, non la condizione odierna, e aggiornato con il bollettino piu recente su arrl.org/news non appena disponibile."
+    },
+    {
+      "titolo": "IARU segue il caso delle interferenze AST SpaceMobile in banda 430-440 MHz",
+      "fonte": "comunicato IARU (ripreso da ARRL), documenti IARU Region 1 General Conference di Vienna",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-04-30",
+      "brief": "La IARU segnala che il 21 aprile 2026 la FCC ha autorizzato AST SpaceMobile a operazioni di telemetria e controllo di emergenza nella banda 430-440 MHz fuori dagli Stati Uniti, invitando i radioamatori a segnalare interferenze alle proprie autorita. Il tema e stato ripreso tra i documenti della General Conference IARU Region 1 di Vienna (19-23 settembre 2026), ma non risultano aggiornamenti piu recenti: la notizia e di base datata e va trattata come sfondo normativo, non come sviluppo delle ultime 72 ore."
     }
   ]
 }
