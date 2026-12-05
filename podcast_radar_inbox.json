@@ -1,131 +1,118 @@
 {
-  "generato_il": "2026-12-03",
+  "generato_il": "2026-12-05",
   "notizie": [
     {
-      "titolo": "Il podcast in Italia tocca 18,5 milioni di ascoltatori nel 2026, in crescita del 3% sul 2025",
-      "fonte": "NielsenIQ per Audible (ricerca 2026), riprese da ItaliaOggi, Libreriamo, Festival del Podcasting, Techprincess",
-      "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-10-01",
-      "mercato": "Italia",
-      "brief": "Secondo la ricerca NielsenIQ per Audible, nel 2026 gli ascoltatori di podcast in Italia salgono a 18,5 milioni, circa 500mila in più (+3%) rispetto al 2025, con il pubblico più coinvolto tra i 24 e i 35 anni. In media si ascoltano 5 podcast al mese, con sessioni da 26,9 minuti, e i social sono ormai il primo canale di scoperta di nuovi show, davanti al passaparola e alle altre piattaforme.",
-      "angoli_contenuto": [
-        "I social hanno superato tutto il resto come modo per scoprire un podcast nuovo: cosa cambia per chi lancia ora uno show",
-        "18,5 milioni di ascoltatori ma pochissimi creator ne vivono: il paradosso del mercato italiano",
-        "26,9 minuti a sessione: quanto deve durare davvero un episodio per non perdere chi ti ascolta"
-      ],
-      "hook_tiktok": [
-        "Hai lanciato il tuo podcast sperando che Spotify ti scoprisse da solo? Da quest'anno non funziona più così.",
-        "Se pensi che in Italia nessuno ascolti podcast, 18 milioni e mezzo di persone non sono d'accordo con te.",
-        "Non ti serve diventare virale su TikTok per far crescere un podcast, ma oggi è lì che la gente lo trova. Te lo dico senza girarci intorno."
-      ]
-    },
-    {
-      "titolo": "Il presidente di ASSIPOD: il mercato italiano del podcasting si è ridimensionato dopo la bolla degli investimenti, ma non è morto",
-      "fonte": "Dichiarazioni di Giulio Gaudiano (presidente ASSIPOD) riprese da Il Foglio, QdS.it, in occasione del Festival del Podcasting e del Podcast Summit 2026",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-07-27",
-      "mercato": "Italia",
-      "brief": "In diverse uscite legate al Festival del Podcasting e al Podcast Summit di Roma 2026, il presidente dell'associazione italiana del podcasting ASSIPOD, Giulio Gaudiano, ha descritto un mercato che si è ridimensionato rispetto alla fase di forti investimenti degli anni scorsi, ma tutt'altro che morto, sostenuto da iniziative come la Casa del Podcast a Villa Torlonia (corsi gratuiti per principianti) e il premio Vagone Verde per i podcast su temi di sostenibilità.",
-      "angoli_contenuto": [
-        "La bolla dei finanziamenti ai podcast è finita: cosa resta per chi inizia ora senza budget da editore",
-        "Perché un'associazione di categoria che ammette la crisi è un buon segno, non un cattivo segno"
-      ],
-      "hook_tiktok": [
-        "Hai sentito dire che il podcasting in Italia è morto? Il presidente della sua associazione di categoria dice una cosa diversa.",
-        "Se hai paura di essere arrivato 'troppo tardi' per iniziare un podcast, questa notizia ti interessa più di quanto pensi.",
-        "Non è finita l'epoca d'oro dei soldi facili sui podcast, è finita l'epoca in cui bastavano i soldi. Ora si lavora sul serio, e va bene così."
-      ]
-    },
-    {
-      "titolo": "Tintoria, il podcast dei comici Tinti e Rapone, apre ai brand italiani dopo anni di crescita organica",
-      "fonte": "Think with Google Italia, Scrolling Infinito (Substack), Internazionale",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 7,
-      "data_fatto": "2025-07-20",
-      "mercato": "Italia",
-      "brief": "Il duo comico Daniele Tinti e Stefano Rapone, con Tintoria (podcast nato nel 2018, oltre 700 video su YouTube), ha progressivamente aperto le porte alle sponsorizzazioni di brand italiani integrando gli spot nel racconto dello show come fossero uno sketch, invece di un break pubblicitario separato. Secondo ricostruzioni di settore i ricavi si dividono in tre parti comparabili: biglietti per gli spettacoli dal vivo, sponsor/branded content, e monetizzazione diretta da YouTube.",
-      "angoli_contenuto": [
-        "Come trasformare uno sponsor in una battuta invece che in un'interruzione, con un esempio vero",
-        "Tre fonti di guadagno invece di una: cosa insegna il modello Tintoria a chi ha un podcast piccolo"
-      ],
-      "hook_tiktok": [
-        "Hai paura che mettere uno sponsor rovini il tuo podcast? Guarda come lo fanno due comici che lo hanno trasformato in uno sketch.",
-        "Se pensi che per vivere di podcast ti basti una sola fonte di guadagno, il caso Tintoria ti dice il contrario.",
-        "Non serve vendere l'anima a un brand per fare pubblicità: scrivila come faresti con una battuta, e funziona meglio."
-      ]
-    },
-    {
-      "titolo": "Descript, changelog di ottobre: recupero progetti cancellati, ricerca per descrizione e supporto ufficiale a Firefox",
-      "fonte": "Descript — changelog ufficiale (feedback.descript.com/changelog)",
+      "titolo": "Spotify: in Italia le ore di video podcast crescono del 97% in un anno, il Paese è sesto al mondo per adozione del formato",
+      "fonte": "Spotify Italia (comunicato del 20 ottobre 2026 via Askanews), riprese da Unione Sarda e La Voce di New York",
       "affidabilita": "Primaria",
       "voto_in_target": 8,
-      "data_fatto": "2026-10-01",
-      "mercato": "Internazionale",
-      "brief": "Il changelog ufficiale di Descript per ottobre 2026 introduce il recupero di progetti cancellati per errore, una funzione di ricerca che trova momenti precisi dentro video o immagini a partire da una descrizione testuale scritta a memoria, l'esportazione beta di un progetto in formato Premiere (.prproj) e il supporto ufficiale al browser Firefox, dopo essere stato a lungo utilizzabile solo in modo parziale.",
+      "data_fatto": "2026-10-20",
+      "mercato": "Italia",
+      "brief": "Spotify ha comunicato che in Italia le ore di visione dei video podcast sono aumentate del 97% nell'ultimo anno, con oltre il 40% in più di utenti mensili che scelgono la versione video rispetto all'audio puro. Il dato colloca l'Italia al sesto posto tra i mercati mondiali per adozione del formato video, in un annuncio legato anche a nuovi strumenti per i creator del Partner Program e delle Memberships.",
       "angoli_contenuto": [
-        "La funzione che ti salva quando cancelli per errore un progetto intero: come funziona davvero",
-        "Da Descript a Premiere senza perdere il lavoro fatto: cosa cambia per chi lavora in team"
+        "Il dato che dovrebbe farti comprare una telecamera anche scarsa prima di una scheda audio nuova",
+        "Cosa significa per un podcast piccolo che il pubblico italiano preferisce sempre più il video",
+        "Come leggere un +97% senza panico: cosa cambia davvero per chi registra solo audio"
       ],
       "hook_tiktok": [
-        "Hai cancellato per sbaglio un progetto in Descript e hai già fatto il lutto? Da ottobre puoi recuperarlo.",
-        "Se lavori anche su Premiere, adesso Descript ti lascia esportare il progetto senza farti ricominciare da capo.",
-        "Non devi più ricordare a memoria in che minuto hai detto una cosa: ora basta descriverla e la trova lui."
+        "Hai ancora il tuo podcast solo in audio su Spotify? In Italia chi guarda i video podcast è quasi raddoppiato in un anno.",
+        "Se pensi che in Italia il video podcast sia una moda passeggera, Spotify ha appena pubblicato un numero che dice il contrario.",
+        "Non devi diventare un video editor professionista da un giorno all'altro, ma lasciare la webcam spenta oggi ha un costo reale."
       ]
     },
     {
-      "titolo": "Made on YouTube 2026: nuovi strumenti AI per trasformare i podcast in clip, test dei titoli e Shorts senza penalizzazioni",
-      "fonte": "TechCrunch, Uppbeat.io, Google Blog (evento Made on YouTube, 23 settembre 2026)",
+      "titolo": "Sky lancia Voices, il primo canale italiano interamente dedicato ai video podcast",
+      "fonte": "Sky Sport / TG24 Sky (annuncio ufficiale), riprese da Sorrisi, Libero, Napolike",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-11-02",
+      "mercato": "Italia",
+      "brief": "Dal 2 novembre 2026 è attivo Sky Voices, canale 118 di Sky (disponibile anche su NOW) dedicato esclusivamente ai video podcast, con produzioni originali Sky e titoli di partner come Corax, OnePodcast, Vois e BSMT. Tra i volti coinvolti ci sono Pablo Trincia, Mia Ceran, Mariangela Pira, Stefania Andreoli, Gianluca Di Marzio e Gianluca Gazzoli, su temi che vanno da cronaca e crime a sport ed economia.",
+      "angoli_contenuto": [
+        "Un canale TV tradizionale che trasmette solo video podcast: cosa dice sul futuro della distribuzione audio in Italia",
+        "Guarda chi sceglie Sky per il suo canale podcast e chiediti cosa stanno facendo di diverso da te nel montaggio video",
+        "Dal podcast indie al palinsesto Sky: cosa puoi copiare (gratis) dal modo in cui strutturano le puntate"
+      ],
+      "hook_tiktok": [
+        "Hai sempre pensato che il podcast sia 'solo audio'? Sky ha appena aperto un canale TV che trasmette solo video podcast.",
+        "Se stai ancora decidendo se filmare o no le tue registrazioni, un canale Sky dedicato ai video podcast forse ti sta già dando la risposta.",
+        "Non ti serve un canale 118 per fare video podcast come loro, ma studiare cosa mettono in scaletta non te lo leva nessuno."
+      ]
+    },
+    {
+      "titolo": "Spreaker nel mirino di Podnews per migliaia di podcast copiati senza permesso: la piattaforma aderisce a un nuovo codice anti-pirateria",
+      "fonte": "Podnews (inchiesta originale), riprese da Signal/The Podosphere, tutkit.com, ppc.land",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 7,
+      "data_fatto": "2026-10-24",
+      "mercato": "Internazionale",
+      "brief": "Un'inchiesta di Podnews basata su uno snapshot di Podcast Index del 24 ottobre 2026 ha trovato 1.778 podcast copiati e ripubblicati su Spreaker senza il consenso degli autori originali, sfruttando il fatto che la piattaforma non offre ai propri utenti il tag podcast:locked che impedirebbe l'importazione. Dopo le pressioni di Podnews, Spreaker ha aderito, insieme a RSS.com, Transistor e RedCircle, a un nuovo Codice di condotta sulle migrazioni che vieta di monetizzare o distribuire automaticamente un feed copiato finché non è confermato un redirect legittimo.",
+      "angoli_contenuto": [
+        "Come capire se qualcuno ha copiato il tuo podcast su un'altra piattaforma, e cosa fare se succede",
+        "Il tag che ti protegge dalle copie esiste già: perché quasi nessun hosting te lo offre davvero",
+        "Cosa guardare prima di scegliere dove ospitare il tuo podcast, oltre al prezzo del piano"
+      ],
+      "hook_tiktok": [
+        "Hai mai controllato se il tuo podcast esiste già, identico, su un'altra piattaforma? Potrebbe essere lì da mesi senza che tu lo sappia.",
+        "Se stai scegliendo dove ospitare il tuo podcast, prima di cliccare 'carica' chiediti chi controlla che non sia già il feed di qualcun altro.",
+        "Non è un complimento se trovi il tuo podcast copiato altrove: è un furto con il copia e incolla, e per anni nessuno lo ha fermato."
+      ]
+    },
+    {
+      "titolo": "Audacity 4.0.2 corregge i bug più gravi della prima versione con interfaccia Qt, incluse corruzioni di progetto",
+      "fonte": "Note di rilascio Audacity (audacityteam.org), riprese da Phoronix, UbuntuHandbook, BetaNews",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-09-23",
+      "data_fatto": "2026-11-02",
       "mercato": "Internazionale",
-      "brief": "All'evento Made on YouTube 2026, YouTube ha annunciato strumenti basati su AI per aiutare chi fa video podcast a generare clip e Shorts promozionali, la possibilità di testare fino a tre titoli diversi per lo stesso episodio direttamente in Studio (come già avviene per le miniature), e una modifica alle regole che rende il repurposing in Shorts non più penalizzante per la scopribilità dell'episodio completo.",
+      "brief": "Dopo il lancio di Audacity 4.0 il 3 settembre 2026 (la più grande ricostruzione dell'editor gratuito in 25 anni, con interfaccia riscritta in Qt6, nuovo formato di progetto .aup4 e editing a livello di singolo campione), il 2 novembre 2026 è uscita la versione 4.0.2, che corregge diversi bug capaci di corrompere i progetti salvati e risolve tre crash distinti segnalati dagli utenti. Restano ancora assenti in questa serie 4.x funzioni della vecchia versione come Time Track, Mixer, Macro Manager e il play-at-speed.",
       "angoli_contenuto": [
-        "Hai un podcast in video e passi ore a tagliare le clip? Ecco cosa prova a fare YouTube al posto tuo",
-        "Perché postare Shorts dal tuo episodio non ti danneggia più come prima"
+        "Prima di aggiornare ad Audacity 4 chiediti se ti servono ancora le funzioni che per ora ha perso",
+        "Cosa vuol dire per chi monta gratis che il programma che usi da anni ha appena riscritto tutto da zero",
+        "Backup prima di aggiornare: la lezione che Audacity 4.0 ha insegnato a chi ha perso un progetto"
       ],
       "hook_tiktok": [
-        "Hai un podcast in video e passi ore a tagliare le clip per i social? YouTube ora ci prova lui per te.",
-        "Se eviti di postare Shorts dal tuo podcast perché temi che danneggino l'episodio intero, quella regola non vale più.",
-        "Non indovinare più quale titolo funziona meglio: ora puoi testarne tre, come già fai con le miniature."
+        "Hai aggiornato Audacity e ti si è rotto un progetto? Non sei scemo, è successo a parecchi altri: la versione 4.0.2 lo corregge.",
+        "Se usi ancora Audacity gratis per montare, sappi che la versione nuova è bellissima ma ha perso dei pezzi per strada.",
+        "Non serve pagare un software ad abbonamento per montare bene: Audacity resta gratis, gli serviva solo qualche aggiornamento per tornare stabile."
       ]
     },
     {
-      "titolo": "RODECaster Pro II: il nuovo firmware separa i canali wireless da quelli XLR e aggiunge fader virtuali al DUO",
-      "fonte": "RØDE (comunicato ufficiale, update.rode.com/notes/rcp2), B&H Explora",
+      "titolo": "Apple Podcasts lancia Replay '26, il primo riepilogo annuale di ascolto, e svela i podcast più ascoltati del 2026",
+      "fonte": "Apple (pagina ufficiale), riprese da 9to5Mac, MacDailyNews, iPhone in Canada, Podnews",
       "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-03-11",
+      "voto_in_target": 5,
+      "data_fatto": "2026-11-30",
       "mercato": "Internazionale",
-      "brief": "RØDE ha pubblicato un aggiornamento firmware per RODECaster Pro II che tratta i canali dei microfoni wireless (Wireless GO II, Wireless ME, Wireless PRO) come un tipo separato dai canali XLR, eliminando i conflitti tra i due; il RODECaster DUO guadagna due fader virtuali in più, arrivando a un mixer audio a 9 canali stereo, e viene introdotto RODECaster Sync per controllare i dispositivi RODECaster Video CORE.",
+      "brief": "Il 30 novembre 2026 Apple ha lanciato Replay '26, il primo riepilogo annuale di ascolto per Apple Podcasts: schermate condivisibili con minuti totali ascoltati, programmi e categorie preferite, visibili nella sezione Cerca dell'app dal 1° dicembre 2026 al 1° febbraio 2027. Insieme al Replay, Apple ha pubblicato le classifiche 2026, con Crime Junkie al primo posto negli Stati Uniti davanti a The Daily e a The Joe Rogan Experience, che l'anno scorso guidava la classifica.",
       "angoli_contenuto": [
-        "Hai un RODECaster Pro II e usi sia XLR che radiomicrofoni? Il firmware nuovo li fa finalmente convivere",
-        "Perché un aggiornamento gratuito via firmware può valere quanto un pezzo di hardware nuovo"
+        "Cosa guarda davvero Apple per fare la classifica dei podcast dell'anno, e perché il tuo show quasi certamente non ci entrerà",
+        "Usa il tuo Replay per fare contenuto: come trasformare lo screenshot del tuo ascolto in materiale social",
+        "Perché un podcast storico come quello di Joe Rogan può scendere in classifica anche restando enorme"
       ],
       "hook_tiktok": [
-        "Hai un RODECaster Pro II e usi sia XLR che radiomicrofoni? Il firmware nuovo finalmente li fa convivere senza litigare.",
-        "Se registri con il DUO e ti sembravano sempre pochi i canali, ora ne hai due in più gratis, via aggiornamento.",
-        "Non serve comprare un mixer nuovo ogni volta che ti serve una funzione: a volte basta scaricare il firmware giusto."
+        "Hai appena scoperto quanti minuti hai ascoltato di podcast nel 2026? Apple te lo dice, e no, non è una gara che vuoi vincere davvero.",
+        "Se il tuo podcast non è tra i più ascoltati del 2026 secondo Apple, tranquillo: nemmeno il 99% degli altri lo è.",
+        "Non serve essere Crime Junkie per usare questa cosa a tuo favore: fai uno screenshot del Replay ai tuoi ascoltatori più fedeli e ringraziali in pubblico."
       ]
     },
     {
-      "titolo": "Spotify: le Creator Sponsorships sono live nel Partner Program, mentre le Memberships per i creator arrivano 'presto'",
-      "fonte": "Spotify Newsroom e Spotify for Creators (annunci di gennaio e Investor Day del 21 maggio 2026), Podnews",
+      "titolo": "Descript chiude i vecchi Templates: da fine novembre sopravvivono solo come Underlord Skills salvate a mano",
+      "fonte": "Changelog ufficiale Descript (feedback.descript.com/changelog), confermato da Affect Group (27 novembre 2026)",
       "affidabilita": "Primaria",
       "voto_in_target": 6,
-      "data_fatto": "2026-05-21",
+      "data_fatto": "2026-11-30",
       "mercato": "Internazionale",
-      "brief": "Dopo un rollout iniziato tra aprile e maggio 2026, le Creator Sponsorships sono ora attive per i creator e publisher iscritti al Partner Program su Spotify for Creators e Megaphone: permettono di pianificare, sostituire e misurare le performance dei segmenti sponsorizzati dentro gli episodi video. All'Investor Day del 21 maggio Spotify ha inoltre annunciato le Memberships, un abbonamento a contenuti esclusivi per creator selezionati (sul modello di Patreon o delle Subscriptions di Apple Podcasts), senza ancora specificare prezzi né una data di lancio.",
+      "brief": "Descript ha annunciato che le vecchie prompt templates basate su Underlord vengono disattivate dal 30 novembre 2026 e sostituite dalle Underlord Skills, un sistema di istruzioni salvate per l'assistente AI integrato nell'editor. I template salvati in autonomia dagli utenti non si convertono in automatico: per non perderli vanno aperti da Impostazioni > Skills e salvati manualmente come skill prima della disattivazione.",
       "angoli_contenuto": [
-        "Hai un sponsor per il tuo podcast su Spotify e lo gestisci ancora a mano? C'è uno strumento nuovo apposta per quello",
-        "Abbonamenti ai fan più fedeli: cosa sappiamo (poco) delle nuove Memberships di Spotify"
+        "Se usi Descript con dei preset personali, controlla ora prima che li spenga per sempre",
+        "Template vs Skills: cosa cambia davvero nel flusso di lavoro di chi monta con l'AI dentro Descript",
+        "Perché conviene leggere i changelog dei software che usi ogni settimana, non solo quando si rompe qualcosa"
       ],
       "hook_tiktok": [
-        "Hai un sponsor per il tuo podcast su Spotify e lo gestisci ancora a mano su un foglio excel? C'è uno strumento nuovo apposta per quello.",
-        "Se sogni un giorno di far pagare un abbonamento ai tuoi ascoltatori più fedeli, Spotify ci sta lavorando pure lui.",
-        "Non aspettarti già i prezzi delle nuove Memberships: per ora Spotify ha solo detto che arrivano, non quanto costeranno."
+        "Hai dei preset personalizzati su Descript che usi sempre? Da fine novembre rischiano di sparire se non li salvi a mano.",
+        "Se ti eri affidato ai vecchi Template di Descript, ora si chiamano Skills e nessuno te li ha convertiti da solo.",
+        "Non aspettare che un software ti avvisi in tempo: a volte un changelog letto in ritardo ti costa un preset che usavi da mesi."
       ]
     }
   ]

@@ -1,53 +1,53 @@
 {
-  "generato_il": "2026-12-03",
+  "generato_il": "2026-12-05",
   "notizie": [
     {
-      "titolo": "PAX Unplugged Houston: Penny Arcade/ReedPop annunciano un nuovo evento tabletop-only per il giugno 2027",
-      "fonte": "GodIsAGeek, GamingTrend, GamesPress (comunicato ufficiale ReedPop/Penny Arcade)",
+      "titolo": "PAX Unplugged 2026 in corso a Philadelphia con oltre 350 espositori",
+      "fonte": "GamingTrend, PhillyVoice, PocketGamer.biz, azat.tv",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-01",
-      "brief": "ReedPop e Penny Arcade hanno annunciato PAX Unplugged Houston, nuovo show dedicato esclusivamente al tabletop, in programma dal 25 al 27 giugno 2027 al George R. Brown Convention Center. È il primo nuovo evento PAX dal 2017 ed è pensato per riportare l'offerta PAX anche nell'area che un tempo copriva PAX South.",
+      "data_fatto": "2026-12-04",
+      "brief": "La fiera tabletop-only PAX Unplugged si svolge dal 4 al 6 dicembre 2026 al Pennsylvania Convention Center di Philadelphia. Tra gli espositori principali figurano Wizards of the Coast, Games Workshop, Cephalofair Games e Asmodee; le stime di affluenza (non ufficiali) parlano di 25.000-30.000 visitatori.",
       "tipo": "fiera"
     },
     {
-      "titolo": "PAX Unplugged avrebbe superato Origins come secondo show tabletop più grande degli USA, dietro solo a Gen Con",
-      "fonte": "GodIsAGeek",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "brief": "In un articolo di contesto sull'edizione di Philadelphia (4-6 dicembre, Pennsylvania Convention Center, oltre 370 espositori), GodIsAGeek sostiene che PAX Unplugged abbia ormai superato Origins per dimensioni, diventando la seconda convention tabletop statunitense dopo Gen Con. Il dato non è confermato da numeri ufficiali di affluenza comparati, va quindi preso come stima giornalistica.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Parma Comics & Games 2026: seconda edizione il 5-6 dicembre",
-      "fonte": "Voloscontato.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-05",
-      "brief": "Lo spazio Fiere di Parma ospita il 5 e 6 dicembre 2026 la seconda edizione di Parma Comics & Games, evento nerd dedicato a fumetti, giochi da tavolo, videogiochi e cultura pop. È una delle ultime fiere di settore italiane dell'anno dopo la stagione dei grandi appuntamenti autunnali (Lucca, Milan Games Week).",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Mantic Games porterà in retail l'11 dicembre il gioco da tavolo Assassin's Creed: Animus",
-      "fonte": "ICv2.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Mantic Games pubblica l'11 dicembre 2026 Assassin's Creed: Animus, nuovo gioco da tavolo con licenza ufficiale Ubisoft. È uno dei pochi titoli su licenza videoludica ad arrivare sugli scaffali specializzati proprio nella settimana a cavallo tra novembre e dicembre.",
-      "tipo": "gioco da tavolo"
-    },
-    {
-      "titolo": "Attack on Titan 3: confermata l'uscita del capitolo conclusivo della serie il 10 dicembre",
-      "fonte": "Koei Tecmo America (comunicato ufficiale), AnimeClick.it, Multiplayer.it, Game Informer",
+      "titolo": "Monster Hunter Wilds arriva su Nintendo Switch 2 il 4 dicembre",
+      "fonte": "Nintendo (pagina ufficiale del prodotto), Gematsu, Nintendo Life, Multiplayer.it",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Koei Tecmo e lo studio Omega Force confermano che Attack on Titan 3, capitolo che chiude la trilogia action tratta dall'anime/manga, uscirà il 10 dicembre 2026 su PS5, Xbox Series X|S, Nintendo Switch 2 e PC (Steam) a 69,99 dollari, con sottotitoli italiani e possibilità di trasferire i salvataggi dai capitoli precedenti sulla stessa console.",
+      "data_fatto": "2026-12-04",
+      "brief": "Capcom ha confermato il lancio di Monster Hunter Wilds per Nintendo Switch 2 il 4 dicembre 2026, con supporto al multiplayer locale e cross-platform e tutti gli aggiornamenti già pubblicati su altre piattaforme. L'espansione Ascendance arriverà sulla console nel 2027.",
       "tipo": "videogioco"
     },
     {
-      "titolo": "Square Enix annuncia Dragon Quest Monster Shogi: Let's Catch Monsters, in uscita in Giappone il 18 dicembre",
-      "fonte": "Siliconera",
+      "titolo": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition disponibile dal 3 dicembre",
+      "fonte": "Nintendo (pagine ufficiali UK/US/JP), Gematsu, Nintendo Life",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-03",
+      "brief": "Nintendo ha pubblicato il 3 dicembre 2026 l'edizione rimasterizzata per Switch 2 di Xenoblade Chronicles 3, con risoluzione 4K in modalità TV, una nuova modalità in stile survivor e un eroe aggiuntivo. Chi possiede già il gioco su Switch può passare alla nuova edizione con un upgrade pack a pagamento.",
+      "tipo": "videogioco"
+    },
+    {
+      "titolo": "Warhammer 40,000: Dawn of War 4 lanciato su PC il 3 dicembre",
+      "fonte": "TechRadar, PCGamer, Space.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Square Enix ha annunciato un nuovo gioco da tavolo per principianti dedicato all'universo Dragon Quest, che unisce meccaniche di shogi semplificato alla raccolta dei mostri della saga. Il lancio è fissato in Giappone per il 18 dicembre 2026; non è stata comunicata una data per un'eventuale distribuzione internazionale.",
-      "tipo": "gioco da tavolo"
+      "data_fatto": "2026-12-03",
+      "brief": "Dopo un rinvio dalla data originaria di settembre, King Art Games ha pubblicato Dawn of War 4 su PC (Steam) il 3 dicembre 2026, solo per questa piattaforma al lancio. Chi aveva acquistato la Commander Edition ha potuto giocare in anticipo dal 30 novembre.",
+      "tipo": "videogioco"
+    },
+    {
+      "titolo": "The Game Awards 2026: GTA VI guida le nomination, cerimonia il 10 dicembre",
+      "fonte": "Gematsu, GamesBeat, Dexerto, Gosugamers",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-17",
+      "brief": "Le nomination per The Game Awards 2026 sono state rese note il 17 novembre, con Grand Theft Auto VI in testa con otto candidature nonostante il gioco non sia ancora uscito, scelta che ha generato polemiche. La cerimonia si terrà il 10 dicembre al Peacock Theater di Los Angeles.",
+      "tipo": "videogioco"
+    },
+    {
+      "titolo": "Confermate le date di gamescom 2027: 23-29 agosto a Colonia",
+      "fonte": "Insider Gaming, Instant Gaming, trade.gov",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-08-25",
+      "brief": "Materiale promozionale esposto sul piano fiera di gamescom 2026 ha rivelato le date della prossima edizione: dal 23 al 29 agosto 2027 a Colonia, con i giorni aperti al pubblico dal 26 al 29 agosto. La notizia, non ancora oggetto di comunicato ufficiale separato, è ripresa da più testate di settore.",
+      "tipo": "fiera"
     }
   ]
 }
