@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-05",
+  "generato_il": "2026-12-06",
   "citta": "Pesaro",
-  "fonte": "iLMeteo.it, 3BMeteo.com, Meteo.it, MeteoEradar.it, Meteo-Domani.com (tentata verifica anche su MeteoAM.it e MeteoPop.it, ma nei risultati di ricerca non sono emersi dati specifici e aggiornati per Pesaro da queste due fonti); allertameteo.regione.marche.it (Protezione Civile Marche, verificato tramite ricerca web)",
+  "fonte": "iLMeteo.it, MeteoAM.it, 3BMeteo.com, Meteo-Domani.com; allertameteo.regione.marche.it (Bollettino di criticità Protezione Civile Marche)",
   "previsioni": [
     {
-      "data": "2026-12-05",
-      "temp_min_c": 4,
-      "temp_max_c": 9,
-      "condizioni": "iLMeteo.it indica tempo asciutto con minima 4°C e massima 9°C; Meteo-Domani.com riporta invece cielo nuvoloso con range leggermente più ampio (3°C/10°C)",
-      "vento": "3BMeteo.com riporta vento debole (6-9 km/h) da nord; una tendenza generale di inizio dicembre riportata da Meteo.it segnala invece possibili venti più intensi da nord-nord-est con raffiche tra 23 e 31 km/h, soprattutto in Appennino, non specifiche per questa singola giornata",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate (l'ultima allerta nota della Protezione Civile Marche risale al 18-20 novembre 2026, per vento e rischio idrogeologico/temporali, non più in vigore)"
-    },
-    {
       "data": "2026-12-06",
-      "temp_min_c": 4,
+      "temp_min_c": 1,
       "temp_max_c": 9,
-      "condizioni": "iLMeteo.it prevede tempo asciutto con minima 4°C e massima 9°C; Meteo-Domani.com conferma un quadro simile (4°C/10°C) con cielo nuvoloso",
-      "vento": "Debole, prevalentemente da nord, secondo 3BMeteo.com",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
+      "condizioni": "Divergenza tra fonti: iLMeteo.it indica nubi sparse all'alba poi cielo coperto, assenza di precipitazioni (min 1°C/max 9°C); MeteoAM.it indica max 9°C/min 5°C; 3BMeteo.com/Meteo-Domani.com indicano nuvoloso con max 10°C/min 4°C. In generale: cielo da nuvoloso a sereno/variabile, nessuna pioggia significativa segnalata.",
+      "vento": "iLMeteo.it: nord-ovest moderato, 18-28 km/h al mattino, raffiche più intense in serata da nord",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate (Bollettino di criticità Protezione Civile Marche n.227/2026, valido dalle 00:00 del 6/12, emesso il 5/12 alle 12:35: nessuna criticità)"
     },
     {
       "data": "2026-12-07",
       "temp_min_c": 4,
       "temp_max_c": 8,
-      "condizioni": "Le fonti divergono: Meteo.it indica tempo prevalentemente soleggiato (4°C/9°C); iLMeteo.it riporta 4°C/8°C; Meteo-Domani.com e MeteoEradar.it segnalano invece cielo nuvoloso (rispettivamente 3°C/9°C e nuvoloso da ovest con temperatura rilevata di 5°C); 3BMeteo.com indica poco nuvoloso con range più basso (3°C/7°C)",
-      "vento": "Debole/moderato, direzione variabile (ovest secondo MeteoEradar.it); mare indicato come mosso da più fonti",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
+      "condizioni": "Divergenza tra fonti: iLMeteo.it indica min 4°C/max 8°C; MeteoAM.it indica max 9°C/min 5°C; 3BMeteo.com/Meteo-Domani.com indicano cielo nuvoloso con massime intorno a 9°C. Nessuna fonte aggiornata segnala piogge certe per questo giorno.",
+      "vento": "iLMeteo.it: debole dai quadranti occidentali/nord-ovest nelle prime ore (8-13 km/h), tendente a rinforzare nel pomeriggio",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate; non risulta un bollettino regionale più aggiornato del 5/12, che comunque non segnalava criticità nei giorni successivi"
+    },
+    {
+      "data": "2026-12-08",
+      "temp_min_c": 2,
+      "temp_max_c": 9,
+      "condizioni": "Divergenza tra fonti: iLMeteo.it indica min 2°C/max 9°C; MeteoAM.it indica max 8°C/min 1°C; Meteo-Domani.com indica cielo nuvoloso al mattino con massime intorno a 9,7°C e minime vicine a 0,4°C. In generale: tempo stabile, cielo da nuvoloso a parzialmente sereno, nessuna pioggia rilevante indicata.",
+      "vento": "Vento debole/moderato dai quadranti occidentali secondo le fonti consultate (dati puntuali non sempre disponibili per questo giorno)",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate; non risulta un bollettino regionale più aggiornato del 5/12, che comunque non segnalava criticità nei giorni successivi"
     }
   ]
 }

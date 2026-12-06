@@ -1,140 +1,131 @@
 {
-  "generato_il": "2026-12-05",
+  "generato_il": "2026-12-06",
   "notizie": [
     {
-      "titolo": "SPIEL Essen 2026 chiude con un record di circa 230.000 visitatori e confirma l'intenzione di restare a Essen",
-      "fonte": "ICv2, godisageek.com, Spielwarenmesse eG",
+      "titolo": "Asmodee acquisisce l'editore francese Cocktail Games (Bomb Busters, Trio)",
+      "fonte": "ICv2; Ludum.fr; Dealroom.co",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-25",
+      "data_fatto": "2026-12-01",
       "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La fiera più grande del mondo per giochi da tavolo (22-25 ottobre 2026) ha occupato per la prima volta tutti gli otto padiglioni di Messe Essen, superando il precedente record 2025 di 220.000 visitatori. Dato chiave per chi deve stimare affluenza e spazio espositivo prima di prenotare uno stand per le prossime edizioni."
+      "categoria": "distribuzione",
+      "brief": "Asmodee ha annunciato il 1° dicembre 2026 l'acquisizione di Cocktail Games, piccolo studio francese di 6 dipendenti con circa 10 milioni di euro di fatturato annuo, editore di Bomb Busters (Spiel des Jahres 2025), Trio e Top Ten. Il gruppo promette di preservarne l'identità creativa dandogli accesso alla rete distributiva internazionale: un caso utile per i designer su cosa succede a un piccolo team indie dopo l'acquisizione da un big player."
     },
     {
-      "titolo": "PAX Unplugged 2026 apre a Philadelphia con oltre 300 espositori e un programma dedicato ad autori e nuovi giochi di ruolo",
-      "fonte": "GamingTrend, Bleeding Cool, PAX (sito ufficiale)",
+      "titolo": "Tom Brewster lascia Shut Up & Sit Down e lancia il canale Trusty Store",
+      "fonte": "BoardGameWire",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-02",
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "L'ex co-fondatore del celebre canale critico Shut Up & Sit Down ha confermato l'addio definitivo dopo un disaccordo sulla direzione del business, lanciando un nuovo progetto su base Patreon, Trusty Store, per cui stima di aver bisogno di 600-800 sostenitori per pareggiare i guadagni precedenti. Segnala quanto stiano cambiando i canali critici su cui i designer contano per farsi conoscere."
+    },
+    {
+      "titolo": "Stonemaier Games porta in retail mondiale Braided Skies e Namiji a inizio dicembre",
+      "fonte": "Stonemaier Games (newsletter ufficiale)",
       "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-01",
+      "paese": "Estero",
+      "categoria": "catalogo",
+      "brief": "La newsletter ufficiale di Stonemaier conferma l'uscita retail mondiale in lingua inglese, nei primi giorni di dicembre 2026, di Braided Skies (ambientato nell'universo di Smoke & Bones) e di Namiji. Indica come un editore mid-size riesca a scalare più uscite nello stesso trimestre dopo il successo della trilogia Wingspan."
+    },
+    {
+      "titolo": "Scythe: Invaders from Afar sbarca su Board Game Arena",
+      "fonte": "Stonemaier Games (newsletter ufficiale)",
+      "affidabilita": "Segnale debole",
       "data_fatto": "2026-12-04",
       "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La convention tabletop di ReedPop/Penny Arcade si tiene dal 4 al 6 dicembre 2026 al Pennsylvania Convention Center, con oltre 300 editori in fiera, uno 'storytime' di Matt Leacock (autore di Pandemic) e panel di Modiphius e Darrington Press su nuovi giochi di ruolo. Ultimo grande appuntamento B2B/B2C nordamericano dell'anno per autori e publisher."
-    },
-    {
-      "titolo": "GAMA, l'associazione di categoria degli editori hobby USA, in crisi di governance: tre membri del board si dimettono",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-24",
-      "paese": "Estero",
-      "categoria": "persone",
-      "brief": "Tre membri del consiglio direttivo di GAMA, inclusi due officer, hanno lasciato l'incarico prima della scadenza del mandato durante il retreat annuale di pianificazione. Le candidature per le elezioni speciali restano aperte fino al 9 dicembre 2026, il voto parte il 10 e i risultati sono previsti per il 20 dicembre: segnale di instabilità nell'organizzazione che negli USA riunisce editori e distributori di giochi."
-    },
-    {
-      "titolo": "Chaosium interrompe lo sviluppo del remake tematico di Forbidden Stars dopo la condanna del designer per reati sessuali su minori",
-      "fonte": "ENWorld, ICv2, Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-15",
-      "paese": "Estero",
-      "categoria": "persone",
-      "brief": "Chaosium ha fermato lo sviluppo di 'Call of Cthulhu: Old Ones Origins', remake lovecraftiano di Forbidden Stars (Games Workshop) finanziato su Gamefound da quasi 3.000 backer per circa 770.000 dollari, dopo che il designer Samuel William Bailey è stato condannato per cinque capi di stupro di primo grado su minori (sentenza fissata per il 10 dicembre 2026). Caso scuola su come un editore gestisce pubblicamente la responsabilità legata a un singolo autore di un progetto crowdfunded."
-    },
-    {
-      "titolo": "Steamforged Games riduce il crowdfunding e licenzia circa un terzo dello staff per concentrarsi su Warmachine",
-      "fonte": "Board Game Wire, Wargamer, Spikeybits",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-01",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "L'editore britannico, sotto accusa da parte dei backer per aggiornamenti assenti su progetti Kickstarter/Gamefound non ancora consegnati, ha confermato tagli al personale (circa un terzo dello staff) e la riduzione di nuovi progetti crowdfunded, con ricavi da crowdfunding in calo del 38% e una perdita vicina ai 9 milioni di sterline. La società nega l'intenzione di abbandonare i giochi da tavolo. Caso utile per chi valuta il crowdfunding come canale primario di pubblicazione."
-    },
-    {
-      "titolo": "CMON Limited segnala un crollo dei ricavi del 73,5% nel bilancio 2025",
-      "fonte": "TipRanks, minichart.com.sg (sintesi del filing HKEX)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-04-30",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "L'editore quotato a Hong Kong, noto per Zombicide, Rising Sun e Cthulhu: Death May Die, ha comunicato ricavi 2025 scesi a 9,9 milioni di dollari da 37,4 milioni, con il board che condiziona la continuità aziendale a supporto dei direttori, cessioni di asset e ristrutturazione e che cita i dazi USA come rischio su export e margini. Contesto utile per capire perché diversi IP di punta del catalogo CMON sono finite in acquisizione da parte di Asmodee negli anni recenti."
-    },
-    {
-      "titolo": "Awaken Realms acquisisce Thundergryph Games, editore di Darwin's Journey",
-      "fonte": "Board Game Wire, Signalbase",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-24",
-      "paese": "Estero",
       "categoria": "catalogo",
-      "brief": "Prima acquisizione di un altro editore per il colosso del crowdfunding Awaken Realms: Thundergryph (Darwin's Journey, Tang Garden, Etherstone) mantiene marchio e direzione creativa del fondatore Gonzalo Aguirre Bisi, mentre Awaken Realms assorbe produzione, fulfillment e distribuzione globale. Esempio di acquisizione 'soft' che lascia autonomia di design all'editore acquisito."
+      "brief": "Stonemaier stima per il 4 dicembre 2026 il debutto dell'espansione Scythe: Invaders from Afar su Board Game Arena. Confirma il trend degli editori di affiancare il lancio retail con una versione digitale quasi simultanea, usata come leva di marketing e acquisizione di nuovi giocatori."
     },
     {
-      "titolo": "Valor Mountain, piccolo editore USA, scommette su design 'non sicuri' e stringe un accordo di distribuzione con l'europeo Pink Troubadour Games",
-      "fonte": "Board Game Wire",
+      "titolo": "RA the Dice Game & Rheinlander: due classici di Reiner Knizia superano il goal su Kickstarter",
+      "fonte": "Kicktraq",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-07-16",
+      "data_fatto": "2026-12-06",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Diventato unico proprietario della società, Richard High punta a portare Valor Mountain da progetto a margine a editore con 5-6 uscite annue in stampa tradizionale, puntando su titoli che altri editori rifiuterebbero (tra cui i trick-taking Supercollider, Growing Groves e The Franciscan Diamond) e su un accordo per distribuire in Nord America i titoli dell'europeo Pink Troubadour Games. Caso utile per autori che cercano editori disposti a rischiare su design meno 'sicuri'."
+      "brief": "La campagna di crowdfunding che raccoglie due riedizioni di giochi di Reiner Knizia (RA the Dice Game e Rheinlander) ha superato ampiamente il goal di 10.000 dollari, con oltre 128.000 dollari raccolti da più di 2.500 backer; l'aggiornamento del 6 dicembre ne conferma il funding. Esempio di come i reprint di classici del design restino un segmento solido del crowdfunding."
     },
     {
-      "titolo": "ICv2 segnala un dicembre di rilanci per il catalogo USA: nuove edizioni di Lords of Vegas e Clank! Adventuring Party",
+      "titolo": "Mantic Games porta Assassin's Creed: Animus in retail l'11 dicembre",
       "fonte": "ICv2",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
+      "data_fatto": "2026-12-11",
       "paese": "Estero",
       "categoria": "catalogo",
-      "brief": "Nella stessa settimana, Medium Brow Games ha annunciato una nuova edizione (standard e deluxe) del gestionale a tema casinò Lords of Vegas, mentre Dire Wolf Digital ha rivelato Clank! Adventuring Party: Master Thief Edition. Segnale, da una sola fonte, di una tendenza a rilanciare cataloghi consolidati con edizioni 'deluxe' invece di puntare solo su IP nuove."
+      "brief": "Mantic Games annuncia l'arrivo nei negozi, l'11 dicembre 2026, di Assassin's Creed: Animus, nuovo gioco da tavolo basato sul franchise videoludico Ubisoft. Altro segnale della corsa dei publisher di miniature verso licenze videoludiche ad alto riconoscimento di marchio."
     },
     {
-      "titolo": "A Lucca Comics & Games 2026 settanta titoli di 29 editori in gara per il Gioco dell'Anno",
-      "fonte": "SpazioGames",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
+      "titolo": "Zoo Vadis di Reiner Knizia arriva in retail via Asmodee il 31 dicembre",
+      "fonte": "ICv2",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-31",
+      "paese": "Estero",
+      "categoria": "catalogo",
+      "brief": "Allplay distribuirà tramite la rete Asmodee, dal 31 dicembre 2026, Zoo Vadis, nuovo titolo di Reiner Knizia. Caso di studio su come anche editori 'boutique' USA si appoggino alla distribuzione di un big player per entrare nel retail generalista."
+    },
+    {
+      "titolo": "Don't Panic Games annuncia Ranma 1/2: The Board Game per fine gennaio",
+      "fonte": "ICv2",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2027-01-27",
+      "paese": "Estero",
+      "categoria": "catalogo",
+      "brief": "Don't Panic Games porterà in retail il 27 gennaio 2027 un gioco a piazzamento tessere basato sull'anime/manga Ranma 1/2. Confirma la tendenza dei publisher indipendenti a puntare su licenze anime consolidate per differenziarsi nel segmento party/family."
+    },
+    {
+      "titolo": "La Spielwarenmesse apre le iscrizioni alla Game Inventors Convention 2027",
+      "fonte": "Spielwarenmesse / World of Toys (comunicato ufficiale)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-26",
+      "paese": "Estero",
       "categoria": "fiera/evento",
-      "brief": "Per il 60° anniversario della manifestazione lucchese (28 ottobre - 1 novembre 2026), l'area giochi ha messo in concorso 70 titoli presentati da 29 editori per il premio Gioco dell'Anno. Numero utile per misurare quanti editori italiani e internazionali usano Lucca come vetrina di lancio prima delle feste."
+      "brief": "La fiera di Norimberga (2-6 febbraio 2027) apre le iscrizioni alla Game Inventors Convention del 5 febbraio, punto d'incontro tra oltre 150 autori di giochi da una ventina di paesi e gli editori/agenzie che valutano prototipi. Per i designer italiani è uno dei principali appuntamenti B2B per piazzare un progetto presso un editore internazionale."
     },
     {
-      "titolo": "Mattel presenta a Lucca Comics 2026 nuove varianti di UNO; Giochi Uniti porta The Social Contract realizzato con Factanza",
-      "fonte": "SpazioGames",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
+      "titolo": "L'editore italiano Horrible Guild annuncia Drops of Evil per metà gennaio",
+      "fonte": "ICv2",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2027-01-15",
       "paese": "Italia",
       "categoria": "catalogo",
-      "brief": "Tra le novità mostrate a Lucca, Mattel ha presentato nuove declinazioni di UNO (tra cui Wiped Out, Odd Logic e Liar's UNO), mentre l'editore italiano Giochi Uniti ha portato The Social Contract, titolo sviluppato insieme alla content company Factanza. Esempio di come un grande player internazionale e un editore italiano di media dimensione condividano la stessa vetrina fieristica per pubblici diversi."
+      "brief": "Horrible Guild, publisher con sede in Italia molto attivo sul mercato internazionale in lingua inglese, porterà in retail il 15 gennaio 2027 Drops of Evil, gioco astratto di Hjalmar Hach e Lorenzo Silva a tema streghe/veleni. Esempio di editore italiano che pubblica direttamente in inglese per il mercato globale, saltando la classica logica di localizzazione."
     },
     {
-      "titolo": "A Lucca Comics 2026 la mostra 'Legacy' curata dal game designer Andrea Angiolino per i 60 anni della manifestazione",
-      "fonte": "SpazioGames, Sky TG24",
+      "titolo": "Horrible Guild porta Batman nella serie Similo",
+      "fonte": "ICv2",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2027-01-29",
+      "paese": "Italia",
+      "categoria": "catalogo",
+      "brief": "Sempre dall'editore italiano Horrible Guild, il 29 gennaio 2027 arriva Similo: Batman, nuova declinazione su licenza del gioco di indovinelli Similo. Segnala come un piccolo editore italiano gestisca in autonomia licenze DC per rilanciare un proprio franchise di carte a livello internazionale."
+    },
+    {
+      "titolo": "Milan Games Week & Cartoomics 2026: l'area Unplugged mette in vetrina le novità di Asmodee, Need Games, MS Edizioni, Pendragon, DV Games e Boose",
+      "fonte": "Il Sole 24 Ore (edizione inglese); Multiplayer.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
-      "categoria": "persone",
-      "brief": "Per il sessantesimo anniversario, Lucca Comics & Games ha affidato a Andrea Angiolino, storico autore italiano di giochi, la curatela della mostra Legacy, con un'area Games Café per testare i titoli in anteprima. Riconoscimento pubblico al ruolo di un game designer italiano come narratore della storia del medium."
-    },
-    {
-      "titolo": "Premio Archimede 2027 (studiogiochi): da novembre i concorrenti possono usare il servizio TambùCreate per produrre il prototipo fisico",
-      "fonte": "studiogiochi.com (sito ufficiale)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-01",
+      "data_fatto": "2026-11-27",
       "paese": "Italia",
       "categoria": "fiera/evento",
-      "brief": "Il concorso per prototipi inediti organizzato da studiogiochi ha reso disponibile ai partecipanti, da novembre 2026, il servizio di print-on-demand TambùCreate per realizzare materialmente il prototipo da spedire in giuria entro il 28 febbraio 2027 (data di spedizione). Abbassa la barriera tecnica per gli autori che non hanno accesso a stampanti o tagliatrici professionali."
+      "brief": "Milan Games Week & Cartoomics si è svolta dal 27 al 29 novembre 2026 a Fiera Milano Rho. L'area 'Unplugged' ha ospitato le novità di Asmodee, Need Games, MS Edizioni, Pendragon, DV Games e Boose, più uno spazio dedicato a Magic: The Gathering. Segnale di quali publisher italiani investono in visibilità retail generalista, non solo nelle fiere di settore, accanto ai grandi marchi."
     },
     {
-      "titolo": "SAZ Italia non ha ancora fissato la data 2027 di IdeaG Parma, il raduno nazionale degli autori di giochi",
-      "fonte": "spieleautorenzunft.de (sito ufficiale SAZ)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
+      "titolo": "Parma Comics and Games 2026: seconda edizione con torneo di carte e giochi da tavolo tematici",
+      "fonte": "voloscontato.it",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-05",
       "paese": "Italia",
       "categoria": "fiera/evento",
-      "brief": "Il sito ufficiale di SAZ (Spieleautorenzunft), che organizza IdeaG insieme a SAZ Italia, indica che l'incontro si tiene abitualmente a Parma, storicamente nei primi mesi dell'anno, ma alla data del rilevamento non riporta ancora un programma confermato per l'edizione 2027. Da monitorare per chi vuole portare un prototipo agli editori presenti."
+      "brief": "La seconda edizione di Parma Comics and Games si è svolta il 5-6 dicembre 2026 negli spazi di Fiere di Parma (biglietto 16 euro, ridotto 13, navetta gratuita dalla stazione). Esempio di nuove fiere regionali 'nerd' di piccola scala che affiancano Lucca e Modena Play nel calendario italiano; notizia da una sola fonte, da trattare come segnale debole."
     },
     {
-      "titolo": "Una piattaforma fieristica indica Play 2027 a Bologna dal 23 al 25 aprile, ma la data non è ancora confermata dagli organizzatori",
-      "fonte": "exposale.net",
+      "titolo": "Asmodee Italia annuncia otto giochi da tavolo per dicembre 2026, tra licenze (Peanuts, One Piece, D&D) e party game",
+      "fonte": "CorriereNerd.it",
       "affidabilita": "Segnale debole",
       "data_fatto": "2026-12-01",
       "paese": "Italia",
-      "categoria": "fiera/evento",
-      "brief": "Il portale fieristico exposale.net riporta per Play - The Games Festival 2027 le date 23-25 aprile a BolognaFiere, ma il sito ufficiale play-festival.it non ha ancora pubblicato un annuncio corrispondente. Da trattare come indicazione preliminare finché non arriva la conferma ufficiale, utile comunque per chi pianifica la presentazione di un prototipo o la prenotazione di uno stand."
+      "categoria": "catalogo",
+      "brief": "Asmodee Italia ha comunicato un calendario di otto uscite per dicembre 2026, tra cui Whirly Derby (4 dicembre), Peanuts Talent Show e 5 Minute: One Piece (entrambi 18 dicembre), oltre a un Horrified standalone ambientato a Barovia (D&D). Indicatore della strategia Asmodee Italia sul periodo natalizio: forte peso delle licenze e dei formati party/filler a basso tempo di gioco."
     }
   ]
 }

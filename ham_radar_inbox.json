@@ -1,54 +1,33 @@
 {
-  "generato_il": "2026-12-05",
+  "generato_il": "2026-12-06",
   "notizie": [
     {
-      "titolo": "ARRL 160-Meter Contest in corso dal 4 al 6 dicembre: il weekend CW sui 160 metri",
-      "fonte": "ARRL (arrl.org/contest-calendar), DXZone",
+      "titolo": "Allerta NOAA per tempesta geomagnetica G1 il 4-5 dicembre: possibili effetti su propagazione HF e aurore",
+      "fonte": "NOAA Space Weather Prediction Center, messaggio WATA20-1142 (emesso 2 dicembre 2026, ore 17:03 UTC)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il contest ARRL dei 160 metri (solo CW) è in svolgimento dalle 2200 UTC di venerdì 4 dicembre alle 1559 UTC di domenica 6 dicembre 2026, confermato sia dal calendario ufficiale ARRL sia da DXZone. Dal 30 settembre 2026 l'ARRL accetta solo invii di log online per tutti i contest HF ARRL/IARU, regola valida anche per questa edizione."
+      "data_fatto": "2026-12-02",
+      "brief": "Il 2 dicembre 2026 NOAA SWPC ha emesso il watch WATA20-1142, superando il precedente WATA20-1141 del 1 dicembre: nessuna tempesta prevista per il 3 dicembre, G1 (minore) previsto per il 4 e il 5 dicembre. L'avviso segnala possibile aurora visibile alle alte latitudini nordamericane (Michigan e Maine) e, per i radioamatori, instabilità delle condizioni HF/geomagnetiche in quella finestra."
     },
     {
-      "titolo": "ARRL 10-Meter Contest, 12-13 dicembre: il prossimo appuntamento del calendario",
-      "fonte": "ARRL (arrl.org/contest-calendar), DXZone",
+      "titolo": "Report solare NOAA del 26 novembre: attività molto bassa, solo 3 regioni di macchie numerate",
+      "fonte": "NOAA SWPC, Solar Activity Report (RSGA) del 26 novembre 2026, ripreso da SpaceWeatherLive",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il contest ARRL dei 10 metri (CW e fonia) si terrà dalla mezzanotte UTC di sabato 12 dicembre alle 2359 UTC di domenica 13 dicembre 2026. È il contest che più di altri potrebbe beneficiare di eventuali aperture di banda legate all'attività solare residua, e nel 2024 aveva registrato un record di 6.661 log presentati."
+      "data_fatto": "2026-11-26",
+      "brief": "Il bollettino RSGA del 26 novembre (più recente dell'ARRL Solar Update n.50 del 20 novembre) descrive attività solare molto bassa nelle 24 ore precedenti, con solo 3 regioni di macchie numerate sul disco e bassa probabilità di brillamenti anche di sola classe C nei tre giorni successivi. Un dato più debole rispetto alla crescita di attività che l'ARRL Solar Update n.50 attendeva per i primi dieci giorni di dicembre."
     },
     {
-      "titolo": "Propagazione HF: l'ultimo ARRL Solar Update disponibile (n. 50, 20 novembre) segnala attività solare moderata",
-      "fonte": "ARRL Solar Update n. 50 (arrl.org), con il commento di K7RA e OK1HH",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-20",
-      "brief": "Il bollettino ARRL più recente reperito online, datato 20 novembre 2026, descrive un flusso solare oscillante tra circa 100 e 130 s.f.u., con brillamenti di classe M occasionali e C più frequenti secondo i dati NOAA SWPC citati nel testo. Alla data odierna (5 dicembre) non risulta pubblicato un aggiornamento più recente sul sito ARRL, mentre l'edizione precedente del 6 novembre prevedeva invece attività bassa nei giorni successivi."
-    },
-    {
-      "titolo": "DXpedition VK9XY Christmas Island conclusa il 4 dicembre dopo quasi tre settimane di attività",
-      "fonte": "DXZone (calendario DXpedition)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Secondo il calendario DXZone, l'operazione VK9XY da Christmas Island (Oceano Indiano), con supporto operativo sul posto di W0GJ e W6IZT, si è svolta dal 16 novembre al 4 dicembre 2026. È una delle attivazioni DX più rilevanti appena concluse in questa parte del Pacifico/Indiano."
-    },
-    {
-      "titolo": "Willis Island VK9W: possibile \"winter tour\" a dicembre, ma le date restano stimate",
-      "fonte": "DXZone (calendario DXpedition), Wireless Institute of Australia (WIA)",
+      "titolo": "DXpedition C21GD da Nauru annunciata dal 10 al 16 dicembre 2026",
+      "fonte": "DXZone.com, pagina evento C21GD (aggiornata al 3 novembre 2026)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "brief": "DXZone indica per VK9W una finestra dal 1 al 31 dicembre 2026, ma precisa che le date sono stimate e che i dettagli di questo \"winter tour\" saranno comunicati appena disponibili. È un'operazione distinta da VK9WX, legata alla stazione meteo australiana e terminata a inizio novembre: va quindi verificata nelle prossime settimane prima di darla per certa."
+      "data_fatto": "2026-12-10",
+      "brief": "L'operatore giapponese JM1GDA sarà attivo come C21GD da Nauru (OC-031) dal 10 al 16 dicembre 2026 su 80-10m e 6m, in CW, SSB, FT4/FT8. QSL via Club Log OQRS e LoTW; alla data dell'ultimo controllo nessun log risultava ancora caricato online."
     },
     {
-      "titolo": "Banda 430-440 MHz: resta aperta la disputa ARRL/IARU contro l'uso dei satelliti AST SpaceMobile",
-      "fonte": "ARRL e IARU (comunicati ufficiali)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-04-21",
-      "brief": "Il 21 aprile 2026 la FCC ha autorizzato AST SpaceMobile a usare cinque canali da 50 kHz nella banda secondaria 430-440 MHz per telemetria e controllo d'emergenza dei satelliti fuori dagli Stati Uniti, per un massimo di 24 ore per evento. ARRL e IARU hanno contestato la scelta, segnalando il rischio di interferenza sui satelliti amatoriali nella sotto-banda 435-438 MHz e invitando i radioamatori a segnalare eventuali interferenze ai rispettivi enti regolatori; non risultano sviluppi più recenti a inizio dicembre 2026."
-    },
-    {
-      "titolo": "Hamlib vince l'Amateur Radio Software Award 2026 e aggiorna alla versione 4.7.2",
-      "fonte": "Amateur Radio Newsline, ICQ Podcast, note di rilascio Hamlib",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-21",
-      "brief": "La libreria open source Hamlib, usata da numerosi software SDR e di controllo rig, è stata annunciata vincitrice dell'Amateur Radio Software Award 2026 a inizio maggio ed ha rilasciato la versione 4.7.2 il 21 giugno 2026, poi corretta con una patch di sicurezza per la vulnerabilità CVE-2026-54634. La prossima versione 5.0, che romperà compatibilità API/ABI, non ha ancora una data di uscita annunciata."
+      "titolo": "DXpedition T88DT da Palau in chiusura, log non ancora pubblicati",
+      "fonte": "DXZone.com, pagina evento T88DT",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-03",
+      "brief": "JH1OLB ha operato come T88DT da Koror, Palau (IOTA OC-009) dal 25 novembre al 3 dicembre 2026. Alla data del controllo la pagina dell'evento non riportava ancora log caricati su Club Log o LoTW; QSL prevista via LoTW."
     }
   ]
 }

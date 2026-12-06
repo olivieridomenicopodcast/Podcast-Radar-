@@ -1,61 +1,37 @@
 {
-  "generato_il": "2026-12-05",
+  "generato_il": "2026-12-06",
   "notizie": [
     {
-      "titolo": "Riot annuncia il primo Riftbound World Championship (World Showcase) a Shanghai il 22-23 gennaio 2027, montepremi da 100.000 dollari",
-      "fonte": "playriftbound.com (\"Riftbound World Showcase\"), confermato da SheepEsports, StarCityGames, The Outerhaven",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-05",
-      "brief": "Riot ha annunciato ai primi di novembre 2026 il World Showcase di Shanghai (22-23 gennaio 2027), evento che chiude la prima stagione competitiva e incorona il primo Campione del Mondo di Riftbound. Montepremi totale di 100.000 dollari, promo seriale esclusiva numerata da 1 a 24 per i finalisti e trofeo da World Champion; i giocatori qualificati useranno il set Legacy, non ancora uscito, con la lista carte completa fornita due settimane prima dell'evento.",
-      "rilevanza": "È il traguardo verso cui convergono tutti i torneo regionali di dicembre, incluso quello di Las Vegas: per chi segue la scena competitiva definisce per la prima volta posta in gioco, formato e tempistiche del Mondiale, utile anche per capire quando usciranno le prime carte serializzate da collezione legate a un titolo mondiale."
+      "titolo": "Riftbound Legacy (Set 6): orario esatto della reveal al Convergence Fest",
+      "fonte": "riftbound.zone",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-13",
+      "brief": "La reveal del sesto set, Legacy, è fissata per domenica 13 dicembre alle 12:30 PT (21:30 CET) durante il Convergence Fest di Las Vegas, tra le semifinali e la finale del Regional Championship nordamericano. Legacy sarà il primo set di Riftbound pensato specificamente per il draft.",
+      "rilevanza": "Per i collezionisti italiani è il primo appuntamento utile per vedere le prime carte del nuovo set, e l'orario in CET (21:30) cade in prima serata, comodo da seguire in diretta dall'Italia."
     },
     {
-      "titolo": "Convergence Fest a Las Vegas (11-13 dicembre) ospita il Regional Championship Nordamericano, prima qualificazione importante per i Mondiali di gennaio",
-      "fonte": "playriftbound.com (\"North American Regional Championship Info\", \"Eyes On Las Vegas\"), ICv2, StarCityGames",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Dall'11 al 13 dicembre 2026 il Las Vegas Convention Center ospita il Regional Championship Nordamericano dentro Convergence Fest, evento condiviso con il TFT Vegas Open. Si gioca in formato Standard con tutte le carte fino a Radiance; i Top 8 di ogni Regional Championship (Nordamerica ed Europa) ottengono l'invito al World Showcase di Shanghai di gennaio, mentre i piazzamenti inferiori portano comunque premi in denaro.",
-      "rilevanza": "Primo grande torneo premier nordamericano giocato interamente sotto la Radiance Ban List del 23 novembre e primo evento che distribuisce inviti diretti al Mondiale: i risultati daranno le prime indicazioni concrete sul meta Tier S dopo i ban e su quali giocatori portano gli Stati Uniti/Canada a Shanghai."
-    },
-    {
-      "titolo": "La Radiance Ban List del 23 novembre introduce liste di ban separate per circuito competitivo",
-      "fonte": "playriftbound.com (\"Radiance Ban List Updates\", \"Announcing Riftbound's First Bans\"), GamesRadar, Dot Esports, riftbound.gg",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-23",
-      "brief": "Dal 23 novembre 2026 è in vigore la Radiance Ban List, che toglie 8 carte e 2 Battlefield dal formato Standard e 2v2 competitivo; Riot ha inoltre introdotto liste differenziate per circuito regionale, così un'area con un meta diverso da quello globale può avere il proprio elenco di ban invece di una lista unica per tutti. La community discute se il colpo peggiore lo abbiano preso le leggende reattive puntate a contenere strategie dominanti come Miracle e Draven.",
-      "rilevanza": "Indica la filosofia di balance che Riot porterà avanti anche dopo Legacy: interventi rapidi e mirati con liste differenziate per formato. È il contesto di regole sotto cui si giocano sia Convergence Fest che gli ultimi torneo locali di dicembre."
-    },
-    {
-      "titolo": "Riot sperimenta tre varianti di regola per ridurre il vantaggio di chi gioca primo",
-      "fonte": "playriftbound.com (\"Testing Start of Game Rules\"), riftbound.gg, GamertagMythras",
+      "titolo": "Riven si impone come legend dominante nel meta Radiance post-ban",
+      "fonte": "Axeetech tier list + discussione community (\"Is Riven a Problem for Riftbound?\")",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-01",
-      "brief": "Riot ha pubblicato in autunno 2026 (data esatta non precisata dalla fonte ufficiale) un articolo in cui annuncia il test, in eventi locali e fuori dai torneo premier, di tre possibili bonus per chi gioca secondo: iniziare con 1 punto, pescare una carta extra, oppure scegliere la propria prima pescata in base al Battlefield e alla prima mossa dell'avversario. L'obiettivo dichiarato è portare il win rate tra primo e secondo giocatore più vicino al 50%; un cambiamento definitivo, se arriverà, sarà annunciato nelle patch note di Legacy.",
-      "rilevanza": "È uno dei dibattiti di design più seguiti dalla community competitiva: chi gioca torneo locali in queste settimane potrebbe incontrare regole di inizio partita diverse da quelle standard, e l'esito del test influenzerà le regole ufficiali del prossimo set Legacy."
+      "data_fatto": "2026-11-14",
+      "brief": "Dopo la ban list di Radiance, Riven risulta la legend con più vittorie e piazzamenti nei top cut nei tornei giocati tra fine ottobre e inizio novembre 2026, posizionandosi al primo posto nelle tier list aggiornate. La community discute se il suo livello di potenza vada considerato un problema per il formato Standard.",
+      "rilevanza": "Indicazione utile per i giocatori competitivi italiani su quale mazzo tenere d'occhio nel meta attuale e su un possibile futuro intervento di bilanciamento da parte di Riot."
     },
     {
-      "titolo": "Riot sospende il giocatore Koko Lopez da tutti gli eventi sanzionati fino al 1° gennaio 2029 per aver impilato il proprio mazzo di rune",
-      "fonte": "competitiveops.riotgames.com (ruling ufficiale Riot), ripreso da riftbound.gg, ICv2, Dot Esports, PCGamesN",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-09-26",
-      "brief": "Riot ha stabilito che Koko Lopez ha organizzato intenzionalmente il proprio mazzo di rune in una sequenza prevedibile durante il Riftbound Regional Qualifier di Los Angeles del 26 settembre 2026, qualificandolo come cheating secondo le Tournament Rules. Il giocatore era già stato squalificato da quell'evento; la sospensione, resa nota ufficialmente da Riot nelle settimane successive, vale per tutti gli eventi sanzionati di qualsiasi livello di Organized Play fino al 1° gennaio 2029.",
-      "rilevanza": "Primo caso di cheating con una sanzione pluriennale nella storia competitiva di Riftbound: segnala quanto seriamente Riot tratti l'integrità dei torneo proprio mentre la scena si allarga verso Convergence Fest e il primo Mondiale."
+      "titolo": "La promo Nexus Night \"Lulu, Whimsical\" schizza sul mercato secondario",
+      "fonte": "Shonen TCG",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-11-27",
+      "brief": "Lulu, Whimsical, la chase card distribuita come promo negli eventi Nexus Night del set Radiance, risultava in vendita su TCGplayer a un prezzo di mercato di circa 169 dollari al 27 novembre 2026, con la copia più economica a 125 dollari.",
+      "rilevanza": "Dato rilevante per i collezionisti italiani che partecipano ai Nexus Night nei negozi locali e vogliono valutare il valore delle promo ottenibili durante questi eventi."
     },
     {
-      "titolo": "Il Budapest Showdown (28 novembre) riunisce 545 giocatori, Azir domina con il 58% di winrate nel torneo",
-      "fonte": "riftdecks.com, riftbound.gg (analisi meta Showdown), dati raccolti da TopDeck.gg",
+      "titolo": "Il primo Regional Championship europeo di Stoccarda definisce i qualificati al Mondiale",
+      "fonte": "Mobalytics, RiftDecks, Gamesmarket.global",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-28",
-      "brief": "Il Budapest Showdown del 28 novembre 2026, organizzato da Delta1.hu in formato Constructed Bo3, ha radunato 545 giocatori, uno dei numeri più alti mai registrati per un torneo europeo di Riftbound. L'analisi dei deck pubblicata da riftbound.gg segnala la leggenda Azir con un winrate del 58% su 86 partite tracciate, tra i dati più alti rilevati nei grandi eventi Showdown recenti insieme a quelli di Manila.",
-      "rilevanza": "Primo grande termometro europeo del meta dopo la Radiance Ban List: se Azir confermasse numeri simili anche a Las Vegas, la community si aspetta discussioni su un possibile intervento di balance già nella prossima finestra di aggiornamento."
-    },
-    {
-      "titolo": "Il Gift of the Rift Bundle, box celebrativo del primo anno di Riftbound, arriva nei negozi il 4 dicembre",
-      "fonte": "playriftbound.com (\"Riftbound's 2026 Drawings\"/\"Products and Sets into 2027\"), Flipside Gaming, Midwest Cards, Nerdsnack, RiftboundGuide.com",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Dal 4 dicembre 2026 il Gift of the Rift Bundle arriva via negozi locali e grossi retailer: 16 booster pack divisi tra i cinque set usciti finora (Origins, Spiritforged, Unleashed, Vendetta, Radiance), il promo alternate-art \"Ramen Akali\" (esclusivo della versione inglese), 100 bustine protettive, 36 rune foil arcobaleno e una scatola porta-carte da 2.000 slot. Il prezzo ufficiale Riot è 109 dollari, ma diversi retailer lo listano molto più in alto, anche oltre i 250 dollari.",
-      "rilevanza": "Primo prodotto 'anniversario' del gioco: per i collezionisti è un modo comodo per recuperare pack dei set più vecchi ormai difficili da trovare, mentre il forte scostamento tra prezzo ufficiale e prezzo reale di vendita è un avviso utile prima di un acquisto d'impulso."
+      "data_fatto": "2026-11-08",
+      "brief": "Il primo Regional Championship europeo si è svolto a Stoccarda dal 6 all'8 novembre 2026, in formato Standard con carte Radiance, con oltre 300 giocatori partecipanti. I migliori 8 classificati dell'evento, insieme ai top 8 di Nord America e Cina, si sono guadagnati l'invito al primo Riftbound World Championship.",
+      "rilevanza": "Riferimento utile per i giocatori competitivi italiani su come funziona il percorso di qualificazione regionale verso il Mondiale di gennaio e su chi ha già conquistato un posto."
     }
   ]
 }

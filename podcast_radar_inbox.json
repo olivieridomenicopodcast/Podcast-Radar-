@@ -1,118 +1,118 @@
 {
-  "generato_il": "2026-12-05",
+  "generato_il": "2026-12-06",
   "notizie": [
     {
-      "titolo": "Spotify: in Italia le ore di video podcast crescono del 97% in un anno, il Paese è sesto al mondo per adozione del formato",
-      "fonte": "Spotify Italia (comunicato del 20 ottobre 2026 via Askanews), riprese da Unione Sarda e La Voce di New York",
+      "titolo": "Spotify lancia il \"Wrapped\" per chi fa podcast: dati su chi ti ascolta, quando torna e quali emoji usa",
+      "fonte": "Spotify Newsroom, ripreso da Podnews",
       "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-10-20",
-      "mercato": "Italia",
-      "brief": "Spotify ha comunicato che in Italia le ore di visione dei video podcast sono aumentate del 97% nell'ultimo anno, con oltre il 40% in più di utenti mensili che scelgono la versione video rispetto all'audio puro. Il dato colloca l'Italia al sesto posto tra i mercati mondiali per adozione del formato video, in un annuncio legato anche a nuovi strumenti per i creator del Partner Program e delle Memberships.",
+      "voto_in_target": 7,
+      "data_fatto": "2026-12-02",
+      "mercato": "Internazionale",
+      "brief": "Il 2 dicembre 2026 Spotify ha lanciato Wrapped for Creators, il riepilogo di fine anno per chi pubblica podcast sulla piattaforma. Serve distribuire il podcast su Spotify, avere almeno 3 ascolti di 60+ secondi, 3 ascoltatori diversi e accesso a Spotify for Creators. Mostra fasce orarie di ascolto, tasso di ritorno del pubblico e l'emoji più usata nei commenti.",
       "angoli_contenuto": [
-        "Il dato che dovrebbe farti comprare una telecamera anche scarsa prima di una scheda audio nuova",
-        "Cosa significa per un podcast piccolo che il pubblico italiano preferisce sempre più il video",
-        "Come leggere un +97% senza panico: cosa cambia davvero per chi registra solo audio"
+        "Come usare i dati di Wrapped for Creators per scegliere giorno e ora di pubblicazione",
+        "Perché i requisiti minimi escludono i podcast appena nati e cosa fare nel frattempo",
+        "Il tasso di ritorno conta più del numero di ascolti: come leggerlo"
       ],
       "hook_tiktok": [
-        "Hai ancora il tuo podcast solo in audio su Spotify? In Italia chi guarda i video podcast è quasi raddoppiato in un anno.",
-        "Se pensi che in Italia il video podcast sia una moda passeggera, Spotify ha appena pubblicato un numero che dice il contrario.",
-        "Non devi diventare un video editor professionista da un giorno all'altro, ma lasciare la webcam spenta oggi ha un costo reale."
+        "Hai mai controllato quante volte chi ti ascolta torna davvero sul tuo podcast? Ora Spotify te lo dice in faccia, con tanto di emoji preferita dai commenti.",
+        "Se il tuo podcast ha due settimane di vita, lascialo respirare: per vedere il nuovo riepilogo creator di Spotify ti servono almeno tre ascoltatori diversi che restino un minuto.",
+        "Non ti serve un tool di analytics a pagamento per capire quando pubblicare: Spotify ora ti regala i dati su quando la gente ti ascolta davvero, basta aprire Spotify for Creators."
       ]
     },
     {
-      "titolo": "Sky lancia Voices, il primo canale italiano interamente dedicato ai video podcast",
-      "fonte": "Sky Sport / TG24 Sky (annuncio ufficiale), riprese da Sorrisi, Libero, Napolike",
-      "affidabilita": "Primaria",
+      "titolo": "YouTube conta anche chi guarda insieme sulla TV: le view del tuo video podcast possono salire senza motivo",
+      "fonte": "YouTube, riportato da ppc.land, Dexerto, TweakTown, Uppbeat",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 5,
+      "data_fatto": "2026-11-16",
+      "mercato": "Internazionale",
+      "brief": "Dal 16 novembre 2026 YouTube include nel conteggio pubblico delle visualizzazioni una stima dei \"co-view\" sulla TV: se più persone guardano insieme lo stesso schermo, quel play genera più di una vista nel numero pubblico. La modifica non è retroattiva sui numeri storici e non cambia i pagamenti ai creator; in YouTube Studio compare un nuovo \"co-view rate\" nella sezione device type per isolare il dato reale.",
+      "angoli_contenuto": [
+        "Perché le view del tuo video podcast su TV possono salire senza che cambi nulla nei guadagni",
+        "Come dividere per il co-view rate in Studio per non farsi illusioni sui numeri",
+        "Cosa cambia per chi punta sul video podcast pensato per la smart TV"
+      ],
+      "hook_tiktok": [
+        "Hai visto salire le visualizzazioni del tuo video podcast senza un motivo chiaro? Da metà novembre YouTube conta più persone quando guardano insieme sulla stessa TV.",
+        "Se pensi di essere diventato virale sulla smart TV di qualcuno, calma: YouTube sta solo stimando quante persone condividono lo schermo, non è magia.",
+        "Non ti cambia un euro in tasca ma ti cambia l'ego: il nuovo conteggio co-view di YouTube gonfia le view in TV, non i guadagni."
+      ]
+    },
+    {
+      "titolo": "Crime Junkie supera Joe Rogan nella classifica Apple Podcasts 2026: vince un true crime, non la mega-intervista",
+      "fonte": "Apple, ripreso da TheWrap, MacDailyNews, ppc.land",
+      "affidabilita": "Secondaria",
       "voto_in_target": 6,
-      "data_fatto": "2026-11-02",
-      "mercato": "Italia",
-      "brief": "Dal 2 novembre 2026 è attivo Sky Voices, canale 118 di Sky (disponibile anche su NOW) dedicato esclusivamente ai video podcast, con produzioni originali Sky e titoli di partner come Corax, OnePodcast, Vois e BSMT. Tra i volti coinvolti ci sono Pablo Trincia, Mia Ceran, Mariangela Pira, Stefania Andreoli, Gianluca Di Marzio e Gianluca Gazzoli, su temi che vanno da cronaca e crime a sport ed economia.",
+      "data_fatto": "2026-11-30",
+      "mercato": "Internazionale",
+      "brief": "Il 30 novembre 2026 Apple ha pubblicato le classifiche di fine anno: per la prima volta Crime Junkie (true crime, formato narrativo) è il podcast numero 1 negli USA, davanti a The Daily, mentre The Joe Rogan Experience, primo nel 2025, scende al terzo posto. Debutta anche una classifica \"Top Video Shows\", vinta da Giggly Squad di Hannah Berner e Paige DeSorbo.",
       "angoli_contenuto": [
-        "Un canale TV tradizionale che trasmette solo video podcast: cosa dice sul futuro della distribuzione audio in Italia",
-        "Guarda chi sceglie Sky per il suo canale podcast e chiediti cosa stanno facendo di diverso da te nel montaggio video",
-        "Dal podcast indie al palinsesto Sky: cosa puoi copiare (gratis) dal modo in cui strutturano le puntate"
+        "Cosa ha fatto vincere un true crime ben scritto contro un mega-show da tre ore con ospiti",
+        "La nuova classifica video dice che il video non basta: serve anche un formato leggero e riconoscibile",
+        "Cosa imparare da un podcast che vince senza un grande ospite diverso ogni settimana"
       ],
       "hook_tiktok": [
-        "Hai sempre pensato che il podcast sia 'solo audio'? Sky ha appena aperto un canale TV che trasmette solo video podcast.",
-        "Se stai ancora decidendo se filmare o no le tue registrazioni, un canale Sky dedicato ai video podcast forse ti sta già dando la risposta.",
-        "Non ti serve un canale 118 per fare video podcast come loro, ma studiare cosa mettono in scaletta non te lo leva nessuno."
+        "Hai sempre pensato che per fare numeri ti serva un ospite famoso ogni settimana? La classifica Apple 2026 dice il contrario: ha vinto un true crime senza superstar in studio.",
+        "Se stai aspettando il grande nome per decollare, guarda chi ha appena battuto Joe Rogan su Apple Podcasts: non è un'intervista da tre ore, è una storia raccontata bene.",
+        "Non serve essere il podcast più chiacchierato per arrivare primo: a Crime Junkie è bastato raccontare bene le storie, episodio dopo episodio, tutto l'anno."
       ]
     },
     {
-      "titolo": "Spreaker nel mirino di Podnews per migliaia di podcast copiati senza permesso: la piattaforma aderisce a un nuovo codice anti-pirateria",
-      "fonte": "Podnews (inchiesta originale), riprese da Signal/The Podosphere, tutkit.com, ppc.land",
+      "titolo": "YouTube rende più facile (e senza penalizzare la scoperta) trasformare il tuo episodio in Shorts",
+      "fonte": "eMarketer, Search Engine Journal, Social Media Examiner",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-11-20",
+      "mercato": "Internazionale",
+      "brief": "A novembre 2026 YouTube ha ampliato lo strumento clip di YouTube Studio per i podcast: si seleziona un momento dell'episodio orizzontale e YouTube lo reinquadra in automatico in verticale, con sottotitoli automatici, pronto come Short, senza editor esterno. Gli Shorts generati così non compaiono su YouTube Music; secondo la copertura di settore l'operazione non penalizza la scoperta dell'episodio integrale.",
+      "angoli_contenuto": [
+        "Come scegliere i 2-3 momenti giusti dell'episodio da trasformare in Short senza editor esterno",
+        "Perché pubblicare clip non ti 'ruba' pubblico se lo fai nel posto giusto",
+        "Differenza pratica tra Shorts per la scoperta e episodio integrale per la fedeltà"
+      ],
+      "hook_tiktok": [
+        "Hai paura che pubblicare clip del tuo podcast ti rubi ascolti dall'episodio intero? YouTube ora dice il contrario e te lo rende pure automatico.",
+        "Se tagli ancora a mano i momenti migliori del podcast per fare gli Shorts, da novembre YouTube Studio lo fa da solo: ritaglio verticale e sottotitoli già pronti.",
+        "Non ti serve un editor esterno per fare clip decenti del tuo episodio: lo strumento è già dentro YouTube Studio, basta scegliere il minuto giusto."
+      ]
+    },
+    {
+      "titolo": "In Italia il podcast non è più una nicchia: 18,5 milioni di ascoltatori secondo i dati 2026 di NielsenIQ per Audible",
+      "fonte": "NielsenIQ per Audible, ripreso da ItaliaOggi, Askanews, 9Colonne",
       "affidabilita": "Secondaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-10-24",
-      "mercato": "Internazionale",
-      "brief": "Un'inchiesta di Podnews basata su uno snapshot di Podcast Index del 24 ottobre 2026 ha trovato 1.778 podcast copiati e ripubblicati su Spreaker senza il consenso degli autori originali, sfruttando il fatto che la piattaforma non offre ai propri utenti il tag podcast:locked che impedirebbe l'importazione. Dopo le pressioni di Podnews, Spreaker ha aderito, insieme a RSS.com, Transistor e RedCircle, a un nuovo Codice di condotta sulle migrazioni che vieta di monetizzare o distribuire automaticamente un feed copiato finché non è confermato un redirect legittimo.",
+      "data_fatto": "2026-10-02",
+      "mercato": "Italia",
+      "brief": "Secondo il monitoraggio 2026 di NielsenIQ per Audible, presentato in apertura del Festival del Podcasting di Milano, in Italia 18,5 milioni di persone hanno ascoltato almeno un podcast nell'ultimo anno, circa 800mila in più rispetto al 2024. Gli italiani ascoltano podcast in media 5 volte al mese, con una sessione media intorno ai 27 minuti.",
       "angoli_contenuto": [
-        "Come capire se qualcuno ha copiato il tuo podcast su un'altra piattaforma, e cosa fare se succede",
-        "Il tag che ti protegge dalle copie esiste già: perché quasi nessun hosting te lo offre davvero",
-        "Cosa guardare prima di scegliere dove ospitare il tuo podcast, oltre al prezzo del piano"
+        "Cosa significa avere 18,5 milioni di potenziali ascoltatori italiani e perché la concorrenza aumenta comunque",
+        "Sessione media di 27 minuti: perché il tuo episodio da 10 minuti o da 2 ore potrebbe sbagliare target",
+        "Dove si nasconde ancora la crescita: generi e fasce d'età che i titoli dei giornali non raccontano"
       ],
       "hook_tiktok": [
-        "Hai mai controllato se il tuo podcast esiste già, identico, su un'altra piattaforma? Potrebbe essere lì da mesi senza che tu lo sappia.",
-        "Se stai scegliendo dove ospitare il tuo podcast, prima di cliccare 'carica' chiediti chi controlla che non sia già il feed di qualcun altro.",
-        "Non è un complimento se trovi il tuo podcast copiato altrove: è un furto con il copia e incolla, e per anni nessuno lo ha fermato."
+        "Pensi ancora che il podcast in Italia sia roba per pochi smanettoni? Nel 2026 sono 18,5 milioni gli italiani che ne ascoltano almeno uno all'anno.",
+        "Se il tuo episodio dura 8 minuti o 3 ore, i dati Nielsen dicono che in Italia si ascolta in sessioni da circa 27 minuti: forse il problema è proprio lì.",
+        "Non sei più l'unico del tuo gruppo di amici con un podcast: in un anno gli ascoltatori italiani sono aumentati di altre 800mila persone."
       ]
     },
     {
-      "titolo": "Audacity 4.0.2 corregge i bug più gravi della prima versione con interfaccia Qt, incluse corruzioni di progetto",
-      "fonte": "Note di rilascio Audacity (audacityteam.org), riprese da Phoronix, UbuntuHandbook, BetaNews",
-      "affidabilita": "Primaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-11-02",
-      "mercato": "Internazionale",
-      "brief": "Dopo il lancio di Audacity 4.0 il 3 settembre 2026 (la più grande ricostruzione dell'editor gratuito in 25 anni, con interfaccia riscritta in Qt6, nuovo formato di progetto .aup4 e editing a livello di singolo campione), il 2 novembre 2026 è uscita la versione 4.0.2, che corregge diversi bug capaci di corrompere i progetti salvati e risolve tre crash distinti segnalati dagli utenti. Restano ancora assenti in questa serie 4.x funzioni della vecchia versione come Time Track, Mixer, Macro Manager e il play-at-speed.",
-      "angoli_contenuto": [
-        "Prima di aggiornare ad Audacity 4 chiediti se ti servono ancora le funzioni che per ora ha perso",
-        "Cosa vuol dire per chi monta gratis che il programma che usi da anni ha appena riscritto tutto da zero",
-        "Backup prima di aggiornare: la lezione che Audacity 4.0 ha insegnato a chi ha perso un progetto"
-      ],
-      "hook_tiktok": [
-        "Hai aggiornato Audacity e ti si è rotto un progetto? Non sei scemo, è successo a parecchi altri: la versione 4.0.2 lo corregge.",
-        "Se usi ancora Audacity gratis per montare, sappi che la versione nuova è bellissima ma ha perso dei pezzi per strada.",
-        "Non serve pagare un software ad abbonamento per montare bene: Audacity resta gratis, gli serviva solo qualche aggiornamento per tornare stabile."
-      ]
-    },
-    {
-      "titolo": "Apple Podcasts lancia Replay '26, il primo riepilogo annuale di ascolto, e svela i podcast più ascoltati del 2026",
-      "fonte": "Apple (pagina ufficiale), riprese da 9to5Mac, MacDailyNews, iPhone in Canada, Podnews",
-      "affidabilita": "Primaria",
-      "voto_in_target": 5,
-      "data_fatto": "2026-11-30",
-      "mercato": "Internazionale",
-      "brief": "Il 30 novembre 2026 Apple ha lanciato Replay '26, il primo riepilogo annuale di ascolto per Apple Podcasts: schermate condivisibili con minuti totali ascoltati, programmi e categorie preferite, visibili nella sezione Cerca dell'app dal 1° dicembre 2026 al 1° febbraio 2027. Insieme al Replay, Apple ha pubblicato le classifiche 2026, con Crime Junkie al primo posto negli Stati Uniti davanti a The Daily e a The Joe Rogan Experience, che l'anno scorso guidava la classifica.",
-      "angoli_contenuto": [
-        "Cosa guarda davvero Apple per fare la classifica dei podcast dell'anno, e perché il tuo show quasi certamente non ci entrerà",
-        "Usa il tuo Replay per fare contenuto: come trasformare lo screenshot del tuo ascolto in materiale social",
-        "Perché un podcast storico come quello di Joe Rogan può scendere in classifica anche restando enorme"
-      ],
-      "hook_tiktok": [
-        "Hai appena scoperto quanti minuti hai ascoltato di podcast nel 2026? Apple te lo dice, e no, non è una gara che vuoi vincere davvero.",
-        "Se il tuo podcast non è tra i più ascoltati del 2026 secondo Apple, tranquillo: nemmeno il 99% degli altri lo è.",
-        "Non serve essere Crime Junkie per usare questa cosa a tuo favore: fai uno screenshot del Replay ai tuoi ascoltatori più fedeli e ringraziali in pubblico."
-      ]
-    },
-    {
-      "titolo": "Descript chiude i vecchi Templates: da fine novembre sopravvivono solo come Underlord Skills salvate a mano",
-      "fonte": "Changelog ufficiale Descript (feedback.descript.com/changelog), confermato da Affect Group (27 novembre 2026)",
-      "affidabilita": "Primaria",
+      "titolo": "Il Festival del Podcasting spegne 10 candeline a Milano: il 42% degli italiani trova i branded podcast troppo commerciali",
+      "fonte": "Festival del Podcasting / Osservatorio OBE, ripreso da Milano Finanza, ItaliaOggi, Sky TG24, Podnews",
+      "affidabilita": "Secondaria",
       "voto_in_target": 6,
-      "data_fatto": "2026-11-30",
-      "mercato": "Internazionale",
-      "brief": "Descript ha annunciato che le vecchie prompt templates basate su Underlord vengono disattivate dal 30 novembre 2026 e sostituite dalle Underlord Skills, un sistema di istruzioni salvate per l'assistente AI integrato nell'editor. I template salvati in autonomia dagli utenti non si convertono in automatico: per non perderli vanno aperti da Impostazioni > Skills e salvati manualmente come skill prima della disattivazione.",
+      "data_fatto": "2026-10-02",
+      "mercato": "Italia",
+      "brief": "Il 2-3 ottobre 2026 si è svolta a Milano la decima edizione del Festival del Podcasting, con per la prima volta una giornata interamente dedicata all'industry. I dati dell'Osservatorio OBE presentati all'evento dicono che il 42% degli ascoltatori italiani giudica alcuni branded podcast troppo commerciali e il 44% vorrebbe contenuti più interessanti. Tra gli sponsor dell'edizione: Acast, Audible, Yamaha Pro Audio e Sony come sponsor tecnico.",
       "angoli_contenuto": [
-        "Se usi Descript con dei preset personali, controlla ora prima che li spenga per sempre",
-        "Template vs Skills: cosa cambia davvero nel flusso di lavoro di chi monta con l'AI dentro Descript",
-        "Perché conviene leggere i changelog dei software che usi ogni settimana, non solo quando si rompe qualcosa"
+        "Se vuoi uno sponsor per il tuo podcast, il pubblico italiano ti ha già detto cosa non sopporta",
+        "Perché una 'giornata industry' dedicata segnala che il podcasting italiano si sta professionalizzando",
+        "Cosa significa per un podcast amatoriale che il settore ora ha sponsor tecnici come Sony"
       ],
       "hook_tiktok": [
-        "Hai dei preset personalizzati su Descript che usi sempre? Da fine novembre rischiano di sparire se non li salvi a mano.",
-        "Se ti eri affidato ai vecchi Template di Descript, ora si chiamano Skills e nessuno te li ha convertiti da solo.",
-        "Non aspettare che un software ti avvisi in tempo: a volte un changelog letto in ritardo ti costa un preset che usavi da mesi."
+        "Hai mai pensato di accettare uno sponsor per il tuo podcast? Il 42% degli ascoltatori italiani lo trova già troppo commerciale, quindi scegli bene come lo racconti.",
+        "Se vuoi un sponsor vero sul tuo show, il Festival del Podcasting di Milano ha appena detto chiaro cosa non sopportano gli ascoltatori italiani nei branded podcast.",
+        "Non serve aspettare dieci anni come il Festival del Podcasting per capire che in Italia il settore si è fatto serio: ora ci sono anche sponsor tecnici come Sony."
       ]
     }
   ]
