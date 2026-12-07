@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-05",
+  "generato_il": "2026-12-07",
   "notizie": [
     {
-      "titolo": "ARRL 160-Meter Contest in corso dal 4 al 6 dicembre: il weekend CW sui 160 metri",
-      "fonte": "ARRL (arrl.org/contest-calendar), DXZone",
+      "titolo": "ARRL 160-Meter Contest: edizione 2026 appena conclusa",
+      "fonte": "ARRL Contest Calendar / DXZone",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "Il contest ARRL dei 160 metri (solo CW) è in svolgimento dalle 2200 UTC di venerdì 4 dicembre alle 1559 UTC di domenica 6 dicembre 2026, confermato sia dal calendario ufficiale ARRL sia da DXZone. Dal 30 settembre 2026 l'ARRL accetta solo invii di log online per tutti i contest HF ARRL/IARU, regola valida anche per questa edizione."
+      "brief": "L'ARRL 160-Meter Contest (solo CW) si è svolto dalle 22:00 UTC di venerdì 4 dicembre alle 15:59 UTC di domenica 6 dicembre 2026, come da regolamento ufficiale ARRL (primo weekend pieno di dicembre). I log vanno inviati online entro 7 giorni dalla fine della gara tramite la web app ARRL."
     },
     {
-      "titolo": "ARRL 10-Meter Contest, 12-13 dicembre: il prossimo appuntamento del calendario",
-      "fonte": "ARRL (arrl.org/contest-calendar), DXZone",
+      "titolo": "ARRL 10-Meter Contest 2026 in arrivo il 12-13 dicembre",
+      "fonte": "ARRL Contest Calendar",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-12",
-      "brief": "Il contest ARRL dei 10 metri (CW e fonia) si terrà dalla mezzanotte UTC di sabato 12 dicembre alle 2359 UTC di domenica 13 dicembre 2026. È il contest che più di altri potrebbe beneficiare di eventuali aperture di banda legate all'attività solare residua, e nel 2024 aveva registrato un record di 6.661 log presentati."
+      "brief": "Il prossimo grande contest HF è l'ARRL 10-Meter Contest, in calendario dalle 00:00 UTC di sabato 12 alle 23:59 UTC di domenica 13 dicembre 2026. Dal 30 settembre 2026 l'ARRL accetta solo invio log online; nell'edizione 2024 erano stati registrati oltre 2,03 milioni di collegamenti su 6.661 log, segno dell'interesse crescente per questo contest adatto anche ai Technician."
     },
     {
-      "titolo": "Propagazione HF: l'ultimo ARRL Solar Update disponibile (n. 50, 20 novembre) segnala attività solare moderata",
-      "fonte": "ARRL Solar Update n. 50 (arrl.org), con il commento di K7RA e OK1HH",
+      "titolo": "Stew Perry Topband Challenge: data dicembre da confermare",
+      "fonte": "DXZone (calendario contest)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-26",
+      "brief": "La pagina generale di DXZone indica la prossima edizione dello Stew Perry Topband Challenge (160 metri) per il weekend 26-27 dicembre 2026 (15:00-15:00 UTC), ma la pagina dedicata all'edizione 2026 del sito, aggiornata a luglio, riporta ancora una data di ottobre non coerente. Data da verificare sul regolamento ufficiale prima di operare."
+    },
+    {
+      "titolo": "ARRL Solar Update: flusso solare in lieve ripresa a inizio dicembre",
+      "fonte": "ARRL News - The ARRL Solar Update #50 (analisi di F. K. Janda, OK1HH)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-20",
-      "brief": "Il bollettino ARRL più recente reperito online, datato 20 novembre 2026, descrive un flusso solare oscillante tra circa 100 e 130 s.f.u., con brillamenti di classe M occasionali e C più frequenti secondo i dati NOAA SWPC citati nel testo. Alla data odierna (5 dicembre) non risulta pubblicato un aggiornamento più recente sul sito ARRL, mentre l'edizione precedente del 6 novembre prevedeva invece attività bassa nei giorni successivi."
+      "brief": "L'ultimo bollettino ARRL disponibile (edizione 50) descrive un'attività solare moderata secondo NOAA/SWPC, con flusso solare tra 100 e 130 sfu. Il commento di OK1HH prevede un aumento dell'attività solare nei primi dieci giorni di dicembre 2026, seguito da un calo a metà mese: è la previsione di propagazione HF più recente che copre la finestra attuale."
     },
     {
-      "titolo": "DXpedition VK9XY Christmas Island conclusa il 4 dicembre dopo quasi tre settimane di attività",
-      "fonte": "DXZone (calendario DXpedition)",
+      "titolo": "Conclusa la DX-pedition VK9XY a Christmas Island",
+      "fonte": "DXZone, Wireless Institute of Australia, bollettino 425 DX News",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-04",
-      "brief": "Secondo il calendario DXZone, l'operazione VK9XY da Christmas Island (Oceano Indiano), con supporto operativo sul posto di W0GJ e W6IZT, si è svolta dal 16 novembre al 4 dicembre 2026. È una delle attivazioni DX più rilevanti appena concluse in questa parte del Pacifico/Indiano."
+      "brief": "Il Pacific Islands DXpedition Group, in collaborazione con il progetto Youth on the Air, ha attivato Christmas Island (OC-002) come VK9XY dal 16 novembre al 4 dicembre 2026, coinvolgendo anche 30-40 operatori giovani da remoto via rete NexGenRiB2. QSL manager M0OXO via OQRS; non ancora disponibili i dati finali sul numero di collegamenti."
     },
     {
-      "titolo": "Willis Island VK9W: possibile \"winter tour\" a dicembre, ma le date restano stimate",
-      "fonte": "DXZone (calendario DXpedition), Wireless Institute of Australia (WIA)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "brief": "DXZone indica per VK9W una finestra dal 1 al 31 dicembre 2026, ma precisa che le date sono stimate e che i dettagli di questo \"winter tour\" saranno comunicati appena disponibili. È un'operazione distinta da VK9WX, legata alla stazione meteo australiana e terminata a inizio novembre: va quindi verificata nelle prossime settimane prima di darla per certa."
-    },
-    {
-      "titolo": "Banda 430-440 MHz: resta aperta la disputa ARRL/IARU contro l'uso dei satelliti AST SpaceMobile",
-      "fonte": "ARRL e IARU (comunicati ufficiali)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-04-21",
-      "brief": "Il 21 aprile 2026 la FCC ha autorizzato AST SpaceMobile a usare cinque canali da 50 kHz nella banda secondaria 430-440 MHz per telemetria e controllo d'emergenza dei satelliti fuori dagli Stati Uniti, per un massimo di 24 ore per evento. ARRL e IARU hanno contestato la scelta, segnalando il rischio di interferenza sui satelliti amatoriali nella sotto-banda 435-438 MHz e invitando i radioamatori a segnalare eventuali interferenze ai rispettivi enti regolatori; non risultano sviluppi più recenti a inizio dicembre 2026."
-    },
-    {
-      "titolo": "Hamlib vince l'Amateur Radio Software Award 2026 e aggiorna alla versione 4.7.2",
-      "fonte": "Amateur Radio Newsline, ICQ Podcast, note di rilascio Hamlib",
+      "titolo": "Hamlib: corretta una vulnerabilità critica in rigctld, sviluppo verso la versione 5",
+      "fonte": "SourceForge (mailing list Hamlib-developer/commits), FreeBSD ports",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-06-21",
-      "brief": "La libreria open source Hamlib, usata da numerosi software SDR e di controllo rig, è stata annunciata vincitrice dell'Amateur Radio Software Award 2026 a inizio maggio ed ha rilasciato la versione 4.7.2 il 21 giugno 2026, poi corretta con una patch di sicurezza per la vulnerabilità CVE-2026-54634. La prossima versione 5.0, che romperà compatibilità API/ABI, non ha ancora una data di uscita annunciata."
+      "brief": "La libreria open source Hamlib, usata per il controllo remoto di ricetrasmettitori e SDR, è arrivata alla versione 4.7.2 risolvendo un buffer overflow nello stack di rigctld (CVE-2026-54634) e aggiornando le routine per Icom IC-7600/IC-7610. Gli snapshot di sviluppo del ramo principale, attivi almeno fino a fine ottobre 2026, indicano lavori in corso verso la futura versione 5.0."
+    },
+    {
+      "titolo": "Radioamatori: proposta per il CW patrimonio UNESCO e riconferma alla guida ITU",
+      "fonte": "Amateur Radio Newsline (sintesi HamDaily, settimana del 27 novembre 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-27",
+      "brief": "Il notiziario Amateur Radio Newsline riporta un'iniziativa per far riconoscere il Codice Morse come patrimonio culturale immateriale UNESCO e la riconferma di Doreen Bogdan-Martin, KD2JTX, come Segretario Generale dell'ITU. Nella stessa settimana due brillamenti solari di classe M dalla regione attiva 4578 hanno spinto l'attività solare a livelli moderati, con rapido ritorno a condizioni più tranquille secondo SWPC."
     }
   ]
 }

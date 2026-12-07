@@ -1,140 +1,86 @@
 {
-  "generato_il": "2026-12-05",
+  "generato_il": "2026-12-07",
   "notizie": [
     {
-      "titolo": "SPIEL Essen 2026 chiude con un record di circa 230.000 visitatori e confirma l'intenzione di restare a Essen",
-      "fonte": "ICv2, godisageek.com, Spielwarenmesse eG",
+      "titolo": "Asmodee acquisisce Cocktail Games, editore di Bomb Busters e Sushi Go!",
+      "fonte": "ICv2 (icv2.com); Ludum.fr",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-25",
+      "data_fatto": "2026-12-01",
       "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La fiera più grande del mondo per giochi da tavolo (22-25 ottobre 2026) ha occupato per la prima volta tutti gli otto padiglioni di Messe Essen, superando il precedente record 2025 di 220.000 visitatori. Dato chiave per chi deve stimare affluenza e spazio espositivo prima di prenotare uno stand per le prossime edizioni."
+      "categoria": "distribuzione",
+      "brief": "Asmodee espande il proprio catalogo di party game acquisendo lo studio francese Cocktail Games (fondato nel 2001), noto per Bomb Busters (Spiel des Jahres) e Sushi Go!. L'operazione dà allo studio accesso alla rete distributiva mondiale del gruppo."
     },
     {
-      "titolo": "PAX Unplugged 2026 apre a Philadelphia con oltre 300 espositori e un programma dedicato ad autori e nuovi giochi di ruolo",
-      "fonte": "GamingTrend, Bleeding Cool, PAX (sito ufficiale)",
+      "titolo": "Il canale Shut Up & Sit Down risponde alle critiche dell'editor in uscita Tom Brewster",
+      "fonte": "Wargamer",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-03",
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "Il noto media di settore Shut Up & Sit Down ha definito pubblicamente \"infiammatori e ingiusti\" alcuni commenti rilasciati dall'editor Tom Brewster al momento della sua uscita dalla redazione, segnale di tensioni interne nella critica tabletop anglosassone."
+    },
+    {
+      "titolo": "PAX Unplugged 2026 a Filadelfia: oltre 370 espositori, Wizards of the Coast e Asmodee in testa",
+      "fonte": "GamingTrend; azat.tv; PocketGamer.biz",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-04",
       "paese": "Estero",
       "categoria": "fiera/evento",
-      "brief": "La convention tabletop di ReedPop/Penny Arcade si tiene dal 4 al 6 dicembre 2026 al Pennsylvania Convention Center, con oltre 300 editori in fiera, uno 'storytime' di Matt Leacock (autore di Pandemic) e panel di Modiphius e Darrington Press su nuovi giochi di ruolo. Ultimo grande appuntamento B2B/B2C nordamericano dell'anno per autori e publisher."
+      "brief": "La fiera tabletop PAX Unplugged si è svolta dal 4 al 6 dicembre al Pennsylvania Convention Center di Filadelfia, con oltre 370 espositori confermati capitanati da Wizards of the Coast e Asmodee e una stima di 25-30mila visitatori."
     },
     {
-      "titolo": "GAMA, l'associazione di categoria degli editori hobby USA, in crisi di governance: tre membri del board si dimettono",
+      "titolo": "Dire Wolf Digital annuncia Clank! Adventuring Party: Master Thief Edition",
       "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-24",
-      "paese": "Estero",
-      "categoria": "persone",
-      "brief": "Tre membri del consiglio direttivo di GAMA, inclusi due officer, hanno lasciato l'incarico prima della scadenza del mandato durante il retreat annuale di pianificazione. Le candidature per le elezioni speciali restano aperte fino al 9 dicembre 2026, il voto parte il 10 e i risultati sono previsti per il 20 dicembre: segnale di instabilità nell'organizzazione che negli USA riunisce editori e distributori di giochi."
-    },
-    {
-      "titolo": "Chaosium interrompe lo sviluppo del remake tematico di Forbidden Stars dopo la condanna del designer per reati sessuali su minori",
-      "fonte": "ENWorld, ICv2, Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-15",
-      "paese": "Estero",
-      "categoria": "persone",
-      "brief": "Chaosium ha fermato lo sviluppo di 'Call of Cthulhu: Old Ones Origins', remake lovecraftiano di Forbidden Stars (Games Workshop) finanziato su Gamefound da quasi 3.000 backer per circa 770.000 dollari, dopo che il designer Samuel William Bailey è stato condannato per cinque capi di stupro di primo grado su minori (sentenza fissata per il 10 dicembre 2026). Caso scuola su come un editore gestisce pubblicamente la responsabilità legata a un singolo autore di un progetto crowdfunded."
-    },
-    {
-      "titolo": "Steamforged Games riduce il crowdfunding e licenzia circa un terzo dello staff per concentrarsi su Warmachine",
-      "fonte": "Board Game Wire, Wargamer, Spikeybits",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-01",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "L'editore britannico, sotto accusa da parte dei backer per aggiornamenti assenti su progetti Kickstarter/Gamefound non ancora consegnati, ha confermato tagli al personale (circa un terzo dello staff) e la riduzione di nuovi progetti crowdfunded, con ricavi da crowdfunding in calo del 38% e una perdita vicina ai 9 milioni di sterline. La società nega l'intenzione di abbandonare i giochi da tavolo. Caso utile per chi valuta il crowdfunding come canale primario di pubblicazione."
-    },
-    {
-      "titolo": "CMON Limited segnala un crollo dei ricavi del 73,5% nel bilancio 2025",
-      "fonte": "TipRanks, minichart.com.sg (sintesi del filing HKEX)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-04-30",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "L'editore quotato a Hong Kong, noto per Zombicide, Rising Sun e Cthulhu: Death May Die, ha comunicato ricavi 2025 scesi a 9,9 milioni di dollari da 37,4 milioni, con il board che condiziona la continuità aziendale a supporto dei direttori, cessioni di asset e ristrutturazione e che cita i dazi USA come rischio su export e margini. Contesto utile per capire perché diversi IP di punta del catalogo CMON sono finite in acquisizione da parte di Asmodee negli anni recenti."
-    },
-    {
-      "titolo": "Awaken Realms acquisisce Thundergryph Games, editore di Darwin's Journey",
-      "fonte": "Board Game Wire, Signalbase",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-24",
-      "paese": "Estero",
-      "categoria": "catalogo",
-      "brief": "Prima acquisizione di un altro editore per il colosso del crowdfunding Awaken Realms: Thundergryph (Darwin's Journey, Tang Garden, Etherstone) mantiene marchio e direzione creativa del fondatore Gonzalo Aguirre Bisi, mentre Awaken Realms assorbe produzione, fulfillment e distribuzione globale. Esempio di acquisizione 'soft' che lascia autonomia di design all'editore acquisito."
-    },
-    {
-      "titolo": "Valor Mountain, piccolo editore USA, scommette su design 'non sicuri' e stringe un accordo di distribuzione con l'europeo Pink Troubadour Games",
-      "fonte": "Board Game Wire",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-07-16",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "Diventato unico proprietario della società, Richard High punta a portare Valor Mountain da progetto a margine a editore con 5-6 uscite annue in stampa tradizionale, puntando su titoli che altri editori rifiuterebbero (tra cui i trick-taking Supercollider, Growing Groves e The Franciscan Diamond) e su un accordo per distribuire in Nord America i titoli dell'europeo Pink Troubadour Games. Caso utile per autori che cercano editori disposti a rischiare su design meno 'sicuri'."
-    },
-    {
-      "titolo": "ICv2 segnala un dicembre di rilanci per il catalogo USA: nuove edizioni di Lords of Vegas e Clank! Adventuring Party",
-      "fonte": "ICv2",
-      "affidabilita": "Segnale debole",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-01",
       "paese": "Estero",
       "categoria": "catalogo",
-      "brief": "Nella stessa settimana, Medium Brow Games ha annunciato una nuova edizione (standard e deluxe) del gestionale a tema casinò Lords of Vegas, mentre Dire Wolf Digital ha rivelato Clank! Adventuring Party: Master Thief Edition. Segnale, da una sola fonte, di una tendenza a rilanciare cataloghi consolidati con edizioni 'deluxe' invece di puntare solo su IP nuove."
+      "brief": "Dire Wolf Digital ha svelato la nuova edizione dell'espansione Adventuring Party per Clank!, aggiornata per la Master Thief Edition del gioco base, con uscita in retail fissata per l'11 dicembre a 35 dollari."
     },
     {
-      "titolo": "A Lucca Comics & Games 2026 settanta titoli di 29 editori in gara per il Gioco dell'Anno",
-      "fonte": "SpazioGames",
+      "titolo": "In arrivo una versione digitale di Arkham Horror: The Card Game",
+      "fonte": "Wargamer",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-04",
+      "paese": "Estero",
+      "categoria": "catalogo",
+      "brief": "È stato riportato l'arrivo, entro il prossimo anno, di una versione digitale del gioco di carte cooperativo Arkham Horror: The Card Game, descritta come particolarmente adatta a un porting su PC."
+    },
+    {
+      "titolo": "Medium Brow Games rimette in catalogo il classico Lords of Vegas",
+      "fonte": "Stampa di settore (aggregata da più testate tabletop)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-01",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "Il publisher Medium Brow Games ha rimesso in produzione una nuova edizione del gestionale classico Lords of Vegas, tornato disponibile in retail dopo un periodo fuori catalogo."
+    },
+    {
+      "titolo": "Rebirth di Reiner Knizia è il Gioco dell'Anno 2026 a Lucca Comics & Games",
+      "fonte": "Boardgamewire; AnimeClick (comunicato ufficiale); SpazioGames (finalisti)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
+      "data_fatto": "2026-10-29",
       "paese": "Italia",
       "categoria": "fiera/evento",
-      "brief": "Per il 60° anniversario della manifestazione lucchese (28 ottobre - 1 novembre 2026), l'area giochi ha messo in concorso 70 titoli presentati da 29 editori per il premio Gioco dell'Anno. Numero utile per misurare quanti editori italiani e internazionali usano Lucca come vetrina di lancio prima delle feste."
+      "brief": "Il 29 ottobre 2026, durante la 60ª edizione di Lucca Comics & Games, il gioco di piazzamento tessere Rebirth di Reiner Knizia (editore Frosted Games) ha vinto il premio Gioco dell'Anno, battendo finalisti come Art Society, Bomb Busters, Echoes of Time e Thunder Road: Vendetta. Lo stesso titolo aveva già vinto il Kennerspiel des Jahres tedesco nell'estate 2026, completando per Knizia e Frosted Games una tripletta in due mercati diversi."
     },
     {
-      "titolo": "Mattel presenta a Lucca Comics 2026 nuove varianti di UNO; Giochi Uniti porta The Social Contract realizzato con Factanza",
-      "fonte": "SpazioGames",
+      "titolo": "Paolo Mori nominato Board Game Designer of the Year 2026 a Lucca Comics & Games",
+      "fonte": "Boardgamewire; play-festival.it (profilo autore)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
-      "categoria": "catalogo",
-      "brief": "Tra le novità mostrate a Lucca, Mattel ha presentato nuove declinazioni di UNO (tra cui Wiped Out, Odd Logic e Liar's UNO), mentre l'editore italiano Giochi Uniti ha portato The Social Contract, titolo sviluppato insieme alla content company Factanza. Esempio di come un grande player internazionale e un editore italiano di media dimensione condividano la stessa vetrina fieristica per pubblici diversi."
-    },
-    {
-      "titolo": "A Lucca Comics 2026 la mostra 'Legacy' curata dal game designer Andrea Angiolino per i 60 anni della manifestazione",
-      "fonte": "SpazioGames, Sky TG24",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
+      "data_fatto": "2026-10-29",
       "paese": "Italia",
       "categoria": "persone",
-      "brief": "Per il sessantesimo anniversario, Lucca Comics & Games ha affidato a Andrea Angiolino, storico autore italiano di giochi, la curatela della mostra Legacy, con un'area Games Café per testare i titoli in anteprima. Riconoscimento pubblico al ruolo di un game designer italiano come narratore della storia del medium."
+      "brief": "Il game designer italiano Paolo Mori ha ricevuto il titolo di Board Game Designer of the Year 2026 di Lucca Comics & Games, soprattutto per Toy Battle (co-disegnato con Alessandro Zucchini), già vincitore dell'As d'Or francese 2026 e del premio ioGioco come miglior gioco a due giocatori. Mori era stato nominato anche game designer dell'anno agli ioGioco Awards per l'insieme dei suoi lavori recenti, tra cui Altay e la seconda edizione di Blitzkrieg."
     },
     {
-      "titolo": "Premio Archimede 2027 (studiogiochi): da novembre i concorrenti possono usare il servizio TambùCreate per produrre il prototipo fisico",
+      "titolo": "Premio Archimede 2027 (studiogiochi): giuria preliminare al lavoro, cerimonia finale indicativamente a Venezia a settembre 2027",
       "fonte": "studiogiochi.com (sito ufficiale)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-01",
       "paese": "Italia",
       "categoria": "fiera/evento",
-      "brief": "Il concorso per prototipi inediti organizzato da studiogiochi ha reso disponibile ai partecipanti, da novembre 2026, il servizio di print-on-demand TambùCreate per realizzare materialmente il prototipo da spedire in giuria entro il 28 febbraio 2027 (data di spedizione). Abbassa la barriera tecnica per gli autori che non hanno accesso a stampanti o tagliatrici professionali."
-    },
-    {
-      "titolo": "SAZ Italia non ha ancora fissato la data 2027 di IdeaG Parma, il raduno nazionale degli autori di giochi",
-      "fonte": "spieleautorenzunft.de (sito ufficiale SAZ)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "paese": "Italia",
-      "categoria": "fiera/evento",
-      "brief": "Il sito ufficiale di SAZ (Spieleautorenzunft), che organizza IdeaG insieme a SAZ Italia, indica che l'incontro si tiene abitualmente a Parma, storicamente nei primi mesi dell'anno, ma alla data del rilevamento non riporta ancora un programma confermato per l'edizione 2027. Da monitorare per chi vuole portare un prototipo agli editori presenti."
-    },
-    {
-      "titolo": "Una piattaforma fieristica indica Play 2027 a Bologna dal 23 al 25 aprile, ma la data non è ancora confermata dagli organizzatori",
-      "fonte": "exposale.net",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "paese": "Italia",
-      "categoria": "fiera/evento",
-      "brief": "Il portale fieristico exposale.net riporta per Play - The Games Festival 2027 le date 23-25 aprile a BolognaFiere, ma il sito ufficiale play-festival.it non ha ancora pubblicato un annuncio corrispondente. Da trattare come indicazione preliminare finché non arriva la conferma ufficiale, utile comunque per chi pianifica la presentazione di un prototipo o la prenotazione di uno stand."
+      "brief": "Lo storico concorso italiano per prototipi inediti organizzato da studiogiochi segnala che il lavoro della giuria preliminare per l'edizione 2027 è in pieno svolgimento, con la cerimonia finale indicata indicativamente a metà settembre 2027 a Venezia. Agli autori partecipanti resta inoltre disponibile uno sconto sul servizio di print-on-demand TambùCreate per produrre il prototipo fisico da inviare in giuria."
     }
   ]
 }

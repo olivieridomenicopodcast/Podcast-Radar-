@@ -1,118 +1,137 @@
 {
-  "generato_il": "2026-12-05",
+  "generato_il": "2026-12-07",
   "notizie": [
     {
-      "titolo": "Spotify: in Italia le ore di video podcast crescono del 97% in un anno, il Paese è sesto al mondo per adozione del formato",
-      "fonte": "Spotify Italia (comunicato del 20 ottobre 2026 via Askanews), riprese da Unione Sarda e La Voce di New York",
-      "affidabilita": "Primaria",
+      "titolo": "Spotify Wrapped 2026 Italia: Elisa True Crime podcast più ascoltato per il quarto anno, terzo Stefano Nazzi",
+      "fonte": "Spotify, ripreso da Forbes Italia, Geopop, Rockit.it",
+      "affidabilita": "Secondaria",
       "voto_in_target": 8,
-      "data_fatto": "2026-10-20",
+      "data_fatto": "2026-12-02",
       "mercato": "Italia",
-      "brief": "Spotify ha comunicato che in Italia le ore di visione dei video podcast sono aumentate del 97% nell'ultimo anno, con oltre il 40% in più di utenti mensili che scelgono la versione video rispetto all'audio puro. Il dato colloca l'Italia al sesto posto tra i mercati mondiali per adozione del formato video, in un annuncio legato anche a nuovi strumenti per i creator del Partner Program e delle Memberships.",
+      "brief": "Lo Spotify Wrapped 2026, uscito il 2 dicembre, confirma il dominio del true crime in Italia: Elisa True Crime di Elisa De Marco resta il podcast più ascoltato per il quarto anno consecutivo, con Indagini di Stefano Nazzi al terzo posto. Il genere continua a trainare gli ascolti podcast italiani più di qualsiasi altro.",
       "angoli_contenuto": [
-        "Il dato che dovrebbe farti comprare una telecamera anche scarsa prima di una scheda audio nuova",
-        "Cosa significa per un podcast piccolo che il pubblico italiano preferisce sempre più il video",
-        "Come leggere un +97% senza panico: cosa cambia davvero per chi registra solo audio"
+        "Perché il true crime vince sempre in Italia e cosa puoi rubare al genere anche se fai altro",
+        "Cosa ha in comune la struttura di Elisa True Crime con un episodio che funziona",
+        "Restare primi per 4 anni in un mercato che cambia ogni stagione: cosa vuol dire davvero"
       ],
       "hook_tiktok": [
-        "Hai ancora il tuo podcast solo in audio su Spotify? In Italia chi guarda i video podcast è quasi raddoppiato in un anno.",
-        "Se pensi che in Italia il video podcast sia una moda passeggera, Spotify ha appena pubblicato un numero che dice il contrario.",
-        "Non devi diventare un video editor professionista da un giorno all'altro, ma lasciare la webcam spenta oggi ha un costo reale."
+        "Fai un podcast che non è true crime? Spotify Wrapped ti ricorda ogni anno chi comanda in Italia.",
+        "Hai mai sentito parlare di Elisa True Crime? È prima da 4 anni, e no, non è fortuna.",
+        "Se il tuo episodio parte forte e poi si sfalda, guarda come lo tengono in piedi i podcast true crime che restano in classifica."
       ]
     },
     {
-      "titolo": "Sky lancia Voices, il primo canale italiano interamente dedicato ai video podcast",
-      "fonte": "Sky Sport / TG24 Sky (annuncio ufficiale), riprese da Sorrisi, Libero, Napolike",
-      "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-11-02",
-      "mercato": "Italia",
-      "brief": "Dal 2 novembre 2026 è attivo Sky Voices, canale 118 di Sky (disponibile anche su NOW) dedicato esclusivamente ai video podcast, con produzioni originali Sky e titoli di partner come Corax, OnePodcast, Vois e BSMT. Tra i volti coinvolti ci sono Pablo Trincia, Mia Ceran, Mariangela Pira, Stefania Andreoli, Gianluca Di Marzio e Gianluca Gazzoli, su temi che vanno da cronaca e crime a sport ed economia.",
-      "angoli_contenuto": [
-        "Un canale TV tradizionale che trasmette solo video podcast: cosa dice sul futuro della distribuzione audio in Italia",
-        "Guarda chi sceglie Sky per il suo canale podcast e chiediti cosa stanno facendo di diverso da te nel montaggio video",
-        "Dal podcast indie al palinsesto Sky: cosa puoi copiare (gratis) dal modo in cui strutturano le puntate"
-      ],
-      "hook_tiktok": [
-        "Hai sempre pensato che il podcast sia 'solo audio'? Sky ha appena aperto un canale TV che trasmette solo video podcast.",
-        "Se stai ancora decidendo se filmare o no le tue registrazioni, un canale Sky dedicato ai video podcast forse ti sta già dando la risposta.",
-        "Non ti serve un canale 118 per fare video podcast come loro, ma studiare cosa mettono in scaletta non te lo leva nessuno."
-      ]
-    },
-    {
-      "titolo": "Spreaker nel mirino di Podnews per migliaia di podcast copiati senza permesso: la piattaforma aderisce a un nuovo codice anti-pirateria",
-      "fonte": "Podnews (inchiesta originale), riprese da Signal/The Podosphere, tutkit.com, ppc.land",
+      "titolo": "In Italia 18,5 milioni di ascoltatori di podcast nel 2026, secondo NielsenIQ per Audible",
+      "fonte": "NielsenIQ per Audible, presentato al Festival del Podcasting, ripreso da ItaliaOggi, Il Sole 24 Ore, Libero",
       "affidabilita": "Secondaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-10-24",
-      "mercato": "Internazionale",
-      "brief": "Un'inchiesta di Podnews basata su uno snapshot di Podcast Index del 24 ottobre 2026 ha trovato 1.778 podcast copiati e ripubblicati su Spreaker senza il consenso degli autori originali, sfruttando il fatto che la piattaforma non offre ai propri utenti il tag podcast:locked che impedirebbe l'importazione. Dopo le pressioni di Podnews, Spreaker ha aderito, insieme a RSS.com, Transistor e RedCircle, a un nuovo Codice di condotta sulle migrazioni che vieta di monetizzare o distribuire automaticamente un feed copiato finché non è confermato un redirect legittimo.",
+      "data_fatto": "2026-10-02",
+      "mercato": "Italia",
+      "brief": "Al Festival del Podcasting di Milano (2-3 ottobre), una ricerca NielsenIQ commissionata da Audible ha stimato 18,5 milioni di ascoltatori di podcast in Italia, in crescita del 3% sull'anno precedente e dell'80% dal 2018. Gli italiani ascoltano in media 5 volte al mese, per circa 27 minuti a sessione.",
       "angoli_contenuto": [
-        "Come capire se qualcuno ha copiato il tuo podcast su un'altra piattaforma, e cosa fare se succede",
-        "Il tag che ti protegge dalle copie esiste già: perché quasi nessun hosting te lo offre davvero",
-        "Cosa guardare prima di scegliere dove ospitare il tuo podcast, oltre al prezzo del piano"
+        "Il mercato italiano del podcast continua a crescere: cosa significa per chi vuole partire proprio ora",
+        "27 minuti a sessione è la media: quanto deve durare davvero un episodio per questo pubblico",
+        "Perché i numeri italiani restano piccoli rispetto a UK/USA, e cosa dice sul potenziale ancora libero"
       ],
       "hook_tiktok": [
-        "Hai mai controllato se il tuo podcast esiste già, identico, su un'altra piattaforma? Potrebbe essere lì da mesi senza che tu lo sappia.",
-        "Se stai scegliendo dove ospitare il tuo podcast, prima di cliccare 'carica' chiediti chi controlla che non sia già il feed di qualcun altro.",
-        "Non è un complimento se trovi il tuo podcast copiato altrove: è un furto con il copia e incolla, e per anni nessuno lo ha fermato."
+        "Pensi che in Italia nessuno ascolti podcast? 18,5 milioni di persone direbbero il contrario.",
+        "Hai paura che sia tardi per iniziare un podcast in Italia nel 2026? I numeri dicono che il pubblico sta ancora crescendo.",
+        "27 minuti a sessione è la media italiana: se il tuo episodio dura un'ora e mezza, forse è il caso di parlarne."
       ]
     },
     {
-      "titolo": "Audacity 4.0.2 corregge i bug più gravi della prima versione con interfaccia Qt, incluse corruzioni di progetto",
-      "fonte": "Note di rilascio Audacity (audacityteam.org), riprese da Phoronix, UbuntuHandbook, BetaNews",
+      "titolo": "Spreaker nel mirino: migliaia di podcast copiati e monetizzati senza permesso, poi l'impegno a fermarli",
+      "fonte": "Podnews (inchiesta originale), ripreso da Signal/The Podosphere, Tutkit.com",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-10-27",
+      "mercato": "Italia",
+      "brief": "Un'inchiesta di Podnews ha trovato 1.778 show copiati su Spreaker tramite semplice import RSS da account gratuiti, senza verifica dei diritti e monetizzati in poche ore (la piattaforma trattiene fino al 41% dei ricavi pubblicitari). Spreaker è l'hosting più usato dai podcaster italiani: dopo le pressioni, Triton Digital (sua proprietaria) e altri host come RSS.com, Transistor e RedCircle si sono impegnati, il 9-10 novembre, a seguire un nuovo Codice di migrazione per bloccare le copie non autorizzate.",
+      "angoli_contenuto": [
+        "Se usi Spreaker, controlla se il tuo show è stato copiato: come farlo in due minuti",
+        "Cosa significa questa storia per chi sta scegliendo dove ospitare il proprio podcast nel 2026",
+        "Il problema non è solo Spreaker: come proteggere il tuo feed RSS da chiunque voglia clonarlo"
+      ],
+      "hook_tiktok": [
+        "Usi Spreaker per il tuo podcast? Controlla subito se qualcuno ti ha copiato e ci guadagna sopra.",
+        "Hai mai pensato che il tuo feed RSS fosse al sicuro? Un'inchiesta dice che bastano due minuti per clonarlo.",
+        "Scegli l'hosting del podcast come scegli una password: se è troppo comodo per tutti, forse è il problema."
+      ]
+    },
+    {
+      "titolo": "Apple Podcasts lancia Replay e pubblica le classifiche 2026: Crime Junkie supera Joe Rogan negli USA",
+      "fonte": "Apple Newsroom, confermato da MacDailyNews, PPC Land, AppleWorld Today, Podnews",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-11-02",
-      "mercato": "Internazionale",
-      "brief": "Dopo il lancio di Audacity 4.0 il 3 settembre 2026 (la più grande ricostruzione dell'editor gratuito in 25 anni, con interfaccia riscritta in Qt6, nuovo formato di progetto .aup4 e editing a livello di singolo campione), il 2 novembre 2026 è uscita la versione 4.0.2, che corregge diversi bug capaci di corrompere i progetti salvati e risolve tre crash distinti segnalati dagli utenti. Restano ancora assenti in questa serie 4.x funzioni della vecchia versione come Time Track, Mixer, Macro Manager e il play-at-speed.",
-      "angoli_contenuto": [
-        "Prima di aggiornare ad Audacity 4 chiediti se ti servono ancora le funzioni che per ora ha perso",
-        "Cosa vuol dire per chi monta gratis che il programma che usi da anni ha appena riscritto tutto da zero",
-        "Backup prima di aggiornare: la lezione che Audacity 4.0 ha insegnato a chi ha perso un progetto"
-      ],
-      "hook_tiktok": [
-        "Hai aggiornato Audacity e ti si è rotto un progetto? Non sei scemo, è successo a parecchi altri: la versione 4.0.2 lo corregge.",
-        "Se usi ancora Audacity gratis per montare, sappi che la versione nuova è bellissima ma ha perso dei pezzi per strada.",
-        "Non serve pagare un software ad abbonamento per montare bene: Audacity resta gratis, gli serviva solo qualche aggiornamento per tornare stabile."
-      ]
-    },
-    {
-      "titolo": "Apple Podcasts lancia Replay '26, il primo riepilogo annuale di ascolto, e svela i podcast più ascoltati del 2026",
-      "fonte": "Apple (pagina ufficiale), riprese da 9to5Mac, MacDailyNews, iPhone in Canada, Podnews",
-      "affidabilita": "Primaria",
-      "voto_in_target": 5,
       "data_fatto": "2026-11-30",
       "mercato": "Internazionale",
-      "brief": "Il 30 novembre 2026 Apple ha lanciato Replay '26, il primo riepilogo annuale di ascolto per Apple Podcasts: schermate condivisibili con minuti totali ascoltati, programmi e categorie preferite, visibili nella sezione Cerca dell'app dal 1° dicembre 2026 al 1° febbraio 2027. Insieme al Replay, Apple ha pubblicato le classifiche 2026, con Crime Junkie al primo posto negli Stati Uniti davanti a The Daily e a The Joe Rogan Experience, che l'anno scorso guidava la classifica.",
+      "brief": "Apple Podcasts ha pubblicato le classifiche di fine anno 2026 (Top Shows, la nuova Top Video Shows, Top New Shows) e ha lanciato Replay, il riepilogo personalizzato in stile Spotify Wrapped, pensato per essere condiviso sui social. Nella classifica generale USA Crime Junkie ha superato The Joe Rogan Experience, segno che il true crime continua a spingere l'ascolto anche fuori dall'Italia.",
       "angoli_contenuto": [
-        "Cosa guarda davvero Apple per fare la classifica dei podcast dell'anno, e perché il tuo show quasi certamente non ci entrerà",
-        "Usa il tuo Replay per fare contenuto: come trasformare lo screenshot del tuo ascolto in materiale social",
-        "Perché un podcast storico come quello di Joe Rogan può scendere in classifica anche restando enorme"
+        "Perché le classifiche di fine anno contano più per l'algoritmo che per il tuo ego",
+        "Cosa insegna il sorpasso di Crime Junkie su Rogan sui generi che tirano davvero",
+        "Replay come strumento di marketing gratuito per il tuo show: come sfruttarlo prima che lo facciano tutti"
       ],
       "hook_tiktok": [
-        "Hai appena scoperto quanti minuti hai ascoltato di podcast nel 2026? Apple te lo dice, e no, non è una gara che vuoi vincere davvero.",
-        "Se il tuo podcast non è tra i più ascoltati del 2026 secondo Apple, tranquillo: nemmeno il 99% degli altri lo è.",
-        "Non serve essere Crime Junkie per usare questa cosa a tuo favore: fai uno screenshot del Replay ai tuoi ascoltatori più fedeli e ringraziali in pubblico."
+        "Hai passato l'anno a invidiare Joe Rogan? Buone notizie, ora lo batte pure Crime Junkie.",
+        "Se il tuo podcast non è true crime, siediti: c'è una classifica che non ti piacerà.",
+        "Apple ti regala la pagella dell'anno e la chiama Replay: spoiler, la guarderanno comunque meno di Spotify Wrapped."
       ]
     },
     {
-      "titolo": "Descript chiude i vecchi Templates: da fine novembre sopravvivono solo come Underlord Skills salvate a mano",
-      "fonte": "Changelog ufficiale Descript (feedback.descript.com/changelog), confermato da Affect Group (27 novembre 2026)",
+      "titolo": "Acast: il 63% degli ascoltatori inizia un episodio in un formato e lo finisce in un altro",
+      "fonte": "Acast (Podcast Pulse 2026), confermato da Podnews, turi2.de, Netinfluencer, eMarketer, gensdinternet.fr",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 7,
+      "data_fatto": "2026-10-08",
+      "mercato": "Internazionale",
+      "brief": "Lo studio Podcast Pulse 2026 di Acast, realizzato dalla società di ricerca Differentology su 4.300 persone in 13 mercati, dice che il 63% degli ascoltatori comincia un episodio in un formato (audio o video) e lo finisce nell'altro, e che il 78% consuma podcast in almeno due formati diversi. La versione francese dello studio, confermata da più testate l'8 ottobre 2026, riporta addirittura l'82% di ascolto misto audio/video.",
+      "angoli_contenuto": [
+        "Smetti di scegliere tra audio e video: il pubblico lo fa già per conto tuo",
+        "Cosa significa questo dato per chi pubblica solo su Spotify senza mai girare video",
+        "Come leggere questi numeri senza farti prendere dal panico da format"
+      ],
+      "hook_tiktok": [
+        "Hai litigato per mesi se fare il podcast solo audio o anche video? Il pubblico ha già deciso per te.",
+        "Se pensi che la gente guardi o ascolti e basta, questo dato ti smentisce in una riga.",
+        "Fai ancora solo audio nel 2026? Secondo Acast la maggioranza del pubblico cambia formato a metà episodio."
+      ]
+    },
+    {
+      "titolo": "YouTube aggiunge le Shorts Series e homepage generate con prompt per i podcast",
+      "fonte": "YouTube/Google Blog (evento Made on YouTube 2026), ripreso da 9to5Google, TubeFilter",
       "affidabilita": "Primaria",
       "voto_in_target": 6,
-      "data_fatto": "2026-11-30",
+      "data_fatto": "2026-09-23",
       "mercato": "Internazionale",
-      "brief": "Descript ha annunciato che le vecchie prompt templates basate su Underlord vengono disattivate dal 30 novembre 2026 e sostituite dalle Underlord Skills, un sistema di istruzioni salvate per l'assistente AI integrato nell'editor. I template salvati in autonomia dagli utenti non si convertono in automatico: per non perderli vanno aperti da Impostazioni > Skills e salvati manualmente come skill prima della disattivazione.",
+      "brief": "All'evento Made on YouTube 2026, YouTube ha annunciato le Shorts Series, per raggruppare le clip in stagioni ed episodi invece che lasciarle sparse, e homepage generate da prompt testuali tipo \"podcast divertenti per il mio tragitto di 30 minuti\". È in programma anche un pilot di doppiaggio automatico dal vivo per l'inizio del 2027.",
       "angoli_contenuto": [
-        "Se usi Descript con dei preset personali, controlla ora prima che li spenga per sempre",
-        "Template vs Skills: cosa cambia davvero nel flusso di lavoro di chi monta con l'AI dentro Descript",
-        "Perché conviene leggere i changelog dei software che usi ogni settimana, non solo quando si rompe qualcosa"
+        "Come trasformare le clip del tuo podcast in una serie invece che in post sparsi nel feed",
+        "Cosa significa la ricerca 'conversazionale' per la scopribilità del tuo show",
+        "Doppiaggio automatico in arrivo nel 2027: opportunità reale o scorciatoia che suona finta"
       ],
       "hook_tiktok": [
-        "Hai dei preset personalizzati su Descript che usi sempre? Da fine novembre rischiano di sparire se non li salvi a mano.",
-        "Se ti eri affidato ai vecchi Template di Descript, ora si chiamano Skills e nessuno te li ha convertiti da solo.",
-        "Non aspettare che un software ti avvisi in tempo: a volte un changelog letto in ritardo ti costa un preset che usavi da mesi."
+        "Le tue clip spariscono nel nulla dopo un giorno? YouTube ora ti lascia raggrupparle in stagioni.",
+        "Se cerchi ancora i podcast per nome su YouTube, sappi che la gente comincia a chiederlo a voce come a un amico.",
+        "Il doppiaggio automatico dal vivo arriva nel 2027: tra un anno il tuo accento potrebbe non essere più un problema. O forse sì."
+      ]
+    },
+    {
+      "titolo": "Descript aggiorna l'editor con testo animato automatico e layout generati dall'IA sul tuo brand",
+      "fonte": "Descript (blog e changelog ufficiale)",
+      "affidabilita": "Primaria",
+      "voto_in_target": 7,
+      "data_fatto": "2026-11-03",
+      "mercato": "Internazionale",
+      "brief": "L'ultimo aggiornamento di Descript, pubblicato a inizio novembre, introduce Animate Text per titoli animati in stile kinetic typography, Generative Layouts che costruisce pacchetti di grafica partendo da loghi e colori del tuo brand, e le nuove Underlord Skills per automatizzare compiti di editing ricorrenti.",
+      "angoli_contenuto": [
+        "Vale la pena affidare la grafica delle clip all'IA di Descript o meglio farla a mano",
+        "Come usare i layout generati per velocizzare i social cut senza perdere coerenza di brand",
+        "Cosa cambia davvero nel workflow quotidiano di un editor con le Underlord Skills"
+      ],
+      "hook_tiktok": [
+        "Perdi ore a fare le scritte animate per le clip social? Ora Descript te le genera da sola.",
+        "Hai un logo e due colori buttati lì nel progetto? L'IA di Descript ora ti costruisce la grafica partendo da quelli.",
+        "Se editi ancora ogni clip identica alla precedente a mano, forse è ora di lasciare che lo faccia l'IA per te."
       ]
     }
   ]
