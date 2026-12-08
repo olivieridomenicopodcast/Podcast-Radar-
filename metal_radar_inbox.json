@@ -1,40 +1,54 @@
 {
-  "generato_il": "2026-12-07",
+  "generato_il": "2026-12-08",
   "notizie": [
     {
-      "titolo": "Heilung: il nuovo album \"Sagas\" esce l'11 dicembre su Season of Mist",
-      "fonte": "Metal Injection, Melodic Magazine, Impericon",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Il collettivo neo-folk/pagan Heilung pubblica l'11 dicembre 2026 l'album \"Sagas\" per Season of Mist, raccolta dei brani composti insieme a Ninja Theory per il videogioco Hellblade II: Senua's Saga. In vista dell'uscita la band ha condiviso il video di \"Slagt\", terzo capitolo dopo i singoli \"Laeknisgaldr\" e \"Seidh\"."
+      "titolo": "The Halo Effect annunciano il terzo album \"The Sum Of Us\" e pubblicano il singolo \"Mechanism Of Loss\"",
+      "fonte": "Blabbermouth.net",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-03",
+      "brief": "La band melodic death metal formata da ex membri degli In Flames ha annunciato il terzo disco in studio \"The Sum Of Us\", in uscita il 19 febbraio 2027 per Nuclear Blast. Contemporaneamente è uscito il primo singolo/video \"Mechanism Of Loss\". La band partirà in tour europeo proprio nei giorni dell'uscita."
     },
     {
-      "titolo": "Kreator annuncia il tour europeo \"Summer Krushers 2027\"",
+      "titolo": "Whitechapel annunciano il tour europeo 2027 \"Burn Forever\" con Sylosis e 200 Stab Wounds, data italiana confermata",
       "fonte": "Blabbermouth.net",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-03",
+      "brief": "I deathcore statunitensi Whitechapel tornano in Europa nel 2027 con un tour che porta con sé Sylosis e 200 Stab Wounds. Tra le date annunciate c'è anche una tappa italiana, fissata per il 9 febbraio 2027 (venue da confermare). È la terza volta nel giro di poche settimane che un grosso package metalcore/deathcore mette in calendario l'Italia per il 2027."
+    },
+    {
+      "titolo": "200 Stab Wounds annunciano il nuovo album \"Lowest Form\" per Metal Blade",
+      "fonte": "Blabbermouth.net / Stereogum",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-09-15",
+      "brief": "La band death metal di Cleveland ha annunciato \"Lowest Form\", nuovo disco in uscita il 19 febbraio 2027 su Metal Blade Records, anticipato dal brano \"Pangs Of Conscience\". La notizia torna di attualità perché il gruppo è stato annunciato in supporto a Whitechapel nel tour europeo 2027 che tocca anche l'Italia."
+    },
+    {
+      "titolo": "Parkway Drive tornano in Italia nel 2027 con Lorna Shore e The Amity Affliction al Ferrara Summer Festival",
+      "fonte": "TicketOne / siti di settore",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-05",
+      "brief": "Gli australiani metalcore Parkway Drive suoneranno in Italia per la prima volta in diversi anni il 20 giugno 2027, al Ferrara Summer Festival, in un cartellone che comprende anche Lorna Shore e The Amity Affliction. Una data molto attesa dal pubblico metalcore italiano."
+    },
+    {
+      "titolo": "Underoath in concerto a Milano il 17 aprile 2027 con Saosin",
+      "fonte": "TicketOne",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-05",
+      "brief": "Gli Underoath, pionieri del post-hardcore/metalcore cristiano, hanno confermato una data italiana per il loro tour europeo 2027: il 17 aprile saranno all'Alcatraz di Milano, in co-headline con Saosin e con I Promised The World in apertura."
+    },
+    {
+      "titolo": "Trivium e In Flames annunciano il co-headline tour europeo 2027 con Paleface Swiss e Vola",
+      "fonte": "Loudersound / Metal Injection",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-04",
-      "brief": "I thrash metaller tedeschi Kreator hanno annunciato il 4 dicembre 2026 un tour europeo di 20 date per l'estate 2027, dal 3 giugno a Zagabria al 3 luglio al Barcelona Rock Fest, con supporto a rotazione di GWAR, Orbit Culture, Kataklysm, Hellripper e Bloodstain. I biglietti per le date headline sono in vendita generale dal 7 dicembre 2026."
+      "brief": "Trivium e In Flames porteranno in Europa e UK nel 2027 un tour in co-headline, con Paleface Swiss e Vola come supporto. Non è ancora confermata una data italiana nella scaletta annunciata finora, ma il package interessa comunque una larga fetta di pubblico metalcore/melodic death italiano che segue entrambe le band."
     },
     {
-      "titolo": "Snot annuncia il ritorno con il nuovo singolo \"Head Trip\"",
-      "fonte": "Vice",
-      "affidabilita": "Segnale debole",
+      "titolo": "Bury Tomorrow annunciano il tour europeo 2027 con Stick To Your Guns",
+      "fonte": "Metal Injection / Chaoszine",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-02",
-      "brief": "La band nu-metal californiana Snot ha annunciato il 2 dicembre 2026 il singolo \"Head Trip\", in uscita il 20 gennaio 2027: è il primo brano inedito della formazione in oltre 25 anni. L'annuncio arriva insieme a un tour co-headline negli Stati Uniti. Al momento la notizia risulta ripresa da una sola fonte individuata nella ricerca."
-    },
-    {
-      "titolo": "Carnifex pubblicano il nuovo album \"More Than Misery\"",
-      "fonte": "Blabbermouth.net",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-06",
-      "brief": "I deathcore statunitensi Carnifex hanno pubblicato il 6 novembre 2026 l'album \"More Than Misery\" via Sumerian Records, accompagnato dal video della title track. Non è un'uscita delle ultimissime ore, ma è la notizia più recente e verificabile reperita sulla band al momento della ricerca."
-    },
-    {
-      "titolo": "Wage War pubblicano il nuovo album \"Landfall\"",
-      "fonte": "Consequence, Fearless Records",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-09",
-      "brief": "I metalcore statunitensi Wage War hanno pubblicato il 9 ottobre 2026 l'album \"Landfall\" per Fearless Records, anticipato dalla title track in streaming. Anche in questo caso l'uscita precede la finestra delle 48 ore richiesta, ma resta un aggiornamento rilevante sulla band tra quelli confermabili con le fonti disponibili."
+      "brief": "I metalcore britannici Bury Tomorrow hanno reso note le date del loro tour europeo e UK 2027, che li vedrà in giro insieme agli Stick To Your Guns. Al momento dell'annuncio non risultano tappe italiane confermate, ma il tour rientra comunque nel giro europeo seguito dai fan del genere."
     }
   ]
 }

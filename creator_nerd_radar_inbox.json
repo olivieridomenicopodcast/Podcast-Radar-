@@ -1,21 +1,45 @@
 {
-  "generato_il": "2026-12-07",
+  "generato_il": "2026-12-08",
   "notizie": [
     {
-      "titolo": "TheRealMarzaa (Francesco Marzano) svela la rosa della sua squadra al draft di Kings League Italia",
-      "fonte": "Goal.com",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-05",
-      "brief": "Il 5 dicembre, in occasione del draft di Kings League Italia, Francesco Marzano, in arte TheRealMarzaa, noto content creator e streamer italiano (FIFA, Fall Guys, Rainbow Six Siege su Twitch), ha presentato insieme a Just Rohn alcune scelte per la sua squadra TRM FC. Al momento della notizia non erano ancora stati svelati tutti i giocatori della rosa.",
-      "rilevanza": "TheRealMarzaa è una delle figure più seguite del panorama italiano dei content creator con base nel gaming; la sua attività come presidente di squadra in un format misto content-creator/calcio è un segnale dell'espansione dei creator italiani 'nerd/gaming' verso format ibridi. Fonte unica individuata, quindi da trattare con cautela."
+      "titolo": "The Game Awards 2026: i creator italiani si preparano alla notte tra il 10 e l'11 dicembre",
+      "fonte": "Multiplayer.it, Instant Gaming News, Gematsu",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-10",
+      "brief": "The Game Awards 2026 si tengono giovedì 10 dicembre al Peacock Theater di Los Angeles; per l'Italia la cerimonia cade nella notte tra il 10 e l'11, con pre-show verso l'1:30. GTA VI è il titolo con più nomination (otto) e resta il favorito della serata.",
+      "rilevanza": "E' l'appuntamento annuale che muove il massimo volume di reaction, live-watch e contenuti di commento da parte di streamer e YouTuber italiani del settore videogiochi: nei prossimi giorni ci si aspetta un'ondata di dirette e video di reazione dai canali nerd/gaming italiani."
     },
     {
-      "titolo": "Mario Moroni, youtuber/podcaster di \"Il Caffettino\", porta la sua graphic novel \"Achille & KiPI: The Disconnected\" al convegno SIOS26 di Milano il 16 dicembre",
-      "fonte": "AnimeClick.it (comunicato sul lancio della campagna), Rolling Stone Italia, StartupItalia",
+      "titolo": "Dario Moccia e Tomodachi Press, la casa editrice nerd fondata da content creator continua a crescere",
+      "fonte": "Artribune, La Nazione",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-16",
-      "brief": "Mario Moroni, content creator italiano noto per il canale/podcast \"Il Caffettino\" e per i contenuti su intelligenza artificiale, sarà ospite del convegno SIOS26 a Milano il 16 dicembre 2026. Moroni è anche autore del soggetto della graphic novel fantascientifica \"Achille & KiPI: The Disconnected\" (testi di Salvatore Vivenzio, disegni di Silvia Buganza), finanziata con successo su Kickstarter tra l'1 ottobre e il 2 novembre 2026, con una campagna presentata anche a Lucca Comics & Games.",
-      "rilevanza": "Esempio di content creator italiano nerd/tech che affianca all'attività online un progetto editoriale a fumetti autoprodotto tramite crowdfunding, e che resta attivo nel circuito di conferenze/eventi di settore: utile per inquadrare come alcuni creator italiani diversifichino la propria presenza tra video, podcast e pubblicazioni fisiche."
+      "data_fatto": "2025-11-01",
+      "brief": "Tomodachi Press, la casa editrice di fumetti, carte collezionabili e giochi da tavolo fondata dagli streamer/content creator Dario Moccia, Davide Masella e Luca Molinaro, ha debuttato a Lucca Comics & Games nel novembre 2025 con le Masterpiece card (la prima dedicata a Gipi) e il progetto Cuphead - Out of the Cards. Non è una notizia delle ultime 48 ore, ma resta il progetto editoriale più rilevante nato da content creator italiani del settore nerd, quindi lo segnalo come contesto ancora attivo.",
+      "rilevanza": "Mostra come i creator italiani di area nerd/gaming stiano diventando anche editori e produttori di prodotto fisico (carte, fumetti, giochi da tavolo), un trend utile da seguire e citare."
+    },
+    {
+      "titolo": "Twitch Italia, il canale di Dario Moccia (Tumblurr) segna il picco di spettatori del 2026",
+      "fonte": "Kolsquare",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-06-05",
+      "brief": "Secondo i dati aggregati da Kolsquare, il picco italiano di spettatori simultanei su Twitch nel 2026 (192.400) è stato registrato sul canale Tumblurr di Dario Moccia durante un evento legato alla Kings League Italy / Red Bull Kingdom of Chaos. E' un dato riportato da una sola fonte di settore e la data esatta dell'evento non è specificata con certezza nelle fonti trovate, quindi lo tratto come segnale debole.",
+      "rilevanza": "Conferma Dario Moccia/Tumblurr come uno dei punti di riferimento assoluti dello streaming nerd/gaming italiano, utile per contestualizzare la sua crescita come creator e ora anche editore."
+    },
+    {
+      "titolo": "POW3R resta tra i canali Twitch italiani più seguiti",
+      "fonte": "Kolsquare",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-04-01",
+      "brief": "Giorgio Calandrelli, in arte POW3R, pioniere dello streaming italiano, viene indicato tra i canali Twitch italiani con più follower (circa 2 milioni, dato di aprile 2026). E' un dato ripreso da una sola fonte di settore e non recentissimo, quindi lo segnalo come segnale debole più che come notizia fresca.",
+      "rilevanza": "POW3R è un riferimento storico per chiunque segua la scena streaming/gaming italiana; utile come contesto per confronti con creator emergenti."
+    },
+    {
+      "titolo": "Creator italiani di videogiochi rivendicano indipendenza dai publisher",
+      "fonte": "AnimeClick",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-01-15",
+      "brief": "Secondo un articolo di AnimeClick, dopo Falconero (storico nome dello YouTube gaming italiano, indipendente da tempo), anche i canali PlayerInside e Sabaku no Maiku avrebbero dichiarato pubblicamente la scelta di rinunciare a sponsorizzazioni dirette dei publisher e a codici review, per tutelare trasparenza e credibilità editoriale. Ho trovato solo questa fonte e non sono riuscito a confermare con certezza la data di pubblicazione dell'articolo, quindi lo tratto come segnale debole.",
+      "rilevanza": "E' un tema caldo nella community italiana nerd/gaming: il rapporto tra creator e publisher, conflitti di interesse e indipendenza editoriale, argomento che genera spesso dibattito tra follower e altri content creator."
     }
   ]
 }

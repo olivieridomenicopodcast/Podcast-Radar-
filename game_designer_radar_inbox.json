@@ -1,86 +1,122 @@
 {
-  "generato_il": "2026-12-07",
+  "generato_il": "2026-12-08",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce Cocktail Games, editore di Bomb Busters e Sushi Go!",
-      "fonte": "ICv2 (icv2.com); Ludum.fr",
-      "affidabilita": "Secondaria",
+      "titolo": "Asmodee acquisisce Cocktail Games (Bomb Busters, Trio)",
+      "fonte": "globaltoynews.com, Spielwarenmesse eG, dealroom.co",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-01",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Asmodee espande il proprio catalogo di party game acquisendo lo studio francese Cocktail Games (fondato nel 2001), noto per Bomb Busters (Spiel des Jahres) e Sushi Go!. L'operazione dà allo studio accesso alla rete distributiva mondiale del gruppo."
+      "brief": "Asmodee ha annunciato il 1 dicembre 2026 l'acquisizione di Cocktail Games, lo studio francese dietro Bomb Busters e Trio: circa 10 milioni di euro di fatturato nei 12 mesi fino a giugno 2026 e margini sopra la media del gruppo. È l'ennesimo tassello della strategia di buyout di Asmodee dopo ATM Gaming (chiusa ad aprile 2026) e segnala che il gruppo continua a consolidare piccoli studi ad alta marginalità invece di limitarsi a distribuirli."
     },
     {
-      "titolo": "Il canale Shut Up & Sit Down risponde alle critiche dell'editor in uscita Tom Brewster",
-      "fonte": "Wargamer",
-      "affidabilita": "Segnale debole",
+      "titolo": "Wizards of the Coast (Hasbro) acquisisce Hero Forge",
+      "fonte": "icv2.com, nerdist.com, enworld.org",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-03",
       "paese": "Estero",
-      "categoria": "persone",
-      "brief": "Il noto media di settore Shut Up & Sit Down ha definito pubblicamente \"infiammatori e ingiusti\" alcuni commenti rilasciati dall'editor Tom Brewster al momento della sua uscita dalla redazione, segnale di tensioni interne nella critica tabletop anglosassone."
+      "categoria": "distribuzione",
+      "brief": "Wizards of the Coast ha firmato il 3 dicembre 2026 l'accordo per acquisire sostanzialmente tutti gli asset di Sky Castle Studios, la società dietro Hero Forge, piattaforma di miniature personalizzate. Chiusura prevista nel primo trimestre 2027; i co-fondatori Teagan Morrison e David Lenna entreranno in Wizards. Per chi progetta giochi è un segnale su come i grandi publisher stiano integrando verticalmente produzione di miniature e personalizzazione legata ai personaggi di gioco."
     },
     {
-      "titolo": "PAX Unplugged 2026 a Filadelfia: oltre 370 espositori, Wizards of the Coast e Asmodee in testa",
-      "fonte": "GamingTrend; azat.tv; PocketGamer.biz",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La fiera tabletop PAX Unplugged si è svolta dal 4 al 6 dicembre al Pennsylvania Convention Center di Filadelfia, con oltre 370 espositori confermati capitanati da Wizards of the Coast e Asmodee e una stima di 25-30mila visitatori."
-    },
-    {
-      "titolo": "Dire Wolf Digital annuncia Clank! Adventuring Party: Master Thief Edition",
-      "fonte": "ICv2",
+      "titolo": "Awaken Realms acquisisce Thundergryph Games, editore di Darwin's Journey",
+      "fonte": "boardgamewire.com, trysignalbase.com",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "paese": "Estero",
-      "categoria": "catalogo",
-      "brief": "Dire Wolf Digital ha svelato la nuova edizione dell'espansione Adventuring Party per Clank!, aggiornata per la Master Thief Edition del gioco base, con uscita in retail fissata per l'11 dicembre a 35 dollari."
-    },
-    {
-      "titolo": "In arrivo una versione digitale di Arkham Horror: The Card Game",
-      "fonte": "Wargamer",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-04",
-      "paese": "Estero",
-      "categoria": "catalogo",
-      "brief": "È stato riportato l'arrivo, entro il prossimo anno, di una versione digitale del gioco di carte cooperativo Arkham Horror: The Card Game, descritta come particolarmente adatta a un porting su PC."
-    },
-    {
-      "titolo": "Medium Brow Games rimette in catalogo il classico Lords of Vegas",
-      "fonte": "Stampa di settore (aggregata da più testate tabletop)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
+      "data_fatto": "2026-06-24",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Il publisher Medium Brow Games ha rimesso in produzione una nuova edizione del gestionale classico Lords of Vegas, tornato disponibile in retail dopo un periodo fuori catalogo."
+      "brief": "Prima acquisizione di un altro editore da parte di Awaken Realms, annunciata il 24 giugno 2026: Thundergryph (Darwin's Journey) resta concentrata su design e sviluppo, mentre Awaken Realms si occupa di logistica, produzione, fulfillment e distribuzione globale. Il fondatore Gonzalo Aguirre Bisi diventa game director interno. È un modello interessante per i designer indipendenti: cedere l'operativo pesante a un partner più grande senza perdere la direzione creativa."
     },
     {
-      "titolo": "Rebirth di Reiner Knizia è il Gioco dell'Anno 2026 a Lucca Comics & Games",
-      "fonte": "Boardgamewire; AnimeClick (comunicato ufficiale); SpazioGames (finalisti)",
+      "titolo": "CMON ancora in difficoltà: perdite vicine ai 20 milioni, ritorno al crowdfunding nel 2026",
+      "fonte": "boardgamewire.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-29",
+      "data_fatto": "2026-03-31",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "CMON, colosso del crowdfunding ludico, ha chiuso l'anno con perdite vicine ai 20 milioni di dollari dopo aver venduto IP chiave come Zombicide (ad Asmodee) e Cthulhu: Death May Die, e dopo il licenziamento di figure chiave del design interno. L'azienda puntava a riprendere nuove campagne di crowdfunding nella seconda metà del 2026. Per chi lavora con editori mid-size è un caso di studio su cosa succede quando un modello basato solo su grandi campagne Kickstarter si rompe."
+    },
+    {
+      "titolo": "Asmodee: l'ex CEO Stéphane Carville dimezza la propria quota nel gruppo",
+      "fonte": "investgame.net (Weekly Digest #48)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-25",
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "È emerso il 25 novembre 2026 che Stéphane Carville, membro del board e ex CEO di Asmodee, ha dimezzato la propria partecipazione nel gruppo; il titolo Asmodee ha reagito scendendo. Movimenti di questo tipo tra i vertici dei grandi gruppi editoriali sono un termometro utile per capire dove stanno andando le strategie di investimento del settore nei prossimi anni."
+    },
+    {
+      "titolo": "SPIEL Essen 2027 confermata dal 21 al 24 ottobre, iscrizioni editori da fine gennaio",
+      "fonte": "spiel-essen.de, cantonfair.net, travel2fair.com",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-08",
+      "paese": "Estero",
+      "categoria": "fiera/evento",
+      "brief": "La fiera più grande al mondo per i giochi da tavolo si terrà a Essen dal 21 al 24 ottobre 2027, con le iscrizioni per gli espositori che apriranno a fine gennaio 2027. Per un designer italiano che punta a portare un prototipo o a trattare con un editore estero, è la data da segnare per organizzare in anticipo appuntamenti e pitch."
+    },
+    {
+      "titolo": "Spielwarenmesse 2027 confermata dal 2 al 6 febbraio a Norimberga",
+      "fonte": "spielwarenmesse.de, toybook.com",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-08",
+      "paese": "Estero",
+      "categoria": "fiera/evento",
+      "brief": "La fiera del giocattolo di Norimberga, vetrina fondamentale anche per i giochi da tavolo B2B, si sposta dal consueto fine gennaio al 2-6 febbraio 2027. È il luogo dove molti editori italiani e internazionali chiudono accordi di licenza e distribuzione: lo slittamento di una settimana ridisegna il calendario fiere dei primi mesi dell'anno per chi lavora lato publisher."
+    },
+    {
+      "titolo": "Premio Archimede: bando 2027 aperto, scadenza prototipi 28 febbraio 2027",
+      "fonte": "studiogiochi.com (bando Archimede 2027)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2027-02-28",
+      "paese": "Italia",
+      "categoria": "concorso",
+      "brief": "Lo Studio Giochi ha pubblicato il bando del Premio Archimede 2027, concorso storico per prototipi inediti di giochi da tavolo: i prototipi devono essere spediti entro il 28 febbraio 2027 (fa fede la data di spedizione). Il bando prevede un premio speciale per l'autore italiano più distintosi, che include un'ammissione gratuita di un giorno a IdeaG Parma: per chi progetta è uno dei pochi canali strutturati per farsi notare dagli editori italiani con un prototipo finito."
+    },
+    {
+      "titolo": "Lucca Comics & Games 2026: 70 titoli in gara da 29 editori per il Gioco dell'Anno",
+      "fonte": "spaziogames.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-10-28",
       "paese": "Italia",
       "categoria": "fiera/evento",
-      "brief": "Il 29 ottobre 2026, durante la 60ª edizione di Lucca Comics & Games, il gioco di piazzamento tessere Rebirth di Reiner Knizia (editore Frosted Games) ha vinto il premio Gioco dell'Anno, battendo finalisti come Art Society, Bomb Busters, Echoes of Time e Thunder Road: Vendetta. Lo stesso titolo aveva già vinto il Kennerspiel des Jahres tedesco nell'estate 2026, completando per Knizia e Frosted Games una tripletta in due mercati diversi."
+      "brief": "Nell'edizione del sessantesimo anniversario (28 ottobre - 1 novembre 2026), il premio Gioco dell'Anno ha visto in gara 70 titoli presentati da 29 editori, divisi tra 50 giochi da tavolo e 20 giochi di ruolo. Il numero di editori partecipanti è un indicatore diretto di quanto il mercato italiano stia ancora investendo in nuove uscite nonostante le difficoltà di alcuni publisher internazionali."
     },
     {
-      "titolo": "Paolo Mori nominato Board Game Designer of the Year 2026 a Lucca Comics & Games",
-      "fonte": "Boardgamewire; play-festival.it (profilo autore)",
+      "titolo": "Giochi Uniti rilancia Assalto al Castello su licenza Feudalesimo e Libertà",
+      "fonte": "agi.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-29",
+      "data_fatto": "2026-10-28",
+      "paese": "Italia",
+      "categoria": "catalogo",
+      "brief": "Giochi Uniti ha riportato in una nuova edizione il gioco di destrezza Assalto al Castello, questa volta su licenza del content creator Feudalesimo e Libertà, con debutto a Lucca Comics & Games 2026. È un esempio concreto di come un editore italiano medio-grande stia usando IP da creator per rilanciare un catalogo esistente invece di puntare solo su novità originali."
+    },
+    {
+      "titolo": "dV Giochi festeggia 25 anni, parla il CEO Roberto Corbelli",
+      "fonte": "post ufficiale dV Games, settembre 2026",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-09-16",
       "paese": "Italia",
       "categoria": "persone",
-      "brief": "Il game designer italiano Paolo Mori ha ricevuto il titolo di Board Game Designer of the Year 2026 di Lucca Comics & Games, soprattutto per Toy Battle (co-disegnato con Alessandro Zucchini), già vincitore dell'As d'Or francese 2026 e del premio ioGioco come miglior gioco a due giocatori. Mori era stato nominato anche game designer dell'anno agli ioGioco Awards per l'insieme dei suoi lavori recenti, tra cui Altay e la seconda edizione di Blitzkrieg."
+      "brief": "dV Giochi, nata nel 2001 come daVinci Editrice e trasformata dopo l'acquisizione di Ghenos nel 2021, ha celebrato i 25 anni di attività con una dichiarazione del CEO Roberto Corbelli. È uno dei pochi editori italiani ad aver costruito un doppio posizionamento, famiglia/casual con dV Games e giocatori esperti con il marchio Ghenos, utile da studiare per chi vuole capire come segmentare un catalogo nel mercato italiano."
     },
     {
-      "titolo": "Premio Archimede 2027 (studiogiochi): giuria preliminare al lavoro, cerimonia finale indicativamente a Venezia a settembre 2027",
-      "fonte": "studiogiochi.com (sito ufficiale)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-01",
+      "titolo": "Board Game Research Meeting 2026 all'Università di Milano",
+      "fonte": "bgrm.di.unimi.it (programma)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-05-21",
       "paese": "Italia",
       "categoria": "fiera/evento",
-      "brief": "Lo storico concorso italiano per prototipi inediti organizzato da studiogiochi segnala che il lavoro della giuria preliminare per l'edizione 2027 è in pieno svolgimento, con la cerimonia finale indicata indicativamente a metà settembre 2027 a Venezia. Agli autori partecipanti resta inoltre disponibile uno sconto sul servizio di print-on-demand TambùCreate per produrre il prototipo fisico da inviare in giuria."
+      "brief": "Il BGRM, incontro accademico italiano dedicato alla ricerca sui giochi da tavolo ospitato dall'Università degli Studi di Milano, ha aggiornato il proprio programma a fine maggio 2026. È un ambiente meno noto ai designer commerciali ma utile come ponte tra ricerca universitaria su meccaniche e game design e industria editoriale, specie per chi lavora su giochi educativi o seri."
+    },
+    {
+      "titolo": "Asmodee Italia: otto titoli in uscita nel catalogo di dicembre",
+      "fonte": "corrierenerd.it, dungeondice.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "paese": "Italia",
+      "categoria": "catalogo",
+      "brief": "Asmodee Italia ha scaglionato otto uscite tra il 4 e il 18 dicembre 2026, tra cui Whirly Derby e la seconda edizione di Zombicide. Le fonti di distribuzione non concordano del tutto sulle date esatte, ma il quadro confirma che il principale distributore/editore in Italia continua a far coincidere il grosso del catalogo natalizio con la prima metà di dicembre, finestra chiave per chi osserva i ritmi commerciali del settore."
     }
   ]
 }

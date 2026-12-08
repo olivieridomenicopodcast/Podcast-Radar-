@@ -1,137 +1,137 @@
 {
-  "generato_il": "2026-12-07",
+  "generato_il": "2026-12-08",
   "notizie": [
     {
-      "titolo": "Spotify Wrapped 2026 Italia: Elisa True Crime podcast più ascoltato per il quarto anno, terzo Stefano Nazzi",
-      "fonte": "Spotify, ripreso da Forbes Italia, Geopop, Rockit.it",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-12-02",
-      "mercato": "Italia",
-      "brief": "Lo Spotify Wrapped 2026, uscito il 2 dicembre, confirma il dominio del true crime in Italia: Elisa True Crime di Elisa De Marco resta il podcast più ascoltato per il quarto anno consecutivo, con Indagini di Stefano Nazzi al terzo posto. Il genere continua a trainare gli ascolti podcast italiani più di qualsiasi altro.",
-      "angoli_contenuto": [
-        "Perché il true crime vince sempre in Italia e cosa puoi rubare al genere anche se fai altro",
-        "Cosa ha in comune la struttura di Elisa True Crime con un episodio che funziona",
-        "Restare primi per 4 anni in un mercato che cambia ogni stagione: cosa vuol dire davvero"
-      ],
-      "hook_tiktok": [
-        "Fai un podcast che non è true crime? Spotify Wrapped ti ricorda ogni anno chi comanda in Italia.",
-        "Hai mai sentito parlare di Elisa True Crime? È prima da 4 anni, e no, non è fortuna.",
-        "Se il tuo episodio parte forte e poi si sfalda, guarda come lo tengono in piedi i podcast true crime che restano in classifica."
-      ]
-    },
-    {
-      "titolo": "In Italia 18,5 milioni di ascoltatori di podcast nel 2026, secondo NielsenIQ per Audible",
-      "fonte": "NielsenIQ per Audible, presentato al Festival del Podcasting, ripreso da ItaliaOggi, Il Sole 24 Ore, Libero",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-10-02",
-      "mercato": "Italia",
-      "brief": "Al Festival del Podcasting di Milano (2-3 ottobre), una ricerca NielsenIQ commissionata da Audible ha stimato 18,5 milioni di ascoltatori di podcast in Italia, in crescita del 3% sull'anno precedente e dell'80% dal 2018. Gli italiani ascoltano in media 5 volte al mese, per circa 27 minuti a sessione.",
-      "angoli_contenuto": [
-        "Il mercato italiano del podcast continua a crescere: cosa significa per chi vuole partire proprio ora",
-        "27 minuti a sessione è la media: quanto deve durare davvero un episodio per questo pubblico",
-        "Perché i numeri italiani restano piccoli rispetto a UK/USA, e cosa dice sul potenziale ancora libero"
-      ],
-      "hook_tiktok": [
-        "Pensi che in Italia nessuno ascolti podcast? 18,5 milioni di persone direbbero il contrario.",
-        "Hai paura che sia tardi per iniziare un podcast in Italia nel 2026? I numeri dicono che il pubblico sta ancora crescendo.",
-        "27 minuti a sessione è la media italiana: se il tuo episodio dura un'ora e mezza, forse è il caso di parlarne."
-      ]
-    },
-    {
-      "titolo": "Spreaker nel mirino: migliaia di podcast copiati e monetizzati senza permesso, poi l'impegno a fermarli",
-      "fonte": "Podnews (inchiesta originale), ripreso da Signal/The Podosphere, Tutkit.com",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-10-27",
-      "mercato": "Italia",
-      "brief": "Un'inchiesta di Podnews ha trovato 1.778 show copiati su Spreaker tramite semplice import RSS da account gratuiti, senza verifica dei diritti e monetizzati in poche ore (la piattaforma trattiene fino al 41% dei ricavi pubblicitari). Spreaker è l'hosting più usato dai podcaster italiani: dopo le pressioni, Triton Digital (sua proprietaria) e altri host come RSS.com, Transistor e RedCircle si sono impegnati, il 9-10 novembre, a seguire un nuovo Codice di migrazione per bloccare le copie non autorizzate.",
-      "angoli_contenuto": [
-        "Se usi Spreaker, controlla se il tuo show è stato copiato: come farlo in due minuti",
-        "Cosa significa questa storia per chi sta scegliendo dove ospitare il proprio podcast nel 2026",
-        "Il problema non è solo Spreaker: come proteggere il tuo feed RSS da chiunque voglia clonarlo"
-      ],
-      "hook_tiktok": [
-        "Usi Spreaker per il tuo podcast? Controlla subito se qualcuno ti ha copiato e ci guadagna sopra.",
-        "Hai mai pensato che il tuo feed RSS fosse al sicuro? Un'inchiesta dice che bastano due minuti per clonarlo.",
-        "Scegli l'hosting del podcast come scegli una password: se è troppo comodo per tutti, forse è il problema."
-      ]
-    },
-    {
-      "titolo": "Apple Podcasts lancia Replay e pubblica le classifiche 2026: Crime Junkie supera Joe Rogan negli USA",
-      "fonte": "Apple Newsroom, confermato da MacDailyNews, PPC Land, AppleWorld Today, Podnews",
+      "titolo": "Spotify lancia il Wrapped for Creators 2026: la pagella del tuo podcast",
+      "fonte": "Spotify for Creators (pagina di supporto ufficiale); ripreso da tutkit.com",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
+      "data_fatto": "2026-12-02",
+      "mercato": "Internazionale",
+      "brief": "Il 2 dicembre Spotify ha pubblicato il Wrapped for Creators 2026, il riepilogo annuale dei dati di ascolto per chi pubblica podcast sulla piattaforma. Compare solo se lo show è distribuito su Spotify, ha almeno 3 streaming da 60+ secondi e 3 ascoltatori distinti, e il creator ha un account Spotify for Creators attivo. Con pochi dati, alcune sezioni restano vuote.",
+      "angoli_contenuto": [
+        "Come leggere il Wrapped per capire se il tuo podcast sta davvero crescendo o solo sembra",
+        "Il Wrapped come contenuto social pronto all'uso per chiudere l'anno",
+        "Cosa significa se il tuo Wrapped esce 'vuoto' in alcune sezioni: un check-up sincero sullo show"
+      ],
+      "hook_tiktok": [
+        "Hai controllato il Wrapped del tuo podcast e ti è uscito mezzo vuoto? Non è un bug, è un responso.",
+        "Hai meno di 3 ascoltatori fissi su Spotify? Il tuo Wrapped 2026 te lo dice senza pietà.",
+        "Hai aperto Spotify for Creators oggi solo per curiosità? Ecco cosa guardare prima di deprimerti o esaltarti."
+      ]
+    },
+    {
+      "titolo": "Apple Podcasts lancia 'Replay '26', il riepilogo annuale di ascolto",
+      "fonte": "Apple Newsroom; ripreso da 9to5Mac e MacRumors",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
       "data_fatto": "2026-11-30",
       "mercato": "Internazionale",
-      "brief": "Apple Podcasts ha pubblicato le classifiche di fine anno 2026 (Top Shows, la nuova Top Video Shows, Top New Shows) e ha lanciato Replay, il riepilogo personalizzato in stile Spotify Wrapped, pensato per essere condiviso sui social. Nella classifica generale USA Crime Junkie ha superato The Joe Rogan Experience, segno che il true crime continua a spingere l'ascolto anche fuori dall'Italia.",
+      "brief": "A fine novembre Apple ha introdotto Replay '26 nella tab Home di Apple Podcasts, il primo riepilogo annuale di ascolto sul modello di Apple Music Replay: tempo totale, show e categorie preferite, con grafiche condivisibili. Resta attiva anche una classifica di fine anno nella tab New, diversa per ogni paese.",
       "angoli_contenuto": [
-        "Perché le classifiche di fine anno contano più per l'algoritmo che per il tuo ego",
-        "Cosa insegna il sorpasso di Crime Junkie su Rogan sui generi che tirano davvero",
-        "Replay come strumento di marketing gratuito per il tuo show: come sfruttarlo prima che lo facciano tutti"
+        "Perché conviene screenshottare e condividere il proprio Replay come promozione gratuita del tuo show",
+        "Cosa dicono le classifiche di fine anno sui gusti degli ascoltatori nella tua nicchia",
+        "Come usare i dati di fine anno delle piattaforme per capire quali format stanno davvero funzionando"
       ],
       "hook_tiktok": [
-        "Hai passato l'anno a invidiare Joe Rogan? Buone notizie, ora lo batte pure Crime Junkie.",
-        "Se il tuo podcast non è true crime, siediti: c'è una classifica che non ti piacerà.",
-        "Apple ti regala la pagella dell'anno e la chiama Replay: spoiler, la guarderanno comunque meno di Spotify Wrapped."
+        "Hai appena visto il tuo Replay su Apple Podcasts? Guarda quante ore hai ascoltato prima di spaventarti.",
+        "Ascolti podcast da Apple e non sapevi che hai anche tu un Wrapped? Si chiama Replay, e dice tutto.",
+        "Vuoi sapere cosa ascolta davvero la gente a dicembre? La classifica di fine anno di Apple è lì, gratis."
       ]
     },
     {
-      "titolo": "Acast: il 63% degli ascoltatori inizia un episodio in un formato e lo finisce in un altro",
-      "fonte": "Acast (Podcast Pulse 2026), confermato da Podnews, turi2.de, Netinfluencer, eMarketer, gensdinternet.fr",
+      "titolo": "Podimo acquisisce la tedesca CampfireFM e raccoglie 31 milioni di euro",
+      "fonte": "StartupRise, Podnews, Dealroom",
       "affidabilita": "Secondaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-10-08",
+      "voto_in_target": 4,
+      "data_fatto": "2026-12-04",
       "mercato": "Internazionale",
-      "brief": "Lo studio Podcast Pulse 2026 di Acast, realizzato dalla società di ricerca Differentology su 4.300 persone in 13 mercati, dice che il 63% degli ascoltatori comincia un episodio in un formato (audio o video) e lo finisce nell'altro, e che il 78% consuma podcast in almeno due formati diversi. La versione francese dello studio, confermata da più testate l'8 ottobre 2026, riporta addirittura l'82% di ascolto misto audio/video.",
+      "brief": "Il 4 dicembre è diventata pubblica l'acquisizione, da parte di Podimo (Copenaghen), della berlinese CampfireFM, startup che costruisce strumenti di community per i podcast. Podimo ha anche raccolto altri 31 milioni di euro dagli azionisti esistenti: è la sua quinta acquisizione e la seconda in Germania nell'anno.",
       "angoli_contenuto": [
-        "Smetti di scegliere tra audio e video: il pubblico lo fa già per conto tuo",
-        "Cosa significa questo dato per chi pubblica solo su Spotify senza mai girare video",
-        "Come leggere questi numeri senza farti prendere dal panico da format"
+        "Cosa fanno davvero i tool di community building per podcast e perché le piattaforme ci investono",
+        "Il consolidamento del mercato podcast europeo e cosa significa per chi fa tutto da indipendente",
+        "Come costruire una community vera attorno al proprio show senza aspettare che lo faccia una piattaforma"
       ],
       "hook_tiktok": [
-        "Hai litigato per mesi se fare il podcast solo audio o anche video? Il pubblico ha già deciso per te.",
-        "Se pensi che la gente guardi o ascolti e basta, questo dato ti smentisce in una riga.",
-        "Fai ancora solo audio nel 2026? Secondo Acast la maggioranza del pubblico cambia formato a metà episodio."
+        "Pensi che il tuo podcast sia solo audio da ascoltare? Le piattaforme stanno comprando aziende che dicono il contrario.",
+        "Hai mai pensato a una community vera per il tuo podcast, non solo follower? Qualcuno ci ha appena investito 31 milioni.",
+        "Segui il mercato podcast europeo? C'è stata un'altra acquisizione, e conviene saperlo anche se registri da solo in cameretta."
       ]
     },
     {
-      "titolo": "YouTube aggiunge le Shorts Series e homepage generate con prompt per i podcast",
-      "fonte": "YouTube/Google Blog (evento Made on YouTube 2026), ripreso da 9to5Google, TubeFilter",
+      "titolo": "YouTube aggiorna gli strumenti per i podcast: Shorts a stagioni, clip AI, Auto Speed per Premium",
+      "fonte": "Blog YouTube ('Made on YouTube'); ripreso da TechCrunch e 9to5Google",
       "affidabilita": "Primaria",
-      "voto_in_target": 6,
+      "voto_in_target": 8,
       "data_fatto": "2026-09-23",
       "mercato": "Internazionale",
-      "brief": "All'evento Made on YouTube 2026, YouTube ha annunciato le Shorts Series, per raggruppare le clip in stagioni ed episodi invece che lasciarle sparse, e homepage generate da prompt testuali tipo \"podcast divertenti per il mio tragitto di 30 minuti\". È in programma anche un pilot di doppiaggio automatico dal vivo per l'inizio del 2027.",
+      "brief": "All'evento Made on YouTube, YouTube ha presentato nuovi strumenti per i podcaster: un sistema AI che trasforma gli episodi (anche solo audio) in clip e Shorts, la possibilità di organizzare gli Shorts in stagioni ed episodi, e 'Your podcast lineup' con riepiloghi settimanali curati. Per Premium è arrivato anche Auto Speed, che adatta la velocità di riproduzione in automatico.",
       "angoli_contenuto": [
-        "Come trasformare le clip del tuo podcast in una serie invece che in post sparsi nel feed",
-        "Cosa significa la ricerca 'conversazionale' per la scopribilità del tuo show",
-        "Doppiaggio automatico in arrivo nel 2027: opportunità reale o scorciatoia che suona finta"
+        "Come sfruttare il taglio automatico in clip per smettere di tagliare a mano ogni episodio",
+        "Perché organizzare gli Shorts come una serie cambia la scoperta del tuo show su YouTube",
+        "Cosa significa Auto Speed per come la gente ascolta davvero i podcast, e perché conviene mixare pensando a questo"
       ],
       "hook_tiktok": [
-        "Le tue clip spariscono nel nulla dopo un giorno? YouTube ora ti lascia raggrupparle in stagioni.",
-        "Se cerchi ancora i podcast per nome su YouTube, sappi che la gente comincia a chiederlo a voce come a un amico.",
-        "Il doppiaggio automatico dal vivo arriva nel 2027: tra un anno il tuo accento potrebbe non essere più un problema. O forse sì."
+        "Passi ancora ore a tagliare clip dal tuo episodio a mano? YouTube ora lo fa (quasi) da solo.",
+        "Pubblichi Shorts a caso senza un filo che li lega? YouTube ti sta dicendo di trattarli come una serie vera.",
+        "Hai mixato il tuo episodio pensando alla velocità normale? Un sacco di gente lo ascolta più veloce, e ora è automatico."
       ]
     },
     {
-      "titolo": "Descript aggiorna l'editor con testo animato automatico e layout generati dall'IA sul tuo brand",
-      "fonte": "Descript (blog e changelog ufficiale)",
+      "titolo": "Adobe Podcast Premium smette di esistere da solo: confluisce nel piano Firefly Pro",
+      "fonte": "Adobe Help (FAQ ufficiale su Adobe Podcast Premium)",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-11-03",
+      "data_fatto": "2026-08-30",
       "mercato": "Internazionale",
-      "brief": "L'ultimo aggiornamento di Descript, pubblicato a inizio novembre, introduce Animate Text per titoli animati in stile kinetic typography, Generative Layouts che costruisce pacchetti di grafica partendo da loghi e colori del tuo brand, e le nuove Underlord Skills per automatizzare compiti di editing ricorrenti.",
+      "brief": "Dal 30 agosto 2026 Adobe Podcast Premium non si acquista più come piano separato: chi si abbona oggi passa a Firefly Pro, che include comunque le funzioni audio come Enhance Speech. Chi aveva già Premium attivo prima di quella data mantiene l'accesso secondo i termini precedenti.",
       "angoli_contenuto": [
-        "Vale la pena affidare la grafica delle clip all'IA di Descript o meglio farla a mano",
-        "Come usare i layout generati per velocizzare i social cut senza perdere coerenza di brand",
-        "Cosa cambia davvero nel workflow quotidiano di un editor con le Underlord Skills"
+        "Cosa cambia in pratica per chi usa Enhance Speech per pulire l'audio dei principianti",
+        "Il trend delle app audio singole che finiscono dentro suite AI più grandi, e cosa significa per i prezzi",
+        "Guida rapida su cosa controllare prima di rinnovare un abbonamento a uno strumento audio"
       ],
       "hook_tiktok": [
-        "Perdi ore a fare le scritte animate per le clip social? Ora Descript te le genera da sola.",
-        "Hai un logo e due colori buttati lì nel progetto? L'IA di Descript ora ti costruisce la grafica partendo da quelli.",
-        "Se editi ancora ogni clip identica alla precedente a mano, forse è ora di lasciare che lo faccia l'IA per te."
+        "Usi Adobe Podcast per pulire l'audio dei tuoi ospiti? Da fine agosto quel piano da solo non esiste più.",
+        "Hai un abbonamento Adobe Podcast Premium attivo? Controlla bene cosa ti rinnova prima che ti cambino piano senza avvisarti.",
+        "Pensavi che 'Enhance Speech' fosse un prodotto a parte? Ora è un pezzo di una suite più grande, e costa diverso."
+      ]
+    },
+    {
+      "titolo": "Il Festival del Podcasting di Milano compie 10 anni e certifica 18,5 milioni di ascoltatori in Italia",
+      "fonte": "Il Foglio, ItaliaOggi, Libero, Festival del Podcasting",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-10-02",
+      "mercato": "Italia",
+      "brief": "Il 2 e 3 ottobre il Festival del Podcasting è tornato a Milano per la decima edizione, con una prima giornata dedicata all'industria e il debutto del Premio Audioboost per il miglior branded podcast. In quell'occasione sono stati diffusi i dati di una ricerca NielsenIQ per Audible: 18,5 milioni di italiani hanno ascoltato almeno un podcast nell'ultimo anno, con una media di 5 ascolti al mese da circa 27 minuti.",
+      "angoli_contenuto": [
+        "Cosa dice la crescita degli ascolti italiani su chi, oggi, può davvero partire con un podcast",
+        "Il branded podcast come nuova frontiera: cosa imparare dal Premio Audioboost per chi lavora con aziende",
+        "Il festival come termometro di cosa interessa davvero all'industria podcast italiana quest'anno"
+      ],
+      "hook_tiktok": [
+        "Pensi che in Italia nessuno ascolti podcast? Sono 18,5 milioni, e il numero continua a salire.",
+        "Lavori con aziende che vogliono un podcast 'corporate'? Ora c'è pure un premio dedicato, e conviene saperlo.",
+        "Vuoi sapere se è il momento giusto per lanciare il tuo show in italiano? I dati del Festival di Milano dicono di sì."
+      ]
+    },
+    {
+      "titolo": "Spotify a Milano: in Italia i video podcast sono quasi raddoppiati in un anno (+97%)",
+      "fonte": "Askanews; ripreso da Unione Sarda e La Voce di New York",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-10-20",
+      "mercato": "Italia",
+      "brief": "Il 20 ottobre, all'evento Spotify NEXT e Video Podcast Club al Teatro Elfo Puccini di Milano, Spotify ha presentato dati secondo cui il tempo di visione dei video podcast in Italia è cresciuto del 97% in un anno, con gli utenti mensili che guardano video oltre il 40% in più rispetto a prima. L'Italia viene indicata come sesto mercato per adozione del video podcast, e la crescita è collegata al nuovo Spotify Partner Program per i creator.",
+      "angoli_contenuto": [
+        "Perché oggi, in Italia, non puoi più pensare al tuo podcast come 'solo audio' se vuoi crescere",
+        "Cosa significa in pratica attrezzarsi per registrare anche video, pure con un budget base",
+        "Come il Partner Program apre a forme di monetizzazione diverse per chi fa video podcast in italiano"
+      ],
+      "hook_tiktok": [
+        "Registri ancora solo audio e pensi che in Italia vada bene così? Il video podcast qui è quasi raddoppiato in un anno.",
+        "Hai una webcam che prende polvere vicino al microfono? In Italia sempre più gente i podcast li guarda, non solo li ascolta.",
+        "Pensi che il video sia roba solo per i grandi show americani? A Milano hanno appena detto che l'Italia cresce più della media."
       ]
     }
   ]

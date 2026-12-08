@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-07",
+  "generato_il": "2026-12-08",
   "notizie": [
     {
-      "titolo": "ARRL 160-Meter Contest: edizione 2026 appena conclusa",
-      "fonte": "ARRL Contest Calendar / DXZone",
+      "titolo": "ARRL Solar Update: attivita solare bassa, HF ancora sfruttabili nonostante un piccolo disturbo geomagnetico",
+      "fonte": "ARRL (The ARRL Solar Update)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "L'ARRL 160-Meter Contest (solo CW) si è svolto dalle 22:00 UTC di venerdì 4 dicembre alle 15:59 UTC di domenica 6 dicembre 2026, come da regolamento ufficiale ARRL (primo weekend pieno di dicembre). I log vanno inviati online entro 7 giorni dalla fine della gara tramite la web app ARRL."
+      "brief": "L'ultimo bollettino ARRL segnala attivita solare bassa e in previsione stabile per la settimana, con l'Australian Space Weather Forecasting Centre che prevede condizioni HF nella norma salvo un possibile peggioramento il 4 dicembre per attivita geomagnetica. L'indice planetario A previsto per il 4-10 dicembre scende gradualmente da 25 a 5, segno di un rientro verso condizioni piu tranquille dopo il disturbo di inizio mese."
     },
     {
-      "titolo": "ARRL 10-Meter Contest 2026 in arrivo il 12-13 dicembre",
+      "titolo": "NOAA SWPC: watch per tempesta geomagnetica G1 a inizio dicembre, impatti su HF nei giorni successivi",
+      "fonte": "NOAA Space Weather Prediction Center (messaggio WATA20-1142)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-02",
+      "brief": "Il 2 dicembre NOAA SWPC ha emesso un watch per tempesta geomagnetica di categoria G1 (minore) con effetti previsti per il 4 e 5 dicembre. Un bollettino SIDC del 4 dicembre confermava condizioni salite a livello 'unsettled' (Kp 3+) tra le 03:00 e le 09:00 UTC, utile per chi pianifica DX in bassa frequenza nei giorni di instabilita."
+    },
+    {
+      "titolo": "DXpedition VK9XY a Christmas Island (VK9) in chiusura il 4 dicembre",
+      "fonte": "DXZone / gruppo YOTA",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "La DXpedition VK9XY a Christmas Island, organizzata dal gruppo YOTA, si e conclusa il 4 dicembre dopo settimane di attivita dal 16 novembre. Per chi non ha agganciato l'entita nei giorni finali resta comunque una pista interessante da seguire sui log e sulle QSL in uscita nelle prossime settimane."
+    },
+    {
+      "titolo": "ARRL 160-Meter Contest appena concluso (4-6 dicembre)",
+      "fonte": "ARRL Contest Calendar",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-06",
+      "brief": "Si e chiuso nel weekend l'ARRL 160-Meter Contest, andato in onda dalle 22:00 UTC di venerdi 4 dicembre fino alle 16:00 UTC di domenica 6 dicembre. I risultati ufficiali non arriveranno prima di diversi mesi (le edizioni precedenti sono state pubblicate su QST solo l'anno successivo), ma vale la pena confrontare i log informali che già circolano tra gli operatori di top band."
+    },
+    {
+      "titolo": "ARRL 10-Meter Contest in arrivo il 12-13 dicembre",
       "fonte": "ARRL Contest Calendar",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-12",
-      "brief": "Il prossimo grande contest HF è l'ARRL 10-Meter Contest, in calendario dalle 00:00 UTC di sabato 12 alle 23:59 UTC di domenica 13 dicembre 2026. Dal 30 settembre 2026 l'ARRL accetta solo invio log online; nell'edizione 2024 erano stati registrati oltre 2,03 milioni di collegamenti su 6.661 log, segno dell'interesse crescente per questo contest adatto anche ai Technician."
+      "brief": "Il prossimo weekend (12-13 dicembre) si tiene l'ARRL 10 Meter Contest, dalle 0000 UTC di sabato alle 2359 UTC di domenica. Con l'attivita solare bassa ma non nulla resta probabile una finestra di propagazione sporadic-E, quindi utile prepararsi con antenne e radio pronte per i 10 metri."
     },
     {
-      "titolo": "Stew Perry Topband Challenge: data dicembre da confermare",
-      "fonte": "DXZone (calendario contest)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-26",
-      "brief": "La pagina generale di DXZone indica la prossima edizione dello Stew Perry Topband Challenge (160 metri) per il weekend 26-27 dicembre 2026 (15:00-15:00 UTC), ma la pagina dedicata all'edizione 2026 del sito, aggiornata a luglio, riporta ancora una data di ottobre non coerente. Data da verificare sul regolamento ufficiale prima di operare."
-    },
-    {
-      "titolo": "ARRL Solar Update: flusso solare in lieve ripresa a inizio dicembre",
-      "fonte": "ARRL News - The ARRL Solar Update #50 (analisi di F. K. Janda, OK1HH)",
+      "titolo": "Kenwood lancia i nuovi dual-band TM-D750S e TM-D750 con APRS e D-STAR via WLAN integrato",
+      "fonte": "JVCKENWOOD (comunicato stampa ufficiale)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-20",
-      "brief": "L'ultimo bollettino ARRL disponibile (edizione 50) descrive un'attività solare moderata secondo NOAA/SWPC, con flusso solare tra 100 e 130 sfu. Il commento di OK1HH prevede un aumento dell'attività solare nei primi dieci giorni di dicembre 2026, seguito da un calo a metà mese: è la previsione di propagazione HF più recente che copre la finestra attuale."
+      "data_fatto": "2026-07-30",
+      "brief": "JVCKENWOOD ha annunciato i nuovi ricetrasmettitori mobili digitali dual-band 144/430 MHz TM-D750S e TM-D750, con supporto APRS, D-STAR e una WLAN integrata per la modalita D-STAR diretta. I modelli sono stati mostrati all'Ham Fair 2026 di Tokyo (29-30 agosto) e restano, al momento, l'ultima vera novita hardware rilevante della casa per il mercato amatoriale, con disponibilita e prezzo USA non ancora confermati."
     },
     {
-      "titolo": "Conclusa la DX-pedition VK9XY a Christmas Island",
-      "fonte": "DXZone, Wireless Institute of Australia, bollettino 425 DX News",
+      "titolo": "Italia: ancora aperta la partita sulla revisione della normativa tecnica radioamatoriale (Allegato 26)",
+      "fonte": "MIMIT (consultazione pubblica)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il Pacific Islands DXpedition Group, in collaborazione con il progetto Youth on the Air, ha attivato Christmas Island (OC-002) come VK9XY dal 16 novembre al 4 dicembre 2026, coinvolgendo anche 30-40 operatori giovani da remoto via rete NexGenRiB2. QSL manager M0OXO via OQRS; non ancora disponibili i dati finali sul numero di collegamenti."
-    },
-    {
-      "titolo": "Hamlib: corretta una vulnerabilità critica in rigctld, sviluppo verso la versione 5",
-      "fonte": "SourceForge (mailing list Hamlib-developer/commits), FreeBSD ports",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-21",
-      "brief": "La libreria open source Hamlib, usata per il controllo remoto di ricetrasmettitori e SDR, è arrivata alla versione 4.7.2 risolvendo un buffer overflow nello stack di rigctld (CVE-2026-54634) e aggiornando le routine per Icom IC-7600/IC-7610. Gli snapshot di sviluppo del ramo principale, attivi almeno fino a fine ottobre 2026, indicano lavori in corso verso la futura versione 5.0."
-    },
-    {
-      "titolo": "Radioamatori: proposta per il CW patrimonio UNESCO e riconferma alla guida ITU",
-      "fonte": "Amateur Radio Newsline (sintesi HamDaily, settimana del 27 novembre 2026)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-27",
-      "brief": "Il notiziario Amateur Radio Newsline riporta un'iniziativa per far riconoscere il Codice Morse come patrimonio culturale immateriale UNESCO e la riconferma di Doreen Bogdan-Martin, KD2JTX, come Segretario Generale dell'ITU. Nella stessa settimana due brillamenti solari di classe M dalla regione attiva 4578 hanno spinto l'attività solare a livelli moderati, con rapido ritorno a condizioni più tranquille secondo SWPC."
+      "data_fatto": "2025-05-29",
+      "brief": "Il Ministero delle Imprese e del Made in Italy aveva aperto a maggio 2025 una consultazione pubblica sulle modifiche all'Allegato 26 del Codice delle comunicazioni elettroniche, che disciplina tecnicamente l'attivita radioamatoriale in Italia. A oggi non risulta pubblicato l'esito della consultazione né un decreto di adozione: una pratica da tenere d'occhio per chi segue gli aggiornamenti normativi italiani sulle stazioni amatoriali."
     }
   ]
 }

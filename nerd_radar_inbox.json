@@ -1,53 +1,61 @@
 {
-  "generato_il": "2026-12-07",
+  "generato_il": "2026-12-08",
   "notizie": [
     {
-      "titolo": "Monster Hunter Wilds arriva su Nintendo Switch 2",
-      "fonte": "Capcom / Nintendo (comunicato ufficiale), ripreso da Gematsu e RPGSite",
+      "titolo": "The Game Awards 2026: confermata la data, il 10 dicembre al Peacock Theater",
+      "fonte": "Multiplayer.it / Gematsu",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Capcom ha lanciato Monster Hunter Wilds su Nintendo Switch 2 il 4 dicembre 2026, con tutti i contenuti dei Title Update già inclusi, supporto al multiplayer locale e al cross-play con PS5, Xbox e PC. L'espansione Ascendance arriverà su tutte le piattaforme nel corso del 2027.",
-      "tipo": "videogioco"
-    },
-    {
-      "titolo": "PAX Unplugged 2026 torna a Filadelfia",
-      "fonte": "GamingTrend, Bleeding Cool, PocketGamer.biz",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-06",
-      "brief": "La fiera dedicata ai giochi da tavolo PAX Unplugged si è svolta al Pennsylvania Convention Center di Filadelfia dal 4 al 6 dicembre 2026, con espositori come Wizards of the Coast, Games Workshop, Cephalofair Games e Asmodee e un keynote di Isaac Childres (Gloomhaven).",
+      "data_fatto": "2026-12-10",
+      "brief": "The Game Awards 2026 si terranno il 10 dicembre al Peacock Theater di Los Angeles (notte tra il 10 e l'11 in Italia). Disney ha confermato che porterà annunci e sorprese legate ad alcuni dei suoi videogiochi più attesi, senza però svelare i titoli coinvolti.",
       "tipo": "fiera"
     },
     {
-      "titolo": "Penny Arcade annuncia un secondo PAX Unplugged a Houston",
-      "fonte": "Comunicato stampa Penny Arcade/ReedPop, ripreso da Bleeding Cool e GameDev.net",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-06",
-      "brief": "In coincidenza con l'edizione di Filadelfia, gli organizzatori di PAX hanno annunciato un nuovo evento gemello, PAX Unplugged Houston, dedicato a giochi di carte e da tavolo e in programma per il 2027. Sarebbe la prima espansione della manifestazione fuori da Filadelfia.",
+      "titolo": "Milan Games Week & Cartoomics 2026 chiude con oltre 130.000 visitatori, annunciate le date 2027",
+      "fonte": "Il Sole 24 Ore / Affaritaliani / Multiplayer.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-29",
+      "brief": "L'edizione 2026 della fiera milanese (27-29 novembre, Fiera Milano) ha superato i 130.000 visitatori tra videogiochi, fumetti e cultura pop. Gli organizzatori hanno già fissato la prossima edizione dal 26 al 28 novembre 2027.",
       "tipo": "fiera"
     },
     {
-      "titolo": "Song of the Wildkin mostrato a PAX Unplugged, campagna di crowdfunding nel 2027",
-      "fonte": "GamingTrend",
+      "titolo": "Gamescom 2027 avrà luogo dal 23 al 29 agosto a Colonia",
+      "fonte": "Instant Gaming News / trade.gov / Insider Gaming",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-30",
+      "brief": "Al termine di Gamescom 2026 (368.000 visitatori, oltre 36.000 operatori) Koelnmesse ha confermato le date dell'edizione 2027: 23-29 agosto, con apertura al pubblico dal 26 al 29. L'Opening Night Live si sposterà alla LANXESS Arena, raddoppiando la capienza a oltre 10.000 persone.",
+      "tipo": "fiera"
+    },
+    {
+      "titolo": "Lucca Comics & Games chiude l'edizione dei 60 anni e annuncia le date 2027",
+      "fonte": "SenalNews",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-02",
+      "brief": "Alla chiusura della 60esima edizione (28 ottobre - 1 novembre 2026, circa 800.000 visitatori) gli organizzatori hanno annunciato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1 novembre 2027.",
+      "tipo": "fiera"
+    },
+    {
+      "titolo": "Carcassonne Labyrinth, il crossover Ravensburger x Hans im Glück, arriva in negozio a dicembre",
+      "fonte": "ICv2",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-06",
-      "brief": "Lo studio indipendente Boken Games ha presentato a PAX Unplugged 2026 il nuovo gioco da tavolo cooperativo di esplorazione Song of the Wildkin, ancora in sviluppo, con una campagna di crowdfunding e la relativa uscita previste per il 2027.",
+      "data_fatto": "2026-12-05",
+      "brief": "Il gioco da tavolo che unisce i mondi di Carcassonne e Labyrinth (Ravensburger e Hans im Glück) entra in distribuzione retail a dicembre 2026. È un esempio interessante di come i publisher stiano mescolando marchi storici per attirare sia i fan del gestionale che quelli del party game.",
       "tipo": "gioco da tavolo"
     },
     {
-      "titolo": "Xbox Game Pass, prima ondata di dicembre 2026",
-      "fonte": "Xbox Wire, ripreso da PureXbox, WindowsReport e Thurrott",
+      "titolo": "Assassin's Creed: Animus di Mantic Games in uscita l'11 dicembre",
+      "fonte": "ICv2",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
-      "brief": "Microsoft ha confermato la prima tranche di titoli in arrivo su Xbox Game Pass per dicembre 2026, tra cui The Grinch 2: Saving Christmas e The Precinct (disponibili dall'8 dicembre), insieme ad alcuni DLC Bethesda inclusi per la prima volta nell'abbonamento. Sono previste anche uscite dal catalogo in due scaglioni nel mese.",
-      "tipo": "videogioco"
+      "data_fatto": "2026-12-11",
+      "brief": "Mantic Games porta in negozio il gioco da tavolo tratto dalla saga Assassin's Creed, con quattro assassini giocabili e plance legate a epoche diverse della serie videoludica. Confirma il trend dei giochi da tavolo derivati da grandi IP videoludiche.",
+      "tipo": "gioco da tavolo"
     },
     {
-      "titolo": "Milan Games Week & Cartoomics, già fissate le date 2027",
-      "fonte": "Il Sole 24 Ore",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-29",
-      "brief": "Al termine dell'edizione 2026 (27-29 novembre, oltre 130.000 visitatori), gli organizzatori hanno comunicato che la prossima Milan Games Week & Cartoomics si terrà dal 26 al 28 novembre 2027, sempre a Fiera Milano (Rho).",
-      "tipo": "fiera"
+      "titolo": "Un avviso di takedown di Take-Two su GitHub rialimenta le voci su GTA 6 PC",
+      "fonte": "Dexerto / PCGamer",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-03",
+      "brief": "Il 3 dicembre il team anti-pirateria di Take-Two ha inviato una notifica di takedown su GitHub che menziona un periodo precedente alla \"commercial release\" PC di GTA 6, letta da alcuni fan come indizio di un porting in arrivo. Né Rockstar né Take-Two hanno confermato alcuna data: resta un'interpretazione, non un annuncio ufficiale.",
+      "tipo": "videogioco"
     }
   ]
 }
