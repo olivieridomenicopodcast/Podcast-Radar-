@@ -1,122 +1,185 @@
 {
-  "generato_il": "2026-12-08",
+  "generato_il": "2026-12-09",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce Cocktail Games (Bomb Busters, Trio)",
-      "fonte": "globaltoynews.com, Spielwarenmesse eG, dealroom.co",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "Asmodee ha annunciato il 1 dicembre 2026 l'acquisizione di Cocktail Games, lo studio francese dietro Bomb Busters e Trio: circa 10 milioni di euro di fatturato nei 12 mesi fino a giugno 2026 e margini sopra la media del gruppo. È l'ennesimo tassello della strategia di buyout di Asmodee dopo ATM Gaming (chiusa ad aprile 2026) e segnala che il gruppo continua a consolidare piccoli studi ad alta marginalità invece di limitarsi a distribuirli."
+      "titolo": "Rebirth di Reiner Knizia vince il Gioco dell'Anno 2026 a Lucca Comics & Games",
+      "fonte": "SpazioGames; Gus&Co",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-29",
+      "paese": "Italia",
+      "categoria": "fiera/evento",
+      "brief": "Al Teatro del Giglio, nella 60ª edizione di Lucca C&G, il tile-game di Knizia (già Kennerspiel des Jahres) si aggiudica anche il premio italiano. Per un designer è un caso interessante di gioco 'doppio vincitore' in mercati diversi, utile per capire cosa premiano le giurie italiane rispetto a quelle tedesche."
     },
     {
-      "titolo": "Wizards of the Coast (Hasbro) acquisisce Hero Forge",
-      "fonte": "icv2.com, nerdist.com, enworld.org",
+      "titolo": "Paolo Mori nominato Board Game Designer of the Year 2026 a Lucca Comics & Games",
+      "fonte": "Gus&Co",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-10-29",
+      "paese": "Italia",
+      "categoria": "persone",
+      "brief": "Il designer italiano (noto per Libertalia, Augustus, Vikings Gone Wild) riceve il riconoscimento alla carriera/annata del festival. Un nome da seguire per chi vuole capire percorsi e scelte editoriali di un autore italiano con uscite internazionali."
+    },
+    {
+      "titolo": "Gioco dell'Anno 2026: 70 titoli in gara da 29 editori, 50 giochi da tavolo e 20 di ruolo",
+      "fonte": "SpazioGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-29",
+      "paese": "Italia",
+      "categoria": "catalogo",
+      "brief": "Finalisti nella categoria gdt: Art Society, Bomb Busters, Echoes of Time, Rebirth e Thunder Road Vendetta. Una fotografia utile del catalogo 2026 degli editori attivi in Italia e di quali generi vengono proposti alle giurie di settore."
+    },
+    {
+      "titolo": "DV Games (ex Ghenos Games) presenta il nuovo logo per i 25 anni del marchio",
+      "fonte": "ICv2 (Jeffrey Dohm-Sanchez)",
       "affidabilita": "Primaria",
+      "data_fatto": "2026-09-16",
+      "paese": "Italia",
+      "categoria": "distribuzione",
+      "brief": "Il CEO Roberto Corbelli presenta il rebrand come l'inizio di un nuovo capitolo per l'editore italiano (nato nel 2001 come daVinci Editrice, entrato poi negli USA via Mayfair Games). Segnale di consolidamento identitario per un player che distribuisce sia in Italia che all'estero."
+    },
+    {
+      "titolo": "COMBO Festival di Pedine, Dadi e Carte: prima edizione a Milano",
+      "fonte": "Mentelocale; Fuorisalone.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-03",
+      "paese": "Italia",
+      "categoria": "fiera/evento",
+      "brief": "Organizzato da Ludo Labo, Studiolabo e Cranio Creations, con il patrocinio del Comune di Milano, il 3-4 ottobre a Morel Milano. Un nuovo formato dedicato al gioco contemporaneo da tenere d'occhio come vetrina per editori indie e autori emergenti."
+    },
+    {
+      "titolo": "'Un gioco da ragazze': installazione dedicata alle game designer al COMBO Festival",
+      "fonte": "Mentelocale",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-03",
+      "paese": "Italia",
+      "categoria": "persone",
+      "brief": "Nell'ambito del COMBO Festival di Milano, un'installazione messa a tema sulle autrici di giochi da tavolo. Segnale di un discorso più ampio sulla rappresentanza femminile nel game design italiano, tema ricorrente anche nei panel di settore."
+    },
+    {
+      "titolo": "Premio Archimede, pubblicato il bando 2027 per autori di giochi inediti",
+      "fonte": "Studio Giochi (bando ufficiale PDF)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-01",
+      "paese": "Italia",
+      "categoria": "concorso",
+      "brief": "Prototipi da spedire entro il 28 febbraio 2027, quota di 60€ a gioco ridotta a 40€ per i socI SAZ e per chi ha avuto un tavolo a IdeaG. Ai finalisti viene chiesto di inviare più copie del prototipo per facilitare la valutazione da parte degli editori: è il canale più diretto per un autore italiano verso il mercato editoriale."
+    },
+    {
+      "titolo": "Play - Il Festival del Gioco di Bologna conferma l'edizione 2026",
+      "fonte": "Opinionated Gamers; viaggiapiccoli.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-05-22",
+      "paese": "Italia",
+      "categoria": "fiera/evento",
+      "brief": "Dal 22 al 24 maggio nel quartiere fieristico di Bologna, una delle fiere generaliste più importanti per editori italiani ed europei. Appuntamento fisso per chi fa scouting di novità e per gli autori che cercano publisher."
+    },
+    {
+      "titolo": "Arezzo Ludica 2026 nello spazio giochi intelligenti e creativi di Arezzo Fiere",
+      "fonte": "La Nazione; allevents.in",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-01-30",
+      "paese": "Italia",
+      "categoria": "fiera/evento",
+      "brief": "Dal 30 gennaio al 1 febbraio, in abbinata con Arezzo Mineral Expo, con area dedicata a giochi da tavolo, torneI, modellismo e costruzioni. Una fiera regionale minore ma utile per editori che vogliono testare pubblico fuori dai grandi hub (Lucca, Bologna, Milano)."
+    },
+    {
+      "titolo": "BGRM 2026 - Board Game Research Meeting all'Università di Milano",
+      "fonte": "Programma ufficiale BGRM (bgrm.di.unimi.it)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-06-11",
+      "paese": "Italia",
+      "categoria": "fiera/evento",
+      "brief": "Incontro accademico italiano dedicato alla ricerca sui giochi da tavolo, con sessioni e chair aggiornati più volte nel corso del 2026. Per un game designer è un ponte raro tra teoria accademica e progettazione pratica, poco frequentato dal pubblico generalista."
+    },
+    {
+      "titolo": "Asmodee acquisisce Cocktail Games, editore francese di party game",
+      "fonte": "ICv2; Dealroom",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "Lo studio (6 dipendenti, circa 10 milioni di euro di fatturato) porta in dote a Asmodee i diritti su Bomb Busters e Sushi Go!, con accesso alla rete distributiva globale del gruppo. Segue l'acquisizione di ATM Gaming di aprile: Asmodee continua a consolidare il segmento party game, un trend da monitorare per chi progetta in quella fascia."
+    },
+    {
+      "titolo": "Wizards of the Coast acquisirà Hero Forge",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-03",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Wizards of the Coast ha firmato il 3 dicembre 2026 l'accordo per acquisire sostanzialmente tutti gli asset di Sky Castle Studios, la società dietro Hero Forge, piattaforma di miniature personalizzate. Chiusura prevista nel primo trimestre 2027; i co-fondatori Teagan Morrison e David Lenna entreranno in Wizards. Per chi progetta giochi è un segnale su come i grandi publisher stiano integrando verticalmente produzione di miniature e personalizzazione legata ai personaggi di gioco."
+      "brief": "La piattaforma online di miniature personalizzate passa sotto l'ombrello WotC, parte della strategia di crescita legata a D&D. Interessante per i designer che lavorano con componentistica fisica/minis: segnale di quanto la personalizzazione digitale stia diventando asset strategico per i grandi publisher."
     },
     {
-      "titolo": "Awaken Realms acquisisce Thundergryph Games, editore di Darwin's Journey",
-      "fonte": "boardgamewire.com, trysignalbase.com",
+      "titolo": "Asmodee esercita la call option e arriva al 100% di Exploding Kittens",
+      "fonte": "Wargamer; ICv2; comunicato Asmodee/Spielwarenmesse",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-06-24",
+      "data_fatto": "2025-12-22",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Prima acquisizione di un altro editore da parte di Awaken Realms, annunciata il 24 giugno 2026: Thundergryph (Darwin's Journey) resta concentrata su design e sviluppo, mentre Awaken Realms si occupa di logistica, produzione, fulfillment e distribuzione globale. Il fondatore Gonzalo Aguirre Bisi diventa game director interno. È un modello interessante per i designer indipendenti: cedere l'operativo pesante a un partner più grande senza perdere la direzione creativa."
+      "brief": "Asmodee rileva il restante 45% e porta a compimento il percorso iniziato nel 2021, con integrazione operativa già avviata e chiusura prevista nella prima metà del 2026. Un caso di studio su come un grande gruppo assorbe un marchio nato da crowdfunding mantenendo il brand riconoscibile."
     },
     {
-      "titolo": "CMON ancora in difficoltà: perdite vicine ai 20 milioni, ritorno al crowdfunding nel 2026",
-      "fonte": "boardgamewire.com",
+      "titolo": "CMON cerca fino a 17,5 milioni di dollari da investitori esterni",
+      "fonte": "BoardGameWire; GodisaGeek",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-03-31",
+      "data_fatto": "2026-09-01",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "CMON, colosso del crowdfunding ludico, ha chiuso l'anno con perdite vicine ai 20 milioni di dollari dopo aver venduto IP chiave come Zombicide (ad Asmodee) e Cthulhu: Death May Die, e dopo il licenziamento di figure chiave del design interno. L'azienda puntava a riprendere nuove campagne di crowdfunding nella seconda metà del 2026. Per chi lavora con editori mid-size è un caso di studio su cosa succede quando un modello basato solo su grandi campagne Kickstarter si rompe."
+      "brief": "Dopo un rights issue andato a vuoto tra gli azionisti esistenti, l'editore parla di 'prolonged structural downturn' nel proprio core business. Segnale d'allarme per chi lavora con editori fortemente dipendenti dal crowdfunding su miniature/minigdt di grande formato."
     },
     {
-      "titolo": "Asmodee: l'ex CEO Stéphane Carville dimezza la propria quota nel gruppo",
-      "fonte": "investgame.net (Weekly Digest #48)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-25",
+      "titolo": "Chaosium sospende il remake crowdfundato di Forbidden Stars dopo la condanna del designer",
+      "fonte": "BoardGameWire",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-16",
       "paese": "Estero",
       "categoria": "persone",
-      "brief": "È emerso il 25 novembre 2026 che Stéphane Carville, membro del board e ex CEO di Asmodee, ha dimezzato la propria partecipazione nel gruppo; il titolo Asmodee ha reagito scendendo. Movimenti di questo tipo tra i vertici dei grandi gruppi editoriali sono un termometro utile per capire dove stanno andando le strategie di investimento del settore nei prossimi anni."
+      "brief": "L'editore ferma tutti i lavori sul progetto e valuta i prossimi passi legali dopo la condanna per reati sessuali su minori a carico dell'autore coinvolto. Un caso che riguarda direttamente la gestione del rischio reputazionale legato alle collaborazioni con singoli designer esterni."
     },
     {
-      "titolo": "SPIEL Essen 2027 confermata dal 21 al 24 ottobre, iscrizioni editori da fine gennaio",
-      "fonte": "spiel-essen.de, cantonfair.net, travel2fair.com",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
+      "titolo": "Awaken Realms acquisisce Thundergryph Games (autore di Darwin's Journey)",
+      "fonte": "BoardGameWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-06-01",
       "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La fiera più grande al mondo per i giochi da tavolo si terrà a Essen dal 21 al 24 ottobre 2027, con le iscrizioni per gli espositori che apriranno a fine gennaio 2027. Per un designer italiano che punta a portare un prototipo o a trattare con un editore estero, è la data da segnare per organizzare in anticipo appuntamenti e pitch."
+      "categoria": "distribuzione",
+      "brief": "Prima acquisizione di un altro editore per lo specialista polacco del crowdfunding pesante. Segno che anche i publisher nati su Kickstarter/Gamefound iniziano a muoversi per vie di M&A, non solo di catalogo organico."
     },
     {
-      "titolo": "Spielwarenmesse 2027 confermata dal 2 al 6 febbraio a Norimberga",
-      "fonte": "spielwarenmesse.de, toybook.com",
+      "titolo": "Spielwarenmesse 2027: nuovo 14° gruppo merceologico e Asmodee nella cooperativa eG",
+      "fonte": "Spielwarenmesse.de; Toybook",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
-      "paese": "Estero",
-      "categoria": "fiera/evento",
-      "brief": "La fiera del giocattolo di Norimberga, vetrina fondamentale anche per i giochi da tavolo B2B, si sposta dal consueto fine gennaio al 2-6 febbraio 2027. È il luogo dove molti editori italiani e internazionali chiudono accordi di licenza e distribuzione: lo slittamento di una settimana ridisegna il calendario fiere dei primi mesi dell'anno per chi lavora lato publisher."
-    },
-    {
-      "titolo": "Premio Archimede: bando 2027 aperto, scadenza prototipi 28 febbraio 2027",
-      "fonte": "studiogiochi.com (bando Archimede 2027)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2027-02-28",
-      "paese": "Italia",
-      "categoria": "concorso",
-      "brief": "Lo Studio Giochi ha pubblicato il bando del Premio Archimede 2027, concorso storico per prototipi inediti di giochi da tavolo: i prototipi devono essere spediti entro il 28 febbraio 2027 (fa fede la data di spedizione). Il bando prevede un premio speciale per l'autore italiano più distintosi, che include un'ammissione gratuita di un giorno a IdeaG Parma: per chi progetta è uno dei pochi canali strutturati per farsi notare dagli editori italiani con un prototipo finito."
-    },
-    {
-      "titolo": "Lucca Comics & Games 2026: 70 titoli in gara da 29 editori per il Gioco dell'Anno",
-      "fonte": "spaziogames.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
-      "categoria": "fiera/evento",
-      "brief": "Nell'edizione del sessantesimo anniversario (28 ottobre - 1 novembre 2026), il premio Gioco dell'Anno ha visto in gara 70 titoli presentati da 29 editori, divisi tra 50 giochi da tavolo e 20 giochi di ruolo. Il numero di editori partecipanti è un indicatore diretto di quanto il mercato italiano stia ancora investendo in nuove uscite nonostante le difficoltà di alcuni publisher internazionali."
-    },
-    {
-      "titolo": "Giochi Uniti rilancia Assalto al Castello su licenza Feudalesimo e Libertà",
-      "fonte": "agi.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
-      "categoria": "catalogo",
-      "brief": "Giochi Uniti ha riportato in una nuova edizione il gioco di destrezza Assalto al Castello, questa volta su licenza del content creator Feudalesimo e Libertà, con debutto a Lucca Comics & Games 2026. È un esempio concreto di come un editore italiano medio-grande stia usando IP da creator per rilanciare un catalogo esistente invece di puntare solo su novità originali."
-    },
-    {
-      "titolo": "dV Giochi festeggia 25 anni, parla il CEO Roberto Corbelli",
-      "fonte": "post ufficiale dV Games, settembre 2026",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-16",
-      "paese": "Italia",
-      "categoria": "persone",
-      "brief": "dV Giochi, nata nel 2001 come daVinci Editrice e trasformata dopo l'acquisizione di Ghenos nel 2021, ha celebrato i 25 anni di attività con una dichiarazione del CEO Roberto Corbelli. È uno dei pochi editori italiani ad aver costruito un doppio posizionamento, famiglia/casual con dV Games e giocatori esperti con il marchio Ghenos, utile da studiare per chi vuole capire come segmentare un catalogo nel mercato italiano."
-    },
-    {
-      "titolo": "Board Game Research Meeting 2026 all'Università di Milano",
-      "fonte": "bgrm.di.unimi.it (programma)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-05-21",
-      "paese": "Italia",
-      "categoria": "fiera/evento",
-      "brief": "Il BGRM, incontro accademico italiano dedicato alla ricerca sui giochi da tavolo ospitato dall'Università degli Studi di Milano, ha aggiornato il proprio programma a fine maggio 2026. È un ambiente meno noto ai designer commerciali ma utile come ponte tra ricerca universitaria su meccaniche e game design e industria editoriale, specie per chi lavora su giochi educativi o seri."
-    },
-    {
-      "titolo": "Asmodee Italia: otto titoli in uscita nel catalogo di dicembre",
-      "fonte": "corrierenerd.it, dungeondice.it",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-04",
-      "paese": "Italia",
+      "paese": "Estero",
+      "categoria": "fiera/evento",
+      "brief": "La fiera di Norimberga (2-6 febbraio 2027) introduce 'Manufacturing Services' come nuovo gruppo espositivo e accoglie Asmodee come nuovo membro della cooperativa che organizza l'evento. Rilevante per chi segue le dinamiche industriali dietro la produzione fisica dei giochi."
+    },
+    {
+      "titolo": "Atalia, distributore ed editore francese, entra in liquidazione",
+      "fonte": "BoardGameWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-07-01",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "L'azienda attribuisce la crisi a saturazione del mercato e concorrenza concentrata sui bestseller. Un campanello d'allarme sulla fragilità della filiera distributiva europea, che riguarda indirettamente anche gli editori italiani che si appoggiano a distributori terzi per l'estero."
+    },
+    {
+      "titolo": "Gen Con confermato dal 5 all'8 agosto 2027 a Indianapolis",
+      "fonte": "Axios Indianapolis; Gencon.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-07-27",
+      "paese": "Estero",
+      "categoria": "fiera/evento",
+      "brief": "Dopo un'edizione 2026 da oltre 74.000 presenze ed espositori/vendor vicini a 800, i biglietti 2027 saranno in vendita da inizio anno. Una delle fiere di riferimento globali per chi vuole piazzare un prototipo davanti a editori USA."
+    },
+    {
+      "titolo": "Mantic Games sceglie Kickstarter come piattaforma esclusiva per tutto il 2026",
+      "fonte": "Kickstarter (comunicato ufficiale)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-10-20",
+      "paese": "Estero",
       "categoria": "catalogo",
-      "brief": "Asmodee Italia ha scaglionato otto uscite tra il 4 e il 18 dicembre 2026, tra cui Whirly Derby e la seconda edizione di Zombicide. Le fonti di distribuzione non concordano del tutto sulle date esatte, ma il quadro confirma che il principale distributore/editore in Italia continua a far coincidere il grosso del catalogo natalizio con la prima metà di dicembre, finestra chiave per chi osserva i ritmi commerciali del settore."
+      "brief": "L'accordo di esclusiva accompagna il lancio della pagina di pre-lancio per un gioco da tavolo competitivo ambientato nell'universo Assassin's Creed (Ubisoft). Esempio concreto di come le licenze IP esterne continuino a essere leva di crowdfunding per i publisher di miniature."
     }
   ]
 }

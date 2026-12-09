@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-08",
+  "generato_il": "2026-12-09",
   "citta": "Pesaro",
-  "fonte": "iLMeteo.it, 3BMeteo.com, Meteo.it, Meteo-Domani.com, MeteoAM.it, Allerta Meteo Marche (Protezione Civile Regione Marche)",
+  "fonte": "iLMeteo.it, Meteo.it, MeteoAM.it, 3BMeteo.com, Windfinder, Allerta Meteo Regione Marche (allertameteo.regione.marche.it)",
   "previsioni": [
     {
-      "data": "2026-12-08",
-      "temp_min_c": 2,
-      "temp_max_c": 9,
-      "condizioni": "Giornata prevalentemente soleggiata o poco nuvolosa secondo iLMeteo, Meteo.it e MeteoAM.it; 3BMeteo segnala solo velature in transito dalla serata. Nessuna fonte indica precipitazioni",
-      "vento": "Vento debole-moderato, da ovest al mattino (circa 12 km/h) a est nel pomeriggio (circa 9 km/h), in rotazione verso ovest-sudovest in serata (8-16 km/h); raffiche da ovest-nordovest piu' sostenute nelle prime ore notturne (14-20 km/h)",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
-    },
-    {
       "data": "2026-12-09",
-      "temp_min_c": 5,
+      "temp_min_c": 3,
       "temp_max_c": 11,
-      "condizioni": "Fonti leggermente discordanti sulla nuvolosita': Meteo.it indica cielo prevalentemente soleggiato, mentre Meteo-Domani.com prevede cielo nuvoloso; nessuna fonte segnala pioggia, giornata comunque asciutta e piu' mite della precedente",
-      "vento": "Vento debole, prevalentemente da nord-ovest",
+      "condizioni": "Nebbia o foschia al mattino, poi cielo sereno o poco nuvoloso nel resto della giornata. Le fonti divergono leggermente sulla minima (2-5°C) ma concordano su tempo asciutto senza precipitazioni.",
+      "vento": "Debole, a tratti variabile; nessuna indicazione di vento forte dalle fonti consultate",
       "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
     },
     {
       "data": "2026-12-10",
-      "temp_min_c": 6,
+      "temp_min_c": 5,
       "temp_max_c": 10,
-      "condizioni": "Fonti discordanti: iLMeteo e Meteo.it indicano cielo prevalentemente sereno o poco nuvoloso e giornata asciutta, mentre Meteo-Domani.com prevede pioviggine/leggera pioggia con una massima piu' elevata (fino a 15°C) non confermata dalle altre fonti; nel complesso si privilegia lo scenario asciutto indicato dalla maggioranza delle fonti, ma non si esclude qualche debole rovescio isolato",
-      "vento": "Vento atteso in rinforzo da nord nella parte finale della settimana secondo Meteo.it, intensita' non quantificata con precisione dalle fonti consultate",
+      "condizioni": "Possibile nebbia o nubi sparse al mattino, poi poco nuvoloso. Tempo stabile, nessuna precipitazione prevista",
+      "vento": "Tendenza a un rinforzo da sud-sudovest nel corso della giornata secondo alcune fonti (Meteo.it), non confermato da tutte le fonti consultate",
       "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
+    },
+    {
+      "data": "2026-12-11",
+      "temp_min_c": 7,
+      "temp_max_c": 12,
+      "condizioni": "Cielo da poco nuvoloso a nuvoloso, con possibile peggioramento in serata; temperature in lieve aumento rispetto ai giorni precedenti",
+      "vento": "Fonti concordano su un rinforzo del vento, con Meteo.it che segnala mare in peggioramento/mare grosso verso fine giornata; direzione prevalente sud-sudovest",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate, ma si segnala un possibile peggioramento del moto ondulatorio (mare grosso) riportato da Meteo.it; verificare aggiornamenti su allertameteo.regione.marche.it"
     }
   ]
 }

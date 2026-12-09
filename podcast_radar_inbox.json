@@ -1,137 +1,118 @@
 {
-  "generato_il": "2026-12-08",
+  "generato_il": "2026-12-09",
   "notizie": [
     {
-      "titolo": "Spotify lancia il Wrapped for Creators 2026: la pagella del tuo podcast",
-      "fonte": "Spotify for Creators (pagina di supporto ufficiale); ripreso da tutkit.com",
-      "affidabilita": "Primaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-12-02",
-      "mercato": "Internazionale",
-      "brief": "Il 2 dicembre Spotify ha pubblicato il Wrapped for Creators 2026, il riepilogo annuale dei dati di ascolto per chi pubblica podcast sulla piattaforma. Compare solo se lo show è distribuito su Spotify, ha almeno 3 streaming da 60+ secondi e 3 ascoltatori distinti, e il creator ha un account Spotify for Creators attivo. Con pochi dati, alcune sezioni restano vuote.",
-      "angoli_contenuto": [
-        "Come leggere il Wrapped per capire se il tuo podcast sta davvero crescendo o solo sembra",
-        "Il Wrapped come contenuto social pronto all'uso per chiudere l'anno",
-        "Cosa significa se il tuo Wrapped esce 'vuoto' in alcune sezioni: un check-up sincero sullo show"
-      ],
-      "hook_tiktok": [
-        "Hai controllato il Wrapped del tuo podcast e ti è uscito mezzo vuoto? Non è un bug, è un responso.",
-        "Hai meno di 3 ascoltatori fissi su Spotify? Il tuo Wrapped 2026 te lo dice senza pietà.",
-        "Hai aperto Spotify for Creators oggi solo per curiosità? Ecco cosa guardare prima di deprimerti o esaltarti."
-      ]
-    },
-    {
-      "titolo": "Apple Podcasts lancia 'Replay '26', il riepilogo annuale di ascolto",
-      "fonte": "Apple Newsroom; ripreso da 9to5Mac e MacRumors",
+      "titolo": "Apple Podcasts lancia Replay '26, il riepilogo annuale in stile Spotify Wrapped",
+      "fonte": "Apple Newsroom, ripreso da SmartWorld e iClarified",
       "affidabilita": "Primaria",
       "voto_in_target": 6,
       "data_fatto": "2026-11-30",
       "mercato": "Internazionale",
-      "brief": "A fine novembre Apple ha introdotto Replay '26 nella tab Home di Apple Podcasts, il primo riepilogo annuale di ascolto sul modello di Apple Music Replay: tempo totale, show e categorie preferite, con grafiche condivisibili. Resta attiva anche una classifica di fine anno nella tab New, diversa per ogni paese.",
+      "brief": "Il 30 novembre 2026 Apple ha lanciato Replay '26 su Apple Podcasts: il primo riepilogo annuale dell'app, con minuti di ascolto, show preferito e categorie top, condivisibile a schede sui social. Lo stesso giorno sono uscite anche le classifiche dei podcast più ascoltati nel 2026. È la risposta diretta a Spotify Wrapped: la 'gamification' dei dati di ascolto diventa standard di settore.",
       "angoli_contenuto": [
-        "Perché conviene screenshottare e condividere il proprio Replay come promozione gratuita del tuo show",
-        "Cosa dicono le classifiche di fine anno sui gusti degli ascoltatori nella tua nicchia",
-        "Come usare i dati di fine anno delle piattaforme per capire quali format stanno davvero funzionando"
+        "Come usare i dati di Replay/Wrapped per capire se il podcast cresce davvero o sembra solo crescere",
+        "Perché le piattaforme vogliono che i creator condividano screenshot (è marketing gratis per loro)",
+        "Cosa guardare nei propri numeri oltre ai download: completamento, retention, categorie"
       ],
       "hook_tiktok": [
-        "Hai appena visto il tuo Replay su Apple Podcasts? Guarda quante ore hai ascoltato prima di spaventarti.",
-        "Ascolti podcast da Apple e non sapevi che hai anche tu un Wrapped? Si chiama Replay, e dice tutto.",
-        "Vuoi sapere cosa ascolta davvero la gente a dicembre? La classifica di fine anno di Apple è lì, gratis."
+        "Hai condiviso oggi la tua card di Apple Replay? Aspetta prima di vantartene, ti spiego cosa significano davvero quei numeri.",
+        "Ti hanno appena detto che sei nella top categoria del tuo genere: bello, ma è un dato che vale qualcosa o è solo zucchero?",
+        "Se il tuo podcast ha fatto il botto su Replay ma non cresce da mesi, il problema non sono le statistiche: sei tu che le guardi male."
       ]
     },
     {
-      "titolo": "Podimo acquisisce la tedesca CampfireFM e raccoglie 31 milioni di euro",
-      "fonte": "StartupRise, Podnews, Dealroom",
+      "titolo": "Spotify Wrapped for Creators 2026: nove categorie e il nuovo Video Reveal",
+      "fonte": "Tubefilter",
       "affidabilita": "Secondaria",
-      "voto_in_target": 4,
-      "data_fatto": "2026-12-04",
+      "voto_in_target": 7,
+      "data_fatto": "2026-12-02",
       "mercato": "Internazionale",
-      "brief": "Il 4 dicembre è diventata pubblica l'acquisizione, da parte di Podimo (Copenaghen), della berlinese CampfireFM, startup che costruisce strumenti di community per i podcast. Podimo ha anche raccolto altri 31 milioni di euro dagli azionisti esistenti: è la sua quinta acquisizione e la seconda in Germania nell'anno.",
+      "brief": "Tubefilter ha anticipato il 2 dicembre 2026 i contenuti di Spotify Wrapped for Creators 2026: nove categorie (tra cui Most Popular, Breakout Show, Faithful Fans) e una nuova funzione Video Reveal che mostra il momento video più virale dell'anno per ogni creator. Spotify dichiara oltre 500 milioni di utenti che hanno guardato almeno un video podcast, +50% anno su anno.",
       "angoli_contenuto": [
-        "Cosa fanno davvero i tool di community building per podcast e perché le piattaforme ci investono",
-        "Il consolidamento del mercato podcast europeo e cosa significa per chi fa tutto da indipendente",
-        "Come costruire una community vera attorno al proprio show senza aspettare che lo faccia una piattaforma"
+        "Perché Spotify spinge così tanto sul video podcast, e cosa significa per chi fa solo audio",
+        "Come leggere la propria 'Breakout Show' per capire cosa ha davvero funzionato",
+        "Il video sta diventando obbligatorio o resta una scelta? I dati alla mano"
       ],
       "hook_tiktok": [
-        "Pensi che il tuo podcast sia solo audio da ascoltare? Le piattaforme stanno comprando aziende che dicono il contrario.",
-        "Hai mai pensato a una community vera per il tuo podcast, non solo follower? Qualcuno ci ha appena investito 31 milioni.",
-        "Segui il mercato podcast europeo? C'è stata un'altra acquisizione, e conviene saperlo anche se registri da solo in cameretta."
+        "Hai ricevuto la mail di Spotify Wrapped for Creators e ti senti un fenomeno? Fermati un attimo, ti dico cosa guardare davvero.",
+        "Il tuo podcast non ha video e ti stai chiedendo se sei rimasto indietro: la risposta è più complicata di un sì o un no.",
+        "Spotify dice che mezzo miliardo di persone guarda i podcast in video. Tu che fai ancora solo audio, respira: non è la fine del mondo, ma leggi qui."
       ]
     },
     {
-      "titolo": "YouTube aggiorna gli strumenti per i podcast: Shorts a stagioni, clip AI, Auto Speed per Premium",
-      "fonte": "Blog YouTube ('Made on YouTube'); ripreso da TechCrunch e 9to5Google",
+      "titolo": "Acast compra Libsyn per 103 milioni di dollari: nasce il colosso podcast USA",
+      "fonte": "Podnews, Barrett Media, PPC Land",
       "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-09-23",
+      "voto_in_target": 5,
+      "data_fatto": "2026-12-01",
       "mercato": "Internazionale",
-      "brief": "All'evento Made on YouTube, YouTube ha presentato nuovi strumenti per i podcaster: un sistema AI che trasforma gli episodi (anche solo audio) in clip e Shorts, la possibilità di organizzare gli Shorts in stagioni ed episodi, e 'Your podcast lineup' con riepiloghi settimanali curati. Per Premium è arrivato anche Auto Speed, che adatta la velocità di riproduzione in automatico.",
+      "brief": "Il 1° dicembre 2026 Acast ha annunciato l'accordo per acquisire Libsyn (Liberated Syndication) per un enterprise value di 103 milioni di dollari, diventando la più grande azienda USA focalizzata solo su podcast. Libsyn ospita oltre 60.000 show con più di 525 milioni di ascolti trimestrali; la migrazione tecnica durerà circa 18 mesi e il brand Libsyn verrà progressivamente ritirato.",
       "angoli_contenuto": [
-        "Come sfruttare il taglio automatico in clip per smettere di tagliare a mano ogni episodio",
-        "Perché organizzare gli Shorts come una serie cambia la scoperta del tuo show su YouTube",
-        "Cosa significa Auto Speed per come la gente ascolta davvero i podcast, e perché conviene mixare pensando a questo"
+        "Cosa succede davvero al tuo podcast se il tuo host viene comprato da un'altra azienda (checklist pratica)",
+        "Perché le piattaforme di hosting si consolidano e cosa significa per i prezzi futuri",
+        "Come scegliere un hosting pensando anche a 'e se lo comprano, che fine fanno i miei file?'"
       ],
       "hook_tiktok": [
-        "Passi ancora ore a tagliare clip dal tuo episodio a mano? YouTube ora lo fa (quasi) da solo.",
-        "Pubblichi Shorts a caso senza un filo che li lega? YouTube ti sta dicendo di trattarli come una serie vera.",
-        "Hai mixato il tuo episodio pensando alla velocità normale? Un sacco di gente lo ascolta più veloce, e ora è automatico."
+        "Hai il tuo podcast su Libsyn? Hanno appena venduto l'azienda, e no, non devi fare niente di drastico stasera.",
+        "Ti hanno detto che il tuo hosting sta per cambiare proprietario e sei andato nel panico: respira, ti spiego cosa controllare davvero.",
+        "Scegli sempre l'hosting più economico? Ok, ma chiediti anche: 'e se lo comprano, che fine fanno i miei episodi?'"
       ]
     },
     {
-      "titolo": "Adobe Podcast Premium smette di esistere da solo: confluisce nel piano Firefly Pro",
-      "fonte": "Adobe Help (FAQ ufficiale su Adobe Podcast Premium)",
+      "titolo": "Audible: in Italia 18,5 milioni di ascoltatori di podcast, ore di ascolto +10% e arriva 'Story of Your Year'",
+      "fonte": "ItaliaOggi (dati NielsenIQ per Audible)",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-12-08",
+      "mercato": "Italia",
+      "brief": "Secondo un monitoraggio NielsenIQ per Audible, in Italia gli ascoltatori di podcast nell'ultimo anno sono 18,5 milioni e le ore di ascolto su Audible sono cresciute del 10% nel 2026, con i titoli true crime/thriller più seguiti. Dall'8 dicembre 2026 è disponibile per gli abbonati la nuova funzione 'Story of Your Year', il riepilogo annuale di ascolto in stile Wrapped.",
+      "angoli_contenuto": [
+        "Il mercato italiano del podcast cresce ancora: cosa significa per chi vuole lanciarsi proprio adesso",
+        "True crime e thriller tirano: come adattare (senza scopiazzare) questi format ad altri generi",
+        "Perché anche in Italia tutti vogliono il tuo 'riepilogo annuale' condivisibile sui social"
+      ],
+      "hook_tiktok": [
+        "Pensi che in Italia i podcast siano una nicchia per quattro sfigati? Ti do un numero: 18 milioni e mezzo di persone ti direbbero di no.",
+        "Hai aperto Audible oggi e ti è apparsa la tua 'Story of the Year'? Prima di vantartene con gli amici, guarda cosa dicono davvero quei dati.",
+        "Vuoi lanciare un podcast true crime perché 'tira'? Aspetta, prima ti spiego perché copiare il genere non basta."
+      ]
+    },
+    {
+      "titolo": "Tintoria su Prime Video: anche in Italia i podcast migrano in streaming",
+      "fonte": "Il Post (newsletter 'Dicono che è bello'), Napolike",
+      "affidabilita": "Segnale debole",
+      "voto_in_target": 6,
+      "data_fatto": "2026-12-07",
+      "mercato": "Italia",
+      "brief": "Una newsletter de Il Post del 7 dicembre 2026 osserva che anche in Italia i podcast più popolari iniziano a sbarcare sulle piattaforme di streaming, citando Tintoria Prime (Daniele Tinti e Stefano Rapone), arrivato su Prime Video a ottobre 2026 con episodi inediti mensili già incluso nell'abbonamento. È lo stesso schema visto da anni negli USA con Spotify, Netflix e YouTube.",
+      "angoli_contenuto": [
+        "Lo streaming scopre i podcast italiani: opportunità anche per chi è piccolo o solo per i big?",
+        "Cosa serve tecnicamente per rendere un podcast 'pronto per lo streaming' (video, qualità, formato)",
+        "Il modello USA arriva in Italia con qualche anno di ritardo: cosa aspettarsi nei prossimi 12 mesi"
+      ],
+      "hook_tiktok": [
+        "Hai sentito che Tintoria è su Prime Video e pensi 'bello ma che mi frega': in realtà ti riguarda, ti spiego perché.",
+        "Pensi che per fare il salto in streaming serva essere già famosi: in parte è vero, ma c'è un pezzo che dipende solo da te.",
+        "Se il tuo podcast è solo audio e ti chiedi se devi iniziare a registrare in video, questa notizia ti dà una risposta onesta."
+      ]
+    },
+    {
+      "titolo": "Audacity 4.0: nuova interfaccia Qt6, gestione progetti e account cloud",
+      "fonte": "Audacity Team (changelog ufficiale), Ubuntu Handbook",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-08-30",
+      "data_fatto": "2026-11-02",
       "mercato": "Internazionale",
-      "brief": "Dal 30 agosto 2026 Adobe Podcast Premium non si acquista più come piano separato: chi si abbona oggi passa a Firefly Pro, che include comunque le funzioni audio come Enhance Speech. Chi aveva già Premium attivo prima di quella data mantiene l'accesso secondo i termini precedenti.",
+      "brief": "Il changelog ufficiale di Audacity conferma che la versione 4.0 (ultimo aggiornamento 4.0.2 del 2 novembre 2026) porta una nuova interfaccia basata su Qt6, una home page per gestire progetti e account cloud, e il supporto multi-sessione. È il primo grande redesign dello storico editor audio gratuito dopo anni di aggiornamenti solo incrementali.",
       "angoli_contenuto": [
-        "Cosa cambia in pratica per chi usa Enhance Speech per pulire l'audio dei principianti",
-        "Il trend delle app audio singole che finiscono dentro suite AI più grandi, e cosa significa per i prezzi",
-        "Guida rapida su cosa controllare prima di rinnovare un abbonamento a uno strumento audio"
+        "Audacity resta la scelta giusta per chi inizia, o è ora di guardare altrove?",
+        "Cosa cambia davvero nel workflow di editing con la nuova versione 4.0",
+        "Gratis vs pagamento: quando ha senso passare da Audacity a uno strumento con AI integrata"
       ],
       "hook_tiktok": [
-        "Usi Adobe Podcast per pulire l'audio dei tuoi ospiti? Da fine agosto quel piano da solo non esiste più.",
-        "Hai un abbonamento Adobe Podcast Premium attivo? Controlla bene cosa ti rinnova prima che ti cambino piano senza avvisarti.",
-        "Pensavi che 'Enhance Speech' fosse un prodotto a parte? Ora è un pezzo di una suite più grande, e costa diverso."
-      ]
-    },
-    {
-      "titolo": "Il Festival del Podcasting di Milano compie 10 anni e certifica 18,5 milioni di ascoltatori in Italia",
-      "fonte": "Il Foglio, ItaliaOggi, Libero, Festival del Podcasting",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-10-02",
-      "mercato": "Italia",
-      "brief": "Il 2 e 3 ottobre il Festival del Podcasting è tornato a Milano per la decima edizione, con una prima giornata dedicata all'industria e il debutto del Premio Audioboost per il miglior branded podcast. In quell'occasione sono stati diffusi i dati di una ricerca NielsenIQ per Audible: 18,5 milioni di italiani hanno ascoltato almeno un podcast nell'ultimo anno, con una media di 5 ascolti al mese da circa 27 minuti.",
-      "angoli_contenuto": [
-        "Cosa dice la crescita degli ascolti italiani su chi, oggi, può davvero partire con un podcast",
-        "Il branded podcast come nuova frontiera: cosa imparare dal Premio Audioboost per chi lavora con aziende",
-        "Il festival come termometro di cosa interessa davvero all'industria podcast italiana quest'anno"
-      ],
-      "hook_tiktok": [
-        "Pensi che in Italia nessuno ascolti podcast? Sono 18,5 milioni, e il numero continua a salire.",
-        "Lavori con aziende che vogliono un podcast 'corporate'? Ora c'è pure un premio dedicato, e conviene saperlo.",
-        "Vuoi sapere se è il momento giusto per lanciare il tuo show in italiano? I dati del Festival di Milano dicono di sì."
-      ]
-    },
-    {
-      "titolo": "Spotify a Milano: in Italia i video podcast sono quasi raddoppiati in un anno (+97%)",
-      "fonte": "Askanews; ripreso da Unione Sarda e La Voce di New York",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-10-20",
-      "mercato": "Italia",
-      "brief": "Il 20 ottobre, all'evento Spotify NEXT e Video Podcast Club al Teatro Elfo Puccini di Milano, Spotify ha presentato dati secondo cui il tempo di visione dei video podcast in Italia è cresciuto del 97% in un anno, con gli utenti mensili che guardano video oltre il 40% in più rispetto a prima. L'Italia viene indicata come sesto mercato per adozione del video podcast, e la crescita è collegata al nuovo Spotify Partner Program per i creator.",
-      "angoli_contenuto": [
-        "Perché oggi, in Italia, non puoi più pensare al tuo podcast come 'solo audio' se vuoi crescere",
-        "Cosa significa in pratica attrezzarsi per registrare anche video, pure con un budget base",
-        "Come il Partner Program apre a forme di monetizzazione diverse per chi fa video podcast in italiano"
-      ],
-      "hook_tiktok": [
-        "Registri ancora solo audio e pensi che in Italia vada bene così? Il video podcast qui è quasi raddoppiato in un anno.",
-        "Hai una webcam che prende polvere vicino al microfono? In Italia sempre più gente i podcast li guarda, non solo li ascolta.",
-        "Pensi che il video sia roba solo per i grandi show americani? A Milano hanno appena detto che l'Italia cresce più della media."
+        "Usi ancora Audacity dal 2015 e hai paura ad aggiornarlo: ti dico cosa è cambiato davvero con la versione 4.0.",
+        "Ti hanno detto che Audacity è 'roba da principianti' e te ne vergogni un po': fermati, ti spiego perché non dovresti.",
+        "Hai scaricato l'ultimo Audacity e l'interfaccia ti sembra un'astronave aliena: è normale, ti faccio strada in due minuti."
       ]
     }
   ]

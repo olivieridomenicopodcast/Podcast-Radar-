@@ -1,53 +1,53 @@
 {
-  "generato_il": "2026-12-08",
+  "generato_il": "2026-12-09",
   "notizie": [
     {
-      "titolo": "La ban list di Riftbound aggiornata: fuori Riven, Broken Blade e altre 7 carte",
-      "fonte": "playriftbound.com (Radiance Ban List Updates)",
+      "titolo": "Aggiornamento alla ban list di Radiance: banditi Riven, Zhonya's Hourglass e altre 6 carte, più due battlefield",
+      "fonte": "Riot Games (playriftbound.com, 'Radiance Ban List Updates'), Lorenzone.fr, CardGamer, riftbound.gg",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "brief": "L'aggiornamento della ban list entrato in vigore il 23 novembre ha bandito 8 carte e 2 Battlefield in Standard e 2v2, con Riven, Broken Blade in testa alla lista. Riot ha motivato la scelta con i dati del Regional Championship europeo, dove i mazzi Riven costituivano il 43% degli iscritti e occupavano 3 posizioni su 4 nella top 4. Da questo giro, Riot ha introdotto anche liste di ban separate per circuito competitivo.",
-      "rilevanza": "È il riferimento ufficiale più recente e affidabile sul meta competitivo: chi segue o gioca torneo deve sapere quali carte sono fuori prima del prossimo grande evento."
+      "brief": "Dal 23 novembre 2026 è entrato in vigore un aggiornamento della ban list per Constructed Standard e 2v2: tra le carte colpite ci sono Riven, Broken Blade, Zhonya's Hourglass, Stellacorn Herder, Nocturne, Horrifying, Rhasa the Sunderer e Brynhir Thundersong, più i battlefield Emperor's Dais e Star Spring. Il circuito coreano e quello cinese tradizionale restano esenti finché Radiance non uscirà anche lì.",
+      "rilevanza": "È il più recente intervento di bilanciamento ufficiale: chi gioca competitivo deve rifare i conti su mazzi e deck-building prima dei torneo di dicembre, inclusa Convergence Fest."
     },
     {
-      "titolo": "Las Vegas ospita il NA Regional Championship di Riftbound dentro Convergence Fest",
-      "fonte": "playriftbound.com / StarCityGames / ICv2",
+      "titolo": "Convergence Fest a Las Vegas ospita il primo Campionato Regionale Nord Americano di Riftbound",
+      "fonte": "Riot Games (playriftbound.com), StarCityGames, ICv2, GamesPress",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-11",
-      "brief": "Dall'11 al 13 dicembre il Las Vegas Convention Center ospita Convergence Fest, l'evento che unisce Teamfight Tactics e Riftbound. Il torneo principale è il North American Regional Championship, su invito, con i 64 migliori giocatori usciti dai Regional Qualifier che si giocano l'accesso al Riftbound World Championship, in formato Standard con carte fino al quinto set Radiance.",
-      "rilevanza": "È il torneo più importante del periodo pre-Mondiale: segna anche il debutto ufficiale della nuova ban list in un contesto competitivo di alto livello, utile per capire quali mazzi stanno davvero dominando ora."
+      "brief": "Dall'11 al 13 dicembre 2026 il Las Vegas Convention Center ospita Convergence Fest, evento che unisce il TFT Vegas Open e il Campionato Regionale Nord Americano di Riftbound. Si gioca in formato Standard con le carte del set Radiance (uscito il 23 ottobre 2026). Riot lo definisce una delle ultime tappe prima dei Worlds, e le qualifiche non sono legate alla regione: chi si è qualificato può scegliere di giocare qui o al Regionale europeo.",
+      "rilevanza": "È il torneo competitivo più importante del momento per il gioco, utile a chi segue il meta per capire quali mazzi/carte di Radiance stanno davvero performando ad alto livello."
     },
     {
-      "titolo": "Prima anteprima di Riftbound: Legacy, il sesto set, proprio a Convergence Fest",
-      "fonte": "riftbound.leagueoflegends.com / playriftbound.com",
-      "affidabilita": "Primaria",
+      "titolo": "Prime anticipazioni del sesto set Legacy proprio durante Convergence Fest",
+      "fonte": "Riftbound.leagueoflegends.com (sito ufficiale), CardGamer, TheOuterHaven, CardCosmos",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-13",
-      "brief": "Riot ha confermato che la prima ondata di preview del sesto set, Riftbound: Legacy, parte durante Convergence Fest (13-15 dicembre) per poi continuare a gennaio. Il set uscirà il 29 gennaio 2027 in tutto il mondo, con Pre-Rift dal 22 al 28 gennaio. Tra le Leggende già confermate ci sono Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere e Vladimir; altre quattro restano ancora da svelare. Riot lo descrive come il primo set pensato apposta per il draft.",
-      "rilevanza": "Prima finestra ufficiale sul prossimo set: chi colleziona o si prepara ai prossimi acquisti ha qui le prime informazioni concrete su carte e Leggende che arriveranno."
+      "brief": "Il sito ufficiale di Riftbound annuncia che le prime preview del set Legacy (sesto set, il primo pensato per il draft) partiranno il 13-15 dicembre durante Convergence Fest, con altre rivelazioni a gennaio 2027. Legacy uscirà il 29 gennaio 2027, con eventi Pre-Rift dal 22 al 28 gennaio. Finora sono state annunciate 8 Leggende (tra cui Ashe, Garen, Lux, Vladimir, Karma), su regioni Demacia, Noxus, Ionia, Piltover&Zaun, Freljord e Bilgewater.",
+      "rilevanza": "Primo set pensato esplicitamente per il draft: cambia la struttura delle bustine (uno slot comune diventa Leggende&Battlefield) e introduce carte 'signpost' per guidare chi drafta verso un archetipo, un'informazione chiave per chi gioca o colleziona in vista del 2027."
     },
     {
-      "titolo": "Il bundle natalizio Gift of the Rift arriva nei negozi il 4 dicembre",
-      "fonte": "ICv2 / riftboundguide.com / rivenditori (Miniature Market, Steel City Collectibles)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il Gift of the Rift Bundle, annunciato da Riot e già nei negozi dal 4 dicembre, raccoglie 16 bustine prese da tutti i cinque set del 2026 (Origins, Spiritforged, Unleashed, Vendetta e Radiance), una promo alt-art esclusiva di Akali, 100 bustine protettive, 36 Rune Rainbow Foil e una scatola porta-carte da 2.000 pezzi. Le fonti divergono sul prezzo effettivo tra rivenditori, ma il listino Riot indicato è intorno ai 109 dollari.",
-      "rilevanza": "È il prodotto da consigliare o regalare in questo periodo a chi vuole iniziare o recuperare le bustine dei set 2026 senza comprarli uno per uno."
-    },
-    {
-      "titolo": "Il secondo giro di Summoner Skirmish parte il 14 dicembre",
-      "fonte": "playriftbound.com",
+      "titolo": "Lanciato il bundle natalizio 'Gift of the Rift' con booster di 5 set e promo esclusiva di Akali",
+      "fonte": "Riot Games (GamesPress, press release ufficiale); ICv2",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-14",
-      "brief": "Dopo il primo giro partito a novembre, la seconda ondata di eventi locali Summoner Skirmish nei negozi aderenti inizia il 14 dicembre, poco dopo la chiusura di Convergence Fest.",
-      "rilevanza": "Per chi gioca a livello locale/amatoriale è l'occasione più vicina e accessibile per scendere in campo con la nuova ban list, senza dover affrontare un torneo regionale."
+      "data_fatto": "2026-12-04",
+      "brief": "Dal 4 dicembre 2026 è disponibile il bundle stagionale 'Gift of the Rift', che include 16 booster pack provenienti da cinque set diversi di Riftbound usciti nel 2026 (Origins, Spiritforged, Unleashed, Vendetta e Radiance), una carta promo esclusiva di Akali in artwork alternativo, bustine protettive e materiale di conservazione per le carte.",
+      "rilevanza": "Prodotto commerciale rilevante per i collezionisti nel periodo delle feste, con contenuti esclusivi non ottenibili altrove: utile come consiglio regalo per chi vuole iniziare a giocare."
     },
     {
-      "titolo": "La community si divide (poco) sulla nuova ban list: consenso quasi unanime sui tagli a Riven",
-      "fonte": "GamesRadar / Tildes (thread community)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-23",
-      "brief": "La stampa di settore e i thread di community hanno accolto con favore il ban di Riven, Broken Blade e delle altre carte, definendolo necessario dopo mesi in cui quelle carte erano diventate 'così ubique da danneggiare il gioco'. Un thread Tildes raccoglie reazioni perlopiù positive, con giocatori che apprezzano sia la scelta sia la trasparenza con cui Riot ha spiegato i motivi.",
-      "rilevanza": "Dà il polso di come i giocatori stanno vivendo il cambiamento di meta più importante delle ultime settimane, utile per chi fa content o segue le community ufficiali."
+      "titolo": "Riftbound presente a PAX Unplugged (Philadelphia) dal 4 al 6 dicembre con eventi e panel",
+      "fonte": "Riftbound.leagueoflegends.com ('PAX Unplugged Primer', 'Recap of Our PAX Unplugged Panel')",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-06",
+      "brief": "Riot ha confermato la presenza di Riftbound a PAX Unplugged dal 4 al 6 dicembre 2026, con tavoli di gioco aperti al pubblico e un panel dedicato, poi recensito dal sito ufficiale in un recap pubblicato a stretto giro.",
+      "rilevanza": "Evento fisico recente dove la community ha potuto provare per la prima volta dal vivo le novità post-Radiance; utile per chi segue il calendario fiere del TCG."
+    },
+    {
+      "titolo": "Pubblicata la roadmap prodotti 2027: dopo Legacy arriva il settimo set The Reckoning",
+      "fonte": "Riot Games (playriftbound.com 'Products and Sets into 2027'), StarCityGames",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-20",
+      "brief": "Oltre a Legacy (29 gennaio 2027), Riot ha confermato il settimo set The Reckoning in arrivo in retail il 30 aprile 2027. Confermato anche il nuovo programma di Organized Play 2027 con Nexus Cup, Riftbound Challenge Series, Regionals e Continentals.",
+      "rilevanza": "Dà a giocatori e collezionisti una visione a medio termine su cosa aspettarsi nel 2027, utile per pianificare acquisti e partecipazione a torneo."
     }
   ]
 }

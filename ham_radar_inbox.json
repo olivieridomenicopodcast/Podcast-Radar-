@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-08",
+  "generato_il": "2026-12-09",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update: attivita solare bassa, HF ancora sfruttabili nonostante un piccolo disturbo geomagnetico",
+      "titolo": "ARRL Solar Update: attività solare bassa, nessuna CME diretta verso la Terra",
       "fonte": "ARRL (The ARRL Solar Update)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "L'ultimo bollettino ARRL segnala attivita solare bassa e in previsione stabile per la settimana, con l'Australian Space Weather Forecasting Centre che prevede condizioni HF nella norma salvo un possibile peggioramento il 4 dicembre per attivita geomagnetica. L'indice planetario A previsto per il 4-10 dicembre scende gradualmente da 25 a 5, segno di un rientro verso condizioni piu tranquille dopo il disturbo di inizio mese."
+      "brief": "Il bollettino ARRL del 4 dicembre segnala attività solare bassa nella settimana, con il brillamento più intenso un C9.1 il 2 dicembre e nessuna CME diretta verso la Terra. L'indice K planetario previsto per il 4-10 dicembre resta basso (media attorno a 3), quindi condizioni HF relativamente stabili ma senza aperture eccezionali in questi giorni."
     },
     {
-      "titolo": "NOAA SWPC: watch per tempesta geomagnetica G1 a inizio dicembre, impatti su HF nei giorni successivi",
-      "fonte": "NOAA Space Weather Prediction Center (messaggio WATA20-1142)",
+      "titolo": "Previsione ARRL: possibile risalita dell'attività solare nella prima decade di dicembre",
+      "fonte": "ARRL Solar Update, bollettino del 20 novembre 2026",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-02",
-      "brief": "Il 2 dicembre NOAA SWPC ha emesso un watch per tempesta geomagnetica di categoria G1 (minore) con effetti previsti per il 4 e 5 dicembre. Un bollettino SIDC del 4 dicembre confermava condizioni salite a livello 'unsettled' (Kp 3+) tra le 03:00 e le 09:00 UTC, utile per chi pianifica DX in bassa frequenza nei giorni di instabilita."
+      "data_fatto": "2026-11-20",
+      "brief": "Un bollettino ARRL di fine novembre anticipava un aumento dell'attività solare nei primi dieci giorni di dicembre, seguito da un calo a metà mese. È un segnale utile per chi pianifica sessioni HF in questi giorni, da verificare contro i bollettini più recenti prima di operare."
     },
     {
-      "titolo": "DXpedition VK9XY a Christmas Island (VK9) in chiusura il 4 dicembre",
-      "fonte": "DXZone / gruppo YOTA",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "La DXpedition VK9XY a Christmas Island, organizzata dal gruppo YOTA, si e conclusa il 4 dicembre dopo settimane di attivita dal 16 novembre. Per chi non ha agganciato l'entita nei giorni finali resta comunque una pista interessante da seguire sui log e sulle QSL in uscita nelle prossime settimane."
-    },
-    {
-      "titolo": "ARRL 160-Meter Contest appena concluso (4-6 dicembre)",
-      "fonte": "ARRL Contest Calendar",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-06",
-      "brief": "Si e chiuso nel weekend l'ARRL 160-Meter Contest, andato in onda dalle 22:00 UTC di venerdi 4 dicembre fino alle 16:00 UTC di domenica 6 dicembre. I risultati ufficiali non arriveranno prima di diversi mesi (le edizioni precedenti sono state pubblicate su QST solo l'anno successivo), ma vale la pena confrontare i log informali che già circolano tra gli operatori di top band."
-    },
-    {
-      "titolo": "ARRL 10-Meter Contest in arrivo il 12-13 dicembre",
-      "fonte": "ARRL Contest Calendar",
+      "titolo": "ARRL 10-Meter Contest fissato per il 12-13 dicembre 2026",
+      "fonte": "ARRL Contest Calendar / DXZone",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-12",
-      "brief": "Il prossimo weekend (12-13 dicembre) si tiene l'ARRL 10 Meter Contest, dalle 0000 UTC di sabato alle 2359 UTC di domenica. Con l'attivita solare bassa ma non nulla resta probabile una finestra di propagazione sporadic-E, quindi utile prepararsi con antenne e radio pronte per i 10 metri."
+      "brief": "Il contest ARRL dei 10 metri si svolge dalle 00:00 UTC di sabato 12 alle 23:59 UTC di domenica 13 dicembre 2026, secondo weekend pieno del mese. È un'occasione segnalata anche per i Technician USA, che su questa banda hanno privilegi di fonia."
     },
     {
-      "titolo": "Kenwood lancia i nuovi dual-band TM-D750S e TM-D750 con APRS e D-STAR via WLAN integrato",
-      "fonte": "JVCKENWOOD (comunicato stampa ufficiale)",
+      "titolo": "Dai contest ARRL/IARU HF solo log online dal 30 settembre 2026",
+      "fonte": "ARRL, regolamento ufficiale 10 Meter Contest 2026 (PDF)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-07-30",
-      "brief": "JVCKENWOOD ha annunciato i nuovi ricetrasmettitori mobili digitali dual-band 144/430 MHz TM-D750S e TM-D750, con supporto APRS, D-STAR e una WLAN integrata per la modalita D-STAR diretta. I modelli sono stati mostrati all'Ham Fair 2026 di Tokyo (29-30 agosto) e restano, al momento, l'ultima vera novita hardware rilevante della casa per il mercato amatoriale, con disponibilita e prezzo USA non ancora confermati."
+      "data_fatto": "2026-09-30",
+      "brief": "Dal 30 settembre 2026 l'ARRL accetta solo invii di log online per tutti i contest ARRL/IARU in HF, con scadenza di 7 giorni dalla fine dell'evento. Una modifica organizzativa da tenere a mente per chi partecipa ai contest di dicembre, incluso quello dei 10 metri del 12-13."
     },
     {
-      "titolo": "Italia: ancora aperta la partita sulla revisione della normativa tecnica radioamatoriale (Allegato 26)",
-      "fonte": "MIMIT (consultazione pubblica)",
+      "titolo": "Icom mostra il progetto X-026, possibile nuovo ricetrasmettitore amatoriale",
+      "fonte": "Wimo.com / resoconti da Dayton Hamvention e Ham Radio Friedrichshafen 2026",
       "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-01",
+      "brief": "Icom ha mostrato un modello concettuale del progetto X-026 a Dayton Hamvention e poi alla fiera di Friedrichshafen; la versione funzionante è annunciata per il Tokyo Ham Fair 2026. Icom non ha ancora reso note copertura in frequenza, modi operativi e potenza d'uscita: alcuni lo ipotizzano come erede dell'IC-7100, ma non è confermato."
+    },
+    {
+      "titolo": "Stazione DP0GVN a Neumayer III, Antartide, attiva fino a fine 2026",
+      "fonte": "Calendari DX (DXZone / LABRE bollettini DX)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-01",
+      "brief": "La stazione tedesca DP0GVN, presso la base antartica Neumayer III, risulta operativa dal novembre 2025 e fino a dicembre 2026. Non è una DX-pedition lampo ma una presenza di lungo periodo utile per chi caccia entità rare in Antartide nei prossimi giorni."
+    },
+    {
+      "titolo": "Italia: consultazione pubblica MIMIT sulla normativa tecnica dei radioamatori ancora senza decreto definitivo",
+      "fonte": "MIMIT (mimit.gov.it, avviso del 29 maggio 2025) e riferimenti normativi aggiornati al 2026",
+      "affidabilita": "Segnale debole",
       "data_fatto": "2025-05-29",
-      "brief": "Il Ministero delle Imprese e del Made in Italy aveva aperto a maggio 2025 una consultazione pubblica sulle modifiche all'Allegato 26 del Codice delle comunicazioni elettroniche, che disciplina tecnicamente l'attivita radioamatoriale in Italia. A oggi non risulta pubblicato l'esito della consultazione né un decreto di adozione: una pratica da tenere d'occhio per chi segue gli aggiornamenti normativi italiani sulle stazioni amatoriali."
+      "brief": "Il Ministero delle Imprese ha aperto da tempo una consultazione pubblica sulle modifiche all'Allegato 26 del Codice delle comunicazioni elettroniche (norme tecniche sui radioamatori), ma non risulta ancora adottato un decreto definitivo. Il quadro vigente, con l'art. 136 sulla patente aggiornato ad aprile 2026, resta quindi quello attuale: da monitorare per eventuali novità imminenti."
     }
   ]
 }
