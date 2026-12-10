@@ -1,54 +1,40 @@
 {
-  "generato_il": "2026-12-08",
+  "generato_il": "2026-12-10",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update: attivita solare bassa, HF ancora sfruttabili nonostante un piccolo disturbo geomagnetico",
+      "titolo": "ARRL Solar Update: attività solare bassa, HF nella norma con un possibile disturbo geomagnetico",
       "fonte": "ARRL (The ARRL Solar Update)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "L'ultimo bollettino ARRL segnala attivita solare bassa e in previsione stabile per la settimana, con l'Australian Space Weather Forecasting Centre che prevede condizioni HF nella norma salvo un possibile peggioramento il 4 dicembre per attivita geomagnetica. L'indice planetario A previsto per il 4-10 dicembre scende gradualmente da 25 a 5, segno di un rientro verso condizioni piu tranquille dopo il disturbo di inizio mese."
+      "brief": "L'ultimo bollettino ARRL segnala attività solare bassa, prevista stabile nei giorni successivi, anche se qualche DX resta possibile. L'Australian Space Weather Forecasting Centre prevede condizioni HF nella norma con un possibile peggioramento il 4 dicembre per attività geomagnetica; l'indice planetario A previsto per il 4-10 dicembre scende gradualmente da 5 a 2, segno di condizioni in via di stabilizzazione."
     },
     {
-      "titolo": "NOAA SWPC: watch per tempesta geomagnetica G1 a inizio dicembre, impatti su HF nei giorni successivi",
-      "fonte": "NOAA Space Weather Prediction Center (messaggio WATA20-1142)",
+      "titolo": "ARI FT8 Activity Contest: prossime date il 2 e il 9 dicembre, dalle 17 alle 20 UTC",
+      "fonte": "contest.ari.it (regolamento ufficiale)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-02",
-      "brief": "Il 2 dicembre NOAA SWPC ha emesso un watch per tempesta geomagnetica di categoria G1 (minore) con effetti previsti per il 4 e 5 dicembre. Un bollettino SIDC del 4 dicembre confermava condizioni salite a livello 'unsettled' (Kp 3+) tra le 03:00 e le 09:00 UTC, utile per chi pianifica DX in bassa frequenza nei giorni di instabilita."
+      "data_fatto": "2026-12-09",
+      "brief": "Il regolamento dell'ARI FT8 Activity Contest 2026 prevede date mensili ricorrenti; a dicembre le prove sono fissate per il 2 e il 9, dalle 17 alle 20 UTC. Possono partecipare tutti gli OM italiani, con l'obbligo di rispettare il band plan IARU e le limitazioni della normativa vigente."
     },
     {
-      "titolo": "DXpedition VK9XY a Christmas Island (VK9) in chiusura il 4 dicembre",
-      "fonte": "DXZone / gruppo YOTA",
+      "titolo": "CQ WW DX CW Contest: stazioni attive da Sint Maarten (NA-105) fino al 7 dicembre",
+      "fonte": "425 DX News (bollettino #1846 e precedenti)",
       "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-07",
+      "brief": "I bollettini 425 DX News di fine novembre/inizio dicembre segnalano diverse stazioni attive in concomitanza con il CQ WW DX CW Contest, tra cui un'operazione da Sint Maarten (NA-105) programmata dal 28 novembre al 7 dicembre. Sono attività contest/portable di breve durata, utili per chi caccia entità rare nei log."
+    },
+    {
+      "titolo": "Si chiude la DX-pedition VK9XY a Christmas Island",
+      "fonte": "DXZone.com (listing evento)",
+      "affidabilita": "Segnale debole",
       "data_fatto": "2026-12-04",
-      "brief": "La DXpedition VK9XY a Christmas Island, organizzata dal gruppo YOTA, si e conclusa il 4 dicembre dopo settimane di attivita dal 16 novembre. Per chi non ha agganciato l'entita nei giorni finali resta comunque una pista interessante da seguire sui log e sulle QSL in uscita nelle prossime settimane."
+      "brief": "La DX-pedition VK9XY a Christmas Island, pianificata dal 16 novembre al 4 dicembre, risulta conclusa secondo il calendario DXZone. La pagina non è aggiornata di recente, quindi lo stato esatto delle operazioni finali andrebbe confermato con i log ufficiali del team prima di darlo per certo al 100%."
     },
     {
-      "titolo": "ARRL 160-Meter Contest appena concluso (4-6 dicembre)",
-      "fonte": "ARRL Contest Calendar",
+      "titolo": "Il record Bouvet 3Y0K: oltre 102.500 collegamenti, più di tutte le spedizioni precedenti sull'isola messe insieme",
+      "fonte": "ARRL QST (novembre 2026); ARRL News",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-06",
-      "brief": "Si e chiuso nel weekend l'ARRL 160-Meter Contest, andato in onda dalle 22:00 UTC di venerdi 4 dicembre fino alle 16:00 UTC di domenica 6 dicembre. I risultati ufficiali non arriveranno prima di diversi mesi (le edizioni precedenti sono state pubblicate su QST solo l'anno successivo), ma vale la pena confrontare i log informali che già circolano tra gli operatori di top band."
-    },
-    {
-      "titolo": "ARRL 10-Meter Contest in arrivo il 12-13 dicembre",
-      "fonte": "ARRL Contest Calendar",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il prossimo weekend (12-13 dicembre) si tiene l'ARRL 10 Meter Contest, dalle 0000 UTC di sabato alle 2359 UTC di domenica. Con l'attivita solare bassa ma non nulla resta probabile una finestra di propagazione sporadic-E, quindi utile prepararsi con antenne e radio pronte per i 10 metri."
-    },
-    {
-      "titolo": "Kenwood lancia i nuovi dual-band TM-D750S e TM-D750 con APRS e D-STAR via WLAN integrato",
-      "fonte": "JVCKENWOOD (comunicato stampa ufficiale)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-07-30",
-      "brief": "JVCKENWOOD ha annunciato i nuovi ricetrasmettitori mobili digitali dual-band 144/430 MHz TM-D750S e TM-D750, con supporto APRS, D-STAR e una WLAN integrata per la modalita D-STAR diretta. I modelli sono stati mostrati all'Ham Fair 2026 di Tokyo (29-30 agosto) e restano, al momento, l'ultima vera novita hardware rilevante della casa per il mercato amatoriale, con disponibilita e prezzo USA non ancora confermati."
-    },
-    {
-      "titolo": "Italia: ancora aperta la partita sulla revisione della normativa tecnica radioamatoriale (Allegato 26)",
-      "fonte": "MIMIT (consultazione pubblica)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2025-05-29",
-      "brief": "Il Ministero delle Imprese e del Made in Italy aveva aperto a maggio 2025 una consultazione pubblica sulle modifiche all'Allegato 26 del Codice delle comunicazioni elettroniche, che disciplina tecnicamente l'attivita radioamatoriale in Italia. A oggi non risulta pubblicato l'esito della consultazione né un decreto di adozione: una pratica da tenere d'occhio per chi segue gli aggiornamenti normativi italiani sulle stazioni amatoriali."
+      "data_fatto": "2026-03-01",
+      "brief": "La DX-pedition 3Y0K a Bouvet Island (febbraio-marzo 2026), finanziata anche da una Colvin Award di ARRL e costata circa 1,7 milioni di dollari, ha chiuso con oltre 102.500 collegamenti registrati: più di tutte le precedenti spedizioni a Bouvet messe insieme. Il dato, ripreso da QST di novembre, resta un punto di riferimento per chi studia la logistica delle grandi DX-pedition."
     }
   ]
 }

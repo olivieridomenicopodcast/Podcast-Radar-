@@ -1,61 +1,53 @@
 {
-  "generato_il": "2026-12-08",
+  "generato_il": "2026-12-10",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026: confermata la data, il 10 dicembre al Peacock Theater",
-      "fonte": "Multiplayer.it / Gematsu",
+      "titolo": "The Game Awards 2026 stasera al Peacock Theater: GTA VI guida le nomination",
+      "fonte": "Gematsu, Instant Gaming News, Multiplayer.it",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-10",
-      "brief": "The Game Awards 2026 si terranno il 10 dicembre al Peacock Theater di Los Angeles (notte tra il 10 e l'11 in Italia). Disney ha confermato che porterà annunci e sorprese legate ad alcuni dei suoi videogiochi più attesi, senza però svelare i titoli coinvolti.",
-      "tipo": "fiera"
+      "brief": "La cerimonia si tiene oggi, 10 dicembre, al Peacock Theater di Los Angeles (notte tra il 10 e l'11 in Italia). GTA VI guida le candidature con otto nomination, inclusa Gioco dell'anno. Debutta la categoria Best User Creation per i contenuti della community, e per la prima volta lo show sarà in streaming anche su Disney+ in diretta.",
+      "tipo": "fiera/evento"
     },
     {
-      "titolo": "Milan Games Week & Cartoomics 2026 chiude con oltre 130.000 visitatori, annunciate le date 2027",
-      "fonte": "Il Sole 24 Ore / Affaritaliani / Multiplayer.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-29",
-      "brief": "L'edizione 2026 della fiera milanese (27-29 novembre, Fiera Milano) ha superato i 130.000 visitatori tra videogiochi, fumetti e cultura pop. Gli organizzatori hanno già fissato la prossima edizione dal 26 al 28 novembre 2027.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Gamescom 2027 avrà luogo dal 23 al 29 agosto a Colonia",
-      "fonte": "Instant Gaming News / trade.gov / Insider Gaming",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-30",
-      "brief": "Al termine di Gamescom 2026 (368.000 visitatori, oltre 36.000 operatori) Koelnmesse ha confermato le date dell'edizione 2027: 23-29 agosto, con apertura al pubblico dal 26 al 29. L'Opening Night Live si sposterà alla LANXESS Arena, raddoppiando la capienza a oltre 10.000 persone.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Lucca Comics & Games chiude l'edizione dei 60 anni e annuncia le date 2027",
-      "fonte": "SenalNews",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-02",
-      "brief": "Alla chiusura della 60esima edizione (28 ottobre - 1 novembre 2026, circa 800.000 visitatori) gli organizzatori hanno annunciato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1 novembre 2027.",
-      "tipo": "fiera"
-    },
-    {
-      "titolo": "Carcassonne Labyrinth, il crossover Ravensburger x Hans im Glück, arriva in negozio a dicembre",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-05",
-      "brief": "Il gioco da tavolo che unisce i mondi di Carcassonne e Labyrinth (Ravensburger e Hans im Glück) entra in distribuzione retail a dicembre 2026. È un esempio interessante di come i publisher stiano mescolando marchi storici per attirare sia i fan del gestionale che quelli del party game.",
-      "tipo": "gioco da tavolo"
-    },
-    {
-      "titolo": "Assassin's Creed: Animus di Mantic Games in uscita l'11 dicembre",
+      "titolo": "Mantic Games porta nei negozi \"Assassin's Creed: Animus\" l'11 dicembre",
       "fonte": "ICv2",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-11",
-      "brief": "Mantic Games porta in negozio il gioco da tavolo tratto dalla saga Assassin's Creed, con quattro assassini giocabili e plance legate a epoche diverse della serie videoludica. Confirma il trend dei giochi da tavolo derivati da grandi IP videoludiche.",
-      "tipo": "gioco da tavolo"
+      "brief": "Mantic Games pubblica l'11 dicembre il nuovo gioco da tavolo tratto dalla saga Assassin's Creed. È l'ultima uscita di una serie di collaborazioni tra publisher di settore e grandi licenze videoludiche viste in questo scorcio di fine 2026.",
+      "tipo": "annuncio gioco da tavolo"
     },
     {
-      "titolo": "Un avviso di takedown di Take-Two su GitHub rialimenta le voci su GTA 6 PC",
-      "fonte": "Dexerto / PCGamer",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-03",
-      "brief": "Il 3 dicembre il team anti-pirateria di Take-Two ha inviato una notifica di takedown su GitHub che menziona un periodo precedente alla \"commercial release\" PC di GTA 6, letta da alcuni fan come indizio di un porting in arrivo. Né Rockstar né Take-Two hanno confermato alcuna data: resta un'interpretazione, non un annuncio ufficiale.",
-      "tipo": "videogioco"
+      "titolo": "Svelata \"Arkham Horror: The Card Game – Digital Edition\"",
+      "fonte": "Comunicato Secret Plan e Tree Fort Games, in collaborazione con Fantasy Flight Games",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Il 4 dicembre è stata annunciata la trasposizione digitale co-op dello storico LCG Arkham Horror, uscito in forma fisica nel 2016. Il progetto porta su PC/console un titolo che finora viveva solo di espansioni cartacee, segno dell'interesse dei publisher da tavolo verso il digitale.",
+      "tipo": "annuncio gioco da tavolo"
+    },
+    {
+      "titolo": "\"Zoo Vadis\" di Reiner Knizia arriva in negozio il 31 dicembre",
+      "fonte": "ICv2 (Allplay / Asmodee)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-31",
+      "brief": "Allplay, sotto l'ombrello Asmodee, distribuirà a fine dicembre il nuovo titolo di Reiner Knizia, un gestionale leggero ambientato in uno zoo gestito dai giocatori stessi.",
+      "tipo": "annuncio gioco da tavolo"
+    },
+    {
+      "titolo": "\"Carcassonne Labyrinth\", il crossover Ravensburger x Hans im Glück, in uscita a dicembre",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-01",
+      "brief": "Ravensburger e Hans im Glück pubblicano questo mese Carcassonne Labyrinth, che unisce il piazzamento tessere di Carcassonne alla meccanica a labirinto mobile. È uno dei crossover più attesi tra due marchi storici del gioco da tavolo tedesco.",
+      "tipo": "annuncio gioco da tavolo"
+    },
+    {
+      "titolo": "Doppia uscita videoludica: \"Warhammer 40.000: Dawn of War IV\" e \"Stronghold 4\"",
+      "fonte": "Multiplayer.it (calendario uscite dicembre 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-07",
+      "brief": "Dawn of War IV è uscito il 3 dicembre e Stronghold 4 il 7 dicembre, due strategici attesi da tempo dagli appassionati PC. Entrambi arrivano nella settimana che porta a The Game Awards, in un dicembre particolarmente denso di uscite su PC.",
+      "tipo": "uscita videogioco"
     }
   ]
 }
