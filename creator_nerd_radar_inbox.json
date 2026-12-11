@@ -1,37 +1,22 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-11",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026 stasera al Peacock Theater: GTA VI guida le nomination, ondata di reaction in arrivo dai creator italiani",
-      "fonte": "Multiplayer.it, techprincess.it, Gematsu",
+      "titolo": "Muore Frank Miller: il cordoglio del fumetto italiano, Milo Manara promette di finire le tavole di Sin City",
+      "fonte": "Rolling Stone Italia; Quotidiano.net; Il Fatto Quotidiano; Open.online",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-06",
+      "brief": "Frank Miller, autore di Batman: The Dark Knight Returns, Sin City e 300, è morto domenica 6 dicembre a New York a 69 anni per una cardiopatia aterosclerotica; l'annuncio ufficiale è arrivato martedì 8 dicembre dal fratello Steve Miller e da Silenn Thomas, CEO di Frank Miller Ink. In Italia il lutto è stato ripreso da più testate, con Milo Manara che ha dichiarato di voler completare le tavole del progetto Sin City su cui stava lavorando con Miller, come omaggio al legame storico dell'autore con Lucca Comics & Games e con il fumetto italiano.",
+      "rilevanza": "È la notizia che muove in questi giorni gran parte del dibattito e dei contenuti di omaggio tra creator e canali italiani di fumetto e cultura nerd, da YouTube ai social dei singoli autori."
+    },
+    {
+      "titolo": "The Game Awards 2026: cerimonia del 10 dicembre, per la prima volta in diretta anche su Disney+ e Roblox",
+      "fonte": "Multiplayer.it; Instant Gaming News",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-10",
-      "brief": "La cerimonia dei The Game Awards 2026 si tiene oggi, 10 dicembre, al Peacock Theater di Los Angeles (notte tra il 10 e l'11 per l'Italia). GTA VI è il titolo con più nomination. È l'evento che muove ogni anno il massimo volume di dirette, reaction e video di commento da parte di streamer e YouTuber italiani del settore videogiochi.",
-      "rilevanza": "Nelle prossime 24-48 ore ci si aspetta una raffica di live-watch e video di reazione dai canali gaming/nerd italiani: è un buon momento per osservare quali creator ne parlano e come."
-    },
-    {
-      "titolo": "Il CEO di Twitch Dan Clancy si dimette dopo quattro anni",
-      "fonte": "Tubefilter",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-02",
-      "brief": "Dan Clancy lascia la guida di Twitch dopo quattro anni al timone della piattaforma. La notizia arriva mentre Twitch pubblica anche il suo report 'State of Gaming' 2026, con 8,6 miliardi di ore di contenuti gaming guardate tra gennaio e settembre.",
-      "rilevanza": "Riguarda direttamente gli streamer italiani che vivono di Twitch: un cambio alla guida della piattaforma può influenzare politiche di monetizzazione e regole per i creator nei prossimi mesi."
-    },
-    {
-      "titolo": "Lucca Comics & Games chiude l'edizione 'Diamond' con 800.000 visitatori e annuncia le date 2027",
-      "fonte": "senalnews.com, Multiplayer.it, Bleeding Cool",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-02",
-      "brief": "La 60ª edizione di Lucca Comics & Games si è chiusa con un record di 800.000 visitatori. Gli organizzatori hanno già annunciato le date della prossima edizione: dal 28 ottobre al 1° novembre 2027.",
-      "rilevanza": "È il più grande appuntamento annuale della cultura nerd italiana: la data 2027 è già un riferimento per i creator italiani di fumetti, giochi e videogiochi che costruiscono contenuti e viaggi attorno all'evento. Notizia di qualche settimana fa, riportata qui perché resta il punto di riferimento per il calendario 2027 della community."
-    },
-    {
-      "titolo": "Sempre più creator videoludici italiani rinunciano a sponsorizzazioni e codici review per tutelare l'indipendenza",
-      "fonte": "AnimeClick Gaming",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "brief": "Dopo Falconero, storico nome del settore gaming italiano su YouTube, anche PlayerInside e Sabaku no Maiku hanno dichiarato pubblicamente di rinunciare a partnership con publisher e codici review per tutelare la credibilità critica, accettando un calo di entrate compensato da visualizzazioni, Patreon e donazioni della community.",
-      "rilevanza": "È un dibattito interno alla community italiana sulla credibilità dei creator gaming, utile come spunto per contenuti su trasparenza e modelli di sostenibilità economica dei canali. Data di pubblicazione dell'articolo non confermata con precisione: trattarla come segnale, non come notizia datata con certezza."
+      "brief": "La cerimonia si è svolta il 10 dicembre al Peacock Theater di Los Angeles (notte tra il 10 e l'11 per l'Italia), con GTA VI in testa alle nomination con otto candidature. Per la prima volta l'evento è stato trasmesso in diretta anche su Disney+ e su Roblox, oltre ai canali abituali (YouTube, Twitch, X, Facebook, Steam).",
+      "rilevanza": "È l'evento dell'anno che genera il maggior volume di dirette, reaction e video di commento da parte di streamer e YouTuber italiani del settore gaming/nerd: nelle prossime ore è normale osservare una raffica di contenuti italiani costruiti sui vincitori e sugli annunci della serata."
     }
-  ]
+  ],
+  "nota_copertura": "Ricerca eseguita su fonti italiane e internazionali per notizie delle ultime 48 ore su content creator italiani (gaming, giochi da tavolo, fumetti/manga, cultura nerd). Oltre alle due notizie sopra, verificate con piu fonti indipendenti, le ricerche non hanno trovato altri fatti datati e confermati su singoli creator italiani in questa finestra temporale: diversi spunti trovati (classifiche streamer, canali YouTube dedicati a giochi da tavolo, co-streaming esport) erano privi di una data certa entro le 48 ore o gia coperti nei giorni precedenti, e sono stati scartati per rispettare la regola dei soli fatti verificati."
 }

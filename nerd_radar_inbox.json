@@ -1,53 +1,53 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-11",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026 stasera al Peacock Theater: GTA VI guida le nomination",
-      "fonte": "Gematsu, Instant Gaming News, Multiplayer.it",
+      "titolo": "The Game Awards 2026 in diretta da Los Angeles, per la prima volta anche su Disney+",
+      "fonte": "Multiplayer.it; SpazioGames",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-10",
-      "brief": "La cerimonia si tiene oggi, 10 dicembre, al Peacock Theater di Los Angeles (notte tra il 10 e l'11 in Italia). GTA VI guida le candidature con otto nomination, inclusa Gioco dell'anno. Debutta la categoria Best User Creation per i contenuti della community, e per la prima volta lo show sarà in streaming anche su Disney+ in diretta.",
+      "brief": "La cerimonia si è tenuta il 10 dicembre al Peacock Theater di Los Angeles (la notte tra il 10 e l'11 per l'Italia), con una collaborazione inedita che ha portato lo show in streaming anche su Disney+ oltre ai canali abituali. Lo show ha incluso premiazioni, trailer e annunci di nuovi giochi in prima mondiale.",
       "tipo": "fiera/evento"
     },
     {
-      "titolo": "Mantic Games porta nei negozi \"Assassin's Creed: Animus\" l'11 dicembre",
+      "titolo": "Attack on Titan 3 debutta il 10 dicembre su PS5, Switch 2, Xbox Series e PC",
+      "fonte": "AnimeClick.it; Everyeye.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "Il capitolo conclusivo della saga videoludica tratta da L'Attacco dei Giganti è uscito il 10 dicembre su tutte le piattaforme principali, incluso Steam su PC. Il lancio è accompagnato da un trailer con le prime immagini di storia e gameplay del capitolo finale.",
+      "tipo": "uscita videogioco"
+    },
+    {
+      "titolo": "Mantic Games pubblica oggi il gioco da tavolo \"Assassin's Creed: Animus\"",
       "fonte": "ICv2",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-11",
-      "brief": "Mantic Games pubblica l'11 dicembre il nuovo gioco da tavolo tratto dalla saga Assassin's Creed. È l'ultima uscita di una serie di collaborazioni tra publisher di settore e grandi licenze videoludiche viste in questo scorcio di fine 2026.",
+      "brief": "Mantic Games porta oggi, 11 dicembre, nei negozi il nuovo gioco da tavolo tratto dalla saga Assassin's Creed. È l'ultima di una serie di collaborazioni tra publisher di settore e grandi licenze videoludiche viste in questo scorcio di fine 2026.",
       "tipo": "annuncio gioco da tavolo"
     },
     {
-      "titolo": "Svelata \"Arkham Horror: The Card Game – Digital Edition\"",
-      "fonte": "Comunicato Secret Plan e Tree Fort Games, in collaborazione con Fantasy Flight Games",
+      "titolo": "Asmodee acquisisce Cocktail Games, editore di Bomb Busters e Sushi Go!",
+      "fonte": "ICv2.com; Gus & Co; Ludum.fr; Dealroom.co; Placera/EFN (Svezia)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il 4 dicembre è stata annunciata la trasposizione digitale co-op dello storico LCG Arkham Horror, uscito in forma fisica nel 2016. Il progetto porta su PC/console un titolo che finora viveva solo di espansioni cartacee, segno dell'interesse dei publisher da tavolo verso il digitale.",
-      "tipo": "annuncio gioco da tavolo"
-    },
-    {
-      "titolo": "\"Zoo Vadis\" di Reiner Knizia arriva in negozio il 31 dicembre",
-      "fonte": "ICv2 (Allplay / Asmodee)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-31",
-      "brief": "Allplay, sotto l'ombrello Asmodee, distribuirà a fine dicembre il nuovo titolo di Reiner Knizia, un gestionale leggero ambientato in uno zoo gestito dai giocatori stessi.",
-      "tipo": "annuncio gioco da tavolo"
-    },
-    {
-      "titolo": "\"Carcassonne Labyrinth\", il crossover Ravensburger x Hans im Glück, in uscita a dicembre",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-01",
-      "brief": "Ravensburger e Hans im Glück pubblicano questo mese Carcassonne Labyrinth, che unisce il piazzamento tessere di Carcassonne alla meccanica a labirinto mobile. È uno dei crossover più attesi tra due marchi storici del gioco da tavolo tedesco.",
-      "tipo": "annuncio gioco da tavolo"
+      "brief": "Asmodee ha annunciato l'acquisizione dello studio francese Cocktail Games (sei dipendenti, circa 10 milioni di euro di fatturato nei dodici mesi fino a giugno 2026), già editore di Bomb Busters, Sushi Go! e Hanabi. Circa il 40% delle vendite di Cocktail Games passava già dalla rete distributiva di Asmodee, che ha dichiarato di voler mantenere l'identità creativa dello studio.",
+      "tipo": "distribuzione/editoria"
     },
     {
-      "titolo": "Doppia uscita videoludica: \"Warhammer 40.000: Dawn of War IV\" e \"Stronghold 4\"",
-      "fonte": "Multiplayer.it (calendario uscite dicembre 2026)",
+      "titolo": "SPIEL Essen conferma le date 2027 (21-24 ottobre), iscrizioni espositori da fine gennaio",
+      "fonte": "spiel-essen.de (pagina ufficiale espositori)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-09",
+      "brief": "Il sito ufficiale della fiera tedesca conferma le date della prossima edizione, dal 21 al 24 ottobre 2027 a Messe Essen, dopo il record di 230.000 visitatori dell'edizione 2026. Le registrazioni per gli espositori 2027 apriranno a fine gennaio 2027; fino ad allora la pagina riporta ancora i documenti dell'edizione 2026.",
+      "tipo": "fiera/evento"
+    },
+    {
+      "titolo": "UK Games Expo 2027 (4-6 giugno, Birmingham): le prenotazioni stand partono subito dopo Essen Spiel",
+      "fonte": "ukgamesexpo.co.uk (comunicazione ufficiale espositori)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-07",
-      "brief": "Dawn of War IV è uscito il 3 dicembre e Stronghold 4 il 7 dicembre, due strategici attesi da tempo dagli appassionati PC. Entrambi arrivano nella settimana che porta a The Game Awards, in un dicembre particolarmente denso di uscite su PC.",
-      "tipo": "uscita videogioco"
+      "data_fatto": "2026-10-28",
+      "brief": "UK Games Expo ha comunicato che l'elaborazione delle prenotazioni stand per i publisher 2027 avviene subito dopo il rientro del team organizzativo da SPIEL Essen, con gli espositori già presenti tenuti a confermare lo stand entro la fine della fiera tedesca. L'edizione 2027 si terrà dal 4 al 6 giugno a Birmingham.",
+      "tipo": "fiera/evento"
     }
   ]
 }

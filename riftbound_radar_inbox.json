@@ -1,45 +1,45 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-11",
   "notizie": [
     {
-      "titolo": "Parte oggi a Las Vegas il North American Regional Championship, dentro Convergence Fest",
-      "fonte": "playriftbound.com; StarCityGames; ICv2",
+      "titolo": "North American Regional Championship in corso a Las Vegas dentro Convergence Fest",
+      "fonte": "playriftbound.com (pagina ufficiale Organized Play)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-11",
-      "brief": "Dall'11 al 13 dicembre il Las Vegas Convention Center ospita Convergence Fest, con il North American Regional Championship di Riftbound su invito: 64 giocatori qualificati si giocano l'accesso al World Championship. Le decklist erano bloccate per le 23:59 PT di mercoledì 9 dicembre e l'evento usa decklist aperte, quindi visibili pubblicamente durante il torneo.",
-      "rilevanza": "È il torneo più importante dell'anno per il circuito nordamericano: i mazzi che emergeranno a Las Vegas definiranno il meta di riferimento nelle settimane prima del World Championship."
+      "brief": "Dall'11 al 13 dicembre il Las Vegas Convention Center ospita il North American Regional Championship di Riftbound dentro Convergence Fest, con 64 giocatori qualificati dai Regional Qualifier. Si gioca in formato Standard, con carte fino al quinto set Radiance incluso.",
+      "rilevanza": "I Top 8 di questo torneo ottengono l'invito al primo World Championship di Riftbound, quindi i mazzi che emergeranno a Las Vegas orienteranno il meta competitivo nelle settimane successive."
     },
     {
-      "titolo": "Riftbound: Legacy avrà il suo primo preview proprio a Convergence Fest, dal 13 al 15 dicembre",
-      "fonte": "playriftbound.com (Products and Sets into 2027)",
+      "titolo": "Riven resta la Legend dominante nel meta Radiance secondo più tier list indipendenti",
+      "fonte": "riftbound.gg; Axeetech; Shonen TCG (tre fonti indipendenti concordanti)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-09",
+      "brief": "Le tier list aggiornate a inizio dicembre di riftbound.gg, Axeetech e Shonen TCG collocano tutte Riven in tier S come Legend più forte del meta Radiance, con Axeetech che riporta 5 vittorie e 16 top cut in torneo tra fine ottobre e inizio novembre. Kennen, Yasuo e Kai'Sa restano le alternative più citate in tier alta.",
+      "rilevanza": "Per chi gioca competitivo è un segnale forte su quale Legend conviene masterizzare prima dei prossimi eventi Standard, anche se i piazzamenti a metà classifica cambiano da fonte a fonte."
+    },
+    {
+      "titolo": "Legacy apre il preview season al Convergence Fest dal 13 al 15 dicembre, Legend confermate",
+      "fonte": "riftbound.gg (pagina ufficiale Legacy)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "brief": "Il sesto set, Legacy, riceverà le prime carte in anteprima durante Convergence Fest (13-15 dicembre), con Pre-Rift dal 22 al 28 gennaio 2027 e uscita il 29 gennaio. Legacy introduce nuovi Champion Legend come Ashe, Garen e Lux ed è il primo set pensato esplicitamente per il draft.",
-      "rilevanza": "Per chi segue l'uscita delle carte è il primo sguardo reale al prossimo set competitivo, e la svolta verso il draft è un cambio di formato che impatta su come si costruiranno i mazzi nel 2027."
+      "brief": "Il sesto set Legacy, in uscita il 29 gennaio 2027, inizierà le anteprime pubbliche proprio al Convergence Fest. Finora sono confermate come Legend Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere e Vladimir, con altre quattro ancora da annunciare e un'estetica ispirata al League of Legends Classic.",
+      "rilevanza": "È il primo sguardo concreto al prossimo set competitivo: sapere in anticipo quali Champion arriveranno aiuta chi costruisce mazzi e chi pre-ordina le box a pianificare budget e aspettative."
     },
     {
-      "titolo": "Riftbound: Spiritforged debutta in Cina il 12 dicembre con 221 carte",
-      "fonte": "Sheepesports; Bleeding Cool",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il set Spiritforged, già uscito nei mercati occidentali, arriva nel mercato cinese il 12 dicembre con 221 carte, inclusi 40 numeri aggiuntivi rispetto all'edizione originale. È un segnale della strategia di Riot di scalare Riftbound sui mercati asiatici con qualche mese di ritardo rispetto all'uscita globale.",
-      "rilevanza": "Collezionisti che seguono le differenze regionali tra edizioni devono sapere che la versione cinese introduce varianti di stampa diverse, utile anche per capire la disponibilità futura su siti di import."
-    },
-    {
-      "titolo": "Gift of the Rift Bundle: il bundle del primo anniversario di Riftbound è uscito il 4 dicembre",
-      "fonte": "riftbound.gg; tcgrumors.com",
+      "titolo": "Legacy cambia la struttura delle bustine: uno slot comune diventa Legend o Battlefield al 50/50",
+      "fonte": "riftbound.gg (pagina ufficiale Legacy)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Per celebrare il primo anno di Riftbound, Riot ha lanciato il Gift of the Rift Bundle (circa 110 dollari) con contenuti dai cinque set usciti nel 2026, accessori e una promo esclusiva: un'Akali alt-art nella versione occidentale, una Kennen promo in quella cinese.",
-      "rilevanza": "È il prodotto regalo di riferimento per le feste per chi gioca o colleziona Riftbound, e la promo esclusiva alimenta già il mercato secondario delle carte alternate."
+      "data_fatto": "2026-12-09",
+      "brief": "Riot ha confermato che in Legacy uno degli slot comuni di ogni bustina avrà circa il 50% di probabilità di contenere una carta Legend o Battlefield invece di una carta normale, una modifica alla distribuzione rispetto ai set precedenti.",
+      "rilevanza": "Cambia il calcolo di quante bustine comprare per completare un deck o una collezione, informazione pratica per chi gestisce budget di acquisto in vista dell'uscita di fine gennaio."
     },
     {
-      "titolo": "La roadmap 2027 di Riftbound: dopo Legacy arriva The Reckoning il 30 aprile",
-      "fonte": "playriftbound.com; StarCityGames; ICv2",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-08-04",
-      "brief": "Nel suo State of the Game di agosto, Riot ha confermato il calendario fino a fine 2027: Legacy (29 gennaio), Proving Grounds Second Edition (19 febbraio), The Reckoning, settimo set (30 aprile, Pre-Rift dal 23 aprile), poi un Set 8 ambientato a Bandle City nel terzo trimestre e un Set 9 nel quarto.",
-      "rilevanza": "Conoscere in anticipo il calendario dei set aiuta chi gioca a pianificare budget di acquisto e chi colleziona a capire quando conviene comprare prima che certe carte escano di produzione."
+      "titolo": "ICV2 riporta un possibile errore di stampa sulla data di preordine di Legacy (2026 invece di 2027)",
+      "fonte": "ICv2.com (singola fonte, nessuna conferma incrociata)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-10",
+      "brief": "Un articolo ICv2 sul preordine di Legacy indica una data di gennaio 2026, che appare un errore di battitura rispetto al calendario ufficiale confermato altrove (gennaio 2027). Nessun'altra fonte riprende l'errore, quindi va trattato come probabile svista editoriale e non come cambio di programma.",
+      "rilevanza": "Utile solo come promemoria di verificare sempre la data sulle fonti ufficiali playriftbound.com/riftbound.gg prima di comunicare scadenze di preordine ai follower."
     }
   ]
 }

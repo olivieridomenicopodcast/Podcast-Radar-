@@ -1,47 +1,54 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-11",
   "notizie": [
     {
-      "titolo": "Vandenberg lascia il cantante Mats Levén, arriva Danny Vaughn dei Tyketto",
+      "titolo": "Dream Theater annunciano \"An Evening With Dream Theater Europe 2027\", tappa a Milano il 13 novembre",
+      "fonte": "Blabbermouth.net; MentreLocale",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-01",
+      "brief": "Il 1 dicembre Dream Theater hanno annunciato il tour europeo \"An Evening With...\" di ottobre/novembre 2027, con tappa italiana sabato 13 novembre all'Unipol Forum di Assago (Milano). Lo show è diviso in due parti per circa tre ore totali, intervallo incluso."
+    },
+    {
+      "titolo": "Manowar tornano in Italia nel marzo 2027 con due serate a tema alla ChorusLife Arena di Bergamo",
+      "fonte": "Rockol; TicketOne Magazine",
+      "affidabilita": "Primaria",
+      "data_fatto": "2027-03-26",
+      "brief": "Il 26 marzo 2027 i Manowar eseguiranno integralmente \"Kings of Metal\", il 27 marzo \"Fighting the World\", più i classici della carriera, alla ChorusLife Arena di Bergamo. È il primo ritorno della band in Italia dopo 14 anni; sono disponibili abbonamenti per entrambe le serate."
+    },
+    {
+      "titolo": "Epica, unica data italiana nel 2027 al Teatro degli Arcimboldi di Milano per \"The Symphonic Synergy Tour\"",
+      "fonte": "Rockol; TicketOne Magazine",
+      "affidabilita": "Primaria",
+      "data_fatto": "2027-10-03",
+      "brief": "La band symphonic metal olandese porterà orchestra e coro completi in alcuni dei teatri più spettacolari d'Europa per celebrare i 25 anni di carriera; l'unica data italiana è il 3 ottobre 2027 al Teatro degli Arcimboldi di Milano, su 11 date europee totali."
+    },
+    {
+      "titolo": "Parkway Drive annunciano una data italiana nel 2027 con Lorna Shore, Amity Affliction e Fit For A King",
+      "fonte": "TicketOne Magazine",
+      "affidabilita": "Primaria",
+      "data_fatto": "2027-06-20",
+      "brief": "Gli australiani Parkway Drive torneranno in Italia il 20 giugno 2027 al Ferrara Summer Festival, in un cartellone metalcore/deathcore di peso con Lorna Shore, Amity Affliction e Fit For A King come spalle."
+    },
+    {
+      "titolo": "Burn Eternal (ex Killswitch Engage) annunciano il debut album omonimo per il 26 febbraio 2027",
+      "fonte": "Blabbermouth.net; Metal Injection",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-05",
+      "brief": "Il progetto di Adam Dutkiewicz e Howard Jones, ex Killswitch Engage, ha firmato con Metal Blade Records e pubblicherà il primo album omonimo il 26 febbraio 2027, con 9 tracce. Il primo singolo \"Wounds I've Made\" è uscito il 5 novembre con relativo lyric video."
+    },
+    {
+      "titolo": "As I Lay Dying annunciano il nuovo album omonimo e due singoli, \"Polarized\" e \"Retribution\"",
       "fonte": "Blabbermouth.net",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "Il progetto hard rock/metal di Adrian Vandenberg ha annunciato la separazione dal cantante svedese Mats Levén, sostituito da Danny Vaughn, voce storica dei Tyketto. Il cambio di formazione arriva a pochi mesi dall'ultimo disco pubblicato dalla band."
+      "data_fatto": "2026-09-15",
+      "brief": "La band metalcore ha annunciato un nuovo disco omonimo, il primo dopo l'uscita dalla formazione precedente, pubblicando contemporaneamente due brani in anteprima, \"Polarized\" e \"Retribution\". L'uscita è fissata per il 5 febbraio 2027 via Napalm Records."
     },
     {
-      "titolo": "Within Temptation pubblicano una versione acustica di \"Ice Queen\" per i 25 anni di Mother Earth",
+      "titolo": "The Devil Wears Prada: tracce inedite dalle session di \"Flowers\" in arrivo nel 2027",
       "fonte": "Blabbermouth.net",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-19",
-      "brief": "Per celebrare il 25esimo anniversario dell'album Mother Earth, la band symphonic metal olandese pubblicherà il 19 dicembre una versione acustica del suo brano più iconico, \"Ice Queen\". La ristampa anniversario era già stata annunciata nelle settimane precedenti."
-    },
-    {
-      "titolo": "Rhapsody of Fire festeggiano i 30 anni di carriera all'Alcatraz di Milano",
-      "fonte": "Rockol.it, TicketOne Magazine, MenteLocale",
-      "affidabilita": "Primaria",
-      "data_fatto": "2027-01-29",
-      "brief": "La band power/symphonic metal italiana tornerà a Milano il 29 gennaio 2027 per il \"30 Years Celebration Tour\", con una scaletta speciale che ripercorre le tappe principali della loro storia. In apertura Serious Black, Silver Dust, Aeon Gods e Melodius Deite. È il primo concerto milanese dei Rhapsody of Fire dal 2023."
-    },
-    {
-      "titolo": "Megadeth confermano la data italiana del tour europeo d'addio: Unipol Forum di Assago il 6 aprile 2027",
-      "fonte": "TicketOne Magazine, Stereoboard, Ultimate Classic Rock",
-      "affidabilita": "Primaria",
-      "data_fatto": "2027-04-06",
-      "brief": "La tappa milanese del \"Breakout: Hibernation Of The Nations\" European Tour, con Black Label Society e Testament come spalle, porterà Megadeth all'Unipol Forum di Assago. Il tour, che Dave Mustaine ha definito parte di un percorso d'addio pluriennale, parte il 9 marzo da Belfast e chiude il 13 aprile a Lisbona."
-    },
-    {
-      "titolo": "Whitechapel annunciano il \"Burn Forever European Tour 2027\" con tappa italiana a Milano",
-      "fonte": "Blabbermouth.net, TicketOne Magazine",
-      "affidabilita": "Primaria",
-      "data_fatto": "2027-02-09",
-      "brief": "I deathcore statunitensi Whitechapel suoneranno ai Magazzini Generali di Milano il 9 febbraio 2027, con Sylosis, 200 Stab Wounds e Tribal Gaze in apertura. È una delle poche date italiane confermate finora per il circuito metalcore/deathcore nella primavera 2027."
-    },
-    {
-      "titolo": "Carnifex annunciano il nuovo album \"More Than Misery\"",
-      "fonte": "Blabbermouth.net",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-06",
-      "brief": "I deathcore californiani hanno annunciato il nuovo disco \"More Than Misery\" per Sumerian Records, pubblicando contestualmente la title track. È uno dei titoli più attesi della prossima ondata di uscite deathcore internazionali."
+      "data_fatto": "2026-12-06",
+      "brief": "Dopo uno show a Brisbane l'8 dicembre e una pausa fino a marzo 2027, la band metalcore ha annunciato che pubblicherà materiale rimasto fuori dalle session del recente album \"Flowers\" nel corso del 2027."
     }
   ]
 }

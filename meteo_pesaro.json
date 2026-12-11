@@ -1,30 +1,30 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-11",
   "citta": "Pesaro",
-  "fonte": "iLMeteo.it, MeteoAM.it, ANSA Meteo, 3BMeteo.com (tendenza stagionale), Protezione Civile Regione Marche (nessuna allerta attiva reperita)",
+  "fonte": "ANSA Meteo, iLMeteo.it, MeteoEradar, Meteomondo, Regione Marche - Centro Funzionale (allertameteo.regione.marche.it, nessuna allerta attiva reperita per dicembre 2026)",
   "previsioni": [
     {
-      "data": "2026-12-10",
-      "temp_min_c": 5,
-      "temp_max_c": 10,
-      "condizioni": "Foschia densa al mattino poi schiarite nel corso della giornata secondo iLMeteo e ANSA; nessuna fonte segnala precipitazioni. Giornata nel complesso asciutta",
-      "vento": "Vento debole, 3-8 km/h, direzione variabile da ovest/sud-ovest",
-      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
-    },
-    {
       "data": "2026-12-11",
-      "temp_min_c": 4,
+      "temp_min_c": 5,
       "temp_max_c": 11,
-      "condizioni": "Le fonti consultate non forniscono un bollettino puntuale per questa data: la tendenza stagionale generale (3BMeteo) indica anticiclone sul ponte dell'Immacolata con clima freddo ma asciutto sul medio Adriatico, nessuna pioggia attesa su Pesaro",
-      "vento": "Debole, prevalentemente da ovest-nordovest; nessun dato puntuale disponibile per questa data specifica",
+      "condizioni": "Foschia o nubi basse al mattino, con tendenza a schiarite nel corso della giornata secondo ANSA Meteo e iLMeteo; cielo da sereno a parzialmente nuvoloso secondo MeteoEradar. Nessuna fonte segnala precipitazioni",
+      "vento": "Debole, 7-11 km/h, da ovest/sud-ovest, in calo verso sera",
       "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
     },
     {
       "data": "2026-12-12",
       "temp_min_c": 4,
+      "temp_max_c": 11,
+      "condizioni": "Le fonti non forniscono un bollettino puntuale aggiornato per questa data: sulla base della tendenza dei giorni immediatamente precedenti (cielo nuvoloso/foschia al mattino, schiarite nel pomeriggio) si stima tempo asciutto, senza piogge previste su Pesaro",
+      "vento": "Debole, prevalentemente da ovest-sud-ovest; nessun dato puntuale disponibile per questa data specifica",
+      "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
+    },
+    {
+      "data": "2026-12-13",
+      "temp_min_c": 3,
       "temp_max_c": 10,
-      "condizioni": "Le fonti consultate non forniscono un bollettino puntuale per questa data: la tendenza indica il possibile ritorno di correnti più fredde di origine orientale a partire dal 6 dicembre, con cielo variabile ma senza piogge previste su Pesaro",
-      "vento": "Debole-moderato, possibile rotazione verso est; nessun dato puntuale disponibile per questa data specifica",
+      "condizioni": "Le fonti non forniscono un bollettino puntuale per questa data: la tendenza generale indica possibile rischio di qualche pioggia nel weekend sulle Marche, ma senza un dato specifico confermato per Pesaro; da verificare con un bollettino più aggiornato",
+      "vento": "Debole-moderato, direzione variabile; nessun dato puntuale disponibile per questa data specifica",
       "allerta": "Nessuna allerta attiva risultante dalle fonti consultate"
     }
   ]

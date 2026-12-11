@@ -1,77 +1,105 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-11",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce Cocktail Games (Sushi Go!, Hanabi, Bomb Busters)",
-      "fonte": "ICv2.com; Spielwarenmesse eG; Dealroom.co; GlobalToyNews.com",
+      "titolo": "Chaosium ferma lo sviluppo di \"Call of Cthulhu: Old Ones Origins\" dopo la condanna del designer per abusi su minori",
+      "fonte": "EN World; Wargamer; ICv2; BoardGameWire",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-15",
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "Il designer Samuel William Bailey è stato condannato il 12 novembre nella contea di Skagit (Washington) per più capi d'accusa, tra cui violenza sessuale su minore. Il 15 novembre Chaosium ha interrotto lo sviluppo del gioco da tavolo \"Call of Cthulhu: Old Ones Origins\", finanziato con successo su Gamefound circa un mese prima, e i legali dell'azienda hanno rescisso l'accordo con l'autore, cercando il recupero dei fondi versati. La sentenza era fissata per il 10 dicembre, ma l'esito non è ancora confermato dalle fonti consultate.",
+      "rilevanza": "Per chi lavora con gli editori è un caso di studio su come un publisher gestisce (contrattualmente e comunicativamente) la rescissione da un autore dopo un crowdfunding già chiuso con successo."
+    },
+    {
+      "titolo": "Allplay (gruppo Asmodee) porta in retail \"Zoo Vadis\" di Reiner Knizia il 31 dicembre",
+      "fonte": "ICv2.com",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-31",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "Zoo Vadis, evoluzione del classico gioco di trattativa \"Quo Vadis?\" di Reiner Knizia (3-7 giocatori), uscito originariamente nel 2023 per Bitewing Games, arriva ora in retail nordamericano tramite Allplay sotto l'ombrello Asmodee. È un caso tipico di un titolo che passa da un piccolo editore a una distribuzione più ampia dentro un grande gruppo.",
+      "rilevanza": "Interessante per capire come i grandi gruppi (Asmodee/Allplay) assorbono e rilanciano cataloghi di autori già pubblicati da editori più piccoli."
+    },
+    {
+      "titolo": "Capstone Games annuncia \"Greenwood\" per il quarto trimestre 2026 a 99,99 dollari",
+      "fonte": "ICv2.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-09",
+      "paese": "Estero",
+      "categoria": "annuncio",
+      "brief": "Capstone Games ha confermato l'uscita di \"Greenwood\" nel quarto trimestre 2026, con prezzo al pubblico fissato a 99,99 dollari: una fascia di prezzo da gioco heavy/premium, in linea con la strategia dell'editore sui titoli di peso medio-alto.",
+      "rilevanza": "Utile per chi monitora il posizionamento prezzo dei giochi strategici di fascia alta sul mercato americano."
+    },
+    {
+      "titolo": "Ghost Galaxy annuncia una nuova edizione di \"Battlestar Galactica: The Board Game\" su licenza Universal",
+      "fonte": "ICv2.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-08",
+      "paese": "Estero",
+      "categoria": "annuncio",
+      "brief": "Ghost Galaxy ha annunciato una nuova edizione del gioco da tavolo \"Battlestar Galactica\", tramite accordo di licenza con Universal, destinata al crowdfunding nel 2027. È un altro esempio di editore che punta su una licenza IP consolidata per un titolo cooperativo/sociale di fascia alta.",
+      "rilevanza": "Segnala la continua corsa dei publisher a licenze cinematografiche/TV storiche per rilanciare giochi già noti alla community hobbistica."
+    },
+    {
+      "titolo": "Don't Panic Games porta \"Ranma 1/2: The Board Game\" in retail il 27 gennaio 2027",
+      "fonte": "ICv2.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-05",
+      "paese": "Estero",
+      "categoria": "annuncio",
+      "brief": "Don't Panic Games ha fissato al 27 gennaio 2027 l'uscita retail di \"Ranma 1/2: The Board Game\", a 30 dollari, basato sulla serie manga/anime di Rumiko Takahashi. È un ulteriore titolo da tavolo derivato da una licenza anime, filone molto attivo nel 2026.",
+      "rilevanza": "Per i designer che lavorano su licenze: conferma quanto l'anime/manga resti un filone di adattamento privilegiato per editori di medie dimensioni."
+    },
+    {
+      "titolo": "Ares Games amplia la distribuzione europea con nuovi accordi, inclusi Draco Ideas ed Eclipse Editorial",
+      "fonte": "BoardGameWire; ICv2.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-14",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "Ares Games ha ampliato la propria operazione di distribuzione in Europa, aggiungendo tra gli altri Draco Ideas (editore spagnolo nato dalla fusione di due case editrici, specializzato in giochi storici) ed Eclipse Editorial (giochi narrativi e familiari). Notizia di circa due mesi fa, riportata qui perché resta il quadro più recente e verificato sui movimenti di distribuzione europea.",
+      "rilevanza": "Rilevante per chi segue come i piccoli editori europei trovano canali di distribuzione più ampi tramite accordi con operatori già strutturati come Ares."
+    },
+    {
+      "titolo": "Horrible Guild (editore italiano, ex Horrible Games) annuncia \"Drops of Evil\" in retail il 15 gennaio 2027",
+      "fonte": "ICv2.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-06",
+      "paese": "Italia",
+      "categoria": "annuncio",
+      "brief": "L'editore italiano Horrible Guild, fondato nel 2014 a Milano da Lorenzo Silva (già Horrible Games), ha confermato per il 15 gennaio 2027 l'uscita retail di \"Drops of Evil\", gioco abstract strategy in cui i giocatori interpretano streghe che preparano il veleno più potente.",
+      "rilevanza": "È uno dei pochi editori italiani con presenza regolare sul mercato internazionale (copertura ICv2): utile per vedere come un publisher italiano comunica le uscite fuori dai confini nazionali."
+    },
+    {
+      "titolo": "Premio Archimede 2027 (Studio Giochi): bando aperto per prototipi inediti, scadenza 28 febbraio 2027",
+      "fonte": "studiogiochi.com (bando ufficiale)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-01",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "Asmodee ha annunciato l'1 dicembre l'acquisizione di Cocktail Games, lo studio francese dietro Sushi Go!, Hanabi e il recente vincitore dello Spiel des Jahres Bomb Busters, ampliando il catalogo party game del gruppo. L'operazione segue altre acquisizioni di Asmodee (ATM Gaming, Japon Brand da CMON) e confirma la strategia di consolidamento di piccoli studi ad alta marginalità invece della sola distribuzione."
+      "paese": "Italia",
+      "categoria": "concorso",
+      "brief": "È aperto il bando del Premio Archimede 2027, organizzato da Studio Giochi per prototipi di giochi da tavolo inediti, con scadenza invio al 28 febbraio 2027 (fa fede la data di spedizione) e cerimonia finale prevista a Venezia a metà settembre 2027. Tra i riconoscimenti, il Trofeo SAZ Italia assegna all'autore italiano più meritevole l'iscrizione gratuita per un giorno a IdeaG nazionale (Parma).",
+      "rilevanza": "È uno dei concorsi di riferimento per autori italiani emergenti: il collegamento con IdeaG Parma lo rende un punto d'ingresso diretto per chi vuole presentare prototipi agli editori."
     },
     {
-      "titolo": "Gen Con confermato per il 5-8 agosto 2027 a Indianapolis, sarà la 60ª edizione",
-      "fonte": "gencon.com (pagina esposiotri/supporto ufficiale)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
-      "paese": "Estero",
-      "categoria": "fiera",
-      "brief": "Gen Con ha fissato le date della 60ª edizione al 5-8 agosto 2027, sempre all'Indiana Convention Center di Indianapolis, con l'intenzione dichiarata di continuare a crescere nella sede ampliata. I dettagli sulle domande per gli espositori 2027 sono in via di pubblicazione dopo l'edizione 2026, che ha visto quasi 800 publisher e vendor presenti e il sold-out di tutti i quattro giorni di biglietti prima dell'apertura dei singoli rivenditori."
-    },
-    {
-      "titolo": "SPIEL Essen 2026 chiude con 230.000 visitatori record, confermata la sede di Essen; iscrizioni 2027 in arrivo a fine gennaio",
-      "fonte": "godisageek.com; spiel-essen.de; showsbee.com (date 2027 non ancora confermate dal sito ufficiale)",
+      "titolo": "DV Games e Ghenos Games presenti a Toys & Baby Milano 2026 con le novità di catalogo",
+      "fonte": "4news.it; GameScore.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-25",
-      "paese": "Estero",
-      "categoria": "fiera",
-      "brief": "L'edizione 2026 di SPIEL Essen si è chiusa il 25 ottobre con un record di 230.000 visitatori, occupando tutti i padiglioni della fiera di Essen; gli organizzatori hanno confermato che la manifestazione resterà in questa sede. Le iscrizioni per l'edizione 2027 (indicata da più listing di settore, non ancora dal sito ufficiale, per il 21-24 ottobre 2027) apriranno a fine gennaio 2027."
-    },
-    {
-      "titolo": "UK Games Expo elabora le prenotazioni stand 2027 appena tornata da Essen Spiel",
-      "fonte": "ukgamesexpo.co.uk (comunicazione ufficiale espositori)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Estero",
-      "categoria": "fiera",
-      "brief": "UK Games Expo, in programma dal 4 al 6 giugno 2027 a Birmingham, ha comunicato che le prenotazioni degli stand per i publisher vengono elaborate subito dopo il rientro del team organizzativo da SPIEL Essen, con gli espositori già presenti tenuti a confermare lo stand entro la fine della fiera tedesca."
-    },
-    {
-      "titolo": "Steamforged Games (Warmachine) segnala perdite per 11 milioni di dollari",
-      "fonte": "Aggregatore Google News, fonte primaria non identificata con certezza (nessuna seconda fonte trovata)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-08",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "Una notizia ripresa solo da un aggregatore riferisce che Steamforged Games, editore di Warmachine, avrebbe registrato perdite per 11 milioni di dollari legate a uscite ritardate, costi aumentati e linee di prodotto chiuse. Non essendo stata trovata una seconda fonte indipendente, va trattata come segnale da verificare, non come fatto consolidato."
-    },
-    {
-      "titolo": "Lucca Comics & Games 2026: 70 titoli di 29 editori in gara per il Gioco dell'Anno, vince Rebirth di Reiner Knizia",
-      "fonte": "SpazioGames.it (iscrizioni, 70 titoli/29 editori); Mojo-Nation.com (vincitore, fonte francese unica)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-29",
+      "data_fatto": "2026-09-12",
       "paese": "Italia",
       "categoria": "fiera",
-      "brief": "Alla 60ª edizione di Lucca Comics & Games (28 ottobre-1 novembre) sono arrivati in gara per il Gioco dell'Anno 70 titoli proposti da 29 editori, tra cui i finalisti Art Society, Bomb Busters, Echoes of Time, Rebirth e Thunder Road Vendetta. Il premio, assegnato il 29 ottobre al Teatro del Giglio, è andato a Rebirth di Reiner Knizia: il dato sul vincitore proviene però da una sola fonte non italiana e andrebbe confermato sul sito ufficiale del premio."
+      "brief": "DV Games e Ghenos Games (gruppo nato dall'acquisizione di Ghenos da parte di dV Giochi nel 2021) hanno partecipato a Toys & Baby Milano 2026 presentando le novità di catalogo per la seconda parte dell'anno. I due editori pubblicano comunicati stampa congiunti periodici sulle uscite e sulla presenza in fiera.",
+      "rilevanza": "Esempio di come due editori italiani ormai integrati gestiscono insieme calendario uscite e presenza fiere B2B, utile per capire le logiche commerciali dietro un gruppo editoriale italiano di medie dimensioni."
     },
     {
-      "titolo": "Paolo Mori nominato Board Game Designer of the Year 2026 a Lucca Comics & Games",
-      "fonte": "Gus & Co (gusandco.net), fonte francese, nessuna seconda fonte italiana trovata",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-10-29",
+      "titolo": "ioGioco Awards: \"Arcs\" gioco dell'anno, Paolo Mori nominato autore italiano dell'anno",
+      "fonte": "BoardGameWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2025-01-01",
       "paese": "Italia",
       "categoria": "persone",
-      "brief": "Secondo una testata francese di settore, il game designer italiano Paolo Mori è stato nominato Board Game Designer of the Year 2026 durante Lucca Comics & Games, a pochi mesi dal titolo di miglior autore ricevuto agli ioGioco Award. La notizia non è stata trovata su fonti italiane dirette e andrebbe verificata sul sito ufficiale del premio o sui canali di Lucca Comics & Games."
-    },
-    {
-      "titolo": "Il Play Festival del Gioco lascia Modena per Bologna: 17ª edizione dal 22 al 24 maggio 2026",
-      "fonte": "play-festival.it (comunicato ufficiale)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-05-22",
-      "paese": "Italia",
-      "categoria": "fiera",
-      "brief": "Il Play Festival del Gioco, storicamente organizzato a ModenaFiere, si è trasferito a BolognaFiere per la 17ª edizione (22-24 maggio 2026), organizzata da BolognaFiere con ModenaFiere e Ludo Labo come partner. Per chi segue editori ed autori italiani è un cambio di sede rilevante da tenere a mente per la prossima edizione e per capire dove orientare presenza e contatti in fiera."
+      "brief": "Gli ioGioco Awards, nati nel 2021 per premiare i giochi da tavolo in lingua italiana e i loro autori, hanno assegnato ad \"Arcs\" il titolo di gioco dell'anno e a Paolo Mori quello di autore dell'anno; \"Toy Battle\", firmato da Mori con Alessandro Zucchini, ha vinto come miglior gioco a due giocatori. Notizia di riferimento più recente trovata sull'argomento: non è stato individuato un annuncio equivalente per l'edizione 2026, la cui data esatta non risulta ancora confermata dalle fonti consultate.",
+      "rilevanza": "Paolo Mori è uno dei designer italiani più attivi e riconosciuti a livello internazionale: utile tenerlo d'occhio in vista dell'edizione 2026/2027 del premio."
     }
   ]
 }

@@ -1,40 +1,47 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-11",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update: attività solare bassa, HF nella norma con un possibile disturbo geomagnetico",
+      "titolo": "ARRL Solar Update: attività solare bassa, HF nella norma con geomagnetismo in calo",
       "fonte": "ARRL (The ARRL Solar Update)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "L'ultimo bollettino ARRL segnala attività solare bassa, prevista stabile nei giorni successivi, anche se qualche DX resta possibile. L'Australian Space Weather Forecasting Centre prevede condizioni HF nella norma con un possibile peggioramento il 4 dicembre per attività geomagnetica; l'indice planetario A previsto per il 4-10 dicembre scende gradualmente da 5 a 2, segno di condizioni in via di stabilizzazione."
+      "brief": "L'ultimo bollettino ARRL segnala attività solare bassa, prevista stabile nei giorni successivi, con qualche buon DX ancora possibile. L'Australian Space Weather Forecasting Centre prevede condizioni HF nella norma, con un possibile peggioramento il 4 dicembre per attività geomagnetica; l'indice planetario K previsto per il periodo scende gradualmente (media 3.1), segno di stabilizzazione."
     },
     {
-      "titolo": "ARI FT8 Activity Contest: prossime date il 2 e il 9 dicembre, dalle 17 alle 20 UTC",
-      "fonte": "contest.ari.it (regolamento ufficiale)",
+      "titolo": "ARRL 10-Meter Contest: si corre il 12-13 dicembre, occasione per i Technician",
+      "fonte": "ARRL (Contest Calendar, regolamento ufficiale); DXZone",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-09",
-      "brief": "Il regolamento dell'ARI FT8 Activity Contest 2026 prevede date mensili ricorrenti; a dicembre le prove sono fissate per il 2 e il 9, dalle 17 alle 20 UTC. Possono partecipare tutti gli OM italiani, con l'obbligo di rispettare il band plan IARU e le limitazioni della normativa vigente."
+      "data_fatto": "2026-12-12",
+      "brief": "Il contest copre le 48 ore da sabato 00:00 a domenica 23:59 UTC, con operazione massima consentita di 36 ore. Sono ammessi sia CW che fonia, lavorabili in qualunque combinazione. L'ARRL lo segnala come buona occasione di debutto in contest HF per i licenziati Technician, che su 10 metri hanno accesso a porzioni di banda in CW e SSB."
     },
     {
-      "titolo": "CQ WW DX CW Contest: stazioni attive da Sint Maarten (NA-105) fino al 7 dicembre",
-      "fonte": "425 DX News (bollettino #1846 e precedenti)",
+      "titolo": "ARRL 160-Meter Contest concluso il 6 dicembre, con nuova regola sui log",
+      "fonte": "ARRL (regolamento ufficiale, Contest Calendar)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-06",
+      "brief": "Il contest si è svolto dal 4 al 6 dicembre (22:00 UTC venerdì - 15:59 UTC domenica), il primo weekend pieno di dicembre come da tradizione. Da segnalare una novità organizzativa valida per tutti i contest HF ARRL/IARU: dal 30 settembre 2026 viene accettato solo l'invio dei log online, niente più spedizioni via email o posta."
+    },
+    {
+      "titolo": "Kenwood presenta i nuovi dual-band mobili TM-D750S e TM-D750",
+      "fonte": "JVCKenwood (comunicato ufficiale); ascii.jp; dempa-digital.com",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-07-30",
+      "brief": "JVCKenwood ha annunciato i due nuovi apparati veicolari 144/430 MHz di fascia alta della gamma amatoriale, con APRS, D-STAR e modalità diretta via Wi-Fi integrato. Novità principale è il modulo GPS/GNSS integrato ad antenna patch, usato per posizione APRS, ricerca del ripetitore D-STAR più vicino e sincronizzazione automatica dell'ora. I modelli sono stati mostrati al Ham Fair 2026 di Tokyo il 29-30 agosto."
+    },
+    {
+      "titolo": "3Y0L: annunciata la prossima grande DX-pedition a Peter I Island per febbraio 2027",
+      "fonte": "NCDXF Newsletter; bollettini DX (labre.org.br)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-07",
-      "brief": "I bollettini 425 DX News di fine novembre/inizio dicembre segnalano diverse stazioni attive in concomitanza con il CQ WW DX CW Contest, tra cui un'operazione da Sint Maarten (NA-105) programmata dal 28 novembre al 7 dicembre. Sono attività contest/portable di breve durata, utili per chi caccia entità rare nei log."
+      "data_fatto": "2027-02-01",
+      "brief": "Dopo il record di collegamenti della spedizione 3Y0K a Bouvet nel 2026, il prossimo grande obiettivo polare per i cacciatori di DX è Peter I Island, con operazione 3Y0L pianificata per febbraio 2027. È tra le entità più rare al mondo per difficoltà logistica, e la notizia circola nei bollettini di settore come prossimo grande evento da seguire."
     },
     {
-      "titolo": "Si chiude la DX-pedition VK9XY a Christmas Island",
-      "fonte": "DXZone.com (listing evento)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-04",
-      "brief": "La DX-pedition VK9XY a Christmas Island, pianificata dal 16 novembre al 4 dicembre, risulta conclusa secondo il calendario DXZone. La pagina non è aggiornata di recente, quindi lo stato esatto delle operazioni finali andrebbe confermato con i log ufficiali del team prima di darlo per certo al 100%."
-    },
-    {
-      "titolo": "Il record Bouvet 3Y0K: oltre 102.500 collegamenti, più di tutte le spedizioni precedenti sull'isola messe insieme",
-      "fonte": "ARRL QST (novembre 2026); ARRL News",
+      "titolo": "Radio Club of Honduras chiede protezione per le frequenze di emergenza",
+      "fonte": "ARRL (arrl.org, sezione news)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-03-01",
-      "brief": "La DX-pedition 3Y0K a Bouvet Island (febbraio-marzo 2026), finanziata anche da una Colvin Award di ARRL e costata circa 1,7 milioni di dollari, ha chiuso con oltre 102.500 collegamenti registrati: più di tutte le precedenti spedizioni a Bouvet messe insieme. Il dato, ripreso da QST di novembre, resta un punto di riferimento per chi studia la logistica delle grandi DX-pedition."
+      "data_fatto": "2026-11-19",
+      "brief": "Il Radio Club of Honduras ha presentato una richiesta formale per tutelare le frequenze usate in emergenza dai radioamatori locali, segnalata tra le notizie recenti ARRL. È un caso che si inserisce nel filone delle normative nazionali e regionali su uso e protezione delle bande amatoriali, rilevante anche come riferimento per discussioni IARU su gestione delle frequenze in caso di calamità."
     }
   ]
 }
