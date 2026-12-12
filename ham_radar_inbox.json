@@ -1,40 +1,47 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-12",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update: attività solare bassa, HF nella norma con un possibile disturbo geomagnetico",
-      "fonte": "ARRL (The ARRL Solar Update)",
+      "titolo": "ARRL Solar Update n.51: attività solare bassa, DX ancora possibile",
+      "fonte": "ARRL (arrl.org/news/the-arrl-solar-update-51)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "L'ultimo bollettino ARRL segnala attività solare bassa, prevista stabile nei giorni successivi, anche se qualche DX resta possibile. L'Australian Space Weather Forecasting Centre prevede condizioni HF nella norma con un possibile peggioramento il 4 dicembre per attività geomagnetica; l'indice planetario A previsto per il 4-10 dicembre scende gradualmente da 5 a 2, segno di condizioni in via di stabilizzazione."
+      "brief": "Il bollettino segnala attività solare bassa nella settimana, con il flare più intenso una C9.1 del 2 dicembre dalla regione 4583. L'indice planetario A previsto per il 4-10 dicembre ha media 12.1 (K medio 3.1): propagazione HF modesta ma DX ancora possibile sulle bande alte."
     },
     {
-      "titolo": "ARI FT8 Activity Contest: prossime date il 2 e il 9 dicembre, dalle 17 alle 20 UTC",
-      "fonte": "contest.ari.it (regolamento ufficiale)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-09",
-      "brief": "Il regolamento dell'ARI FT8 Activity Contest 2026 prevede date mensili ricorrenti; a dicembre le prove sono fissate per il 2 e il 9, dalle 17 alle 20 UTC. Possono partecipare tutti gli OM italiani, con l'obbligo di rispettare il band plan IARU e le limitazioni della normativa vigente."
-    },
-    {
-      "titolo": "CQ WW DX CW Contest: stazioni attive da Sint Maarten (NA-105) fino al 7 dicembre",
-      "fonte": "425 DX News (bollettino #1846 e precedenti)",
+      "titolo": "NOAA/SWPC: watch per tempesta geomagnetica G1 il 4-5 dicembre",
+      "fonte": "NOAA Space Weather Prediction Center (ripreso da DEFCON Level)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-07",
-      "brief": "I bollettini 425 DX News di fine novembre/inizio dicembre segnalano diverse stazioni attive in concomitanza con il CQ WW DX CW Contest, tra cui un'operazione da Sint Maarten (NA-105) programmata dal 28 novembre al 7 dicembre. Sono attività contest/portable di breve durata, utili per chi caccia entità rare nei log."
+      "data_fatto": "2026-12-02",
+      "brief": "Lo SWPC ha emesso un watch (messaggio WATA20-1142) per condizioni di tempesta geomagnetica minore (G1) previste per il 4 e 5 dicembre, dopo un periodo di quiete. Possibili effetti su propagazione HF alle alte latitudini e aurore."
     },
     {
-      "titolo": "Si chiude la DX-pedition VK9XY a Christmas Island",
-      "fonte": "DXZone.com (listing evento)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-04",
-      "brief": "La DX-pedition VK9XY a Christmas Island, pianificata dal 16 novembre al 4 dicembre, risulta conclusa secondo il calendario DXZone. La pagina non è aggiornata di recente, quindi lo stato esatto delle operazioni finali andrebbe confermato con i log ufficiali del team prima di darlo per certo al 100%."
-    },
-    {
-      "titolo": "Il record Bouvet 3Y0K: oltre 102.500 collegamenti, più di tutte le spedizioni precedenti sull'isola messe insieme",
-      "fonte": "ARRL QST (novembre 2026); ARRL News",
+      "titolo": "ARRL 10-Meter Contest 2026 in corso il 12-13 dicembre",
+      "fonte": "ARRL (arrl.org/10-meter, regolamento ufficiale 2026)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-03-01",
-      "brief": "La DX-pedition 3Y0K a Bouvet Island (febbraio-marzo 2026), finanziata anche da una Colvin Award di ARRL e costata circa 1,7 milioni di dollari, ha chiuso con oltre 102.500 collegamenti registrati: più di tutte le precedenti spedizioni a Bouvet messe insieme. Il dato, ripreso da QST di novembre, resta un punto di riferimento per chi studia la logistica delle grandi DX-pedition."
+      "data_fatto": "2026-12-12",
+      "brief": "Il contest si svolge dalle 0000 UTC di sabato 12 alle 2359 UTC di domenica 13 dicembre 2026, con operatività massima di 36 ore su 48 (pause minime di 30 minuti). Dal 30 settembre 2026 i log per i contest HF ARRL/IARU si inviano solo online, entro 7 giorni dalla fine."
+    },
+    {
+      "titolo": "La FCC aumenta le tasse di domanda per le licenze radioamatoriali",
+      "fonte": "ARRL (arrl.org/news/fcc-increases-amateur-application-fees-for-inflation), ordine FCC",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-03",
+      "brief": "Con un ordine del 3 dicembre la FCC ha adeguato all'inflazione le tariffe per le domande di nuova licenza, rinnovo e nominativi vanity, portandole da 35 a 45 dollari (prima revisione da quando le tasse sono state introdotte nel 2022). Le modifiche amministrative restano gratuite; entrata in vigore 30 giorni dopo la pubblicazione sul Federal Register."
+    },
+    {
+      "titolo": "DXpedition VK9W a Willis Island attiva a dicembre 2026",
+      "fonte": "DXZone / WIA (Wireless Institute of Australia)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-01",
+      "brief": "È segnalata in corso (finestra stimata 1-31 dicembre 2026) l'operazione VK9W dalla rara entità Willis Island (IOTA OC-007), molto ricercata in Oceania. Sulla stessa isola risulta attivo anche VK4WXW con il nominativo VK9WX. Le date restano indicate come stimate dalle fonti consultate, non ancora confermate in via definitiva."
+    },
+    {
+      "titolo": "ARRL Foundation: oltre 150 borse di studio per la comunità radioamatoriale",
+      "fonte": "ARRL",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-03",
+      "brief": "L'ARRL ha annunciato la disponibilità di oltre 150 borse di studio universitarie destinate a studenti legati al mondo radioamatoriale, nell'ambito del programma scholarship della fondazione. Le modalità di candidatura sono pubblicate su arrl.org."
     }
   ]
 }

@@ -1,77 +1,41 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-12",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce Cocktail Games (Sushi Go!, Hanabi, Bomb Busters)",
-      "fonte": "ICv2.com; Spielwarenmesse eG; Dealroom.co; GlobalToyNews.com",
+      "titolo": "Asmodee acquisisce Cocktail Games, editore di Bomb Busters e Sushi Go!",
+      "fonte": "ICv2, Dealroom.co, Ludum.fr, Gus & Co",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-01",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Asmodee ha annunciato l'1 dicembre l'acquisizione di Cocktail Games, lo studio francese dietro Sushi Go!, Hanabi e il recente vincitore dello Spiel des Jahres Bomb Busters, ampliando il catalogo party game del gruppo. L'operazione segue altre acquisizioni di Asmodee (ATM Gaming, Japon Brand da CMON) e confirma la strategia di consolidamento di piccoli studi ad alta marginalità invece della sola distribuzione."
+      "brief": "Asmodee compra lo studio francese Cocktail Games (6 dipendenti, circa 10 milioni di euro di ricavi), già distribuito per il 40% tramite la rete Asmodee stessa. Per chi progetta party game è un segnale chiaro: il segmento 'giochi sociali' continua la fase di consolidamento sotto i grandi gruppi."
     },
     {
-      "titolo": "Gen Con confermato per il 5-8 agosto 2027 a Indianapolis, sarà la 60ª edizione",
-      "fonte": "gencon.com (pagina esposiotri/supporto ufficiale)",
+      "titolo": "Dopo Cocktail Games, Asmodee porta in retail Grabble di CMYK",
+      "fonte": "ICv2 (Jeffrey Dohm-Sanchez)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-09",
+      "paese": "Estero",
+      "categoria": "annuncio gioco",
+      "brief": "Dall'8 gennaio 2027 Asmodee distribuirà Grabble, party game per 2-6 giocatori di CMYK (15 minuti, 24,99$). L'articolo lo lega esplicitamente all'ampliamento del catalogo party game appena rafforzato con l'acquisizione di Cocktail Games: indica dove l'editore sta investendo nella fascia prezzo bassa/alto volume."
+    },
+    {
+      "titolo": "Chaosium ferma lo sviluppo del remake di Forbidden Stars dopo la condanna penale del designer",
+      "fonte": "Comunicato Chaosium, ripreso da EN World, Wargamer, ICv2, Gus & Co",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
+      "data_fatto": "2026-11-15",
       "paese": "Estero",
-      "categoria": "fiera",
-      "brief": "Gen Con ha fissato le date della 60ª edizione al 5-8 agosto 2027, sempre all'Indiana Convention Center di Indianapolis, con l'intenzione dichiarata di continuare a crescere nella sede ampliata. I dettagli sulle domande per gli espositori 2027 sono in via di pubblicazione dopo l'edizione 2026, che ha visto quasi 800 publisher e vendor presenti e il sold-out di tutti i quattro giorni di biglietti prima dell'apertura dei singoli rivenditori."
+      "categoria": "altro",
+      "brief": "Chaosium ha interrotto 'Old Ones Origins' (rifacimento in crowdfunding di Forbidden Stars) dopo la condanna penale del designer unico accreditato, rescindendo l'accordo e bloccando i pagamenti residui tramite Gamefound. Caso rilevante per autori ed editori su due diligence contrattuale e gestione del rischio reputazionale nel crowdfunding."
     },
     {
-      "titolo": "SPIEL Essen 2026 chiude con 230.000 visitatori record, confermata la sede di Essen; iscrizioni 2027 in arrivo a fine gennaio",
-      "fonte": "godisageek.com; spiel-essen.de; showsbee.com (date 2027 non ancora confermate dal sito ufficiale)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-25",
-      "paese": "Estero",
-      "categoria": "fiera",
-      "brief": "L'edizione 2026 di SPIEL Essen si è chiusa il 25 ottobre con un record di 230.000 visitatori, occupando tutti i padiglioni della fiera di Essen; gli organizzatori hanno confermato che la manifestazione resterà in questa sede. Le iscrizioni per l'edizione 2027 (indicata da più listing di settore, non ancora dal sito ufficiale, per il 21-24 ottobre 2027) apriranno a fine gennaio 2027."
-    },
-    {
-      "titolo": "UK Games Expo elabora le prenotazioni stand 2027 appena tornata da Essen Spiel",
-      "fonte": "ukgamesexpo.co.uk (comunicazione ufficiale espositori)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Estero",
-      "categoria": "fiera",
-      "brief": "UK Games Expo, in programma dal 4 al 6 giugno 2027 a Birmingham, ha comunicato che le prenotazioni degli stand per i publisher vengono elaborate subito dopo il rientro del team organizzativo da SPIEL Essen, con gli espositori già presenti tenuti a confermare lo stand entro la fine della fiera tedesca."
-    },
-    {
-      "titolo": "Steamforged Games (Warmachine) segnala perdite per 11 milioni di dollari",
-      "fonte": "Aggregatore Google News, fonte primaria non identificata con certezza (nessuna seconda fonte trovata)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-08",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "Una notizia ripresa solo da un aggregatore riferisce che Steamforged Games, editore di Warmachine, avrebbe registrato perdite per 11 milioni di dollari legate a uscite ritardate, costi aumentati e linee di prodotto chiuse. Non essendo stata trovata una seconda fonte indipendente, va trattata come segnale da verificare, non come fatto consolidato."
-    },
-    {
-      "titolo": "Lucca Comics & Games 2026: 70 titoli di 29 editori in gara per il Gioco dell'Anno, vince Rebirth di Reiner Knizia",
-      "fonte": "SpazioGames.it (iscrizioni, 70 titoli/29 editori); Mojo-Nation.com (vincitore, fonte francese unica)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-29",
-      "paese": "Italia",
-      "categoria": "fiera",
-      "brief": "Alla 60ª edizione di Lucca Comics & Games (28 ottobre-1 novembre) sono arrivati in gara per il Gioco dell'Anno 70 titoli proposti da 29 editori, tra cui i finalisti Art Society, Bomb Busters, Echoes of Time, Rebirth e Thunder Road Vendetta. Il premio, assegnato il 29 ottobre al Teatro del Giglio, è andato a Rebirth di Reiner Knizia: il dato sul vincitore proviene però da una sola fonte non italiana e andrebbe confermato sul sito ufficiale del premio."
-    },
-    {
-      "titolo": "Paolo Mori nominato Board Game Designer of the Year 2026 a Lucca Comics & Games",
-      "fonte": "Gus & Co (gusandco.net), fonte francese, nessuna seconda fonte italiana trovata",
+      "titolo": "Lucca Comics & Games 2026: Rebirth di Reiner Knizia Gioco dell'Anno, Paolo Mori Autore dell'Anno",
+      "fonte": "Gus & Co (unica fonte trovata per il vincitore); finalisti confermati da SpazioGames",
       "affidabilita": "Segnale debole",
       "data_fatto": "2026-10-29",
       "paese": "Italia",
-      "categoria": "persone",
-      "brief": "Secondo una testata francese di settore, il game designer italiano Paolo Mori è stato nominato Board Game Designer of the Year 2026 durante Lucca Comics & Games, a pochi mesi dal titolo di miglior autore ricevuto agli ioGioco Award. La notizia non è stata trovata su fonti italiane dirette e andrebbe verificata sul sito ufficiale del premio o sui canali di Lucca Comics & Games."
-    },
-    {
-      "titolo": "Il Play Festival del Gioco lascia Modena per Bologna: 17ª edizione dal 22 al 24 maggio 2026",
-      "fonte": "play-festival.it (comunicato ufficiale)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-05-22",
-      "paese": "Italia",
-      "categoria": "fiera",
-      "brief": "Il Play Festival del Gioco, storicamente organizzato a ModenaFiere, si è trasferito a BolognaFiere per la 17ª edizione (22-24 maggio 2026), organizzata da BolognaFiere con ModenaFiere e Ludo Labo come partner. Per chi segue editori ed autori italiani è un cambio di sede rilevante da tenere a mente per la prossima edizione e per capire dove orientare presenza e contatti in fiera."
+      "categoria": "altro",
+      "brief": "Secondo il blog francese Gus & Co, il 29 ottobre (60° Lucca Comics & Games) Rebirth di Knizia - già Kennerspiel des Jahres in estate - avrebbe vinto il Gioco dell'Anno, con Paolo Mori nominato Autore dell'Anno. SpazioGames conferma solo i 5 finalisti (Art Society, Bomb Busters, Echoes of Time, Rebirth, Thunder Road Vendetta); non è stata trovata conferma diretta da fonte italiana o dal comunicato ufficiale di Lucca Comics & Games, quindi va verificata prima di considerarla definitiva."
     }
   ]
 }

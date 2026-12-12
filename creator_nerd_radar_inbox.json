@@ -1,37 +1,45 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-12",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026 stasera al Peacock Theater: GTA VI guida le nomination, ondata di reaction in arrivo dai creator italiani",
-      "fonte": "Multiplayer.it, techprincess.it, Gematsu",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "La cerimonia dei The Game Awards 2026 si tiene oggi, 10 dicembre, al Peacock Theater di Los Angeles (notte tra il 10 e l'11 per l'Italia). GTA VI è il titolo con più nomination. È l'evento che muove ogni anno il massimo volume di dirette, reaction e video di commento da parte di streamer e YouTuber italiani del settore videogiochi.",
-      "rilevanza": "Nelle prossime 24-48 ore ci si aspetta una raffica di live-watch e video di reazione dai canali gaming/nerd italiani: è un buon momento per osservare quali creator ne parlano e come."
-    },
-    {
-      "titolo": "Il CEO di Twitch Dan Clancy si dimette dopo quattro anni",
-      "fonte": "Tubefilter",
+      "titolo": "Zerocalcare torna a Più Libri Più Liberi e attacca il governo in un monologo alla Nuvola",
+      "fonte": "L'Espresso, Libero Quotidiano, Editoriale Domani",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-02",
-      "brief": "Dan Clancy lascia la guida di Twitch dopo quattro anni al timone della piattaforma. La notizia arriva mentre Twitch pubblica anche il suo report 'State of Gaming' 2026, con 8,6 miliardi di ore di contenuti gaming guardate tra gennaio e settembre.",
-      "rilevanza": "Riguarda direttamente gli streamer italiani che vivono di Twitch: un cambio alla guida della piattaforma può influenzare politiche di monetizzazione e regole per i creator nei prossimi mesi."
+      "data_fatto": "2026-12-08",
+      "brief": "Nell'ultimo giorno della fiera romana Più Libri Più Liberi (Nuvola dell'Eur), il fumettista Zerocalcare è tornato dopo aver disertato l'edizione 2025, tenendo un monologo in Auditorium dal titolo 'Non è un problema di fiere'. Ha criticato il governo, la premier Meloni e il ddl antisemitismo, partendo dalla polemica sul cosiddetto 'patentino antifascista'.",
+      "rilevanza": "Zerocalcare è il fumettista italiano più seguito e influente anche come content creator (Instagram, serie Netflix); i suoi interventi pubblici sono sempre un punto di riferimento per la community fumetto/nerd italiana e generano ampio dibattito online."
     },
     {
-      "titolo": "Lucca Comics & Games chiude l'edizione 'Diamond' con 800.000 visitatori e annuncia le date 2027",
-      "fonte": "senalnews.com, Multiplayer.it, Bleeding Cool",
+      "titolo": "Multiplayer.it trasmette in diretta The Game Awards 2026 su Twitch e YouTube",
+      "fonte": "Punto Informatico, Multiplayer.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "La redazione di Multiplayer.it (una delle principali testate/creator italiani nel settore videogiochi, con canali Twitch e YouTube attivi) ha seguito in diretta la notte dei The Game Awards 2026, andati in onda per il pubblico italiano nelle prime ore dell'11 dicembre.",
+      "rilevanza": "La diretta commentata di un media/creator italiano su uno degli eventi gaming più seguiti dell'anno è un punto di riferimento ricorrente per la community italiana di appassionati e streamer di videogiochi."
+    },
+    {
+      "titolo": "Milan Games Week & Cartoomics 2026: videogiochi, fumetti, cosplay e area creator a Fiera Milano Rho",
+      "fonte": "Sky TG24, Techprincess, Affaritaliani",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-27",
+      "brief": "Dal 27 al 29 novembre 2026 si è svolta a Fiera Milano Rho l'edizione 2026 di Milan Games Week & Cartoomics, con ospiti del fumetto internazionale (Mark Waid, John Romita Jr.), il cast della serie live-action di One Piece, area cosplay e un'area dedicata a creator/streamer con meet&greet.",
+      "rilevanza": "È il principale evento nerd/pop culture del Nord Italia a cavallo con la stagione natalizia: punto di incontro tradizionale tra content creator italiani di videogiochi/fumetti e il loro pubblico (nell'edizione 2025 vi aveva partecipato, ad esempio, lo YouTuber Favij)."
+    },
+    {
+      "titolo": "Forbes Italia Top Creators Awards 2026: premiati 32 content creator italiani",
+      "fonte": "Forbes Italia",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-02",
-      "brief": "La 60ª edizione di Lucca Comics & Games si è chiusa con un record di 800.000 visitatori. Gli organizzatori hanno già annunciato le date della prossima edizione: dal 28 ottobre al 1° novembre 2027.",
-      "rilevanza": "È il più grande appuntamento annuale della cultura nerd italiana: la data 2027 è già un riferimento per i creator italiani di fumetti, giochi e videogiochi che costruiscono contenuti e viaggi attorno all'evento. Notizia di qualche settimana fa, riportata qui perché resta il punto di riferimento per il calendario 2027 della community."
+      "data_fatto": "2026-10-15",
+      "brief": "Forbes Italia e Buzzoole hanno celebrato al Principe di Savoia di Milano la quarta edizione dei Top Creators Awards, premiando 32 tra i volti più noti della creator economy italiana, inclusi profili legati a gaming e intrattenimento digitale.",
+      "rilevanza": "È il principale riconoscimento italiano dedicato ai content creator e serve da termometro annuale su chi sta emergendo o consolidandosi nell'industria, gaming/nerd compreso."
     },
     {
-      "titolo": "Sempre più creator videoludici italiani rinunciano a sponsorizzazioni e codici review per tutelare l'indipendenza",
-      "fonte": "AnimeClick Gaming",
+      "titolo": "Kurolily, prima donna italiana Twitch Partner, continua a essere un riferimento per le streamer italiane",
+      "fonte": "Forbes Italia, Fuorisalone.it, StartupItalia",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "brief": "Dopo Falconero, storico nome del settore gaming italiano su YouTube, anche PlayerInside e Sabaku no Maiku hanno dichiarato pubblicamente di rinunciare a partnership con publisher e codici review per tutelare la credibilità critica, accettando un calo di entrate compensato da visualizzazioni, Patreon e donazioni della community.",
-      "rilevanza": "È un dibattito interno alla community italiana sulla credibilità dei creator gaming, utile come spunto per contenuti su trasparenza e modelli di sostenibilità economica dei canali. Data di pubblicazione dell'articolo non confermata con precisione: trattarla come segnale, non come notizia datata con certezza."
+      "data_fatto": "2026-06-23",
+      "brief": "Sara Stefanizzi, nota come Kurolily, streamer e content creator gaming, viene ricordata in diverse interviste del 2026 come la prima content creator donna italiana a diventare Twitch Partner, figura di riferimento per il gaming/community italiano.",
+      "rilevanza": "Rappresenta un tema ricorrente (rappresentanza femminile nel gaming/streaming italiano) seguito dalla community, anche se non è stato trovato un fatto specifico datato nelle ultime 48-72 ore su di lei."
     }
   ]
 }

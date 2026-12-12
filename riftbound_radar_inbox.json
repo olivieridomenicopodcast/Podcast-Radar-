@@ -1,45 +1,53 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-12",
   "notizie": [
     {
-      "titolo": "Parte oggi a Las Vegas il North American Regional Championship, dentro Convergence Fest",
-      "fonte": "playriftbound.com; StarCityGames; ICv2",
+      "titolo": "In corso il Convergence Fest a Las Vegas con il primo Campionato Regionale Nordamericano di Riftbound",
+      "fonte": "playriftbound.com (comunicati 'Eyes On Las Vegas - What to Know' e 'North American Regional Championship Info'); ripreso da ICv2 e StarCityGames",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-11",
-      "brief": "Dall'11 al 13 dicembre il Las Vegas Convention Center ospita Convergence Fest, con il North American Regional Championship di Riftbound su invito: 64 giocatori qualificati si giocano l'accesso al World Championship. Le decklist erano bloccate per le 23:59 PT di mercoledì 9 dicembre e l'evento usa decklist aperte, quindi visibili pubblicamente durante il torneo.",
-      "rilevanza": "È il torneo più importante dell'anno per il circuito nordamericano: i mazzi che emergeranno a Las Vegas definiranno il meta di riferimento nelle settimane prima del World Championship."
+      "brief": "Dall'11 al 13 dicembre 2026 si tiene al Las Vegas Convention Center il Convergence Fest, evento Riot che unisce il Riftbound North American Regional Championship e il TFT Vegas Open. Il torneo, invito-only e in formato Standard, usa le carte fino al set Radiance; i Top 8 di ogni Regional (NA ed EU) si qualificano al primo Campionato Mondiale di Riftbound.",
+      "rilevanza": "È il torneo competitivo più importante del momento per Riftbound: definisce i qualificati ai Mondiali e offre ai giocatori un primo sguardo concreto sul meta post-ban in un contesto ad alta posta."
     },
     {
-      "titolo": "Riftbound: Legacy avrà il suo primo preview proprio a Convergence Fest, dal 13 al 15 dicembre",
-      "fonte": "playriftbound.com (Products and Sets into 2027)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Il sesto set, Legacy, riceverà le prime carte in anteprima durante Convergence Fest (13-15 dicembre), con Pre-Rift dal 22 al 28 gennaio 2027 e uscita il 29 gennaio. Legacy introduce nuovi Champion Legend come Ashe, Garen e Lux ed è il primo set pensato esplicitamente per il draft.",
-      "rilevanza": "Per chi segue l'uscita delle carte è il primo sguardo reale al prossimo set competitivo, e la svolta verso il draft è un cambio di formato che impatta su come si costruiranno i mazzi nel 2027."
-    },
-    {
-      "titolo": "Riftbound: Spiritforged debutta in Cina il 12 dicembre con 221 carte",
-      "fonte": "Sheepesports; Bleeding Cool",
+      "titolo": "Prime anteprime del sesto set 'Riftbound: Legacy' durante il Convergence Fest",
+      "fonte": "CardGamer.com e TheOuterHaven.net, che riprendono l'annuncio Riot 'Products and Sets into 2027'",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il set Spiritforged, già uscito nei mercati occidentali, arriva nel mercato cinese il 12 dicembre con 221 carte, inclusi 40 numeri aggiuntivi rispetto all'edizione originale. È un segnale della strategia di Riot di scalare Riftbound sui mercati asiatici con qualche mese di ritardo rispetto all'uscita globale.",
-      "rilevanza": "Collezionisti che seguono le differenze regionali tra edizioni devono sapere che la versione cinese introduce varianti di stampa diverse, utile anche per capire la disponibilità futura su siti di import."
+      "data_fatto": "2026-12-11",
+      "brief": "In coincidenza con il Convergence Fest partono le prime anteprime di Legacy, il sesto set di Riftbound e il primo pensato esplicitamente per il draft, con uscita mondiale fissata al 29 gennaio 2027. Sono già confermati come Leggende Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere e Vladimir, con altre quattro ancora da svelare.",
+      "rilevanza": "Collezionisti e giocatori competitivi iniziano a vedere le prime carte del prossimo set, utile per pianificare acquisti/preordini e per capire la direzione meccanica (draft) che Riot vuole dare al gioco nel 2027."
     },
     {
-      "titolo": "Gift of the Rift Bundle: il bundle del primo anniversario di Riftbound è uscito il 4 dicembre",
-      "fonte": "riftbound.gg; tcgrumors.com",
+      "titolo": "Aggiornamento della lista dei ban per il set Radiance (in vigore dal 23 novembre 2026)",
+      "fonte": "playriftbound.com, annuncio ufficiale 'Radiance Ban List Updates (Effective November 23, 2026)'; ripreso da CardGamer e Polkastarter",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-23",
+      "brief": "Riot ha aggiunto diverse carte e due campi di battaglia alle liste di ban per Standard e 2v2 Constructed, tra cui Riven Broken Blade, Zhonya's Hourglass, Nocturne Horrifying e i campi Emperor's Dais e Star Spring. Il provvedimento non si applica ai circuiti coreano e cinese tradizionale, dove Radiance non è ancora uscito.",
+      "rilevanza": "È l'aggiornamento di bilanciamento competitivo più recente e tuttora attivo durante il torneo in corso; chi gioca Constructed deve adattare i propri mazzi, mentre i collezionisti vedono come cambia il valore competitivo di alcune carte bannate."
+    },
+    {
+      "titolo": "Lanciato il bundle 'Gift of the Rift' con booster di tutti i set e promo esclusiva di Akali",
+      "fonte": "Comunicato stampa Riot via Gamespress.com; ripreso da ICv2",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "Per celebrare il primo anno di Riftbound, Riot ha lanciato il Gift of the Rift Bundle (circa 110 dollari) con contenuti dai cinque set usciti nel 2026, accessori e una promo esclusiva: un'Akali alt-art nella versione occidentale, una Kennen promo in quella cinese.",
-      "rilevanza": "È il prodotto regalo di riferimento per le feste per chi gioca o colleziona Riftbound, e la promo esclusiva alimenta già il mercato secondario delle carte alternate."
+      "brief": "Il 4 dicembre 2026 è uscito il bundle natalizio 'Gift of the Rift', che include booster dei set Origins, Spiritforged, Unleashed, Vendetta e Radiance, più una carta promozionale esclusiva di Akali in alternate art.",
+      "rilevanza": "Prodotto a tempo limitato di forte interesse per i collezionisti per la carta esclusiva, utile anche a chi vuole recuperare booster dei set più vecchi in un unico acquisto natalizio."
     },
     {
-      "titolo": "La roadmap 2027 di Riftbound: dopo Legacy arriva The Reckoning il 30 aprile",
-      "fonte": "playriftbound.com; StarCityGames; ICv2",
+      "titolo": "Il meta resta dominato dal dominio Chaos e dagli archetipi Miracle anche dopo i ban di novembre",
+      "fonte": "OpenCritic.com e CardGamer.com (analisi community post-ban); discussioni riprese su Discord 'Piltover Archive'",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-01",
+      "brief": "Nonostante i ban del 23 novembre mirati a contenere Draven e i mazzi Miracle, diversi analisti e membri della community segnalano che il dominio Chaos (viola) continua a occupare una quota elevata dei metagame nei torneo locali, alimentando il dibattito su nuovi interventi di bilanciamento.",
+      "rilevanza": "Indicazione utile per i giocatori competitivi su quali archetipi restano forti nonostante i nerf recenti, anche se la fonte è principalmente community/analisi indipendente e non un dato ufficiale Riot."
+    },
+    {
+      "titolo": "Roadmap prodotti 2027: dopo Legacy arriva 'The Reckoning', nuovo formato Draft e cambi all'Organized Play",
+      "fonte": "playriftbound.com, annuncio 'Products and Sets into 2027'; comunicato stampa via Gamedeveloper.com e ICv2",
       "affidabilita": "Primaria",
       "data_fatto": "2026-08-04",
-      "brief": "Nel suo State of the Game di agosto, Riot ha confermato il calendario fino a fine 2027: Legacy (29 gennaio), Proving Grounds Second Edition (19 febbraio), The Reckoning, settimo set (30 aprile, Pre-Rift dal 23 aprile), poi un Set 8 ambientato a Bandle City nel terzo trimestre e un Set 9 nel quarto.",
-      "rilevanza": "Conoscere in anticipo il calendario dei set aiuta chi gioca a pianificare budget di acquisto e chi colleziona a capire quando conviene comprare prima che certe carte escano di produzione."
+      "brief": "Riot ha confermato il calendario dei prossimi set: Legacy il 29 gennaio 2027 e The Reckoning (settimo set, sviluppato in collaborazione con UVS Games) il 30 aprile 2027, oltre a una nuova edizione di Proving Grounds il 19 febbraio 2027. Confermato anche il nuovo formato Draft e una riorganizzazione dell'Organized Play con Nexus Cup, Challenge Series, Regionals e Continentals.",
+      "rilevanza": "Anche se l'annuncio risale a inizio agosto, resta il quadro di riferimento più aggiornato e ufficiale su cosa aspettarsi nei prossimi mesi, essenziale per chi pianifica acquisti, partecipazione a torneo o strategie di collezione a lungo termine."
     }
   ]
 }

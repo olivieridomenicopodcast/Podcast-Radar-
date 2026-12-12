@@ -1,47 +1,40 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-12",
   "notizie": [
     {
-      "titolo": "Vandenberg lascia il cantante Mats Levén, arriva Danny Vaughn dei Tyketto",
+      "titolo": "I Am Morbid, Atheist, Cancer e Stellvris in concerto in Italia",
+      "fonte": "TicketOne.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-11",
+      "brief": "La biglietteria TicketOne elenca un doppio appuntamento, l'11 e il 12 dicembre 2026, con il supergruppo I Am Morbid (progetto con ex membri dei Morbid Angel) insieme a Atheist, Cancer e Stellvris. Si tratta di date dal vivo che si svolgono proprio in questi giorni sul territorio italiano."
+    },
+    {
+      "titolo": "The Devil Wears Prada: brani inediti delle session di 'Flowers' in arrivo nel 2027",
       "fonte": "Blabbermouth.net",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "Il progetto hard rock/metal di Adrian Vandenberg ha annunciato la separazione dal cantante svedese Mats Levén, sostituito da Danny Vaughn, voce storica dei Tyketto. Il cambio di formazione arriva a pochi mesi dall'ultimo disco pubblicato dalla band."
+      "data_fatto": "2026-12-06",
+      "brief": "La band metalcore statunitense ha annunciato che completerà e pubblicherà nel 2027 alcune tracce scartate dalle session del recente album 'Flowers'. L'annuncio arriva a pochi giorni da una data sideshow della band a Brisbane (8 dicembre), prima di una pausa fino a marzo."
     },
     {
-      "titolo": "Within Temptation pubblicano una versione acustica di \"Ice Queen\" per i 25 anni di Mother Earth",
+      "titolo": "Six Feet Under annunciano un tour europeo per l'estate 2027",
       "fonte": "Blabbermouth.net",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-19",
-      "brief": "Per celebrare il 25esimo anniversario dell'album Mother Earth, la band symphonic metal olandese pubblicherà il 19 dicembre una versione acustica del suo brano più iconico, \"Ice Queen\". La ristampa anniversario era già stata annunciata nelle settimane precedenti."
+      "data_fatto": "2026-12-02",
+      "brief": "La storica band death metal ha annunciato un tour europeo di 22 date per l'estate 2027, che includerà le prime date nel Regno Unito dopo più di 20 anni. L'annuncio ufficiale è arrivato direttamente dalla band."
     },
     {
-      "titolo": "Rhapsody of Fire festeggiano i 30 anni di carriera all'Alcatraz di Milano",
-      "fonte": "Rockol.it, TicketOne Magazine, MenteLocale",
-      "affidabilita": "Primaria",
-      "data_fatto": "2027-01-29",
-      "brief": "La band power/symphonic metal italiana tornerà a Milano il 29 gennaio 2027 per il \"30 Years Celebration Tour\", con una scaletta speciale che ripercorre le tappe principali della loro storia. In apertura Serious Black, Silver Dust, Aeon Gods e Melodius Deite. È il primo concerto milanese dei Rhapsody of Fire dal 2023."
+      "titolo": "Dream Theater annunciano il tour europeo 'An Evening With...' per il 2027",
+      "fonte": "Louder/Metal Hammer",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-01",
+      "brief": "I progressive metaller Dream Theater hanno annunciato un tour europeo in formato 'An Evening With...' che si svolgerà tra ottobre e novembre 2027. La notizia è stata ripresa da Louder/Metal Hammer dall'annuncio della band."
     },
     {
-      "titolo": "Megadeth confermano la data italiana del tour europeo d'addio: Unipol Forum di Assago il 6 aprile 2027",
-      "fonte": "TicketOne Magazine, Stereoboard, Ultimate Classic Rock",
-      "affidabilita": "Primaria",
-      "data_fatto": "2027-04-06",
-      "brief": "La tappa milanese del \"Breakout: Hibernation Of The Nations\" European Tour, con Black Label Society e Testament come spalle, porterà Megadeth all'Unipol Forum di Assago. Il tour, che Dave Mustaine ha definito parte di un percorso d'addio pluriennale, parte il 9 marzo da Belfast e chiude il 13 aprile a Lisbona."
-    },
-    {
-      "titolo": "Whitechapel annunciano il \"Burn Forever European Tour 2027\" con tappa italiana a Milano",
-      "fonte": "Blabbermouth.net, TicketOne Magazine",
-      "affidabilita": "Primaria",
-      "data_fatto": "2027-02-09",
-      "brief": "I deathcore statunitensi Whitechapel suoneranno ai Magazzini Generali di Milano il 9 febbraio 2027, con Sylosis, 200 Stab Wounds e Tribal Gaze in apertura. È una delle poche date italiane confermate finora per il circuito metalcore/deathcore nella primavera 2027."
-    },
-    {
-      "titolo": "Carnifex annunciano il nuovo album \"More Than Misery\"",
-      "fonte": "Blabbermouth.net",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-06",
-      "brief": "I deathcore californiani hanno annunciato il nuovo disco \"More Than Misery\" per Sumerian Records, pubblicando contestualmente la title track. È uno dei titoli più attesi della prossima ondata di uscite deathcore internazionali."
+      "titolo": "Metal Injection: le nuove uscite metal della settimana (12-26 dicembre)",
+      "fonte": "MetalInjection.net",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-12",
+      "brief": "L'ultima rubrica settimanale 'The Weekly Injection' dell'anno, pubblicata oggi, segnala le uscite discografiche metal in arrivo tra il 12 e il 26 dicembre 2026, tra cui il nuovo lavoro di Health e l'album death metal blackened di YHWH's Khatha."
     }
   ]
 }

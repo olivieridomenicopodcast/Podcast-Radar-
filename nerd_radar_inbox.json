@@ -1,53 +1,61 @@
 {
-  "generato_il": "2026-12-10",
+  "generato_il": "2026-12-12",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026 stasera al Peacock Theater: GTA VI guida le nomination",
-      "fonte": "Gematsu, Instant Gaming News, Multiplayer.it",
-      "affidabilita": "Primaria",
+      "titolo": "The Game Awards 2026: annunciato il remake di Star Wars: Knights of the Old Republic",
+      "fonte": "GamesRadar / GameSpot / PC Gamer (live coverage The Game Awards 2026)",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-10",
-      "brief": "La cerimonia si tiene oggi, 10 dicembre, al Peacock Theater di Los Angeles (notte tra il 10 e l'11 in Italia). GTA VI guida le candidature con otto nomination, inclusa Gioco dell'anno. Debutta la categoria Best User Creation per i contenuti della community, e per la prima volta lo show sarà in streaming anche su Disney+ in diretta.",
+      "brief": "Durante la cerimonia The Game Awards 2026 (Peacock Theater, Los Angeles, 10 dicembre) Saber Interactive ha mostrato il trailer di presentazione del remake di Star Wars: Knights of the Old Republic, dopo che il materiale era filtrato online poche ore prima della diretta.",
+      "tipo": "annuncio videogioco"
+    },
+    {
+      "titolo": "The Game Awards 2026: svelato il remake di BioShock",
+      "fonte": "GamesRadar (live coverage The Game Awards 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "Nella stessa serata di premiazioni è stato rivelato un remake del primo BioShock, con finestra di uscita indicata per l'inizio del 2028. L'annuncio è arrivato via trailer durante la diretta ufficiale dell'evento.",
+      "tipo": "annuncio videogioco"
+    },
+    {
+      "titolo": "The Game Awards 2026: nuovo gioco di The Lord of the Rings con Legolas, sviluppato da Crystal Dynamics",
+      "fonte": "GamesRadar (live coverage The Game Awards 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "Lo studio di Tomb Raider, Crystal Dynamics, ha presentato un nuovo videogioco ambientato nel Signore degli Anelli con Legolas come protagonista, tra i reveal più seguiti della serata di premi di settore.",
+      "tipo": "annuncio videogioco"
+    },
+    {
+      "titolo": "Path of Exile 2 lascia l'Accesso Anticipato ed esce ufficialmente su PS5, Xbox e PC",
+      "fonte": "Gematsu (archivio dicembre 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-11",
+      "brief": "Grinding Gear Games ha pubblicato la versione completa 1.0 di Path of Exile 2, free-to-play, dopo anni di accesso anticipato, disponibile da ieri su PlayStation, Xbox e PC.",
+      "tipo": "uscita videogioco"
+    },
+    {
+      "titolo": "PAX Unplugged 2026: Fantasy Flight Games annuncia tre nuove espansioni per Arkham Horror: The Card Game",
+      "fonte": "Fantasy Flight Games (In-Flight Report) / GamingTrend",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-06",
+      "brief": "Durante PAX Unplugged (Filadelfia, 4-6 dicembre) Fantasy Flight Games ha presentato il suo In-Flight Report con tre espansioni 2027 per Arkham Horror: The Card Game (una campagna a giugno, un scenario pack ad agosto, un'espansione investigatore a ottobre) e un programma pilota di stampa on-demand chiamato Forgefire per oltre 30 espansioni dell'era Chapter One.",
+      "tipo": "annuncio gioco da tavolo"
+    },
+    {
+      "titolo": "PAX Unplugged annuncia una nuova tappa a Houston per giugno 2027",
+      "fonte": "Bleeding Cool / GamingTrend",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-06",
+      "brief": "ReedPop e Penny Arcade hanno annunciato, in coda all'edizione 2026 di PAX Unplugged a Filadelfia, una nuova edizione dell'evento a Houston, prevista dal 25 al 27 giugno 2027 al George R. Brown Convention Center.",
       "tipo": "fiera/evento"
     },
     {
-      "titolo": "Mantic Games porta nei negozi \"Assassin's Creed: Animus\" l'11 dicembre",
-      "fonte": "ICv2",
+      "titolo": "The Game Awards 2026: confermate due nuove date di uscita, Until Dawn 2 (28 gennaio 2027) e Metro 2039 (4 febbraio)",
+      "fonte": "Kotaku / Tom's Guide (live coverage The Game Awards 2026)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Mantic Games pubblica l'11 dicembre il nuovo gioco da tavolo tratto dalla saga Assassin's Creed. È l'ultima uscita di una serie di collaborazioni tra publisher di settore e grandi licenze videoludiche viste in questo scorcio di fine 2026.",
-      "tipo": "annuncio gioco da tavolo"
-    },
-    {
-      "titolo": "Svelata \"Arkham Horror: The Card Game – Digital Edition\"",
-      "fonte": "Comunicato Secret Plan e Tree Fort Games, in collaborazione con Fantasy Flight Games",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il 4 dicembre è stata annunciata la trasposizione digitale co-op dello storico LCG Arkham Horror, uscito in forma fisica nel 2016. Il progetto porta su PC/console un titolo che finora viveva solo di espansioni cartacee, segno dell'interesse dei publisher da tavolo verso il digitale.",
-      "tipo": "annuncio gioco da tavolo"
-    },
-    {
-      "titolo": "\"Zoo Vadis\" di Reiner Knizia arriva in negozio il 31 dicembre",
-      "fonte": "ICv2 (Allplay / Asmodee)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-31",
-      "brief": "Allplay, sotto l'ombrello Asmodee, distribuirà a fine dicembre il nuovo titolo di Reiner Knizia, un gestionale leggero ambientato in uno zoo gestito dai giocatori stessi.",
-      "tipo": "annuncio gioco da tavolo"
-    },
-    {
-      "titolo": "\"Carcassonne Labyrinth\", il crossover Ravensburger x Hans im Glück, in uscita a dicembre",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
-      "brief": "Ravensburger e Hans im Glück pubblicano questo mese Carcassonne Labyrinth, che unisce il piazzamento tessere di Carcassonne alla meccanica a labirinto mobile. È uno dei crossover più attesi tra due marchi storici del gioco da tavolo tedesco.",
-      "tipo": "annuncio gioco da tavolo"
-    },
-    {
-      "titolo": "Doppia uscita videoludica: \"Warhammer 40.000: Dawn of War IV\" e \"Stronghold 4\"",
-      "fonte": "Multiplayer.it (calendario uscite dicembre 2026)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-07",
-      "brief": "Dawn of War IV è uscito il 3 dicembre e Stronghold 4 il 7 dicembre, due strategici attesi da tempo dagli appassionati PC. Entrambi arrivano nella settimana che porta a The Game Awards, in un dicembre particolarmente denso di uscite su PC.",
-      "tipo": "uscita videogioco"
+      "data_fatto": "2026-12-10",
+      "brief": "Tra gli annunci della cerimonia di premi del 10 dicembre sono state confermate le date di uscita di Until Dawn 2 (28 gennaio 2027) e di Metro 2039 (4 febbraio 2027), insieme al remake di The Simpsons: Hit & Run previsto per l'estate prossima.",
+      "tipo": "annuncio videogioco"
     }
   ]
 }
