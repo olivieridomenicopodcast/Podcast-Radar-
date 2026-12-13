@@ -1,41 +1,59 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-13",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce Cocktail Games, editore di Bomb Busters e Sushi Go!",
-      "fonte": "ICv2, Dealroom.co, Ludum.fr, Gus & Co",
+      "titolo": "Hachette Livre acquisisce la maggioranza di Game Park, piattaforma francese di gioco da tavolo online",
+      "fonte": "Dealroom.co; Livres Hebdo; Idéal Investisseur; Gus & Co",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
+      "data_fatto": "2026-12-08",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Asmodee compra lo studio francese Cocktail Games (6 dipendenti, circa 10 milioni di euro di ricavi), già distribuito per il 40% tramite la rete Asmodee stessa. Per chi progetta party game è un segnale chiaro: il segmento 'giochi sociali' continua la fase di consolidamento sotto i grandi gruppi."
+      "brief": "Hachette Livre (gruppo Lagardère) ha firmato l'8 dicembre un accordo per diventare socio di maggioranza di Game Park, piattaforma online per giocare a giochi da tavolo fondata a Nantes nel 2019 da Romain Fromi, che resta a capo dell'operazione sotto Hachette Boardgames. La mossa segue quella di Asmodee, che nel 2021 aveva comprato la piattaforma concorrente Board Game Arena: per chi progetta giochi, segnale che anche i grandi editori stanno investendo di più sul digitale come canale di prova/distribuzione dei titoli fisici."
     },
     {
-      "titolo": "Dopo Cocktail Games, Asmodee porta in retail Grabble di CMYK",
-      "fonte": "ICv2 (Jeffrey Dohm-Sanchez)",
+      "titolo": "Confermate le date di Spiel Essen 2027 (21-24 ottobre): iscrizioni espositori dalla fine di gennaio",
+      "fonte": "spiel-essen.de (sito ufficiale della fiera)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-13",
+      "paese": "Estero",
+      "categoria": "fiera/evento",
+      "brief": "La pagina ufficiale espositori di Spiel Essen, la più grande fiera di giochi da tavolo al mondo (948 espositori da 50 paesi nell'edizione 2025), conferma le date 2027 (21-24 ottobre a Messe Essen) e indica che le iscrizioni per gli espositori apriranno alla fine di gennaio 2027. Informazione utile per chi, come editore o autore indipendente, deve pianificare con largo anticipo la partecipazione o la presentazione di un prototipo a Essen."
+    },
+    {
+      "titolo": "Premio Archimede 2027 (Studiogiochi, Venezia): bando aperto per game designer con giochi inediti",
+      "fonte": "Studiogiochi.com (bando ufficiale PDF \"Archimede bando 2027\")",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-13",
+      "paese": "Italia",
+      "categoria": "altro",
+      "brief": "È online il bando del Premio Archimede 2027 di Studiogiochi (Venezia), concorso dedicato all'ideazione di giochi da tavolo inediti: i materiali vanno inviati entro il 28 febbraio 2027. Tra i riconoscimenti c'è il Trofeo SAZ Italia per il miglior autore italiano, che include l'ingresso gratuito di una giornata a IdeaG Parma, il principale incontro nazionale tra autori di giochi da tavolo italiani."
+    },
+    {
+      "titolo": "IdeaG Parma: il network SAZ Italia continua a essere il punto di riferimento per gli autori italiani di giochi da tavolo",
+      "fonte": "Spieleautorenzunft.de (sito ufficiale SAZ); Studiogiochi.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-13",
+      "paese": "Italia",
+      "categoria": "fiera/evento",
+      "brief": "IdeaG, l'incontro nazionale italiano tra autori di giochi da tavolo nato a Piossasco nel 2005 e organizzato dal 2018 da SAZ Italia (sezione italiana della tedesca Spiele-Autoren-Zunft) a Parma, resta il principale punto di incontro per chi vuole presentare prototipi a editori e altri designer. Non è stata ancora trovata conferma ufficiale della data dell'edizione 2027, ma il bando Archimede 2027 la cita già come premio collegato, segno che l'evento è confermato nel calendario del settore."
+    },
+    {
+      "titolo": "Chaosium conferma i rimborsi a quasi 3.000 backer dopo lo stop al remake di Forbidden Stars",
+      "fonte": "BoardGameWire",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-09",
       "paese": "Estero",
-      "categoria": "annuncio gioco",
-      "brief": "Dall'8 gennaio 2027 Asmodee distribuirà Grabble, party game per 2-6 giocatori di CMYK (15 minuti, 24,99$). L'articolo lo lega esplicitamente all'ampliamento del catalogo party game appena rafforzato con l'acquisizione di Cocktail Games: indica dove l'editore sta investendo nella fascia prezzo bassa/alto volume."
-    },
-    {
-      "titolo": "Chaosium ferma lo sviluppo del remake di Forbidden Stars dopo la condanna penale del designer",
-      "fonte": "Comunicato Chaosium, ripreso da EN World, Wargamer, ICv2, Gus & Co",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-15",
-      "paese": "Estero",
       "categoria": "altro",
-      "brief": "Chaosium ha interrotto 'Old Ones Origins' (rifacimento in crowdfunding di Forbidden Stars) dopo la condanna penale del designer unico accreditato, rescindendo l'accordo e bloccando i pagamenti residui tramite Gamefound. Caso rilevante per autori ed editori su due diligence contrattuale e gestione del rischio reputazionale nel crowdfunding."
+      "brief": "Dopo l'interruzione del crowdfunding \"Old Ones Origins\" (remake di Forbidden Stars) a seguito della condanna penale del designer accreditato, Chaosium ha reso noto di aver già speso centinaia di migliaia di dollari in sviluppo e di procedere ora al rimborso completo di circa 3.000 backer nell'arco dei prossimi quattro mesi. Caso di studio utile per designer ed editori su gestione del rischio reputazionale e tutela dei backer in caso di crowdfunding interrotto."
     },
     {
-      "titolo": "Lucca Comics & Games 2026: Rebirth di Reiner Knizia Gioco dell'Anno, Paolo Mori Autore dell'Anno",
-      "fonte": "Gus & Co (unica fonte trovata per il vincitore); finalisti confermati da SpazioGames",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-10-29",
+      "titolo": "Need Games! presenta il piano editoriale 2026: Alien in italiano, Lancer e Shadowdark nel catalogo gdr",
+      "fonte": "Comunicato Need Games! ripreso da testate di settore italiane",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
       "paese": "Italia",
-      "categoria": "altro",
-      "brief": "Secondo il blog francese Gus & Co, il 29 ottobre (60° Lucca Comics & Games) Rebirth di Knizia - già Kennerspiel des Jahres in estate - avrebbe vinto il Gioco dell'Anno, con Paolo Mori nominato Autore dell'Anno. SpazioGames conferma solo i 5 finalisti (Art Society, Bomb Busters, Echoes of Time, Rebirth, Thunder Road Vendetta); non è stata trovata conferma diretta da fonte italiana o dal comunicato ufficiale di Lucca Comics & Games, quindi va verificata prima di considerarla definitiva."
+      "categoria": "annuncio gioco",
+      "brief": "L'editore italiano Need Games! ha presentato il piano editoriale che espande il catalogo gioco di ruolo con la localizzazione italiana di Alien RPG, oltre a Lancer e Shadowdark, insieme a nuove collane dedicate al gdr. Segnale utile per chi progetta o scrive per il mercato italiano di settore: conferma che gli editori locali continuano a investire sulla localizzazione di titoli gdr internazionali di nicchia, non solo su giochi da tavolo mainstream."
     }
   ]
 }

@@ -1,47 +1,41 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-13",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update n.51: attività solare bassa, DX ancora possibile",
-      "fonte": "ARRL (arrl.org/news/the-arrl-solar-update-51)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il bollettino segnala attività solare bassa nella settimana, con il flare più intenso una C9.1 del 2 dicembre dalla regione 4583. L'indice planetario A previsto per il 4-10 dicembre ha media 12.1 (K medio 3.1): propagazione HF modesta ma DX ancora possibile sulle bande alte."
-    },
-    {
-      "titolo": "NOAA/SWPC: watch per tempesta geomagnetica G1 il 4-5 dicembre",
-      "fonte": "NOAA Space Weather Prediction Center (ripreso da DEFCON Level)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-02",
-      "brief": "Lo SWPC ha emesso un watch (messaggio WATA20-1142) per condizioni di tempesta geomagnetica minore (G1) previste per il 4 e 5 dicembre, dopo un periodo di quiete. Possibili effetti su propagazione HF alle alte latitudini e aurore."
-    },
-    {
-      "titolo": "ARRL 10-Meter Contest 2026 in corso il 12-13 dicembre",
+      "titolo": "ARRL 10-Meter Contest 2026 si chiude oggi, 13 dicembre",
       "fonte": "ARRL (arrl.org/10-meter, regolamento ufficiale 2026)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il contest si svolge dalle 0000 UTC di sabato 12 alle 2359 UTC di domenica 13 dicembre 2026, con operatività massima di 36 ore su 48 (pause minime di 30 minuti). Dal 30 settembre 2026 i log per i contest HF ARRL/IARU si inviano solo online, entro 7 giorni dalla fine."
+      "data_fatto": "2026-12-13",
+      "brief": "Il contest, partito alle 0000 UTC di sabato 12 dicembre, si chiude oggi alle 2359 UTC di domenica 13 dicembre 2026. Operativita' massima consentita 36 ore su 48, con pause minime di 30 minuti; i log vanno inviati solo online entro 7 giorni dalla fine della gara."
     },
     {
-      "titolo": "La FCC aumenta le tasse di domanda per le licenze radioamatoriali",
-      "fonte": "ARRL (arrl.org/news/fcc-increases-amateur-application-fees-for-inflation), ordine FCC",
+      "titolo": "ARRL Rookie Roundup (CW) fissato per domenica 20 dicembre 2026",
+      "fonte": "ARRL (arrl.org/rookie-roundup)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "Con un ordine del 3 dicembre la FCC ha adeguato all'inflazione le tariffe per le domande di nuova licenza, rinnovo e nominativi vanity, portandole da 35 a 45 dollari (prima revisione da quando le tasse sono state introdotte nel 2022). Le modifiche amministrative restano gratuite; entrata in vigore 30 giorni dopo la pubblicazione sul Federal Register."
+      "data_fatto": "2026-12-20",
+      "brief": "L'ARRL conferma la prossima sessione del Rookie Roundup in modalita' CW per domenica 20 dicembre 2026, dalle 1800 alle 2359 UTC (6 ore). L'evento e' riservato a operatori con nominativo rilasciato nell'anno in corso o nei tre precedenti, che possono farsi riconoscere chiamando 'CQ RR'."
     },
     {
-      "titolo": "DXpedition VK9W a Willis Island attiva a dicembre 2026",
-      "fonte": "DXZone / WIA (Wireless Institute of Australia)",
+      "titolo": "Propagazione HF ancora debole secondo l'ultimo bollettino solare ARRL disponibile",
+      "fonte": "ARRL Solar Update 51 (arrl.org/news/the-arrl-solar-update-51)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Il bollettino piu' recente pubblicato da ARRL resta quello del 4 dicembre: attivita' solare bassa, flare massimo una C9.1 dalla regione 4583, indice planetario A medio 12.1 nella settimana. Il bollettino precedente (20 novembre) indicava un possibile calo dell'attivita' proprio a meta' dicembre, coerente con le condizioni HF modeste di questi giorni."
+    },
+    {
+      "titolo": "Prosegue l'attivazione di Willis Island come VK9WX",
+      "fonte": "WIA - Wireless Institute of Australia; DXZone",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-01",
-      "brief": "È segnalata in corso (finestra stimata 1-31 dicembre 2026) l'operazione VK9W dalla rara entità Willis Island (IOTA OC-007), molto ricercata in Oceania. Sulla stessa isola risulta attivo anche VK4WXW con il nominativo VK9WX. Le date restano indicate come stimate dalle fonti consultate, non ancora confermate in via definitiva."
+      "brief": "L'operatore VK4WXW continua l'attivazione dalla rara entita' Willis Island (IOTA OC-007) con il nominativo VK9WX, molto ricercata dai cacciatori di DX in Oceania. Le fonti consultate indicano la finestra operativa ancora aperta a dicembre, ma senza una data di chiusura definitiva confermata.",
+      "nota": "Dato riportato anche ieri; qui confermato ancora attivo con fonte aggiuntiva WIA."
     },
     {
-      "titolo": "ARRL Foundation: oltre 150 borse di studio per la comunità radioamatoriale",
-      "fonte": "ARRL",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "L'ARRL ha annunciato la disponibilità di oltre 150 borse di studio universitarie destinate a studenti legati al mondo radioamatoriale, nell'ambito del programma scholarship della fondazione. Le modalità di candidatura sono pubblicate su arrl.org."
+      "titolo": "Hamlib 4.7.2 resta la versione stabile di riferimento, con patch di sicurezza in distribuzione",
+      "fonte": "Debian Package Tracker; FreeBSD Ports (reviews-dev.freebsd.org)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-08-30",
+      "brief": "La libreria Hamlib, usata per il controllo via software di ricetrasmettitori e SDR, resta ferma alla versione 4.7.2; Debian e FreeBSD hanno distribuito un aggiornamento che corregge la vulnerabilita' CVE-2026-54634. La versione 5.0.0, che rompera' compatibilita' API/ABI, resta senza una data di rilascio definita."
     }
   ]
 }

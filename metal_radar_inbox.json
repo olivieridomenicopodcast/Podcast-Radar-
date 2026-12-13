@@ -1,40 +1,47 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-13",
   "notizie": [
     {
-      "titolo": "I Am Morbid, Atheist, Cancer e Stellvris in concerto in Italia",
-      "fonte": "TicketOne.it",
-      "affidabilita": "Secondaria",
+      "titolo": "Overkill annuncia un tour europeo 2027 con due date in Italia (Milano e Bologna)",
+      "fonte": "Blabbermouth.net",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-11",
-      "brief": "La biglietteria TicketOne elenca un doppio appuntamento, l'11 e il 12 dicembre 2026, con il supergruppo I Am Morbid (progetto con ex membri dei Morbid Angel) insieme a Atheist, Cancer e Stellvris. Si tratta di date dal vivo che si svolgono proprio in questi giorni sul territorio italiano."
+      "brief": "La storica band thrash metal Overkill ha annunciato un tour europeo di 26 date per l'autunno 2027, con il supporto di Forbidden e Kryn. Le tappe italiane sono Milano (Magazzini Generali, 4 novembre) e Bologna (Estragon, 5 novembre)."
     },
     {
-      "titolo": "The Devil Wears Prada: brani inediti delle session di 'Flowers' in arrivo nel 2027",
+      "titolo": "Cannibal Corpse annuncia il tour europeo autunno 2027 con Deicide e Kataklysm",
       "fonte": "Blabbermouth.net",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-06",
-      "brief": "La band metalcore statunitense ha annunciato che completerà e pubblicherà nel 2027 alcune tracce scartate dalle session del recente album 'Flowers'. L'annuncio arriva a pochi giorni da una data sideshow della band a Brisbane (8 dicembre), prima di una pausa fino a marzo."
+      "data_fatto": "2026-12-11",
+      "brief": "I death metaller statunitensi Cannibal Corpse tornano in Europa per un tour di quattro settimane tra settembre e ottobre 2027, con Deicide e Kataklysm come band di supporto. I biglietti sono in vendita da lunedì 14 dicembre alle 11:00 CET."
     },
     {
-      "titolo": "Six Feet Under annunciano un tour europeo per l'estate 2027",
+      "titolo": "Old Man's Child firma per la Napalm Records e annuncia un tour europeo 2027 con Septicflesh",
       "fonte": "Blabbermouth.net",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-02",
-      "brief": "La storica band death metal ha annunciato un tour europeo di 22 date per l'estate 2027, che includerà le prime date nel Regno Unito dopo più di 20 anni. L'annuncio ufficiale è arrivato direttamente dalla band."
-    },
-    {
-      "titolo": "Dream Theater annunciano il tour europeo 'An Evening With...' per il 2027",
-      "fonte": "Louder/Metal Hammer",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
-      "brief": "I progressive metaller Dream Theater hanno annunciato un tour europeo in formato 'An Evening With...' che si svolgerà tra ottobre e novembre 2027. La notizia è stata ripresa da Louder/Metal Hammer dall'annuncio della band."
+      "data_fatto": "2026-12-08",
+      "brief": "La band black metal norvegese Old Man's Child ha annunciato la firma con l'etichetta Napalm Records insieme a un tour europeo tra ottobre e novembre 2027 in co-headline con Septicflesh e Hellripper. La band è attesa anche a una data ad Atene il 18 dicembre."
     },
     {
-      "titolo": "Metal Injection: le nuove uscite metal della settimana (12-26 dicembre)",
-      "fonte": "MetalInjection.net",
+      "titolo": "Funeral pubblica il nuovo album 'Praesentialis In Aeternum', il primo in quasi dieci anni",
+      "fonte": "Metal Injection",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "La band doom metal norvegese Funeral ha pubblicato il 10 dicembre il nuovo album 'Praesentialis In Aeternum', il primo lavoro in studio dopo quasi un decennio di assenza discografica."
+    },
+    {
+      "titolo": "Kreator annuncia il tour europeo 'Summer Krushers 2027'",
+      "fonte": "Blabbermouth.net",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "La band thrash metal tedesca Kreator ha annunciato un nuovo tour europeo estivo per il 2027, denominato 'Summer Krushers 2027'. Il comunicato non specifica ancora le singole date di tappa."
+    },
+    {
+      "titolo": "The Weekly Injection: le nuove uscite metal in arrivo dal 12 al 26 dicembre",
+      "fonte": "Metal Injection",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-12",
-      "brief": "L'ultima rubrica settimanale 'The Weekly Injection' dell'anno, pubblicata oggi, segnala le uscite discografiche metal in arrivo tra il 12 e il 26 dicembre 2026, tra cui il nuovo lavoro di Health e l'album death metal blackened di YHWH's Khatha."
+      "brief": "L'ultima rubrica settimanale dell'anno di Metal Injection segnala le uscite discografiche in programma tra il 12 e il 26 dicembre 2026, tra cui nuovi lavori di Health e Lychgate."
     }
   ]
 }

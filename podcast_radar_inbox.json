@@ -1,137 +1,118 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-13",
   "notizie": [
     {
-      "titolo": "YouTube raddoppia le soglie per entrare nel Partner Program dal 2027",
-      "fonte": "YouTube/Google (blog.youtube, blog.google); MusicBusinessWorldwide; 9to5Google; PPC Land",
-      "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-08-10",
-      "mercato": "Internazionale",
-      "brief": "YouTube ha annunciato che dal 1° febbraio 2027 i nuovi creator dovranno raggiungere 8.000 ore di visualizzazione qualificate in 365 giorni (il doppio delle attuali 4.000) oppure 20 milioni di visualizzazioni Shorts in 90 giorni per entrare nel Partner Program. Chi è già dentro il programma non viene toccato dal cambiamento.",
-      "angoli_contenuto": [
-        "Perché iniziare un podcast video su YouTube oggi richiede un piano di monetizzazione diverso da un anno fa",
-        "Audio-only vs video: la mossa di YouTube può spingere i neofiti a partire da un podcast solo audio",
-        "Come spiegare a chi inizia che 'diventare virale e guadagnare subito' da febbraio 2027 è più difficile"
-      ],
-      "hook_tiktok": [
-        "Stavi pensando di aprire un podcast video su YouTube per guadagnarci subito? Da febbraio ti serve il doppio delle ore di visione, altro che 'ci metto un mese e sfondo'.",
-        "Hai già il canale YouTube pronto e il microfono nuovo scintillante? Bene, ora YouTube vuole 8.000 ore di visione prima di darti un euro: tipo maratona, non sprint.",
-        "Ti hanno detto che basta un video virale per entrare nel Partner Program? Da febbraio 2027 servono numeri doppi, quindi rallenta e pianifica, altro che improvvisare in cucina con la webcam."
-      ]
-    },
-    {
-      "titolo": "Apple lancia Podcasts Replay, il 'wrapped' per chi ascolta podcast",
-      "fonte": "Apple Newsroom; MacRumors",
-      "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-11-30",
-      "mercato": "Internazionale",
-      "brief": "Apple ha lanciato Apple Podcasts Replay, funzione di recap annuale che mostra agli ascoltatori i podcast e le categorie più seguiti nel 2026 su card condivisibili a schermo intero. Insieme sono uscite le classifiche di fine anno, con Crime Junkie primo negli USA davanti a The Daily e The Joe Rogan Experience.",
-      "angoli_contenuto": [
-        "Cosa significa per i podcaster il fatto che anche Apple regala agli ascoltatori contenuti 'da condividere' sul proprio show",
-        "Usare il momento Replay/Wrapped per fare engagement con la community a fine anno",
-        "Le classifiche di fine anno come benchmark: dove si posiziona realisticamente un podcast indie"
-      ],
-      "hook_tiktok": [
-        "Hai aperto Apple Podcasts e ti è apparsa la tua top 2026? Guarda che quella cosa carina può diventarti pubblicità gratis per il tuo show, se la usi bene.",
-        "Ti sei disperato perché il tuo podcast non è in nessuna classifica di fine anno? Tranquillo, nemmeno il 99% dei podcast ci sono: la classifica serve ad Apple, la crescita vera la fai tu.",
-        "Stai per postare lo screenshot del tuo 'anno in podcast'? Fermati un secondo: a volte la tua top 5 personale è più imbarazzante di un karaoke registrato per sbaglio."
-      ]
-    },
-    {
-      "titolo": "Spotify Wrapped 2026: prima classifica editoriale delle interviste podcast dell'anno",
-      "fonte": "Spotify Newsroom; Axios; Fortune; TheWrap",
-      "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-12-02",
-      "mercato": "Internazionale",
-      "brief": "Spotify ha lanciato Wrapped 2026 il 2 dicembre, con una versione dedicata ai creator e, per la prima volta, una lista editoriale delle migliori interviste podcast dell'anno scelta dal team Spotify. The Joe Rogan Experience resta il podcast più ascoltato al mondo per il settimo anno di fila, davanti a The Diary Of A CEO e The Mel Robbins Podcast.",
-      "angoli_contenuto": [
-        "Cosa imparare dalle interviste podcast più premiate dell'anno per i tuoi prossimi episodi con ospiti",
-        "Perché i grandi nomi dominano sempre il Wrapped e cosa può fare davvero un podcast piccolo nella sua nicchia",
-        "Usare il Wrapped for Creators come materiale social per chiudere l'anno con la community"
-      ],
-      "hook_tiktok": [
-        "Hai controllato il tuo Spotify Wrapped da creator e i numeri ti hanno deluso? Rilassati, Joe Rogan vince da sette anni, tu stai competendo con un mostro, non con un collega.",
-        "Ti stai chiedendo perché il tuo podcast non è tra le 'migliori interviste dell'anno' di Spotify? Quella lista la fanno loro: la tua classifica personale falla con le recensioni vere.",
-        "Stai per condividere lo screenshot del Wrapped del tuo show? Controlla prima che il numero di ascolti non sia più basso di quello dei tuoi follower, altrimenti la figura è doppia."
-      ]
-    },
-    {
-      "titolo": "Sky Voices, il primo canale italiano tutto dedicato ai video podcast",
-      "fonte": "Sky TG24; Sorrisi; Libero; Napolike; Advanced Television",
+      "titolo": "Spotify e Megaphone nella bufera: decine di podcast copiati da YouTube e monetizzati con pubblicità",
+      "fonte": "Podnews.net; PodcastVideos.com (ricerca di Great Pods)",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-11-02",
-      "mercato": "Italia",
-      "brief": "Dal 2 novembre è attivo Sky Voices, primo canale italiano interamente dedicato ai video podcast, visibile su Sky (canale 118) e in streaming su NOW. Il palinsesto unisce produzioni Sky Original e contenuti di partner come Corax, OnePodcast, Vois e BSMT, con volti come Pablo Trincia, Mia Ceran e Gianluca Di Marzio.",
+      "data_fatto": "2026-12-10",
+      "mercato": "Internazionale",
+      "brief": "Un'inchiesta di Great Pods ripresa da Podnews ha scoperto che almeno 45 show su Apple Podcasts, tra cui 3Blue1Brown, sono in realtà audio copiato senza permesso da canali YouTube, caricato su Megaphone (hosting di proprietà Spotify) da account Gmail anonimi e monetizzato con pubblicità. Non è ancora chiaro come vengano ripartiti i ricavi né se i contenuti siano già stati rimossi.",
       "angoli_contenuto": [
-        "Il video podcast sbarca in TV lineare: cosa significa per chi registra solo audio da casa",
-        "Come un broadcaster tradizionale valida il formato video podcast sul mercato italiano",
-        "Checklist per passare dal solo audio al video senza avere uno studio come quello di Sky"
+        "Perché registrare un podcast 'tuo' non basta: come proteggere il proprio audio dalla copia su altre piattaforme",
+        "Cosa valutare prima di scegliere un hosting, viste le falle di controllo emerse su Megaphone",
+        "Spiegare ai principianti la differenza tra RSS feed pubblico e proprietà reale dei contenuti"
       ],
       "hook_tiktok": [
-        "Stai ancora discutendo con te stesso se il tuo podcast deve avere anche il video? Sky ha appena aperto un canale TV solo di video podcast, quindi la domanda non è più 'se' ma 'quando'.",
-        "Hai paura che il video podcast sia una moda passeggera? Da novembre c'è un canale Sky dedicato solo a quello, mica una storia Instagram che dura 24 ore.",
-        "Ti vergogni della tua webcam da 20 euro mentre guardi Sky Voices con telecamere professionali? Respira: anche i grandi nomi hanno iniziato con un microfono e una sedia scomoda."
+        "Hai appena pubblicato il tuo primo episodio e pensi che il tuo RSS sia al sicuro per sempre? Su Megaphone hanno appena scoperto decine di podcast copiati di sana pianta e monetizzati da sconosciuti, quindi no, non è automatico.",
+        "Ti stai godendo le visualizzazioni del tuo canale YouTube senza pensarci due volte? Qualcuno potrebbe averlo già ricaricato come podcast su un'altra piattaforma e ci sta facendo pubblicità sopra: vai a controllare.",
+        "Pensavi che bastasse scegliere un hosting 'serio' per dormire sonni tranquilli? Pure Megaphone, di proprietà Spotify, si è fatta scoprire con podcast rubati da YouTube: il nome famoso non è un amuleto."
       ]
     },
     {
-      "titolo": "In Italia 18,5 milioni di ascoltatori di podcast: i social primo canale di scoperta",
-      "fonte": "NielsenIQ per Audible (dati presentati al Festival del Podcasting); ItaliaOggi",
+      "titolo": "Spotify lancia Memberships: gli ascoltatori pagano in abbonamento e il creator tiene il 90% dei ricavi",
+      "fonte": "Spotify Newsroom; TechCrunch; 9to5Google",
+      "affidabilita": "Primaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-10-20",
+      "mercato": "Internazionale",
+      "brief": "Spotify ha lanciato Memberships, funzione simile a Patreon che permette ai creator podcast di offrire contenuti esclusivi e vantaggi ai fan paganti in 34 mercati. Per essere ammessi servono almeno 3 episodi pubblicati, 100 ascoltatori/spettatori e 100 ore di consumo negli ultimi 30 giorni su Spotify for Creators o Megaphone; il creator trattiene il 90% dei ricavi.",
+      "angoli_contenuto": [
+        "Memberships vs Patreon vs abbonamenti Apple Podcasts: quale conviene davvero a un podcast piccolo",
+        "I requisiti minimi per entrare in Memberships come traguardo realistico da fissarsi nei primi mesi",
+        "Cosa offrire ai fan paganti senza snaturare l'episodio gratuito principale"
+      ],
+      "hook_tiktok": [
+        "Hai tre episodi pubblicati e ti sembra presto per pensare ai soldi? Con Memberships di Spotify ti bastano quelli più 100 ascoltatori per aprire un abbonamento e tenerti il 90%, altro che aspettare di diventare famoso.",
+        "Ti vergogni a chiedere soldi ai tuoi ascoltatori per contenuti extra? Su Spotify ora è una funzione ufficiale con un bottone, mica stai improvvisando la cassetta delle offerte in chiesa.",
+        "Pensi che il tuo podcast sia troppo piccolo per un abbonamento a pagamento? La soglia di Spotify è 100 ascoltatori in un mese: probabilmente ce l'hai già, il problema è che non gliel'hai mai chiesto."
+      ]
+    },
+    {
+      "titolo": "Spotify Partner Program sbarca in Italia: video podcast cresciuti del 97% in un anno",
+      "fonte": "SmartWorld.it; Unione Sarda/askanews; TecnoAndroid.it",
+      "affidabilita": "Primaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-10-20",
+      "mercato": "Italia",
+      "brief": "Durante gli eventi Spotify NEXT e Video Podcast Club a Milano, Spotify ha annunciato l'arrivo in Italia dello Spotify Partner Program, con nuovi strumenti di monetizzazione per chi pubblica video podcast. Il consumo di video podcast in Italia è cresciuto del 97% in un anno, rendendo il paese il sesto mercato al mondo per adozione di questo formato.",
+      "angoli_contenuto": [
+        "Perché in Italia conviene iniziare a pensare al video podcast anche se si parte solo audio",
+        "Come leggere il +97% di crescita: moda passeggera o cambiamento stabile delle abitudini di ascolto",
+        "Cosa serve davvero (tecnicamente) per registrare un video podcast senza budget da studio TV"
+      ],
+      "hook_tiktok": [
+        "Stai ancora litigando con te stesso se il tuo podcast deve avere anche la telecamera? In Italia il video podcast è cresciuto del 97% in un anno, quindi la domanda ormai è quando, non se.",
+        "Hai paura che il video podcast sia robetta solo per i big americani? L'Italia è il sesto paese al mondo per adozione, mica l'ultimo della classe.",
+        "Ti blocchi perché non hai uno studio come quelli che vedi online? Buona notizia: la crescita italiana è partita da gente con molto meno attrezzatura di quella che hai già tu."
+      ]
+    },
+    {
+      "titolo": "Spreaker sotto accusa per migliaia di podcast duplicati: l'azienda italiana promette correttivi",
+      "fonte": "Podnews.net; Signal/The Podosphere; comunicato Spreaker (gruppo Triton Digital/iHeartMedia)",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-10-27",
+      "mercato": "Italia",
+      "brief": "Un'inchiesta di Podnews ha individuato 1.778 show duplicati senza permesso su Spreaker (piattaforma nata a Bologna nel 2010, oggi parte di iHeartMedia) da editori come PodcastOne, Vox Media, Goalhanger e SiriusXM. Dopo la pubblicazione, Spreaker si è impegnata pubblicamente a introdurre modifiche contro le copie non autorizzate.",
+      "angoli_contenuto": [
+        "Cosa significa per chi usa Spreaker come hosting principale e come verificare che il proprio show non sia stato duplicato",
+        "Reputazione delle piattaforme italiane di podcast: perché conviene seguire questi casi anche da semplice utente",
+        "Come impostare un controllo periodico (Google, reverse search) per trovare copie non autorizzate del proprio podcast"
+      ],
+      "hook_tiktok": [
+        "Usi Spreaker per ospitare il tuo podcast e pensi che sia tutto a posto? Hanno appena trovato quasi 1.800 show copiati senza permesso proprio lì: un controllo ogni tanto non fa male a nessuno.",
+        "Ti sei scelto l'hosting italiano pensando 'tanto qui mi controllano meglio'? Pure Spreaker ha dovuto promettere correttivi dopo che le copie abusive sono saltate fuori: la bandiera non basta, serve vigilanza.",
+        "Hai mai cercato il titolo del tuo podcast su Google solo per curiosità? Fallo: c'è gente a cui è andata male proprio così, con il proprio show ricaricato altrove senza saperlo."
+      ]
+    },
+    {
+      "titolo": "Spotify Wrapped 2026 in Italia: talk e interviste dominano, BSMT di Gianluca Gazzoli secondo podcast più ascoltato",
+      "fonte": "Forbes Italia; ItaliaOggi; SmartWorld.it",
       "affidabilita": "Secondaria",
       "voto_in_target": 6,
-      "data_fatto": "2026-10-02",
+      "data_fatto": "2026-12-02",
       "mercato": "Italia",
-      "brief": "Secondo il monitoraggio NielsenIQ per Audible presentato al Festival del Podcasting di Milano, in Italia ci sono 18,5 milioni di ascoltatori di podcast, con una media di 5 ascolti al mese da 26,9 minuti ciascuno. I social sono il primo canale di scoperta di nuovi podcast, davanti a passaparola e raccomandazioni editoriali.",
+      "brief": "Il report Spotify Wrapped 2026, uscito il 2 dicembre, conferma che in Italia il true crime resta un genere forte ma sono talk e interviste a occupare tre delle prime cinque posizioni della classifica podcast: BSMT di Gianluca Gazzoli sale al secondo posto, seguito da Pulp Podcast di Fedez e Mr Marra.",
       "angoli_contenuto": [
-        "Perché i social, non le piattaforme podcast, sono il vero megafono per farsi scoprire in Italia",
-        "Target 24-35 anni: come adattare tono e durata degli episodi al pubblico più coinvolto",
-        "26,9 minuti di durata media: cosa significa per la struttura di un episodio che non deve perdere l'ascoltatore"
+        "Cosa imparare dal successo dei format a due voci (intervista/chiacchierata) per chi sta scegliendo il proprio formato",
+        "Perché il true crime resta un genere a parte e cosa significa per chi vuole competere in altre nicchie",
+        "Usare le classifiche Wrapped come benchmark realistico, non come obiettivo del primo anno"
       ],
       "hook_tiktok": [
-        "Pensi che nessuno ascolti più podcast in Italia? I dati dicono 18 milioni e mezzo di persone: il problema magari non è il mercato, è il tuo primo episodio.",
-        "Hai scoperto i tuoi podcast preferiti su Instagram o TikTok, vero? Anche il tuo pubblico funziona così: se non tagli clip per i social, ti stai nascondendo da solo.",
-        "Ti chiedi quanto deve durare un episodio per non far scappare la gente? La media italiana è sotto i 27 minuti: se il tuo dura un'ora e mezza, forse è il momento di tagliare, non di convincerti che 'ai miei piace così'."
+        "Hai ancora dubbi su che formato scegliere per il tuo podcast? Su Spotify Italia il podio 2026 lo fanno chiacchierate e interviste, non documentari costruiti a tavolino: forse ti stai complicando la vita da solo.",
+        "Ti scoraggi perché il tuo podcast non è nella top 5 di Spotify Wrapped? Nemmeno il 99,9% dei podcast italiani ci sta, quindi rilassati e guarda i tuoi numeri, non quelli di Fedez.",
+        "Pensi che il true crime sia l'unico genere che funziona in Italia? La classifica dice che due persone che chiacchierano vanno fortissimo: magari il formato che snobbi è proprio quello giusto per te."
       ]
     },
     {
-      "titolo": "Descript introduce testo animato automatico e nuove 'Underlord Skills' AI",
-      "fonte": "Descript (blog ufficiale); feedback.descript.com changelog",
+      "titolo": "YouTube lancia Podcast Lineup, la guida audio settimanale che consiglia podcast ed episodi",
+      "fonte": "blog.youtube; wwwhatsnew.com; ecosistemastartup.com (copertura Made on YouTube 2026)",
       "affidabilita": "Primaria",
       "voto_in_target": 5,
-      "data_fatto": "2026-11-03",
+      "data_fatto": "2026-09-23",
       "mercato": "Internazionale",
-      "brief": "Descript ha aggiunto Animate Text, funzione che trasforma fino a 50 parole dello script in testo animato per le clip video, oltre a Generative Layouts, ricerca media migliorata e nuove 'Underlord Skills' AI per automatizzare parti dell'editing. Il testo generato resta separato dallo script originale: l'azienda consiglia di correggere gli errori prima di animare.",
+      "brief": "Durante l'evento annuale Made on YouTube 2026 (New York, 23 settembre) YouTube Music ha presentato Podcast Lineup, anteprime audio parlate che ogni settimana suggeriscono podcast ed episodi consigliati, insieme ad Ask Music, strumento conversazionale AI per personalizzare le code di ascolto.",
       "angoli_contenuto": [
-        "Testo animato automatico per le clip social: quanto tempo risparmia davvero a chi monta da solo",
-        "AI che monta per te: dove conviene ancora intervenire a mano per non perdere la propria voce editoriale",
-        "Guida rapida a Animate Text per chi è alle prime armi con Descript"
+        "Come farsi notare dagli algoritmi di scoperta di YouTube Music, non solo da quelli di Spotify",
+        "Perché diversificare la scoperta (non solo social) conviene a chi pubblica podcast anche su YouTube",
+        "Checklist rapida per capire se conviene distribuire il proprio show anche su YouTube Music"
       ],
       "hook_tiktok": [
-        "Passi ancora ore a scrivere a mano i sottotitoli animati per i reel del tuo podcast? Descript ora lo fa in automatico su 50 parole, forse è il momento di farti aiutare.",
-        "Hai paura che l'AI ti rubi il lavoro di editor audio? Rilassati, prima corregge i typo nello script: altrimenti ti anima anche gli errori di battitura, in grande, per tutti.",
-        "Ti sei innamorato di un nuovo tool ogni mese senza mai finire un episodio? Prima di aprire l'ennesima funzione di Descript, chiediti se il problema è il software o la scaletta che non hai scritto."
-      ]
-    },
-    {
-      "titolo": "Adobe Podcast Premium non si vende più da sola: confluisce nel piano Firefly Pro",
-      "fonte": "Adobe (helpx.adobe.com, Adobe Podcast Premium plan change FAQ)",
-      "affidabilita": "Primaria",
-      "voto_in_target": 5,
-      "data_fatto": "2026-08-30",
-      "mercato": "Internazionale",
-      "brief": "Da fine agosto 2026 Adobe non vende più Adobe Podcast Premium come piano standalone per i nuovi utenti: la funzione di enhance audio con AI viene inclusa nel piano Firefly Pro. Chi aveva già un abbonamento Premium attivo mantiene l'accesso, ma chi disdice dopo quella data deve passare a Firefly Pro per riaverlo.",
-      "angoli_contenuto": [
-        "Quanto costa davvero 'pulire' l'audio con l'AI oggi: confronto tra Adobe Podcast, piani gratuiti e alternative",
-        "Perché conviene capire bene cosa include un abbonamento prima di disdire un tool che usi per editing",
-        "Enhance speech AI: cosa può e cosa non può sistemare rispetto a una buona registrazione di partenza"
-      ],
-      "hook_tiktok": [
-        "Usi ancora Adobe Podcast gratis per pulire l'audio registrato in cucina? Da fine agosto il piano premium non si vende più da solo: controlla bene cosa stai pagando prima di disdire qualcosa per sbaglio.",
-        "Pensi che l'AI di Adobe ti salvi sempre un audio registrato male? Ti ricordo che pulisce, non fa miracoli: un microfono decente resta più utile di qualsiasi abbonamento.",
-        "Stai per disdire un abbonamento 'perché non lo uso mai'? Controlla prima cosa ti serve davvero per editare, perché certi piani dopo non li riattivi uguali a prima, tipo l'ex che non richiama."
+        "Pensi che l'unico modo per farti scoprire sia spammare reel su TikTok? YouTube Music ha appena lanciato una guida audio settimanale che consiglia podcast ad altri utenti: un canale di scoperta in più non si rifiuta.",
+        "Hai pubblicato il tuo podcast solo su Spotify e Apple e ti sembra sufficiente? YouTube Music sta costruendo i suoi strumenti di scoperta proprio ora: arrivarci prima o dopo fa la differenza.",
+        "Ti sei fissato con l'algoritmo di una sola piattaforma? Ogni piattaforma scova i podcast a modo suo: più posti presidi, meno dipendi dall'umore di un solo algoritmo."
       ]
     }
   ]
