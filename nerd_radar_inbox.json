@@ -1,61 +1,53 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-14",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026: annunciato il remake di Star Wars: Knights of the Old Republic",
-      "fonte": "GamesRadar / GameSpot / PC Gamer (live coverage The Game Awards 2026)",
+      "titolo": "The Game Awards 2026: annunciato BioShock Memento Mori",
+      "fonte": "Game Informer; VGC; Dexerto (live coverage The Game Awards 2026)",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-10",
-      "brief": "Durante la cerimonia The Game Awards 2026 (Peacock Theater, Los Angeles, 10 dicembre) Saber Interactive ha mostrato il trailer di presentazione del remake di Star Wars: Knights of the Old Republic, dopo che il materiale era filtrato online poche ore prima della diretta.",
+      "brief": "Durante la cerimonia The Game Awards 2026 (10 dicembre, Los Angeles) è stato rivelato BioShock Memento Mori, nuovo capitolo della serie BioShock, con un trailer di annuncio ma senza finestra di uscita indicata.",
       "tipo": "annuncio videogioco"
     },
     {
-      "titolo": "The Game Awards 2026: svelato il remake di BioShock",
-      "fonte": "GamesRadar (live coverage The Game Awards 2026)",
+      "titolo": "The Game Awards 2026: FromSoftware e Bandai Namco svelano Armored Core: Prisoner's Vigil",
+      "fonte": "Game Informer; Dexerto; WorthPlaying (live coverage The Game Awards 2026)",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-10",
-      "brief": "Nella stessa serata di premiazioni è stato rivelato un remake del primo BioShock, con finestra di uscita indicata per l'inizio del 2028. L'annuncio è arrivato via trailer durante la diretta ufficiale dell'evento.",
+      "brief": "Nella stessa serata è stato mostrato il trailer di Armored Core: Prisoner's Vigil, nuovo capitolo della serie mecha di FromSoftware pubblicato da Bandai Namco.",
       "tipo": "annuncio videogioco"
     },
     {
-      "titolo": "The Game Awards 2026: nuovo gioco di The Lord of the Rings con Legolas, sviluppato da Crystal Dynamics",
-      "fonte": "GamesRadar (live coverage The Game Awards 2026)",
+      "titolo": "The Game Awards 2026: Capcom annuncia l'espansione Monster Hunter Wilds: Ascendance",
+      "fonte": "Dexerto; Game Informer (live coverage The Game Awards 2026)",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-10",
-      "brief": "Lo studio di Tomb Raider, Crystal Dynamics, ha presentato un nuovo videogioco ambientato nel Signore degli Anelli con Legolas come protagonista, tra i reveal più seguiti della serata di premi di settore.",
+      "brief": "Capcom ha presentato Monster Hunter Wilds: Ascendance, grande espansione del gioco di caccia in uscita nel corso del 2027, senza ancora una data precisa.",
       "tipo": "annuncio videogioco"
     },
     {
-      "titolo": "Path of Exile 2 lascia l'Accesso Anticipato ed esce ufficialmente su PS5, Xbox e PC",
-      "fonte": "Gematsu (archivio dicembre 2026)",
+      "titolo": "The Game Awards 2026: teaser misterioso 'Project Sanguis' legato a Shinji Mikami",
+      "fonte": "Dexerto; Mobalytics (live coverage The Game Awards 2026)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-10",
+      "brief": "Tra i reveal della serata è comparso un teaser per 'Project Sanguis', progetto attribuito a Shinji Mikami (creatore di Resident Evil) di cui però non sono stati forniti dettagli su piattaforme o genere.",
+      "tipo": "annuncio videogioco"
+    },
+    {
+      "titolo": "Mantic Games porta in retail 'Assassin's Creed: Animus'",
+      "fonte": "ICv2.com",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-11",
-      "brief": "Grinding Gear Games ha pubblicato la versione completa 1.0 di Path of Exile 2, free-to-play, dopo anni di accesso anticipato, disponibile da ieri su PlayStation, Xbox e PC.",
-      "tipo": "uscita videogioco"
+      "brief": "Mantic Games ha pubblicato in retail l'11 dicembre 'Assassin's Creed: Animus', nuovo gioco da tavolo basato sulla serie videoludica Ubisoft.",
+      "tipo": "uscita gioco da tavolo"
     },
     {
-      "titolo": "PAX Unplugged 2026: Fantasy Flight Games annuncia tre nuove espansioni per Arkham Horror: The Card Game",
-      "fonte": "Fantasy Flight Games (In-Flight Report) / GamingTrend",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-06",
-      "brief": "Durante PAX Unplugged (Filadelfia, 4-6 dicembre) Fantasy Flight Games ha presentato il suo In-Flight Report con tre espansioni 2027 per Arkham Horror: The Card Game (una campagna a giugno, un scenario pack ad agosto, un'espansione investigatore a ottobre) e un programma pilota di stampa on-demand chiamato Forgefire per oltre 30 espansioni dell'era Chapter One.",
-      "tipo": "annuncio gioco da tavolo"
-    },
-    {
-      "titolo": "PAX Unplugged annuncia una nuova tappa a Houston per giugno 2027",
-      "fonte": "Bleeding Cool / GamingTrend",
+      "titolo": "Lucca Comics & Games chiude l'edizione Diamond (60ª) con 800.000 visitatori e annuncia le date 2027",
+      "fonte": "SenalNews; comunicato ufficiale Lucca Comics & Games",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-06",
-      "brief": "ReedPop e Penny Arcade hanno annunciato, in coda all'edizione 2026 di PAX Unplugged a Filadelfia, una nuova edizione dell'evento a Houston, prevista dal 25 al 27 giugno 2027 al George R. Brown Convention Center.",
+      "data_fatto": "2026-11-02",
+      "brief": "Alla chiusura della 60ª edizione (Diamond Edition), con 800.000 visitatori, gli organizzatori hanno confermato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1° novembre 2027.",
       "tipo": "fiera/evento"
-    },
-    {
-      "titolo": "The Game Awards 2026: confermate due nuove date di uscita, Until Dawn 2 (28 gennaio 2027) e Metro 2039 (4 febbraio)",
-      "fonte": "Kotaku / Tom's Guide (live coverage The Game Awards 2026)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Tra gli annunci della cerimonia di premi del 10 dicembre sono state confermate le date di uscita di Until Dawn 2 (28 gennaio 2027) e di Metro 2039 (4 febbraio 2027), insieme al remake di The Simpsons: Hit & Run previsto per l'estate prossima.",
-      "tipo": "annuncio videogioco"
     }
   ]
 }

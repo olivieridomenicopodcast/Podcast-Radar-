@@ -1,47 +1,47 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-14",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update n.51: attività solare bassa, DX ancora possibile",
+      "titolo": "Si è appena concluso l'ARRL 10-Meter Contest 2026",
+      "fonte": "ARRL (arrl.org/10-meter); DXZone",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-13",
+      "brief": "Il contest si è svolto dalle 0000 UTC di sabato 12 alle 2359 UTC di domenica 13 dicembre 2026, con operatività massima consentita di 36 ore su 48. I log vanno inviati solo online entro 7 giorni dalla fine dell'evento; i risultati ufficiali verranno pubblicati nei prossimi mesi su contests.arrl.org."
+    },
+    {
+      "titolo": "ARRL Solar Update n.51: attività solare bassa ma DX ancora possibile",
       "fonte": "ARRL (arrl.org/news/the-arrl-solar-update-51)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "brief": "Il bollettino segnala attività solare bassa nella settimana, con il flare più intenso una C9.1 del 2 dicembre dalla regione 4583. L'indice planetario A previsto per il 4-10 dicembre ha media 12.1 (K medio 3.1): propagazione HF modesta ma DX ancora possibile sulle bande alte."
+      "brief": "Il bollettino più recente disponibile segnala attività solare bassa nella settimana, con il flare più intenso una C9.1 del 2 dicembre dalla regione 4583 e nessuna CME diretta verso la Terra osservata. Geomagneticamente ci si attendeva un periodo da instabile ad attivo dal 4 dicembre, con possibili brevi fasi di tempesta minore G1."
     },
     {
-      "titolo": "NOAA/SWPC: watch per tempesta geomagnetica G1 il 4-5 dicembre",
-      "fonte": "NOAA Space Weather Prediction Center (ripreso da DEFCON Level)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-02",
-      "brief": "Lo SWPC ha emesso un watch (messaggio WATA20-1142) per condizioni di tempesta geomagnetica minore (G1) previste per il 4 e 5 dicembre, dopo un periodo di quiete. Possibili effetti su propagazione HF alle alte latitudini e aurore."
-    },
-    {
-      "titolo": "ARRL 10-Meter Contest 2026 in corso il 12-13 dicembre",
-      "fonte": "ARRL (arrl.org/10-meter, regolamento ufficiale 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il contest si svolge dalle 0000 UTC di sabato 12 alle 2359 UTC di domenica 13 dicembre 2026, con operatività massima di 36 ore su 48 (pause minime di 30 minuti). Dal 30 settembre 2026 i log per i contest HF ARRL/IARU si inviano solo online, entro 7 giorni dalla fine."
-    },
-    {
-      "titolo": "La FCC aumenta le tasse di domanda per le licenze radioamatoriali",
-      "fonte": "ARRL (arrl.org/news/fcc-increases-amateur-application-fees-for-inflation), ordine FCC",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "Con un ordine del 3 dicembre la FCC ha adeguato all'inflazione le tariffe per le domande di nuova licenza, rinnovo e nominativi vanity, portandole da 35 a 45 dollari (prima revisione da quando le tasse sono state introdotte nel 2022). Le modifiche amministrative restano gratuite; entrata in vigore 30 giorni dopo la pubblicazione sul Federal Register."
-    },
-    {
-      "titolo": "DXpedition VK9W a Willis Island attiva a dicembre 2026",
-      "fonte": "DXZone / WIA (Wireless Institute of Australia)",
+      "titolo": "DXpedition VK9W a Willis Island ancora attiva",
+      "fonte": "DXZone; WIA (Wireless Institute of Australia)",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-01",
-      "brief": "È segnalata in corso (finestra stimata 1-31 dicembre 2026) l'operazione VK9W dalla rara entità Willis Island (IOTA OC-007), molto ricercata in Oceania. Sulla stessa isola risulta attivo anche VK4WXW con il nominativo VK9WX. Le date restano indicate come stimate dalle fonti consultate, non ancora confermate in via definitiva."
+      "brief": "Prosegue l'operazione VK9W dalla rara entità Willis Island (IOTA OC-007), con finestra stimata 1-31 dicembre 2026, molto ricercata dai cacciatori di DX in tutto il mondo. Le fonti consultate indicano le date come stimate, non ancora confermate in via definitiva dal team organizzatore."
     },
     {
-      "titolo": "ARRL Foundation: oltre 150 borse di studio per la comunità radioamatoriale",
-      "fonte": "ARRL",
+      "titolo": "Si è conclusa la DXpedition PJ7UK a Sint Maarten",
+      "fonte": "425 DX News (425eng, gruppo Google); DXZone",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-07",
+      "brief": "L'operazione PJ7UK da Sint Maarten (Antille Olandesi), pianificata dal 28 novembre al 7 dicembre 2026, si è conclusa in questi giorni dopo circa dieci giorni di attività. Per chi insegue nuove entità è un'operazione recente da verificare nei propri log prima che i QSL vengano elaborati."
+    },
+    {
+      "titolo": "Proseguono le attivazioni speciali America250 W1AW e il calendario eventi ARRL di fine anno",
+      "fonte": "ARRL Letter (issue 2026-12-03, arrl.org)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-03",
-      "brief": "L'ARRL ha annunciato la disponibilità di oltre 150 borse di studio universitarie destinate a studenti legati al mondo radioamatoriale, nell'ambito del programma scholarship della fondazione. Le modalità di candidatura sono pubblicate su arrl.org."
+      "brief": "L'ARRL Letter del 3 dicembre conferma che le attivazioni portatili W1AW per il 250° anniversario USA (America250) proseguono ogni mercoledì dalle 0000z, con calendario completo su arrl.org/america250-was. È inoltre richiesta la pre-iscrizione per il prossimo livestream dell'ARRL Learning Center, in programma martedì 22 dicembre alle 20:00 ora della costa orientale USA."
+    },
+    {
+      "titolo": "In Italia resta ferma la revisione della normativa tecnica radioamatoriale (Allegato 26)",
+      "fonte": "MIMIT (mimit.gov.it); change.org (petizione ARI/radioamatori)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2025-05-29",
+      "brief": "Il Ministero delle Imprese e del Made in Italy aveva aperto a maggio 2025 una consultazione pubblica su possibili modifiche all'Allegato 26 del Codice delle Comunicazioni Elettroniche (tecnica radioamatoriale), dopo le proteste della community sulla revisione dell'Allegato 25/26 e sulla circolare sui ponti ripetitori. Nelle fonti consultate non risultano aggiornamenti successivi: il tema resta aperto e seguito dalla community italiana."
     }
   ]
 }

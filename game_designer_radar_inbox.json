@@ -1,41 +1,113 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-14",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce Cocktail Games, editore di Bomb Busters e Sushi Go!",
-      "fonte": "ICv2, Dealroom.co, Ludum.fr, Gus & Co",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
+      "titolo": "Tom Brewster lascia Shut Up & Sit Down e apre il canale solista Trusty Store",
+      "fonte": "Wargamer; BoardGameWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-02",
       "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "Asmodee compra lo studio francese Cocktail Games (6 dipendenti, circa 10 milioni di euro di ricavi), già distribuito per il 40% tramite la rete Asmodee stessa. Per chi progetta party game è un segnale chiaro: il segmento 'giochi sociali' continua la fase di consolidamento sotto i grandi gruppi."
+      "categoria": "persone",
+      "brief": "Tom Brewster, ex editor dello storico canale YouTube Shut Up & Sit Down, ha annunciato il 2 dicembre il lancio di Trusty Store, nuovo progetto solista su Patreon ambientato in un finto negozio di giochi. La separazione ha generato uno scambio pubblico con il collega rimasto Matt Lees, che ha definito 'scorretti' alcuni commenti di Brewster sulla sua uscita dal canale."
     },
     {
-      "titolo": "Dopo Cocktail Games, Asmodee porta in retail Grabble di CMYK",
-      "fonte": "ICv2 (Jeffrey Dohm-Sanchez)",
+      "titolo": "Asmodee amplia il catalogo party game: dall'8 gennaio 2027 in retail Grabble di CMYK",
+      "fonte": "ICv2",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-09",
       "paese": "Estero",
-      "categoria": "annuncio gioco",
-      "brief": "Dall'8 gennaio 2027 Asmodee distribuirà Grabble, party game per 2-6 giocatori di CMYK (15 minuti, 24,99$). L'articolo lo lega esplicitamente all'ampliamento del catalogo party game appena rafforzato con l'acquisizione di Cocktail Games: indica dove l'editore sta investendo nella fascia prezzo bassa/alto volume."
+      "categoria": "distribuzione",
+      "brief": "Dopo l'acquisizione di Cocktail Games (editore di Bomb Busters e Sushi Go!) di inizio dicembre, Asmodee porterà in distribuzione retail dall'8 gennaio 2027 anche Grabble, party game per 2-6 giocatori di CMYK da 15 minuti a 24,99 dollari. Segnale chiaro su dove l'editore sta investendo: fascia prezzo bassa e alto volume nel segmento party/famiglia, utile a chi progetta in quella fascia."
     },
     {
-      "titolo": "Chaosium ferma lo sviluppo del remake di Forbidden Stars dopo la condanna penale del designer",
-      "fonte": "Comunicato Chaosium, ripreso da EN World, Wargamer, ICv2, Gus & Co",
+      "titolo": "Chaosium interrompe il remake crowdfunded di Forbidden Stars dopo la condanna penale del designer",
+      "fonte": "Comunicato Chaosium; ripreso da EN World, Wargamer, ICv2",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-15",
       "paese": "Estero",
       "categoria": "altro",
-      "brief": "Chaosium ha interrotto 'Old Ones Origins' (rifacimento in crowdfunding di Forbidden Stars) dopo la condanna penale del designer unico accreditato, rescindendo l'accordo e bloccando i pagamenti residui tramite Gamefound. Caso rilevante per autori ed editori su due diligence contrattuale e gestione del rischio reputazionale nel crowdfunding."
+      "brief": "Chaosium ha fermato 'Old Ones Origins', il rifacimento in crowdfunding di Forbidden Stars, dopo la condanna penale del designer unico accreditato del progetto, rescindendo l'accordo e bloccando i pagamenti residui su Gamefound. Caso di scuola per editori e autori su due diligence contrattuale e gestione del rischio reputazionale nel crowdfunding."
     },
     {
-      "titolo": "Lucca Comics & Games 2026: Rebirth di Reiner Knizia Gioco dell'Anno, Paolo Mori Autore dell'Anno",
-      "fonte": "Gus & Co (unica fonte trovata per il vincitore); finalisti confermati da SpazioGames",
+      "titolo": "Plug In Digital acquisisce Twin Sails Interactive, Nicolas Godement diventa Group CEO",
+      "fonte": "PocketGamer.biz; Gaming.net; InvestGame",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-24",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "Plug In Digital ha acquisito Twin Sails Interactive (che Asmodee aveva ceduto al management nell'aprile 2025), creando un gruppo editoriale indipendente con Nicolas Godement come Group CEO e il fondatore di Plug In Digital, Francis Ingrand, come chairman. Twin Sails è un editore principalmente digitale ma con titoli legati a giochi da tavolo nel catalogo, segnale di ulteriore consolidamento tra publisher ibridi."
+    },
+    {
+      "titolo": "Stonemaier Games porta in retail mondiale Braided Skies e Namiji a inizio dicembre",
+      "fonte": "Stonemaier Games (aggiornamento settimanale ufficiale); GamingTrend; Wargamer",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "paese": "Estero",
+      "categoria": "annuncio gioco",
+      "brief": "Dopo la presentazione a Essen Spiel 2026, Stonemaier conferma l'uscita retail mondiale a inizio dicembre di Braided Skies (euro complesso 'cloud-hopping') e di Namiji. Per chi segue le logiche di pubblicazione di un editore mid-size, è un caso utile su tempi tra reveal fieristico e distribuzione effettiva."
+    },
+    {
+      "titolo": "Scythe: Invaders from Afar arriva (in stima) su Board Game Arena il 4 dicembre",
+      "fonte": "Stonemaier Games (aggiornamento settimanale)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-10-29",
+      "data_fatto": "2026-12-04",
+      "paese": "Estero",
+      "categoria": "catalogo",
+      "brief": "L'espansione Scythe: Invaders from Afar dovrebbe sbarcare su Board Game Arena il 4 dicembre secondo una stima comunicata dallo stesso editore, non ancora confermata in via definitiva. Segnale utile su come i publisher usano le piattaforme digitali per allungare la vita commerciale di un titolo già uscito in scatola."
+    },
+    {
+      "titolo": "Maestro Media apre 'Overture': prima finestra di submission per designer dall'1 al 30 gennaio 2027",
+      "fonte": "GamingTrend; ICv2 (intervista al CEO Javon Frazier)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2027-01-01",
+      "paese": "Estero",
+      "categoria": "call for submissions",
+      "brief": "Maestro Media apre la propria infrastruttura editoriale a designer, publisher e licenziatari esterni con il programma 'Overture'. La prima finestra di invio prototipi per autori indipendenti sarà aperta dall'1 al 30 gennaio 2027, contatti via Maestro@hopscotch.one: un canale in più da monitorare per chi cerca uno sbocco editoriale internazionale."
+    },
+    {
+      "titolo": "Spielwarenmesse 2027: fiera confermata dal 2 al 6 febbraio, biglietteria aperta da novembre 2026",
+      "fonte": "Spielwarenmesse.de; Toy Book",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-01",
+      "paese": "Estero",
+      "categoria": "fiera/evento",
+      "brief": "La fiera di Norimberga, principale appuntamento B2B europeo anche per il gioco da tavolo, si terrà dal 2 al 6 febbraio 2027 con un nuovo 14° gruppo merceologico dedicato ai servizi di produzione giocattoli. Il ticket shop per i professionisti è aperto da novembre 2026: utile per editori e autori italiani che vogliono pianificare la trasferta e gli incontri con publisher esteri."
+    },
+    {
+      "titolo": "Lucca Comics & Games 2026: 70 titoli in gara per il Gioco dell'Anno da 29 editori",
+      "fonte": "SpazioGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-28",
       "paese": "Italia",
-      "categoria": "altro",
-      "brief": "Secondo il blog francese Gus & Co, il 29 ottobre (60° Lucca Comics & Games) Rebirth di Knizia - già Kennerspiel des Jahres in estate - avrebbe vinto il Gioco dell'Anno, con Paolo Mori nominato Autore dell'Anno. SpazioGames conferma solo i 5 finalisti (Art Society, Bomb Busters, Echoes of Time, Rebirth, Thunder Road Vendetta); non è stata trovata conferma diretta da fonte italiana o dal comunicato ufficiale di Lucca Comics & Games, quindi va verificata prima di considerarla definitiva."
+      "categoria": "fiera/evento",
+      "brief": "Nell'edizione del 60° anniversario del festival (28 ottobre-1 novembre), il concorso Gioco dell'Anno ha messo in gara 70 titoli proposti da 29 editori, divisi tra 50 giochi da tavolo e 20 giochi di ruolo. Resta il principale termometro italiano su quanti e quali editori partecipano attivamente al circuito dei premi di settore."
+    },
+    {
+      "titolo": "dV Games rinnova il logo per i 25 anni dell'azienda",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-09-16",
+      "paese": "Italia",
+      "categoria": "persone",
+      "brief": "dV Games (ex daVinci Editrice, fondata nel 2001, diventata dV Games dopo l'acquisizione di Ghenos nel 2021) ha presentato un nuovo logo per celebrare 25 anni di attività. Il CEO Roberto Corbelli ha descritto il restyling come un modo per guardare avanti mantenendo il legame con la storia dell'azienda, uno dei pochi editori italiani con presenza strutturata anche sul mercato USA."
+    },
+    {
+      "titolo": "Bando Archimede 2027 (Studio Giochi): prototipi entro il 28 febbraio, sconto per chi passa da IdeaG nazionale",
+      "fonte": "Studiogiochi.com (bando ufficiale)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2027-02-28",
+      "paese": "Italia",
+      "categoria": "call for submissions",
+      "brief": "È aperto il bando del Premio Archimede 2027 per prototipi di giochi da tavolo, con termine ultimo di invio fissato al 28 febbraio 2027. Il regolamento prevede agevolazioni per chi partecipa anche a IdeaG nazionale, il tradizionale ritrovo degli autori di giochi in Italia: canale concreto per chi progetta e vuole proporre un prototipo a una giuria di settore."
+    },
+    {
+      "titolo": "dV Giochi porta Dicendo in catalogo per il quarto trimestre 2026",
+      "fonte": "Store Asmodee (listino distributivo)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-10-01",
+      "paese": "Italia",
+      "categoria": "annuncio gioco",
+      "brief": "Il listino di distribuzione Asmodee colloca Dicendo, titolo targato dV Giochi/Ghenos, nella finestra di uscita del quarto trimestre 2026. Dato ricavato da un listino commerciale e non da un comunicato editoriale diretto, quindi da trattare come indicazione di calendario più che come conferma definitiva."
     }
   ]
 }

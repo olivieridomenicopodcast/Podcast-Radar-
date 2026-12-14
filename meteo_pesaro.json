@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-14",
   "citta": "Pesaro",
-  "fonte": "iLMeteo.it, Meteo.it, 3BMeteo.com (tendenza), CentroMeteoItaliano.it (tendenza nazionale/Adriatico), Protezione Civile Regione Marche - allertameteo.regione.marche.it (nessuna allerta specifica trovata per il periodo)",
+  "fonte": "iLMeteo.it, Meteo.it, 3BMeteo.com, Meteoplanet.it, Motorionline Meteo Marche, Meteogiornale.it (nessuna allerta attiva trovata su allertameteo.regione.marche.it per il periodo)",
   "previsioni": [
     {
-      "data": "2026-12-12",
-      "temp_min_c": 5,
-      "temp_max_c": 10,
-      "condizioni": "Cielo nuvoloso/variabile con residua instabilità sul medio Adriatico; possibili piogge sparse specie al mattino, tendenza a miglioramento nel corso della giornata (fonti: iLMeteo.it 5/10°C, Meteo.it 6/10°C)",
-      "vento": "Dato puntuale per Pesaro non disponibile nelle fonti consultate; tendenza generale: vento moderato, mare mosso lungo la costa adriatica",
-      "allerta": "Nessuna allerta attiva specifica trovata per questa data"
-    },
-    {
-      "data": "2026-12-13",
-      "temp_min_c": 4,
-      "temp_max_c": 11,
-      "condizioni": "Giornata di Santa Lucia: tempo più stabile con rientro dell'alta pressione, possibili gelate nelle zone interne e nebbie/foschie al mattino; cielo da poco nuvoloso a soleggiato. Le fonti divergono sulla massima: iLMeteo.it indica 4/13°C, Meteo.it 5/9°C - valore riportato come compromesso",
-      "vento": "Dato puntuale non disponibile; tendenza generale: vento in attenuazione, mare da mosso a poco mosso",
-      "allerta": "Nessuna allerta attiva specifica trovata per questa data"
-    },
-    {
       "data": "2026-12-14",
-      "temp_min_c": 5,
+      "temp_min_c": 3,
+      "temp_max_c": 11,
+      "condizioni": "Giornata prevalentemente asciutta e poco nuvolosa, pressione in aumento con rapido diradamento delle nubi dal pomeriggio; possibile nebbia al mattino nell'entroterra (fonti concordi: iLMeteo 5/10°C con punte orarie 3/13°C, 3BMeteo 3/10°C, Motorionline 2/11°C cielo soleggiato)",
+      "vento": "Debole, nessuna segnalazione di vento forte dalle fonti consultate",
+      "allerta": "Nessuna allerta attiva trovata per questa data"
+    },
+    {
+      "data": "2026-12-15",
+      "temp_min_c": 4,
       "temp_max_c": 10,
-      "condizioni": "Tendenza a inizio settimana con possibile passaggio nuvoloso e qualche pioggia (più probabile su centro-sud); temperature in lieve risalita secondo alcune fonti nazionali (fonti: iLMeteo.it 6/10°C, Meteo.it 4/10°C)",
-      "vento": "Dato puntuale non disponibile nelle fonti consultate; nessuna indicazione di vento forte nella tendenza generale",
-      "allerta": "Nessuna allerta attiva specifica trovata per questa data"
+      "condizioni": "Cielo da parzialmente nuvoloso a nuvoloso (fonti: iLMeteo 4/10°C, Meteo.it 4/10°C cielo in gran parte nuvoloso, Meteoplanet indica valori leggermente diversi intorno a 8/10°C)",
+      "vento": "Meteo.it segnala possibile vento forte in giornata; altre fonti non confermano",
+      "allerta": "Nessuna allerta attiva trovata per questa data"
+    },
+    {
+      "data": "2026-12-16",
+      "temp_min_c": 5,
+      "temp_max_c": 9,
+      "condizioni": "Previsioni a lungo termine, meno certe: iLMeteo indica 5/8°C con cielo sereno/poco nuvoloso, 3BMeteo prevede foschia con 2/8°C, Meteogiornale un intervallo più ampio 5/13°C con cielo sereno; valore qui riportato come compromesso centrale",
+      "vento": "Meteoplanet stima vento debole da Est-Sud-Est, circa 7 km/h con raffiche locali fino a 16 km/h",
+      "allerta": "Nessuna allerta attiva trovata per questa data"
     }
   ]
 }

@@ -1,45 +1,45 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-14",
   "notizie": [
     {
       "titolo": "Zerocalcare torna a Più Libri Più Liberi e attacca il governo in un monologo alla Nuvola",
-      "fonte": "L'Espresso, Libero Quotidiano, Editoriale Domani",
-      "affidabilita": "Secondaria",
+      "fonte": "L'Espresso; Editoriale Domani; Libero Quotidiano",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-08",
-      "brief": "Nell'ultimo giorno della fiera romana Più Libri Più Liberi (Nuvola dell'Eur), il fumettista Zerocalcare è tornato dopo aver disertato l'edizione 2025, tenendo un monologo in Auditorium dal titolo 'Non è un problema di fiere'. Ha criticato il governo, la premier Meloni e il ddl antisemitismo, partendo dalla polemica sul cosiddetto 'patentino antifascista'.",
-      "rilevanza": "Zerocalcare è il fumettista italiano più seguito e influente anche come content creator (Instagram, serie Netflix); i suoi interventi pubblici sono sempre un punto di riferimento per la community fumetto/nerd italiana e generano ampio dibattito online."
+      "brief": "Nell'ultimo giorno della fiera romana Più Libri Più Liberi (Auditorium della Nuvola, Eur), il fumettista Zerocalcare è tornato dopo aver disertato l'edizione 2025, con un monologo dal titolo 'Non è un problema di fiere'. Ha criticato il governo e il ddl antisemitismo, ripartendo dalla polemica sul cosiddetto 'patentino antifascista' per gli editori. La notizia è confermata da più testate, pur con tagli editoriali opposti (Libero la racconta in chiave critica, Domani ed Espresso in chiave cronachistica).",
+      "rilevanza": "Zerocalcare è il fumettista italiano più seguito e influente anche come content creator (Instagram, serie Netflix); i suoi interventi pubblici restano un punto di riferimento e generano ampio dibattito nella community fumetto/nerd italiana."
     },
     {
-      "titolo": "Multiplayer.it trasmette in diretta The Game Awards 2026 su Twitch e YouTube",
-      "fonte": "Punto Informatico, Multiplayer.it",
+      "titolo": "Multiplayer.it segue in diretta su Twitch The Game Awards 2026, con GTA 6 Gioco dell'Anno",
+      "fonte": "Multiplayer.it; Punto Informatico; Smartworld",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "La redazione di Multiplayer.it (una delle principali testate/creator italiani nel settore videogiochi, con canali Twitch e YouTube attivi) ha seguito in diretta la notte dei The Game Awards 2026, andati in onda per il pubblico italiano nelle prime ore dell'11 dicembre.",
-      "rilevanza": "La diretta commentata di un media/creator italiano su uno degli eventi gaming più seguiti dell'anno è un punto di riferimento ricorrente per la community italiana di appassionati e streamer di videogiochi."
+      "data_fatto": "2026-12-11",
+      "brief": "La redazione di Multiplayer.it ha commentato in diretta sul proprio canale Twitch la notte dei The Game Awards 2026 (andata in onda per il pubblico italiano dalle 00:45 dell'11 dicembre), premiando GTA 6 come Gioco dell'Anno insieme ad altri sei riconoscimenti. Punto Informatico aveva pubblicato la guida su come seguire l'evento in diretta streaming.",
+      "rilevanza": "La diretta commentata da un media/creator italiano su uno degli eventi gaming più seguiti al mondo resta un appuntamento fisso per la community italiana di appassionati e streamer di videogiochi."
     },
     {
-      "titolo": "Milan Games Week & Cartoomics 2026: videogiochi, fumetti, cosplay e area creator a Fiera Milano Rho",
-      "fonte": "Sky TG24, Techprincess, Affaritaliani",
+      "titolo": "Milan Games Week & Cartoomics 2026: area creator, cosplay e ospiti internazionali a Fiera Milano Rho",
+      "fonte": "Sky TG24; Affaritaliani; Techprincess",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-27",
-      "brief": "Dal 27 al 29 novembre 2026 si è svolta a Fiera Milano Rho l'edizione 2026 di Milan Games Week & Cartoomics, con ospiti del fumetto internazionale (Mark Waid, John Romita Jr.), il cast della serie live-action di One Piece, area cosplay e un'area dedicata a creator/streamer con meet&greet.",
-      "rilevanza": "È il principale evento nerd/pop culture del Nord Italia a cavallo con la stagione natalizia: punto di incontro tradizionale tra content creator italiani di videogiochi/fumetti e il loro pubblico (nell'edizione 2025 vi aveva partecipato, ad esempio, lo YouTuber Favij)."
+      "data_fatto": "2026-11-29",
+      "brief": "Dal 27 al 29 novembre si è svolta a Fiera Milano Rho l'edizione 2026 di Milan Games Week & Cartoomics, con ospiti del fumetto internazionale (Mark Waid, John Romita Jr.), il cast della serie live-action di One Piece, un'area cosplay affollata e uno spazio dedicato a creator/streamer con meet&greet.",
+      "rilevanza": "È il principale evento nerd/pop culture del Nord Italia: punto di incontro tradizionale tra content creator italiani di videogiochi/fumetti e il loro pubblico, con ricadute social che proseguono nelle settimane successive."
     },
     {
-      "titolo": "Forbes Italia Top Creators Awards 2026: premiati 32 content creator italiani",
+      "titolo": "Tom's Hardware racconta la puntata del Basement Café con Stermy e Pow3r sull'esport professionistico",
+      "fonte": "Tom's Hardware Italia",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-28",
+      "brief": "Nella puntata di sabato 28 novembre del format Basement Café sono stati ospiti Stermy e Pow3r (Giorgio Calandrelli), tra i content creator/streamer italiani più noti nel settore gaming competitivo, per discutere dello stato dell'esport professionistico.",
+      "rilevanza": "Conferma come i principali streamer italiani di videogiochi vengano regolarmente coinvolti in format di approfondimento sull'industria dell'esport, utile per capire chi sta guidando la conversazione di settore in Italia."
+    },
+    {
+      "titolo": "Forbes Italia Top Creators Awards 2026: premiati 32 content creator italiani, gaming compreso",
       "fonte": "Forbes Italia",
       "affidabilita": "Primaria",
       "data_fatto": "2026-10-15",
       "brief": "Forbes Italia e Buzzoole hanno celebrato al Principe di Savoia di Milano la quarta edizione dei Top Creators Awards, premiando 32 tra i volti più noti della creator economy italiana, inclusi profili legati a gaming e intrattenimento digitale.",
-      "rilevanza": "È il principale riconoscimento italiano dedicato ai content creator e serve da termometro annuale su chi sta emergendo o consolidandosi nell'industria, gaming/nerd compreso."
-    },
-    {
-      "titolo": "Kurolily, prima donna italiana Twitch Partner, continua a essere un riferimento per le streamer italiane",
-      "fonte": "Forbes Italia, Fuorisalone.it, StartupItalia",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-06-23",
-      "brief": "Sara Stefanizzi, nota come Kurolily, streamer e content creator gaming, viene ricordata in diverse interviste del 2026 come la prima content creator donna italiana a diventare Twitch Partner, figura di riferimento per il gaming/community italiano.",
-      "rilevanza": "Rappresenta un tema ricorrente (rappresentanza femminile nel gaming/streaming italiano) seguito dalla community, anche se non è stato trovato un fatto specifico datato nelle ultime 48-72 ore su di lei."
+      "rilevanza": "È il principale riconoscimento italiano dedicato ai content creator e resta il termometro più recente e verificabile su chi sta emergendo o consolidandosi nell'industria, gaming/nerd compreso, in assenza di notizie più fresche confermate da fonti indipendenti nelle ultime 48 ore."
     }
   ]
 }

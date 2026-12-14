@@ -1,40 +1,40 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-14",
   "notizie": [
     {
-      "titolo": "I Am Morbid, Atheist, Cancer e Stellvris in concerto in Italia",
-      "fonte": "TicketOne.it",
-      "affidabilita": "Secondaria",
+      "titolo": "Doro pubblica la raccolta 'Wild At Heart' in coincidenza col via del suo tour invernale",
+      "fonte": "Blabbermouth.net; Nuclear Blast/Rare Diamonds Productions (comunicati ufficiali)",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-11",
-      "brief": "La biglietteria TicketOne elenca un doppio appuntamento, l'11 e il 12 dicembre 2026, con il supergruppo I Am Morbid (progetto con ex membri dei Morbid Angel) insieme a Atheist, Cancer e Stellvris. Si tratta di date dal vivo che si svolgono proprio in questi giorni sul territorio italiano."
+      "brief": "L'11 dicembre 2026 Doro Pesch ha pubblicato 'Wild At Heart', uscita speciale che raccoglie nuovi brani come 'Rock You 2 Death', 'I Believe In Love' e 'You R Not Alone' (quest'ultimo con la partecipazione di Alissa White-Gluz). Il disco esce in digipack, vinile colorato e box set, proprio nei giorni in cui parte il suo tour invernale europeo."
     },
     {
-      "titolo": "The Devil Wears Prada: brani inediti delle session di 'Flowers' in arrivo nel 2027",
+      "titolo": "Esce 'Season of Bloodshed', il quarto album degli Aether Realm",
+      "fonte": "Napalm Records (comunicato ufficiale); Blabbermouth.net (recensione)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-11",
+      "brief": "L'11 dicembre 2026 la band melodic death metal statunitense Aether Realm ha pubblicato via Napalm Records 'Season of Bloodshed', il primo album in studio dal 2020, otto tracce tra cui 'The Blood Is Calling' e 'Broken Fist' (feat. Taj Jewett). Blabbermouth lo ha recensito con un voto di 8/10."
+    },
+    {
+      "titolo": "I Carcass annunciano il tour europeo di marzo 2027 con tappa a Milano",
       "fonte": "Blabbermouth.net",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-06",
-      "brief": "La band metalcore statunitense ha annunciato che completerà e pubblicherà nel 2027 alcune tracce scartate dalle session del recente album 'Flowers'. L'annuncio arriva a pochi giorni da una data sideshow della band a Brisbane (8 dicembre), prima di una pausa fino a marzo."
+      "data_fatto": "2026-11-25",
+      "brief": "Il 25 novembre 2026 i Carcass hanno annunciato 'Europa Rigor Mortis - Part III', tour europeo di 20 date in programma a marzo 2027 con Rotten Sound e BAT come supporto. La tappa italiana è fissata per il 21 marzo 2027 all'Alcatraz di Milano."
     },
     {
-      "titolo": "Six Feet Under annunciano un tour europeo per l'estate 2027",
-      "fonte": "Blabbermouth.net",
+      "titolo": "Rhapsody of Fire all'Alcatraz di Milano per i 30 anni di carriera",
+      "fonte": "Rockol.it; Mentelocale.it; TicketOne.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-05-12",
+      "brief": "La band triestina si esibirà all'Alcatraz di Milano il 29 gennaio 2027 nell'ambito del '30 Years Celebration Tour 2027', di cui saranno headliner anche al festival Motocultor Across Europe. Sul palco, prima di loro, Serious Black, Silver Dust, Aeon Gods e Melodius Deite."
+    },
+    {
+      "titolo": "Amorphis annunciano il 'Borderland Tour 2027': unica data italiana a Padova",
+      "fonte": "Blabbermouth.net; TicketOne.it; Mentelocale.it",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-02",
-      "brief": "La storica band death metal ha annunciato un tour europeo di 22 date per l'estate 2027, che includerà le prime date nel Regno Unito dopo più di 20 anni. L'annuncio ufficiale è arrivato direttamente dalla band."
-    },
-    {
-      "titolo": "Dream Theater annunciano il tour europeo 'An Evening With...' per il 2027",
-      "fonte": "Louder/Metal Hammer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
-      "brief": "I progressive metaller Dream Theater hanno annunciato un tour europeo in formato 'An Evening With...' che si svolgerà tra ottobre e novembre 2027. La notizia è stata ripresa da Louder/Metal Hammer dall'annuncio della band."
-    },
-    {
-      "titolo": "Metal Injection: le nuove uscite metal della settimana (12-26 dicembre)",
-      "fonte": "MetalInjection.net",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-12",
-      "brief": "L'ultima rubrica settimanale 'The Weekly Injection' dell'anno, pubblicata oggi, segnala le uscite discografiche metal in arrivo tra il 12 e il 26 dicembre 2026, tra cui il nuovo lavoro di Health e l'album death metal blackened di YHWH's Khatha."
+      "data_fatto": "2026-05-11",
+      "brief": "I finlandesi Amorphis porteranno il loro 'Borderland Tour 2027' (19 date in 10 paesi, con Insomnium e Unto Others) anche in Italia: unica tappa il 7 febbraio 2027 alla Hall di Padova, a supporto dell'album 'Borderland' del 2025."
     }
   ]
 }
