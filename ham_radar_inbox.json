@@ -1,47 +1,47 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-15",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update n.51: attività solare bassa, DX ancora possibile",
-      "fonte": "ARRL (arrl.org/news/the-arrl-solar-update-51)",
+      "titolo": "ARRL Solar Update: attivita solare bassa, previsioni stabili per la finestra 11-17 dicembre",
+      "fonte": "ARRL - The ARRL Solar Update (arrl.org/news)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il bollettino segnala attività solare bassa nella settimana, con il flare più intenso una C9.1 del 2 dicembre dalla regione 4583. L'indice planetario A previsto per il 4-10 dicembre ha media 12.1 (K medio 3.1): propagazione HF modesta ma DX ancora possibile sulle bande alte."
+      "data_fatto": "2026-12-11",
+      "brief": "Il bollettino ARRL del 11 dicembre 2026 riporta attivita solare bassa nella settimana, con previsione di indice planetario A medio di circa 7.4 per il periodo 11-17 dicembre, finestra che include le date 13-15 dicembre. Il bollettino precedente (3 dicembre) segnalava come evento piu rilevante un brillamento di classe C9.1 il 2 dicembre dalla regione 4583, nessun evento di classe X riportato."
     },
     {
-      "titolo": "NOAA/SWPC: watch per tempesta geomagnetica G1 il 4-5 dicembre",
-      "fonte": "NOAA Space Weather Prediction Center (ripreso da DEFCON Level)",
+      "titolo": "ARRL 10-Meter Contest 2026 disputato nel weekend 12-13 dicembre",
+      "fonte": "ARRL (arrl.org/10-meter) e calendario contest DXZone",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-13",
+      "brief": "Il contest ARRL 10 Meter 2026 si e svolto da 0000 UTC sabato 12 a 2359 UTC domenica 13 dicembre, quindi con la giornata conclusiva ricadente nella finestra 13-15 dicembre. Da settembre 2026 l'ARRL accetta solo invii di log online, niente piu moduli cartacei."
+    },
+    {
+      "titolo": "DX-pedition C21GD da Nauru attiva anche nei giorni 13-15 dicembre",
+      "fonte": "DXZone.com, pagina evento C21GD - Nauru",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-02",
-      "brief": "Lo SWPC ha emesso un watch (messaggio WATA20-1142) per condizioni di tempesta geomagnetica minore (G1) previste per il 4 e 5 dicembre, dopo un periodo di quiete. Possibili effetti su propagazione HF alle alte latitudini e aurore."
+      "data_fatto": "2026-12-10",
+      "brief": "L'operatore giapponese JM1GDA e attivo come C21GD da Nauru dal 10 al 16 dicembre 2026, quindi l'operazione copre anche la finestra 13-15 dicembre. Attivita prevista su 10, 15, 20, 30, 40, 6 e 80 metri in CW, FT4, FT8 e SSB; QSL via LoTW e Club Log OQRS."
     },
     {
-      "titolo": "ARRL 10-Meter Contest 2026 in corso il 12-13 dicembre",
-      "fonte": "ARRL (arrl.org/10-meter, regolamento ufficiale 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il contest si svolge dalle 0000 UTC di sabato 12 alle 2359 UTC di domenica 13 dicembre 2026, con operatività massima di 36 ore su 48 (pause minime di 30 minuti). Dal 30 settembre 2026 i log per i contest HF ARRL/IARU si inviano solo online, entro 7 giorni dalla fine."
+      "titolo": "DX-pedition TO9W da Saint Martin conclusa l'11 dicembre, poco prima della finestra osservata",
+      "fonte": "DXZone.com, calendario DX-pedition dicembre 2026",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-11",
+      "brief": "Il team K9EL, K9NU, KT8X, NQ9N, W9AP, W9MK, W9MR e WB8BZK ha operato come TO9W da Saint Martin dal 29 novembre all'11 dicembre 2026. L'operazione si e chiusa appena prima della finestra 13-15 dicembre, utile come contesto sulle attivita DX recenti nei Caraibi."
     },
     {
-      "titolo": "La FCC aumenta le tasse di domanda per le licenze radioamatoriali",
-      "fonte": "ARRL (arrl.org/news/fcc-increases-amateur-application-fees-for-inflation), ordine FCC",
+      "titolo": "Annunciata la DX-pedition 5R8IC a Sainte-Marie (Madagascar) dal 21 dicembre",
+      "fonte": "DXZone.com, pagina evento 5R8IC - Madagascar",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-11-03",
+      "brief": "F6ICX operera come 5R8IC dall'isola di Sainte-Marie dal 21 dicembre 2026 al 15 gennaio 2027, con attivita 40-10m prevalentemente in CW, satellite QO-100 e po' di FT8. La scheda evento risulta aggiornata al 3 novembre 2026 e la fonte segnala incongruenze tra le varie pagine sui dettagli esatti: da verificare piu vicino alla data di inizio."
+    },
+    {
+      "titolo": "La FCC alza le tariffe di domanda per licenze radioamatoriali da 35 a 45 dollari",
+      "fonte": "ARRL News (arrl.org/news) - \"FCC Increases Amateur Application Fees for Inflation\"",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-03",
-      "brief": "Con un ordine del 3 dicembre la FCC ha adeguato all'inflazione le tariffe per le domande di nuova licenza, rinnovo e nominativi vanity, portandole da 35 a 45 dollari (prima revisione da quando le tasse sono state introdotte nel 2022). Le modifiche amministrative restano gratuite; entrata in vigore 30 giorni dopo la pubblicazione sul Federal Register."
-    },
-    {
-      "titolo": "DXpedition VK9W a Willis Island attiva a dicembre 2026",
-      "fonte": "DXZone / WIA (Wireless Institute of Australia)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
-      "brief": "È segnalata in corso (finestra stimata 1-31 dicembre 2026) l'operazione VK9W dalla rara entità Willis Island (IOTA OC-007), molto ricercata in Oceania. Sulla stessa isola risulta attivo anche VK4WXW con il nominativo VK9WX. Le date restano indicate come stimate dalle fonti consultate, non ancora confermate in via definitiva."
-    },
-    {
-      "titolo": "ARRL Foundation: oltre 150 borse di studio per la comunità radioamatoriale",
-      "fonte": "ARRL",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "L'ARRL ha annunciato la disponibilità di oltre 150 borse di studio universitarie destinate a studenti legati al mondo radioamatoriale, nell'ambito del programma scholarship della fondazione. Le modalità di candidatura sono pubblicate su arrl.org."
+      "brief": "Con un ordine del 3 dicembre 2026 la FCC ha adeguato all'inflazione le tariffe di domanda per nuove licenze, rinnovi e nominativi vanity, portandole da 35 a 45 dollari; le modifiche puramente anagrafiche (nome, indirizzo postale o email) restano esenti da tariffa. L'entrata in vigore e fissata 30 giorni dopo la pubblicazione sul Federal Register, data che l'ARRL non aveva ancora confermato al momento della notizia: la notizia precede di pochi giorni la finestra 13-15 dicembre ma la nuova tariffa e ancora oggetto di discussione nella comunita radioamatoriale statunitense."
     }
   ]
 }

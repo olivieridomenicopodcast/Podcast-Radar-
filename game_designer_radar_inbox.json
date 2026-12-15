@@ -1,41 +1,104 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-15",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce Cocktail Games, editore di Bomb Busters e Sushi Go!",
-      "fonte": "ICv2, Dealroom.co, Ludum.fr, Gus & Co",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
+      "titolo": "Asmodee acquisisce lo studio francese Cocktail Games",
+      "fonte": "ICv2 (icv2.com)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
       "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Asmodee compra lo studio francese Cocktail Games (6 dipendenti, circa 10 milioni di euro di ricavi), già distribuito per il 40% tramite la rete Asmodee stessa. Per chi progetta party game è un segnale chiaro: il segmento 'giochi sociali' continua la fase di consolidamento sotto i grandi gruppi."
+      "brief": "Asmodee amplia il proprio catalogo party game acquisendo lo studio francese Cocktail Games. Per un piccolo editore è l'ennesimo segnale di consolidamento del mercato: i grandi gruppi comprano cataloghi già rodati invece di svilupparli internamente, riducendo lo spazio per editori indipendenti di party game."
     },
     {
-      "titolo": "Dopo Cocktail Games, Asmodee porta in retail Grabble di CMYK",
-      "fonte": "ICv2 (Jeffrey Dohm-Sanchez)",
+      "titolo": "Wizards of the Coast acquisisce asset per vendere miniature D&D direct-to-consumer e in stampa 3D",
+      "fonte": "ICv2 (icv2.com)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-09",
+      "data_fatto": "2026-12-03",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "Wizards of the Coast ha acquisito gli asset di un'azienda che le permette di vendere miniature di Dungeons & Dragons direttamente al pubblico o come file per stampa 3D. Mossa interessante per chi progetta componenti fisici: conferma la tendenza dei grandi publisher a internalizzare la filiera delle miniature invece di affidarla a terzi."
+    },
+    {
+      "titolo": "Mattel annuncia Uno: The Legend of Zelda",
+      "fonte": "ICv2 (icv2.com)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
       "paese": "Estero",
       "categoria": "annuncio gioco",
-      "brief": "Dall'8 gennaio 2027 Asmodee distribuirà Grabble, party game per 2-6 giocatori di CMYK (15 minuti, 24,99$). L'articolo lo lega esplicitamente all'ampliamento del catalogo party game appena rafforzato con l'acquisizione di Cocktail Games: indica dove l'editore sta investendo nella fascia prezzo bassa/alto volume."
+      "brief": "Mattel porta al retail una nuova variante a tema de La leggenda di Zelda del classico Uno. Caso di scuola di licensing su un IP già forte: per un editore osservare come un filler consolidato si reinventa a ogni nuova collaborazione licenziata, senza toccare il motore di gioco."
     },
     {
-      "titolo": "Chaosium ferma lo sviluppo del remake di Forbidden Stars dopo la condanna penale del designer",
-      "fonte": "Comunicato Chaosium, ripreso da EN World, Wargamer, ICv2, Gus & Co",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-15",
+      "titolo": "Brotherwise Games pubblica il manuale solitario per il suo Cosmere RPG",
+      "fonte": "ICv2 (icv2.com)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-03",
+      "paese": "Estero",
+      "categoria": "annuncio gioco",
+      "brief": "Brotherwise Games porterà al retail il Cosmere RPG: Solo Handbook, un manuale dedicato al gioco in solitario per il suo gdr basato sull'universo di Brandon Sanderson. Segnale di quanto il mercato solo-gaming resti un filone editoriale a sé, con supporti dedicati anche per i giochi di ruolo da tavolo."
+    },
+    {
+      "titolo": "Shut Up & Sit Down replica alle critiche dell'editor uscente Tom Brewster",
+      "fonte": "Wargamer",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-03",
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "Il canale di recensioni SUSD ha risposto pubblicamente a commenti definiti \"inflammatory and unfair\" da parte di un editor che ha lasciato la redazione. Da seguire con cautela (fonte singola): per un editore conta perché SUSD è uno dei canali review più influenti per la visibilità di un nuovo titolo sul mercato anglosassone."
+    },
+    {
+      "titolo": "Annunciato un adattamento digitale di Arkham Horror: The Card Game",
+      "fonte": "Wargamer",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-04",
       "paese": "Estero",
       "categoria": "altro",
-      "brief": "Chaosium ha interrotto 'Old Ones Origins' (rifacimento in crowdfunding di Forbidden Stars) dopo la condanna penale del designer unico accreditato, rescindendo l'accordo e bloccando i pagamenti residui tramite Gamefound. Caso rilevante per autori ed editori su due diligence contrattuale e gestione del rischio reputazionale nel crowdfunding."
+      "brief": "Fantasy Flight porterà in forma digitale il suo living card game ambientato nell'universo Lovecraft. Da verificare con altra fonte, ma indicativo di una tendenza che interessa chi progetta LCG/deck-builder: il digitale come secondo canale di monetizzazione e scouting di nuovi giocatori per il prodotto cartaceo."
     },
     {
-      "titolo": "Lucca Comics & Games 2026: Rebirth di Reiner Knizia Gioco dell'Anno, Paolo Mori Autore dell'Anno",
-      "fonte": "Gus & Co (unica fonte trovata per il vincitore); finalisti confermati da SpazioGames",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-10-29",
+      "titolo": "PAX Unplugged 2026 si tiene a Philadelphia",
+      "fonte": "Listing ufficiali dell'evento",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-06",
+      "paese": "Estero",
+      "categoria": "evento",
+      "brief": "La fiera americana dedicata ai giochi analogici si è svolta a Philadelphia dal 4 al 6 dicembre 2026. Per un aspirante editore è una delle vetrine USA più rilevanti dopo Gen Con, utile per capire quali meccaniche e generi stiano guadagnando terreno nel mercato statunitense in vista della programmazione 2027."
+    },
+    {
+      "titolo": "Chaosium sospende il remake crowdfunded di Forbidden Stars dopo la condanna del designer",
+      "fonte": "BoardGameWire (newsletter)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-16",
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "Chaosium ha fermato il progetto crowdfunded di remake di Forbidden Stars dopo la condanna per reati sessuali su minori del designer coinvolto, Samuel Bailey. Caso che ogni editore dovrebbe considerare nella due diligence sui collaboratori: la reputazione di un autore può bloccare un progetto già finanziato."
+    },
+    {
+      "titolo": "Assogiocattoli: nel 2025 il mercato italiano di giochi da tavolo e carte pesa il 18% del giocattolo",
+      "fonte": "Assogiocattoli (comunicato stampa, dati Circana)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-01-28",
       "paese": "Italia",
-      "categoria": "altro",
-      "brief": "Secondo il blog francese Gus & Co, il 29 ottobre (60° Lucca Comics & Games) Rebirth di Knizia - già Kennerspiel des Jahres in estate - avrebbe vinto il Gioco dell'Anno, con Paolo Mori nominato Autore dell'Anno. SpazioGames conferma solo i 5 finalisti (Art Society, Bomb Busters, Echoes of Time, Rebirth, Thunder Road Vendetta); non è stata trovata conferma diretta da fonte italiana o dal comunicato ufficiale di Lucca Comics & Games, quindi va verificata prima di considerarla definitiva."
+      "categoria": "distribuzione",
+      "brief": "Il comunicato di Assogiocattoli segnala una crescita del 6% a valore del mercato giocattolo italiano nel 2025, con la categoria \"Games & Puzzle\" (giochi da tavolo, di carte e puzzle) che vale il 18% del fatturato totale ed è descritta come la più costante. Dato utile per chi valuta la tenuta del canale retail italiano prima di proporre un nuovo titolo a un editore locale."
+    },
+    {
+      "titolo": "Lucca Comics & Games 2026: anteprima giochi da tavolo e Gioco dell'Anno con 70 titoli da 29 editori",
+      "fonte": "SpazioGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-09-25",
+      "paese": "Italia",
+      "categoria": "evento",
+      "brief": "In occasione del 60° Lucca Comics & Games, SpazioGames ha presentato le novità ludiche del festival (tra cui titoli a tema Hogwarts e il Games Café) e la selezione del Gioco dell'Anno, con 70 titoli in gara da 29 editori (50 giochi da tavolo e 20 giochi di ruolo). Fotografia utile della competitività editoriale italiana e di quali publisher presidiano la fiera di riferimento del settore."
+    },
+    {
+      "titolo": "Debutta a Milano il Combo Festival di Pedine, Dadi e Carte, con premio che include una membership IdeaG",
+      "fonte": "Fuorisalone.it / Mentelocale",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-03",
+      "paese": "Italia",
+      "categoria": "evento",
+      "brief": "Prima edizione a Milano di un nuovo festival dedicato ai giochi da tavolo contemporanei, con una giuria di esperti che valuta i titoli distribuiti sul mercato nazionale nel 2026; tra i premi, una membership gratuita a IdeaG. Nuovo circuito di visibilità da monitorare per chi pubblica o localizza in Italia, in affiancamento ai più consolidati Lucca e Play Modena."
     }
   ]
 }

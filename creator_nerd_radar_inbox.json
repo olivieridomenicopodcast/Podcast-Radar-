@@ -1,45 +1,45 @@
 {
-  "generato_il": "2026-12-12",
+  "generato_il": "2026-12-15",
   "notizie": [
     {
-      "titolo": "Zerocalcare torna a Più Libri Più Liberi e attacca il governo in un monologo alla Nuvola",
-      "fonte": "L'Espresso, Libero Quotidiano, Editoriale Domani",
+      "titolo": "Zerocalcare interviene a Più Libri Più Liberi sul 'patentino antifascista'",
+      "fonte": "L'Espresso",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Nell'ultimo giorno della fiera romana Più Libri Più Liberi (Nuvola dell'Eur), il fumettista Zerocalcare è tornato dopo aver disertato l'edizione 2025, tenendo un monologo in Auditorium dal titolo 'Non è un problema di fiere'. Ha criticato il governo, la premier Meloni e il ddl antisemitismo, partendo dalla polemica sul cosiddetto 'patentino antifascista'.",
-      "rilevanza": "Zerocalcare è il fumettista italiano più seguito e influente anche come content creator (Instagram, serie Netflix); i suoi interventi pubblici sono sempre un punto di riferimento per la community fumetto/nerd italiana e generano ampio dibattito online."
+      "data_fatto": "2026-12-07",
+      "brief": "Il fumettista Zerocalcare ha tenuto un monologo nell'Auditorium nell'ultima giornata della fiera romana Più Libri Più Liberi, intervenendo sul tema del cosiddetto 'patentino antifascista' e citando un appello di editori sul tema. La notizia è stata pubblicata l'8 dicembre 2026.",
+      "rilevanza": "Zerocalcare è una delle voci più seguite della cultura fumettistica/nerd italiana e le sue prese di posizione pubbliche generano ampio dibattito nella community dei lettori di fumetti e tra gli altri content creator del settore."
     },
     {
-      "titolo": "Multiplayer.it trasmette in diretta The Game Awards 2026 su Twitch e YouTube",
-      "fonte": "Punto Informatico, Multiplayer.it",
+      "titolo": "'A Ondate' di AJ Dungo debutta su Netflix con anteprima romana e Zerocalcare",
+      "fonte": "Eroica Fenice",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "La redazione di Multiplayer.it (una delle principali testate/creator italiani nel settore videogiochi, con canali Twitch e YouTube attivi) ha seguito in diretta la notte dei The Game Awards 2026, andati in onda per il pubblico italiano nelle prime ore dell'11 dicembre.",
-      "rilevanza": "La diretta commentata di un media/creator italiano su uno degli eventi gaming più seguiti dell'anno è un punto di riferimento ricorrente per la community italiana di appassionati e streamer di videogiochi."
+      "data_fatto": "2026-12-11",
+      "brief": "Il film d'animazione tratto dal graphic novel 'A Ondate' di AJ Dungo è arrivato su Netflix l'11 dicembre 2026 in gran parte dei territori (esclusi Francia e Belgio). A Roma si è tenuta un'anteprima a cui ha partecipato il fumettista Zerocalcare; la nuova edizione italiana del volume, pubblicata da BAO Publishing, è uscita in libreria lo stesso giorno.",
+      "rilevanza": "Mette in contatto il mondo del fumetto italiano (BAO Publishing, Zerocalcare) con una produzione Netflix internazionale, un incrocio seguito con interesse dalla community fumetti/nerd italiana."
     },
     {
-      "titolo": "Milan Games Week & Cartoomics 2026: videogiochi, fumetti, cosplay e area creator a Fiera Milano Rho",
-      "fonte": "Sky TG24, Techprincess, Affaritaliani",
+      "titolo": "Parma Comics & Games 2026 alla seconda edizione",
+      "fonte": "Voloscontato.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-27",
-      "brief": "Dal 27 al 29 novembre 2026 si è svolta a Fiera Milano Rho l'edizione 2026 di Milan Games Week & Cartoomics, con ospiti del fumetto internazionale (Mark Waid, John Romita Jr.), il cast della serie live-action di One Piece, area cosplay e un'area dedicata a creator/streamer con meet&greet.",
-      "rilevanza": "È il principale evento nerd/pop culture del Nord Italia a cavallo con la stagione natalizia: punto di incontro tradizionale tra content creator italiani di videogiochi/fumetti e il loro pubblico (nell'edizione 2025 vi aveva partecipato, ad esempio, lo YouTuber Favij)."
+      "data_fatto": "2026-12-05",
+      "brief": "Il 5 e 6 dicembre 2026 si è svolta a Parma la seconda edizione di Parma Comics & Games, fiera dedicata a fumetti, giochi da tavolo e videogiochi, con biglietto d'ingresso a 16 euro (ridotto 13 euro).",
+      "rilevanza": "Eventi fieristici come questo sono tra i punti di incontro fisico di creator e community nerd italiane, spesso ripresi in video e post sui canali dedicati a giochi da tavolo e fumetti."
     },
     {
-      "titolo": "Forbes Italia Top Creators Awards 2026: premiati 32 content creator italiani",
-      "fonte": "Forbes Italia",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-10-15",
-      "brief": "Forbes Italia e Buzzoole hanno celebrato al Principe di Savoia di Milano la quarta edizione dei Top Creators Awards, premiando 32 tra i volti più noti della creator economy italiana, inclusi profili legati a gaming e intrattenimento digitale.",
-      "rilevanza": "È il principale riconoscimento italiano dedicato ai content creator e serve da termometro annuale su chi sta emergendo o consolidandosi nell'industria, gaming/nerd compreso."
+      "titolo": "Annunciata la prima Italian Esports Week, organizzata da ITESPA",
+      "fonte": "win.gg / Techprincess",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "È stata annunciata la prima edizione di Italian Esports Week, in programma a gennaio 2027, promossa dalla Italian Esports Association (ITESPA) insieme a World Esports Consortium, Esports World Federation ed Esports Academy Network, con l'obiettivo dichiarato di diventare la fiera di riferimento dell'esport italiano dal 2028.",
+      "rilevanza": "L'evento coinvolgerà streamer, caster e content creator italiani legati all'esport, segmento centrale della cultura videoludica competitiva nazionale."
     },
     {
-      "titolo": "Kurolily, prima donna italiana Twitch Partner, continua a essere un riferimento per le streamer italiane",
-      "fonte": "Forbes Italia, Fuorisalone.it, StartupItalia",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-06-23",
-      "brief": "Sara Stefanizzi, nota come Kurolily, streamer e content creator gaming, viene ricordata in diverse interviste del 2026 come la prima content creator donna italiana a diventare Twitch Partner, figura di riferimento per il gaming/community italiano.",
-      "rilevanza": "Rappresenta un tema ricorrente (rappresentanza femminile nel gaming/streaming italiano) seguito dalla community, anche se non è stato trovato un fatto specifico datato nelle ultime 48-72 ore su di lei."
+      "titolo": "Un arbitro AIA debutta nella finale della Supercoppa del circuito LND eSport",
+      "fonte": "ANSA (ripreso da TuttoMercatoWeb)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Il 4 dicembre 2026, a Milano, un arbitro dell'Associazione Italiana Arbitri ha diretto per la prima volta la finale della Supercoppa del circuito LND eSport, un passo nell'istituzionalizzazione dell'esport calcistico italiano.",
+      "rilevanza": "Segnala la crescente integrazione tra federazioni sportive tradizionali ed esport in Italia, tema seguito dai creator e dalle community italiane di eFootball/FC25-FC26."
     }
   ]
 }
