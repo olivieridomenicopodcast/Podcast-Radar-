@@ -1,47 +1,47 @@
 {
-  "generato_il": "2026-12-15",
+  "generato_il": "2026-12-16",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update: attivita solare bassa, previsioni stabili per la finestra 11-17 dicembre",
-      "fonte": "ARRL - The ARRL Solar Update (arrl.org/news)",
+      "titolo": "ARRL Solar Update: attivita solare ancora bassa, nessun evento di rilievo nella finestra osservata",
+      "fonte": "ARRL - The ARRL Solar Update #51 (arrl.org/news)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Il bollettino ARRL del 11 dicembre 2026 riporta attivita solare bassa nella settimana, con previsione di indice planetario A medio di circa 7.4 per il periodo 11-17 dicembre, finestra che include le date 13-15 dicembre. Il bollettino precedente (3 dicembre) segnalava come evento piu rilevante un brillamento di classe C9.1 il 2 dicembre dalla regione 4583, nessun evento di classe X riportato."
+      "data_fatto": "2026-12-04",
+      "brief": "Il bollettino ARRL #51 (4 dicembre 2026) descrive attivita solare bassa e destinata a restare tale, con possibilita' di buon DX nonostante tutto. Il Centro australiano di previsione meteo spaziale prevede condizioni HF perlopiu' normali, con un possibile peggioramento il 4 dicembre per attivita' geomagnetica attesa (indice A planetario medio previsto 12,1 per il periodo 4-10 dicembre). Non e' stato possibile reperire un bollettino piu' recente (quello del 11 o 18 dicembre) al momento della ricerca: va considerato il dato piu' aggiornato disponibile, non necessariamente relativo alle ultime 48 ore."
     },
     {
-      "titolo": "ARRL 10-Meter Contest 2026 disputato nel weekend 12-13 dicembre",
-      "fonte": "ARRL (arrl.org/10-meter) e calendario contest DXZone",
+      "titolo": "Si conclude l'ARRL 10-Meter Contest 2026, log solo online",
+      "fonte": "ARRL (arrl.org/10-meter, ARRL Letter del 10/12/2026)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "brief": "Il contest ARRL 10 Meter 2026 si e svolto da 0000 UTC sabato 12 a 2359 UTC domenica 13 dicembre, quindi con la giornata conclusiva ricadente nella finestra 13-15 dicembre. Da settembre 2026 l'ARRL accetta solo invii di log online, niente piu moduli cartacei."
+      "brief": "Il contest ARRL 10 Meter 2026 si e' svolto dalle 0000 UTC di sabato 12 alle 2359 UTC di domenica 13 dicembre, quindi concluso proprio nella finestra delle ultime 48 ore. Da settembre 2026 l'ARRL accetta solo invii di log online, niente piu' moduli cartacei: chi ha partecipato deve ricordarsene prima della scadenza di invio."
     },
     {
-      "titolo": "DX-pedition C21GD da Nauru attiva anche nei giorni 13-15 dicembre",
-      "fonte": "DXZone.com, pagina evento C21GD - Nauru",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "L'operatore giapponese JM1GDA e attivo come C21GD da Nauru dal 10 al 16 dicembre 2026, quindi l'operazione copre anche la finestra 13-15 dicembre. Attivita prevista su 10, 15, 20, 30, 40, 6 e 80 metri in CW, FT4, FT8 e SSB; QSL via LoTW e Club Log OQRS."
-    },
-    {
-      "titolo": "DX-pedition TO9W da Saint Martin conclusa l'11 dicembre, poco prima della finestra osservata",
-      "fonte": "DXZone.com, calendario DX-pedition dicembre 2026",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Il team K9EL, K9NU, KT8X, NQ9N, W9AP, W9MK, W9MR e WB8BZK ha operato come TO9W da Saint Martin dal 29 novembre all'11 dicembre 2026. L'operazione si e chiusa appena prima della finestra 13-15 dicembre, utile come contesto sulle attivita DX recenti nei Caraibi."
-    },
-    {
-      "titolo": "Annunciata la DX-pedition 5R8IC a Sainte-Marie (Madagascar) dal 21 dicembre",
-      "fonte": "DXZone.com, pagina evento 5R8IC - Madagascar",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-03",
-      "brief": "F6ICX operera come 5R8IC dall'isola di Sainte-Marie dal 21 dicembre 2026 al 15 gennaio 2027, con attivita 40-10m prevalentemente in CW, satellite QO-100 e po' di FT8. La scheda evento risulta aggiornata al 3 novembre 2026 e la fonte segnala incongruenze tra le varie pagine sui dettagli esatti: da verificare piu vicino alla data di inizio."
-    },
-    {
-      "titolo": "La FCC alza le tariffe di domanda per licenze radioamatoriali da 35 a 45 dollari",
-      "fonte": "ARRL News (arrl.org/news) - \"FCC Increases Amateur Application Fees for Inflation\"",
+      "titolo": "Annunciato l'ARRL Rookie Roundup CW per domenica 20 dicembre 2026",
+      "fonte": "ARRL (arrl.org/rookie-roundup, contests.arrl.org/rrcw)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "Con un ordine del 3 dicembre 2026 la FCC ha adeguato all'inflazione le tariffe di domanda per nuove licenze, rinnovi e nominativi vanity, portandole da 35 a 45 dollari; le modifiche puramente anagrafiche (nome, indirizzo postale o email) restano esenti da tariffa. L'entrata in vigore e fissata 30 giorni dopo la pubblicazione sul Federal Register, data che l'ARRL non aveva ancora confermato al momento della notizia: la notizia precede di pochi giorni la finestra 13-15 dicembre ma la nuova tariffa e ancora oggetto di discussione nella comunita radioamatoriale statunitense."
+      "data_fatto": "2026-12-20",
+      "brief": "La pagina ufficiale ARRL conferma il prossimo Rookie Roundup in CW per domenica 20 dicembre 2026, 6 ore di gara (1800-2359 UTC) pensate per avvicinare alla gara radiantistica in CW chi ha la licenza da poco o non ha mai fatto un contatto da contest in CW. Evento futuro rispetto a oggi, utile come preavviso per chi vuole prepararsi."
+    },
+    {
+      "titolo": "VK9WX torna attivo da Willis Island, possibile proroga invernale non confermata",
+      "fonte": "RSGB DX News (9 agosto 2026); DXZone (schede VK9WX e VK9W)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-08-09",
+      "brief": "Secondo il DX News RSGB, l'operatore VK4WXW (nominativo VK9WX) era tornato attivo da Willis Island (OC-007) fino a fine ottobre/inizio novembre 2026. Una scheda DXZone separata elenca una possibile ulteriore operazione invernale dall'1 al 31 dicembre 2026, ma con date segnate come stimate e senza conferma indipendente: da verificare prima di darla per certa."
+    },
+    {
+      "titolo": "Icom mostra in anteprima il concept X-026, trasceivitore pensato per l'uso in auto",
+      "fonte": "Wimo.com, icomamerica.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-09-01",
+      "brief": "Dopo le anteprime a Dayton Hamvention e a HAM RADIO Friedrichshafen, Icom ha presentato il concept X-026, un progetto di trasceivitore amatoriale a due corpi pensato soprattutto per l'installazione veicolare, con la versione funzionante annunciata per il Tokyo Ham Fair. Non e' ancora chiaro come si collochera' nella gamma Icom ne' quando arrivera' sul mercato: notizia di contesto, non delle ultime 48 ore."
+    },
+    {
+      "titolo": "GB2RS segnala l'evento giovanile GB26YOTA e la consultazione Ofcom in vista di WRC-2027",
+      "fonte": "RSGB, bollettino GB2RS del 29 novembre 2026 (rsgb.org)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-29",
+      "brief": "L'ultimo bollettino GB2RS reperito segnala la stazione speciale giovanile GB26YOTA attiva per tutto dicembre con i giovani radioamatori, e la risposta RSGB a una consultazione Ofcom in preparazione della prossima Conferenza Mondiale delle Radiocomunicazioni (WRC-2027). Bollettino di oltre due settimane fa: nessun aggiornamento piu' recente trovato al momento della ricerca."
     }
   ]
 }

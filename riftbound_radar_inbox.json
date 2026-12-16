@@ -1,45 +1,53 @@
 {
-  "generato_il": "2026-12-15",
+  "generato_il": "2026-12-16",
   "notizie": [
     {
-      "titolo": "Il Riftbound North American Regional Championship si chiude a Convergence Fest (Las Vegas)",
-      "fonte": "playriftbound.com (pagina ufficiale evento/Organized Play); StarCityGames; icv2.com",
+      "titolo": "Parte ufficialmente la preview season di Riftbound: Legacy a Convergence Fest",
+      "fonte": "playriftbound.com (pagina ufficiale \"Products and Sets into 2027\"); StarCityGames (Riftbound 2027 Set Release Schedule); icv2.com",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "brief": "Il torneo invito-only in formato Standard, con carte del set Radiance, si è svolto dall'11 al 13 dicembre 2026 al Las Vegas Convention Center nell'ambito di Convergence Fest, il primo evento che unisce Riftbound e Teamfight Tactics. I migliori 8 classificati ottengono l'invito al primo Campionato del Mondo di Riftbound. Al momento della ricerca non è stato possibile reperire il nome del vincitore né la Top 8 definitiva: i siti ufficiali non avevano ancora pubblicato il recap dei risultati finali.",
-      "rilevanza": "È l'ultimo grande evento qualificante nordamericano prima dei Mondiali: definisce chi accede al torneo iridato e offre ai competitivi i primi dati su quali Legend/dominii stanno performando meglio nel meta Radiance a fine stagione."
+      "brief": "Le anteprime di carte del sesto set, Riftbound: Legacy, sono partite durante Convergence Fest (13-15 dicembre 2026) a Las Vegas e proseguiranno a gennaio 2027 fino all'uscita mondiale fissata per il 29 gennaio 2027 (Pre-Rift dal 22 al 28 gennaio). Riot non ha ancora pubblicato un calendario preciso delle singole reveal di gennaio.",
+      "rilevanza": "È il primo set pensato esplicitamente per il Draft e il primo del 2027: utile a chi vuole pianificare preorder e capire come cambierà l'offerta per chi gioca in modo competitivo."
     },
     {
-      "titolo": "Al Convergence Fest parte la preview season del nuovo set Riftbound Legacy",
-      "fonte": "StarCityGames (Riftbound 2027 Set Release Schedule); riftbound.gg; TheOuterHaven; icv2.com",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Secondo il calendario confermato da Riot, le anteprime di carte del sesto set, Riftbound: Legacy (uscita prevista il 29 gennaio 2027, con Pre-Rift dal 22 al 28 gennaio), sono iniziate durante Convergence Fest tra il 13 e il 15 dicembre 2026, per poi proseguire a gennaio. Il set è descritto come il primo pensato specificamente per il Draft e porta Leggende confermate come Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere e Vladimir (altre quattro non ancora annunciate).",
-      "rilevanza": "Prime informazioni concrete e tempistiche ufficiali sul prossimo set: utili sia a chi vuole pianificare preorder/acquisti sia a chi segue l'evoluzione delle meccaniche di gioco in vista del 2027."
-    },
-    {
-      "titolo": "Promo esclusive legate a Convergence Fest",
-      "fonte": "riftbound.gg",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-13",
-      "brief": "Secondo riftbound.gg, durante Convergence Fest sono state distribuite carte promozionali a tema evento, tra cui una variante \"Packed Amphitheater\" e un promo \"Sona DJ\" riservato ai partecipanti presenti di persona, oltre a un battlefield \"Ionic Spark\" come esclusiva regionale per i negozi partner. Non ho trovato una seconda fonte indipendente che confermi questi dettagli.",
-      "rilevanza": "Riguarda soprattutto i collezionisti, che inseguono varianti promozionali rare e a tiratura limitata legate agli eventi dal vivo."
-    },
-    {
-      "titolo": "Prime indicazioni di meta dal Regional Championship nordamericano: dominio Calm/Mind",
-      "fonte": "riftdecks.com (aggregazione decklist del torneo)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-13",
-      "brief": "Un'analisi aggregata dei decklist pubblicati per il North American Regional Championship, su riftdecks.com, indica la combinazione di domini Calm/Mind come la più diffusa (quota di metagame stimata intorno al 26-27%), seguita da Calm/Chaos (circa 22%). Il dato non è confermato da fonti ufficiali Riot e il numero di partecipanti riportato differisce leggermente da quello della pagina ufficiale dell'evento, quindi va preso con cautela.",
-      "rilevanza": "Offre ai giocatori competitivi un primo polso, seppur non ufficiale, del meta Radiance a fine stagione, utile per chi si prepara ai prossimi tornei nei negozi locali."
-    },
-    {
-      "titolo": "Cambio di finestra per la Summoner Skirmish legata a Radiance nei negozi locali",
-      "fonte": "calendario Organized Play Riftbound (playriftbound.com / locator eventi UVS Games)",
+      "titolo": "Prima carta/Legend di Legacy mostrata in anteprima esclusiva su stampa di settore",
+      "fonte": "GamesRadar (reveal esclusiva legata a un Legend 'incentrato sull'equipaggiamento'); lorenzone.fr (sito francese che riporta le prime carte rivelate a Convergence Fest)",
       "affidabilita": "Segnale debole",
       "data_fatto": "2026-12-14",
-      "brief": "La prima finestra della Radiance Summoner Skirmish, il programma di tornei settimanali nei negozi locali (LGS), copriva il periodo dal 9 novembre al 13 dicembre 2026; una seconda finestra di eventi risulta iniziata il 14 dicembre, aprendo un nuovo ciclo di tornei locali prima dell'arrivo di Legacy a fine gennaio.",
-      "rilevanza": "Riguarda da vicino i giocatori che partecipano ai tornei nei negozi locali, indicando quando può ripartire un nuovo ciclo di eventi con premi e promo legati al set Radiance."
+      "brief": "In coincidenza con Convergence Fest, alcune testate di settore (tra cui una in lingua francese) hanno pubblicato reveal esclusive di singole carte del set Legacy, tra cui un Legend descritto come incentrato sulla meccanica dell'equipaggiamento. Non è stato possibile verificare il nome esatto della carta né confermare i dettagli con una seconda fonte indipendente in inglese.",
+      "rilevanza": "Prime informazioni concrete, seppur parziali, sulle meccaniche di Legacy: interessa chi segue da vicino l'evoluzione del gioco in vista del lancio di fine gennaio."
+    },
+    {
+      "titolo": "Il Regional Championship nordamericano di Las Vegas resta senza un vincitore pubblicato",
+      "fonte": "playriftbound.com (pagina ufficiale evento); ricerche multiple su riftbound.gg e sui canali Organized Play ufficiali",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-13",
+      "brief": "Il torneo invito-only Standard con carte Radiance, conclusosi il 13 dicembre a Convergence Fest, assegna gli inviti al primo Campionato del Mondo di Riftbound ai migliori 8 classificati. A tre giorni dalla fine dell'evento, non risulta ancora pubblicato un recap ufficiale con il nome del vincitore o la Top 8 definitiva.",
+      "rilevanza": "È l'ultimo grande qualificante nordamericano prima dei Mondiali: chi segue la scena competitiva aspetta ancora di sapere chi si è qualificato e con quale deck."
+    },
+    {
+      "titolo": "riftdecks.com pubblica il tier list dei Legend per il metagame di dicembre 2026",
+      "fonte": "riftdecks.com (tier list \"Riftbound Meta Tier List December 2026\")",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-14",
+      "brief": "L'aggregatore di decklist riftdecks.com ha aggiornato il proprio tier list dei Legend per dicembre, con dati che in alcuni casi divergono da quelli di pagine precedenti dello stesso sito (ad esempio sulla quota di metagame di Vex, Gloomist, indicata sia intorno al 6-7% in tier A sia al 3,9% in tier C a seconda del filtro usato). Nessuna fonte ufficiale Riot conferma questi numeri.",
+      "rilevanza": "Primo polso, non ufficiale, di come si sta muovendo il meta Radiance dopo il Regional Championship: utile ai giocatori competitivi per orientare le scelte di mazzo nei tornei nei negozi locali."
+    },
+    {
+      "titolo": "Parte la seconda finestra della Summoner Skirmish nei negozi locali",
+      "fonte": "playriftbound.com / UVS Games (calendario Organized Play Radiance)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-14",
+      "brief": "Dopo la prima finestra (9 novembre - 13 dicembre 2026), la Radiance Summoner Skirmish è entrata nel suo secondo ciclo di tornei settimanali nei negozi locali (LGS), in programma dal 14 dicembre 2026 al 17 gennaio 2027, prima dell'arrivo del set Legacy a fine gennaio.",
+      "rilevanza": "Riguarda da vicino chi gioca nei tornei locali: segna quando ripartono premi e promo collegati a Radiance prima del cambio di set."
+    },
+    {
+      "titolo": "Il bundle 'Gift of the Rift' arriva al retail proprio nella finestra di inizio dicembre",
+      "fonte": "ricerche aggregate su calendari di uscita Riftbound (icv2.com e fonti di settore)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Il bundle natalizio Gift of the Rift, che raccoglie booster di Origins, Spiritforged, Unleashed, Vendetta e Radiance più una carta promo in alternate art di Akali, è arrivato negli scaffali il 4 dicembre 2026, poco prima della finestra di Convergence Fest.",
+      "rilevanza": "Prodotto pensato per i regali natalizi e per chi vuole recuperare carte dei set precedenti: segnala come Riot continui a presidiare il periodo di shopping di dicembre anche sul lato collezionismo."
     }
   ]
 }

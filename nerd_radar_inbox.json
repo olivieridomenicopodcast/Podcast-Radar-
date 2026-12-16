@@ -1,53 +1,61 @@
 {
-  "generato_il": "2026-12-15",
+  "generato_il": "2026-12-16",
   "notizie": [
     {
-      "titolo": "Capcom annuncia Ace Attorney: Next Chapter, nuovo capitolo con Phoenix Wright",
-      "fonte": "Video Games Chronicle, Nintendo Wire, God is a Geek (annuncio Capcom ai The Game Awards 2026)",
+      "titolo": "FromSoftware e Bandai Namco rivelano Armored Core: Prisoner's Vigil",
+      "fonte": "Game Informer, Dotesports, KeenGamer, GosuGamers (copertura The Game Awards 2026)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-10",
-      "brief": "Capcom ha confermato un nuovo capitolo originale della serie Ace Attorney, titolo provvisorio 'Ace Attorney: Next Chapter', con il creatore storico Shu Takumi alla regia e sceneggiatura. È il primo episodio originale dai tempi di The Great Ace Attorney 2 (2017); nessuna data di uscita o gameplay sono stati mostrati.",
+      "brief": "Ai The Game Awards 2026 FromSoftware e Bandai Namco hanno rivelato con un trailer 'Armored Core: Prisoner's Vigil', nuovo capitolo della serie di mech action. Al momento dell'annuncio non sono state comunicate data di uscita né piattaforme definitive.",
       "tipo": "annuncio videogioco"
     },
     {
-      "titolo": "NetherRealm e Warner Bros. confermano Injustice 3, uscita fissata ad aprile 2027",
-      "fonte": "Video Games Chronicle, Shacknews, CGMagazine (reveal a The Game Awards 2026)",
+      "titolo": "Shinji Mikami mostra 'Project Sanguis', primo horror del suo nuovo studio UNBOUND",
+      "fonte": "Multiplayer.it, Game Informer, Digital Trends (copertura The Game Awards 2026)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-10",
-      "brief": "Injustice 3 è stato ufficialmente rivelato con un roster iniziale di combattenti e una data di uscita fissata ad aprile 2027 (il 27 aprile secondo più fonti) su PS5, Xbox Series X|S, Nintendo Switch 2 e PC. Chi acquista l'edizione Premium o Collector avrà accesso anticipato alcuni giorni prima.",
+      "brief": "Shinji Mikami, autore storico di Resident Evil, è salito sul palco dei The Game Awards 2026 per presentare tre progetti del suo nuovo studio UNBOUND, tra cui 'Project Sanguis', titolo provvisorio di un nuovo horror. Mostrato solo un breve teaser, senza gameplay né data di uscita.",
       "tipo": "annuncio videogioco"
     },
     {
-      "titolo": "Blizzard annuncia il ritorno di BlizzCon nel novembre 2028, saltando il 2027",
-      "fonte": "Blizzard Entertainment (comunicato ufficiale), ripreso da Gematsu, Video Games Chronicle, Shacknews",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-07",
-      "brief": "Blizzard ha annunciato che BlizzCon tornerà il 18-19 novembre 2028 all'Anaheim Convention Center, saltando quindi l'edizione 2027. Al posto della fiera, nella prima metà del 2027 sono previste trasmissioni digitali dedicate ai singoli giochi (es. World of Warcraft), senza date precise ancora comunicate.",
-      "tipo": "fiera/evento"
+      "titolo": "Crystal Dynamics annuncia un nuovo videogioco ambientato nella Terra di Mezzo",
+      "fonte": "PCGuide, Dotesports, Mobalytics (copertura The Game Awards 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "Durante i The Game Awards 2026 Crystal Dynamics ha rivelato un nuovo progetto ambientato nell'universo del Signore degli Anelli. L'annuncio è stato solo un teaser: non sono stati diffusi titolo definitivo, gameplay o finestra di uscita.",
+      "tipo": "annuncio videogioco"
     },
     {
-      "titolo": "Si conclude il beta test aperto di Monster Hunter Wilds: Ascendance",
-      "fonte": "Capcom (comunicazione beta test), ripresa da più testate di settore aggregate in roundup su The Game Awards 2026",
+      "titolo": "Mantic Games porta al retail il board game 'Assassin's Creed: Animus'",
+      "fonte": "ICv2.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-14",
-      "brief": "Il beta test aperto della nuova espansione Monster Hunter Wilds: Ascendance, annunciata il 10 dicembre ai The Game Awards 2026, è rimasto disponibile su PS5, Xbox Series X|S e PC fino al 14 dicembre 2026, data in cui si è chiuso. L'espansione completa è prevista nel 2027.",
-      "tipo": "altro"
+      "data_fatto": "2026-12-11",
+      "brief": "Mantic Games ha messo in distribuzione retail 'Assassin's Creed: Animus', gioco da tavolo su licenza con quattro assassini tratti dalla serie videoludica Ubisoft. È l'ennesimo caso di adattamento da tavolo di un IP videoludico già affermato.",
+      "tipo": "uscita gioco da tavolo"
     },
     {
-      "titolo": "Esce Frostpunk 2: The Surge, espansione narrativa a pagamento",
-      "fonte": "Calendari di uscita videoludica aggregati (riscontrato in modo indipendente in due ricerche separate)",
+      "titolo": "Ravensburger e Hans im Glück annunciano 'Carcassonne Labyrinth', crossover con Labyrinth",
+      "fonte": "ICv2.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-14",
-      "brief": "Frostpunk 2: The Surge, espansione narrativa a pagamento del city-builder di sopravvivenza 11 bit studios, è uscita il 14 dicembre 2026 su PC, PlayStation 5 e Xbox Series X|S.",
-      "tipo": "uscita videogioco"
+      "data_fatto": "2026-12-09",
+      "brief": "Ravensburger e Hans im Glück porteranno al retail entro dicembre 2026 'Carcassonne Labyrinth', un crossover che unisce il piazzamento tessere di Carcassonne alla meccanica labirintica di Labyrinth. Nessuna seconda fonte indipendente trovata oltre a ICv2.",
+      "tipo": "annuncio gioco da tavolo"
     },
     {
-      "titolo": "RPGFan pubblica il riepilogo settimanale dei giochi di ruolo in uscita dal 13 al 19 dicembre 2026",
-      "fonte": "RPGFan (titolo dell'articolo: \"RPGs Coming This Week, December 13–19, 2026\")",
+      "titolo": "KessCo porta al retail 'Frieren: Replica Ruins', board game su licenza Crunchyroll",
+      "fonte": "ICv2.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Il sito specializzato RPGFan ha pubblicato il consueto appuntamento settimanale con l'elenco dei giochi di ruolo (digitali) in arrivo nella settimana del 13-19 dicembre 2026. Non è stato possibile verificare il dettaglio dei singoli titoli citati nell'articolo per limiti di ricerca.",
-      "tipo": "altro"
+      "data_fatto": "2026-12-12",
+      "brief": "KessCo, su licenza Crunchyroll, distribuisce al retail 'Frieren: Replica Ruins', gioco da tavolo per 2-4 giocatori dagli 10 anni in su, ispirato all'anime 'Frieren: Beyond Journey's End'. Durata di gioco dichiarata intorno ai 45 minuti.",
+      "tipo": "uscita gioco da tavolo"
+    },
+    {
+      "titolo": "Allplay annuncia 'Zoo Vadis', nuovo titolo di Reiner Knizia in uscita a fine dicembre",
+      "fonte": "ICv2.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-08",
+      "brief": "Allplay, tramite Asmodee, porterà al retail 'Zoo Vadis' del designer Reiner Knizia il 31 dicembre 2026: un gioco a tema zoo in cui i giocatori gestiscono animali e strutture. Non risultano al momento date di localizzazione italiana.",
+      "tipo": "annuncio gioco da tavolo"
     }
   ]
 }

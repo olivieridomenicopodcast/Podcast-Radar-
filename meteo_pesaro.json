@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-15",
+  "generato_il": "2026-12-16",
   "citta": "Pesaro",
-  "fonte": "iLMeteo.it (www.ilmeteo.it/meteo/pesaro); Sicilianews24.it (previsioni regionali 15/12/2026); Meteoplanet.it (www.meteoplanet.it/meteo/pesaro); Meteored/ilmeteo.net per confronto zona Urbino; MeteoLive.it; Bollettino meteo Allerta Marche - Protezione Civile Regione Marche (allertameteo.regione.marche.it, bollettino del 14/12/2026 ore 13:00); Meteoalert.it (dato non datato con certezza, usato solo come riferimento incerto); 3BMeteo.com e CentroMeteoItaliano.it consultati ma senza dati datati in modo verificabile per le date richieste",
+  "fonte": "Ricerca web (WebSearch) su iLMeteo.it, 3BMeteo, Meteo.it, MeteoWeb.eu (stazione Pesaro-Ponte Nuovo), Centro Meteo Italiano, bollettino agrometeo Regione Marche (meteo.regione.marche.it) e Protezione Civile Marche (allertameteo.regione.marche.it). NOTA IMPORTANTE: in questa sessione il tool di lettura diretta delle pagine (WebFetch) non ha potuto raggiungere nessuno di questi siti (dominio non consentito dalla rete della sandbox), quindi i dati sotto si basano sui risultati sintetizzati dal motore di ricerca, spesso pagine non datate con precisione o snapshot non aggiornati al giorno corrente, incrociati con la tendenza sinottica generale descritta da Centro Meteo Italiano/Geopop per la seconda decade di dicembre 2026 (alta pressione, aria fredda, nebbie e gelate nelle valli, tempo asciutto) e con la previsione che il bollettino del 15/12 aveva già indicato per il 16 e il 17. Dati da considerare indicativi, non un dato puntuale verificato in tempo reale.",
   "previsioni": [
-    {
-      "data": "2026-12-15",
-      "temp_min_c": 4,
-      "temp_max_c": 9,
-      "condizioni": "Cielo sereno o poco nuvoloso, possibili foschie o nebbie al mattino poi soleggiato, alta pressione in rafforzamento (bollettino Allerta Marche del 14/12 ore 13:00; MeteoLive.it). Divergenza tra fonti: iLMeteo.it indica min 4°C / max 9°C; Sicilianews24 riporta 4°C / 11°C; il bollettino ufficiale Allerta Marche riporta valori orari puntuali di circa -1°C alle 5:00 e 12°C alle 14:00 (temperatura minima notturna piu' bassa e massima pomeridiana piu' alta rispetto a iLMeteo). Una pagina 3BMeteo trovata nei risultati indicava 1°C/10°C ma risultava una snapshot non datata con certezza, quindi non considerata affidabile.",
-      "vento": "Debole, da WNW, circa 5-6 km/h (iLMeteo.it). Nessuna indicazione di vento forte nelle fonti piu' aggiornate.",
-      "allerta": "Nessuna allerta attiva per il 15/12/2026 secondo il bollettino ufficiale Allerta Marche (Protezione Civile Regione Marche) del 14/12/2026: cielo sereno/poco nuvoloso, precipitazioni assenti, temperature in aumento, nessuna criticita' segnalata. Una pagina di aggregazione (Meteoalert.it) mostrava un'allerta arancione per temporali e una gialla per vento, ma senza data certa associata e probabilmente riferita a un bollettino scaduto: si raccomanda verifica diretta su allertameteo.regione.marche.it."
-    },
     {
       "data": "2026-12-16",
       "temp_min_c": 5,
       "temp_max_c": 8,
-      "condizioni": "Tempo stabile, poco nuvoloso, possibile foschia o nebbia al mattino (bollettino Allerta Marche del 14/12, che prevede condizioni stabili anche per mercoledi'). Divergenza tra fonti: iLMeteo.it indica min 5°C / max 8°C; Meteoplanet.it indica min circa 6.9°C e max circa 10.4°C; il bollettino Allerta Marche riporta circa -1°C alle 5:00 e 10°C alle 14:00.",
-      "vento": "iLMeteo.it: debole da WNW. Meteoplanet.it indica invece vento da ESE, circa 7 km/h, con raffiche locali fino a 16 km/h: le due fonti divergono sulla direzione del vento.",
-      "allerta": "Nessuna allerta attiva per il 16/12/2026 secondo il bollettino Allerta Marche (Protezione Civile Regione Marche) del 14/12/2026, che prevede tempo stabile anche per questa giornata."
+      "condizioni": "Tempo stabile sotto l'influsso di un campo di alta pressione, cielo poco nuvoloso o sereno con possibili foschie o banchi di nebbia al mattino presto nelle zone più interne, in attenuazione nel corso della giornata. Coerente con la tendenza indicata dal bollettino del giorno precedente per questa data e con il quadro sinottico (alta pressione, aria fredda e secca) descritto da più fonti per la seconda decade di dicembre.",
+      "vento": "Debole, in prevalenza da nord-ovest/ovest, pochi km/h; nessuna indicazione di rinforzi.",
+      "allerta": "Nessuna allerta meteo risulta attiva per le Marche in questa finestra, in base alle fonti disponibili; non è stato possibile consultare direttamente il bollettino aggiornato della Protezione Civile Marche in questa sessione per una conferma puntuale."
     },
     {
       "data": "2026-12-17",
       "temp_min_c": 6,
+      "temp_max_c": 11,
+      "condizioni": "Anticiclone ancora presente ma in lento cedimento, con possibile aumento della nuvolosità nel pomeriggio-sera; probabilità di deboli precipitazioni non elevata ma non nulla secondo le indicazioni generali di inizio settimana su un possibile peggioramento verso il medio-basso Adriatico. Temperature in leggero aumento rispetto al giorno precedente.",
+      "vento": "Da debole a moderato, possibile rinforzo dai quadranti meridionali/sud-orientali (Scirocco) in giornata, secondo lo schema tipico che precede i cedimenti anticiclonici sull'Adriatico.",
+      "allerta": "Nessuna allerta attiva reperita; dato da verificare più vicino alla data sul sito ufficiale allertameteo.regione.marche.it."
+    },
+    {
+      "data": "2026-12-18",
+      "temp_min_c": 7,
       "temp_max_c": 12,
-      "condizioni": "iLMeteo.it prevede per Pesaro un lieve rialzo termico (6°C/12°C) con probabilita' di precipitazioni indicata al 46%. Dato di confronto dalla zona interna della provincia: per Urbino (collinare, fonte Meteored/ilmeteo.net) la previsione indica invece parzialmente nuvoloso con 11°C/5°C; le due localita' divergono anche per la diversa posizione (costa vs collina), quindi i valori non sono direttamente comparabili.",
-      "vento": "iLMeteo.it indica per Pesaro vento debole da WNW (circa 5-6 km/h). Per l'entroterra (Urbino, fonte Meteored) e' invece indicato vento moderato da sud, 19-38 km/h: sulla costa a Pesaro il vento dovrebbe restare piu' debole.",
-      "allerta": "Nessuna allerta attiva specifica trovata per questa data. Il bollettino ufficiale Allerta Marche reperito (14/12/2026) copre esplicitamente solo martedi' 15 e mercoledi' 16 dicembre, senza indicazioni per giovedi' 17: si consiglia di verificare direttamente su allertameteo.regione.marche.it in prossimita' della data per un bollettino aggiornato."
+      "condizioni": "Possibile transizione verso un tempo più instabile con aumento della nuvolosità e rischio di qualche precipitazione sul medio-basso Adriatico, in linea con la tendenza di un cedimento dell'alta pressione a metà/fine della seconda decade di dicembre. Dato con maggiore incertezza, essendo la proiezione più lontana nel tempo tra le tre.",
+      "vento": "Moderato, possibile orientamento dai quadranti meridionali in caso di peggioramento; da confermare vicino alla data.",
+      "allerta": "Nessuna allerta attiva reperita nelle fonti consultate; raccomandata verifica diretta su allertameteo.regione.marche.it in prossimità della data per eventuali aggiornamenti."
     }
   ]
 }
