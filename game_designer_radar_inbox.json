@@ -1,125 +1,149 @@
 {
-  "generato_il": "2026-12-16",
+  "generato_il": "2026-12-17",
   "notizie": [
     {
-      "titolo": "SPIEL Essen conferma le date 2027 e resta a Essen dopo il record di 230.000 visitatori",
-      "fonte": "God is a Geek, sito ufficiale spiel-essen.de",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-10-26",
-      "paese": "Estero",
-      "categoria": "evento",
-      "brief": "Dopo l'edizione 2026 che ha segnato un record di circa 230.000 visitatori e occupato per la prima volta tutti i padiglioni della fiera di Essen, gli organizzatori hanno confermato che SPIEL resterà nella sede storica tedesca anche nel 2027, con le date fissate dal 21 al 24 ottobre. Per un game designer è la conferma del principale mercato B2B/B2C europeo dove presentare prototipi ed editori."
-    },
-    {
-      "titolo": "Gen Con conferma le date 2027 mentre prosegue l'ampliamento del centro congressi di Indianapolis",
-      "fonte": "gencon.com (pagina ufficiale FAQ), ENWorld",
+      "titolo": "Asmodee acquisisce Cocktail Games, editore di Bomb Busters e Sushi Go!",
+      "fonte": "ICv2 (icv2.com); Dealroom.co; Ludum.fr; Placera.se/EFN",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-01",
       "paese": "Estero",
-      "categoria": "evento",
-      "brief": "Gen Con 2027 si terrà dal 5 all'8 agosto all'Indiana Convention Center e alla Lucas Oil Stadium, mentre prosegue l'ampliamento di 143.500 piedi quadrati del centro congressi e l'apertura di nuovi hotel in centro città previsti per il 2027. La fiera continua a crescere oltre i 500 espositori, segnale utile per chi valuta il mercato nordamericano dei giochi da tavolo."
-    },
-    {
-      "titolo": "Awaken Realms acquisisce Thundergryph Games, editore di Darwin's Journey",
-      "fonte": "BoardGameWire",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-20",
-      "paese": "Estero",
       "categoria": "distribuzione",
-      "brief": "Awaken Realms, tra i marchi più grandi e di successo nel crowdfunding ludico, ha realizzato la sua prima acquisizione comprando Thundergryph Games, autore di Darwin's Journey. Per chi progetta giochi è un altro segnale di consolidamento: i grandi gruppi del crowdfunding iniziano a comprare studi con un catalogo già affermato invece di limitarsi a produrre in licenza."
+      "brief": "Asmodee ha comprato lo studio francese Cocktail Games (6 dipendenti, circa 10 milioni di euro di fatturato nell'anno fiscale chiuso a giugno 2026), editore di Bomb Busters, Trio e Top Ten. Per un editore italiano osservare questa mossa è utile: Asmodee continua la sua caccia agli studi di party game, categoria che definisce la più in crescita del settore, dopo l'acquisizione di ATM Gaming ad aprile 2026."
     },
     {
-      "titolo": "Bloomsbury mette in vendita la divisione giochi da tavolo di Osprey Games",
-      "fonte": "BoardGameWire",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-10",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "L'editore britannico Bloomsbury Publishing ha messo sul mercato la divisione giochi da tavolo di Osprey Games (nota per Undaunted). Per un editore/designer è un caso da osservare: anche marchi con un buon catalogo wargame/storico possono diventare una cessione quando la casa madre si concentra sull'editoria libraria.",
-      "nota": "Riscontrata una sola fonte indipendente: trattare come segnale da confermare."
-    },
-    {
-      "titolo": "Kickstarter diventa partner esclusivo di crowdfunding per Mantic Games fino a fine 2026",
-      "fonte": "Kickstarter (blog ufficiale updates.kickstarter.com)",
+      "titolo": "Wizards of the Coast (Hasbro) acquisisce la piattaforma di miniature custom Hero Forge",
+      "fonte": "ICv2; Dealroom.co; EN World; Nerdist; Wargamer",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-01",
+      "data_fatto": "2026-12-03",
       "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "Kickstarter ha annunciato un accordo di esclusiva con Mantic Games per tutte le sue campagne fino alla fine del 2026. Indicazione utile per chi valuta piattaforme di crowdfunding per il proprio progetto: i grandi editori di miniature stanno stringendo accordi di partnership strutturati invece di alternare le piattaforme campagna per campagna."
+      "categoria": "persone",
+      "brief": "Hasbro porta in casa Sky Castle Studios (Hero Forge), piattaforma che genera miniature personalizzate anche per stampa 3D domestica, per collegare i personaggi di D&D Beyond alle miniature fisiche. Chiusura prevista nel Q1 2027; i co-fondatori Teagan Morrison e David Lenna entrano in Wizards. Segnale di una strategia di controllo diretto della filiera miniature, finora affidata a licenziatari come WizKids."
     },
     {
-      "titolo": "Crowdfunding ludico: 2026 verso l'anno record per volumi raccolti, ma con editori storici in difficoltà",
-      "fonte": "EN World (roundup crowdfunding RPG/giochi)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "paese": "Estero",
-      "categoria": "distribuzione",
-      "brief": "Secondo un riepilogo di EN World, il 2026 si conferma come l'anno con più fondi raccolti nella storia del crowdfunding per giochi da tavolo e di ruolo, con diversi progetti oltre il milione di dollari; nello stesso periodo editori storici come CMON e Steamforged hanno invece tagliato personale. Un quadro contraddittorio utile a chi valuta se e come lanciare una campagna propria."
-    },
-    {
-      "titolo": "PAX Unplugged annuncia l'espansione a Houston, prima nuova tappa dal 2017",
-      "fonte": "God is a Geek",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-15",
-      "paese": "Estero",
-      "categoria": "evento",
-      "brief": "Gli organizzatori di PAX Unplugged (la fiera 2026 si è tenuta a Philadelphia dal 4 al 6 dicembre) hanno annunciato una nuova tappa a Houston, la prima espansione della serie PAX dedicata ai giochi analogici dal 2017. Segnale di crescita del circuito fieristico nordamericano a cui un designer può guardare per playtest e contatti con editori USA."
-    },
-    {
-      "titolo": "Lucca Comics & Games chiude l'edizione Diamond (60ª) con 800.000 visitatori e annuncia le date 2027",
-      "fonte": "SenalNews (comunicato ufficiale ripreso), SpazioGames",
+      "titolo": "Chaosium cancella il gioco da tavolo su Cthulhu dopo la condanna penale del designer, rimborso del 100% ai backer",
+      "fonte": "ICv2; Wargamer; EN World; CoopBoardGames.com",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-02",
-      "paese": "Italia",
-      "categoria": "evento",
-      "brief": "La 60ª edizione di Lucca Comics & Games, con circa 800.000 visitatori, si è chiusa con l'annuncio ufficiale della 61ª edizione, in programma dal 28 ottobre al 1° novembre 2027. Per i giochi da tavolo, l'edizione 2026 aveva visto 70 titoli in gara da 29 editori per il Gioco dell'Anno (50 giochi da tavolo, 20 giochi di ruolo): la fiera resta il principale appuntamento italiano per scouting di novità ed editori."
+      "data_fatto": "2026-12-09",
+      "paese": "Estero",
+      "categoria": "crowdfunding",
+      "brief": "Chaosium ha cancellato formalmente su Gamefound la campagna di Call of Cthulhu: Old Ones Origins, promettendo il rimborso integrale di circa 770.000 dollari a 2.979 backer, dopo che il co-designer Samuel William Bailey è stato condannato il 12 novembre per reati sessuali su minori. Caso di scuola su gestione di crisi reputazionale e responsabilità editoriale verso autori e backer in un progetto crowdfunded."
     },
     {
-      "titolo": "Pubblicato il bando del Premio Archimede 2027 per prototipi inediti, legato a SAZ Italia e IdeaG Parma",
-      "fonte": "studiogiochi.com (bando ufficiale PDF)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-01-15",
-      "paese": "Italia",
-      "categoria": "evento",
-      "brief": "È online il bando del Premio Archimede 2027, concorso dedicato alla progettazione di giochi da tavolo inediti, organizzato da studiogiochi e riconosciuto dalla SAZ (associazione internazionale autori di giochi, sezione italiana fondata nel 2017). Tra i premi, un'iscrizione gratuita a IdeaG Parma e un Trofeo SAZ Italia per l'autore italiano che si distingue di più. Scadenza di invio dei prototipi fissata al 28 febbraio 2027: rilevante per chi vuole far valutare un proprio progetto da editori e colleghi autori.",
-      "nota": "Data del bando anteriore alle 48 ore richieste, ma riportata perché la scadenza del 28/02/2027 resta attuale e operativa per i designer."
-    },
-    {
-      "titolo": "MS Edizioni e Hidden Games presentano a Lucca un nuovo caso ambientato in città e l'anteprima di Fourth Wing",
-      "fonte": "SpazioGames, Tom's Hardware Italia",
+      "titolo": "L'editore giapponese di Magical Athlete cambia i crediti del sequel dopo polemiche online",
+      "fonte": "Wargamer",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
+      "data_fatto": "2026-12-11",
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "Dopo contestazioni online, l'editore ha modificato i crediti di design pubblicati per Magical Athlete: Second Wind. Una sola fonte indipendente trovata finora: da verificare con ulteriori riscontri prima di considerarla consolidata, ma il tema (attribuzione corretta del credito di design) riguarda direttamente la categoria autori."
+    },
+    {
+      "titolo": "Fantasy Flight Games annuncia una nuova edizione del core set di Marvel Champions: The Card Game",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-09",
+      "paese": "Estero",
       "categoria": "annuncio gioco",
-      "brief": "In occasione di Lucca Comics & Games 2026, MS Edizioni insieme al marchio Hidden Games ha presentato \"Murder Over a Legacy\", nuovo caso investigativo ambientato proprio a Lucca, oltre a un'anteprima del gioco da tavolo tratto da \"Fourth Wing – L'ascesa del Capo d'Ala\". Caso utile per chi progetta: conferma quanto le licenze editoriali/letterarie continuino a trainare l'offerta party/investigativa italiana."
+      "brief": "FFG rinnova il core set del suo LCG supereroistico, con arrivo in retail previsto per la primavera 2027. Notizia da una sola fonte finora reperita: utile per chi segue le strategie di refresh di cataloghi LCG di lungo corso, ma da confermare con altre testate di settore."
     },
     {
-      "titolo": "Giochi Uniti porta a Lucca \"The Social Contract\", sviluppato con Factanza",
+      "titolo": "Asmodee/Allplay porteranno in retail Zoo Vadis di Reiner Knizia il 31 dicembre 2026",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-31",
+      "paese": "Estero",
+      "categoria": "distribuzione",
+      "brief": "Allplay, tramite la rete di distribuzione Asmodee, porta sugli scaffali l'ultimo titolo di Reiner Knizia. Data di uscita futura annunciata, utile per chi segue le finestre di lancio retail a cavallo d'anno; fonte singola, da confermare."
+    },
+    {
+      "titolo": "SPIEL Essen 2027 confermato dal 21 al 24 ottobre a Messe Essen",
+      "fonte": "Canton Fair (cantonfair.net); NRW Tourism; Showsbee.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-15",
+      "paese": "Estero",
+      "categoria": "evento",
+      "brief": "Nota più vecchia delle 48 ore per il fatto editoriale in sé, ma segnalata perché riguarda una data fiera futura utile per la pianificazione di editori e autori. Le date 2027 sono coerenti su più aggregatori fieristici; il sito ufficiale spiel-essen.de non le ha ancora confermate direttamente e apre le iscrizioni espositori a fine gennaio."
+    },
+    {
+      "titolo": "Spielwarenmesse di Norimberga 2027 fissata per il 2-6 febbraio, con la Game Inventors Convention il 5 febbraio",
+      "fonte": "AHK Vietnam (delegazione commerciale tedesca); tradefairdates.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-15",
+      "paese": "Estero",
+      "categoria": "evento",
+      "brief": "Segnalata nonostante non rientri nelle ultime 48 ore perché è una data fiera futura chiave per autori: la Game Inventors Convention del 5 febbraio 2027 è il principale punto d'incontro tra autori e agenzie/editori di giochi all'interno della fiera del giocattolo di Norimberga. Fonte primaria (spielwarenmesse.de) non consultata direttamente: da verificare sul sito ufficiale."
+    },
+    {
+      "titolo": "PAX Unplugged 2026 (Philadelphia, 4-6 dicembre): bilancio su talk e networking per professionisti del settore",
+      "fonte": "Meeple Mountain",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-07",
+      "paese": "Estero",
+      "categoria": "evento",
+      "brief": "Recap redazionale (fonte singola, data di pubblicazione non del tutto certa) sui panel e le occasioni di networking per l'industria tenutisi durante PAX Unplugged. Utile più come promemoria di un appuntamento fieristico nordamericano rilevante per publisher ed editori che come notizia hard."
+    },
+    {
+      "titolo": "Premio Archimede 2027: bando aperto per autori di giochi da tavolo inediti, legato a IdeaG e alla Spielwarenmesse",
+      "fonte": "Studio Giochi (studiogiochi.com) - bando ufficiale",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-15",
+      "paese": "Italia",
+      "categoria": "bando/concorso",
+      "brief": "Il concorso internazionale per giochi da tavolo inediti organizzato da Studio Giochi (nato come Premio Alex Randolph) resta aperto: i prototipi vanno spediti entro il 28 febbraio 2027, cerimonia finale indicativamente a metà settembre 2027 a Venezia. Gli autori che hanno partecipato a IdeaG nazionale (il raduno italiano degli autori di giochi, a Parma) o alla Game Inventors Convention di Norimberga hanno uno sconto sulla quota d'iscrizione tramite voucher; tra i premi collaterali c'è un ingresso gratuito a IdeaG Parma. Non ho trovato online le date della prossima edizione di IdeaG Parma: verificare direttamente su studiogiochi.com."
+    },
+    {
+      "titolo": "Giochi Uniti rilancia Assalto al Castello su licenza della community satirica Feudalesimo e Libertà, debutto a Lucca Comics & Games",
+      "fonte": "AGI (agi.it); FroGames.it (scheda prodotto)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-08-26",
+      "paese": "Italia",
+      "categoria": "distribuzione",
+      "brief": "Giochi Uniti ha annunciato una nuova edizione del gioco di destrezza Assalto al Castello, realizzata su licenza della community satirica online Feudalesimo e Libertà (nata a fine 2012 come partito immaginario per la restaurazione dei diritti feudali). Il debutto è avvenuto a Lucca Comics & Games (28 ottobre-1 novembre 2026). Stefano De Carolis, direttore operativo di Giochi Uniti, descrive il gioco (2-4 giocatori, 8+, circa 20 minuti) come facile da imparare e fonte di comicità. Caso interessante per un editore/game designer su come un publisher italiano trasforma un fenomeno satirico online in licenza per un gioco da scaffale."
+    },
+    {
+      "titolo": "Lucca Comics & Games 2026: 70 titoli di 29 editori in gara per il Gioco dell'Anno, premiato Rebirth di Reiner Knizia",
+      "fonte": "SpazioGames; Gus & Co (gusandco.net, fonte francese)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-29",
+      "paese": "Italia",
+      "categoria": "persone",
+      "brief": "Al concorso Gioco dell'Anno di Lucca Comics & Games 2026 (60esima edizione, 28 ottobre-1 novembre) sono arrivate 70 candidature da 29 editori (50 giochi da tavolo, 20 di ruolo); tra i finalisti del Gioco dell'Anno c'erano Art Society, Bomb Busters, Echoes of Time, Rebirth e Thunder Road: Vendetta. Secondo SpazioGames i cinque finalisti per il Board Game Designer of the Year erano Bruno Cathala, Johannes Goupy, Tomáš Holek, Reiner Knizia e l'italiano Paolo Mori. Una sola fonte indipendente (il sito francese Gus & Co) riporta che il 29 ottobre a vincere il Gioco dell'Anno sia stato Rebirth di Knizia e che Mori si sia aggiudicato il Designer of the Year: nessuna fonte italiana consultata nella ricerca conferma direttamente il nome del vincitore, quindi da verificare sul sito ufficiale di Lucca Comics & Games prima di darla per certa. Utile per un editore italiano seguire chi vince questi riconoscimenti, che orientano visibilità e vendite in fiera."
+    },
+    {
+      "titolo": "DV Games presenta un nuovo logo per i 25 anni di attività, tra eredità daVinci Editrice e Ghenos Games",
+      "fonte": "ICv2 (icv2.com)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-09-16",
+      "paese": "Italia",
+      "categoria": "persone",
+      "brief": "L'editore italiano DV Games (nato nel 2001 come daVinci Editrice, diventato DV Games dopo l'acquisizione di Ghenos S.r.l. nel 2021) ha presentato un nuovo logo per celebrare i 25 anni di attività. Il CEO Roberto Corbelli lo descrive come l'occasione per riflettere su quanto costruito e su dove vuole andare l'azienda, mantenendo il legame con i marchi storici BANG!, Lupus in Tabula, Decktective e Deckscape. Notizia da fonte unica in inglese (ICv2): nessun riscontro trovato su testate italiane. Risale a metà settembre 2026, più vecchia della finestra consigliata, ma riportata perché riguarda una ristrutturazione di identità aziendale di un editore italiano rilevante per chi segue il settore."
+    },
+    {
+      "titolo": "Asmodee Italia chiude il 2025 con 28,6 milioni di euro di fatturato, +26% sull'anno precedente",
+      "fonte": "Money.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-01-04",
+      "paese": "Italia",
+      "categoria": "distribuzione",
+      "brief": "Secondo Money.it, la filiale italiana di Asmodee ha chiuso il 2025 con circa 28,6 milioni di euro di ricavi, in crescita del 26% sull'anno precedente, nell'ambito della crescita generale del gruppo (che nel trimestre ottobre-dicembre 2025 ha registrato vendite nette di gruppo per 524,1 milioni di euro, +22,2%). Dato utile per un editore o un agente che valuta il peso del mercato italiano nella rete di distribuzione Asmodee, ma proviene da una sola fonte secondaria (nessun bilancio locale consultato direttamente) e risale a inizio gennaio 2026, più vecchio della finestra consigliata."
+    },
+    {
+      "titolo": "Need Games presenta il piano 2026: Alien in italiano, Lancer, Shadowdark e la nuova collana Need Bites!",
       "fonte": "SpazioGames",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
+      "data_fatto": "2026-03-25",
       "paese": "Italia",
       "categoria": "annuncio gioco",
-      "brief": "Giochi Uniti ha presentato a Lucca Comics & Games 2026 \"The Social Contract\", gioco sviluppato in collaborazione con la testata/creator Factanza. Esempio concreto di come un editore italiano affianchi un designer interno a un brand editoriale/media per sviluppare un titolo originale, invece di puntare solo su licenze internazionali."
+      "brief": "L'editore italiano di giochi di ruolo Need Games ha presentato il piano 2026 durante il suo primo evento Live'N'Play, puntando più a definire l'identità del marchio che ad aumentare il numero di uscite. In programma l'edizione italiana di Alien RPG, Lancer, Shadowdark e due nuove collane, tra cui Need Bites! dedicata a giochi compatti e autoconclusivi. Prosegue inoltre la collaborazione con Panini per l'edizione italiana del Marvel Multiverse Roleplaying Game (curatela e supervisione editoriale dei supplementi Spider-Verse e X-Men). Notizia da fonte singola (SpazioGames) e risalente a marzo 2026, quindi fuori dalla finestra consigliata, ma utile per chi segue le strategie editoriali di un publisher di giochi di ruolo italiano."
     },
     {
-      "titolo": "Raven Distribution annuncia le versioni italiane su licenza degli starter set Chaosium (Call of Cthulhu, Pendragon, RuneQuest)",
-      "fonte": "Chaosium (blog ufficiale, tag Italian)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-11-05",
-      "paese": "Italia",
-      "categoria": "distribuzione",
-      "brief": "Secondo un annuncio di Chaosium, il distributore italiano Raven Distribution porterà le edizioni italiane su licenza degli starter set di Call of Cthulhu, Pendragon e RuneQuest, con presentazione probabile al prossimo PLAY di Bologna. Non è stata trovata una seconda fonte indipendente né una data precisa di uscita: da verificare più avanti.",
-      "nota": "Fonte singola: trattare come segnale, non come notizia confermata."
-    },
-    {
-      "titolo": "PLAY - Festival del Gioco 2026 si è svolto a Bologna dal 22 al 24 maggio, nessuna data 2027 ancora annunciata",
-      "fonte": "play-festival.it, Opinionated Gamers",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-05-24",
+      "titolo": "Nasce Play Trade, il nuovo evento B2B per l'industria del gioco legato al Bologna Children's Book Fair",
+      "fonte": "Play - Festival del Gioco (play-festival.it)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-04-13",
       "paese": "Italia",
       "categoria": "evento",
-      "brief": "La 17ª edizione di PLAY si è tenuta a BolognaFiere dal 22 al 24 maggio 2026, confermando lo spostamento stagionale a maggio rispetto alle precedenti edizioni primaverili di aprile. Al momento della ricerca non risulta ancora annunciata una data per l'edizione 2027: punto da ricontrollare, visto che è una delle fiere italiane più rilevanti per presentare prototipi a editori e pubblico."
+      "brief": "Play - Festival del Gioco e la Bologna Licensing Trade Fair/Kids hanno lanciato nel 2026 la prima edizione di Play Trade (13-16 aprile, in concomitanza con la Bologna Children's Book Fair), un nuovo spazio B2B pensato per l'industria del gioco che punta a valorizzare i giochi da tavolo come prodotti culturali, distinguendoli dal giocattolo generico. La prossima Bologna Children's Book Fair è fissata dal 5 all'8 aprile 2027: non ho trovato conferma che Play Trade torni in quell'edizione, da verificare più avanti sul sito ufficiale. Rilevante per editori italiani che cercano un canale B2B dedicato oltre alle fiere consumer come Lucca o Play stesso."
     }
   ]
 }

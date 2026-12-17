@@ -1,61 +1,61 @@
 {
-  "generato_il": "2026-12-16",
+  "generato_il": "2026-12-17",
   "notizie": [
     {
-      "titolo": "FromSoftware e Bandai Namco rivelano Armored Core: Prisoner's Vigil",
-      "fonte": "Game Informer, Dotesports, KeenGamer, GosuGamers (copertura The Game Awards 2026)",
+      "titolo": "The Game Awards 2026: BioShock torna con Memento Mori e un remake, nuovo Armored Core e Ace Attorney: Next Chapter",
+      "fonte": "Game Informer, Video Games Chronicle, Wikipedia (The Game Awards 2026), Dexerto",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-10",
-      "brief": "Ai The Game Awards 2026 FromSoftware e Bandai Namco hanno rivelato con un trailer 'Armored Core: Prisoner's Vigil', nuovo capitolo della serie di mech action. Al momento dell'annuncio non sono state comunicate data di uscita né piattaforme definitive.",
-      "tipo": "annuncio videogioco"
+      "brief": "Alla cerimonia dei The Game Awards 2026 sono stati annunciati decine di giochi, tra cui BioShock: Memento Mori (nuovo capitolo mainline) insieme a un remake completo del primo BioShock, il nuovo Armored Core: Prisoner's Vigil di FromSoftware e la chiusura a sorpresa di Capcom con Ace Attorney: Next Chapter. Confermato anche Injustice 3 di NetherRealm, primo nuovo capitolo della serie dal 2017.",
+      "tipo": "annuncio videogiochi / evento premiazione"
     },
     {
-      "titolo": "Shinji Mikami mostra 'Project Sanguis', primo horror del suo nuovo studio UNBOUND",
-      "fonte": "Multiplayer.it, Game Informer, Digital Trends (copertura The Game Awards 2026)",
+      "titolo": "Day of the Devs: The Game Awards 2026 Edition, 21 giochi indie in vetrina",
+      "fonte": "Video Games Chronicle, Game Informer, Siliconera, CGMagazine",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Shinji Mikami, autore storico di Resident Evil, è salito sul palco dei The Game Awards 2026 per presentare tre progetti del suo nuovo studio UNBOUND, tra cui 'Project Sanguis', titolo provvisorio di un nuovo horror. Mostrato solo un breve teaser, senza gameplay né data di uscita.",
-      "tipo": "annuncio videogioco"
-    },
-    {
-      "titolo": "Crystal Dynamics annuncia un nuovo videogioco ambientato nella Terra di Mezzo",
-      "fonte": "PCGuide, Dotesports, Mobalytics (copertura The Game Awards 2026)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Durante i The Game Awards 2026 Crystal Dynamics ha rivelato un nuovo progetto ambientato nell'universo del Signore degli Anelli. L'annuncio è stato solo un teaser: non sono stati diffusi titolo definitivo, gameplay o finestra di uscita.",
-      "tipo": "annuncio videogioco"
-    },
-    {
-      "titolo": "Mantic Games porta al retail il board game 'Assassin's Creed: Animus'",
-      "fonte": "ICv2.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Mantic Games ha messo in distribuzione retail 'Assassin's Creed: Animus', gioco da tavolo su licenza con quattro assassini tratti dalla serie videoludica Ubisoft. È l'ennesimo caso di adattamento da tavolo di un IP videoludico già affermato.",
-      "tipo": "uscita gioco da tavolo"
-    },
-    {
-      "titolo": "Ravensburger e Hans im Glück annunciano 'Carcassonne Labyrinth', crossover con Labyrinth",
-      "fonte": "ICv2.com",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-09",
-      "brief": "Ravensburger e Hans im Glück porteranno al retail entro dicembre 2026 'Carcassonne Labyrinth', un crossover che unisce il piazzamento tessere di Carcassonne alla meccanica labirintica di Labyrinth. Nessuna seconda fonte indipendente trovata oltre a ICv2.",
-      "tipo": "annuncio gioco da tavolo"
+      "brief": "Nella settimana dei The Game Awards 2026, Double Fine Productions e iam8bit hanno organizzato per il quarto anno consecutivo lo showcase indie Day of the Devs, con 21 giochi mostrati e 7 world premiere, tra cui i nuovi titoli Monster Chef, There Are No Ghosts at the Grand e Midnight Horde.",
+      "tipo": "annuncio videogiochi indie / evento"
     },
     {
-      "titolo": "KessCo porta al retail 'Frieren: Replica Ruins', board game su licenza Crunchyroll",
-      "fonte": "ICv2.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-12",
-      "brief": "KessCo, su licenza Crunchyroll, distribuisce al retail 'Frieren: Replica Ruins', gioco da tavolo per 2-4 giocatori dagli 10 anni in su, ispirato all'anime 'Frieren: Beyond Journey's End'. Durata di gioco dichiarata intorno ai 45 minuti.",
-      "tipo": "uscita gioco da tavolo"
+      "titolo": "PlayStation Plus, il catalogo di dicembre 2026 si arricchisce con Astro Bot, Mass Effect Legendary Edition e Dynasty Warriors: Origins",
+      "fonte": "Push Square, Gematsu, Engadget, GodIsAGeek",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-15",
+      "brief": "Sony ha aggiunto al Game Catalog di PlayStation Plus Extra e Premium titoli come Astro Bot, Mass Effect Legendary Edition e Dynasty Warriors: Origins a partire dal 15 dicembre 2026, mentre Ratchet & Clank e Tetris Forever restano riservati al livello Premium. Altri titoli del pacchetto Extra arriveranno il 22 dicembre.",
+      "tipo": "novità videogiochi / servizio in abbonamento"
     },
     {
-      "titolo": "Allplay annuncia 'Zoo Vadis', nuovo titolo di Reiner Knizia in uscita a fine dicembre",
-      "fonte": "ICv2.com",
+      "titolo": "Chaosium cancella la campagna crowdfunding di Call of Cthulhu: Old Ones Origins e rimborsa i backer",
+      "fonte": "ICv2, Wargamer, EN World, CoopBoardGames",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-09",
+      "brief": "Chaosium ha formalmente cancellato la campagna di crowdfunding su Gamefound per il gioco da tavolo Call of Cthulhu: Old Ones Origins, che aveva raccolto quasi 770.000 dollari da circa 2.979 sostenitori, dopo la condanna per reati sessuali a carico del designer del gioco. L'editore ha promesso il rimborso integrale, con pagamenti scaglionati fino a marzo 2027, e non esclude di rilanciare il progetto in futuro con una nuova campagna.",
+      "tipo": "notizia industria gioco da tavolo"
+    },
+    {
+      "titolo": "Lucca Comics & Games chiude l'edizione dei 60 anni e annuncia le date del 2027",
+      "fonte": "Fumettologica, Firenze Post, Movieplayer, iCrewPlay",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-01",
+      "brief": "Al termine della sessantesima edizione, gli organizzatori di Lucca Comics & Games hanno annunciato che la prossima edizione si terrà dal 28 ottobre al 1° novembre 2027, mantenendo il consueto formato di cinque giorni. Non sono ancora note le date di apertura della biglietteria né il programma 2027.",
+      "tipo": "evento fiera"
+    },
+    {
+      "titolo": "Gen Con conferma la 60ª edizione per il 5-8 agosto 2027 a Indianapolis",
+      "fonte": "Gen Con (pagina ufficiale \"When is Gen Con\"), Gaming Trend, Bleeding Cool",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Allplay, tramite Asmodee, porterà al retail 'Zoo Vadis' del designer Reiner Knizia il 31 dicembre 2026: un gioco a tema zoo in cui i giocatori gestiscono animali e strutture. Non risultano al momento date di localizzazione italiana.",
-      "tipo": "annuncio gioco da tavolo"
+      "data_fatto": "2026-12-01",
+      "brief": "Dopo il bilancio dell'edizione 2026, Gen Con ha ribadito sul proprio sito le date della prossima fiera: 5-8 agosto 2027 a Indianapolis, che sarà la 60ª edizione della convention. I biglietti per il 2027 saranno messi in vendita a inizio 2027.",
+      "tipo": "evento fiera"
+    },
+    {
+      "titolo": "SPIEL Essen 2027: le prime indicazioni parlano del 21-24 ottobre",
+      "fonte": "Aggregatori fieristici (Travel2Fair, Cantonfair, UK Games Expo); sito ufficiale spiel-essen.de non ancora aggiornato",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-14",
+      "brief": "Diversi siti di settore e aggregatori fieristici indicano il 21-24 ottobre 2027 come date della prossima edizione di SPIEL Essen, la più grande fiera europea dei giochi da tavolo. Il sito ufficiale della fiera, al momento della verifica, riporta ancora le date dell'edizione 2026 e segnala che le iscrizioni per il 2027 apriranno a fine gennaio, quindi la data non è da considerarsi ufficialmente confermata.",
+      "tipo": "evento fiera"
     }
   ]
 }

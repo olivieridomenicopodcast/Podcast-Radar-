@@ -1,53 +1,45 @@
 {
-  "generato_il": "2026-12-16",
+  "generato_il": "2026-12-17",
   "notizie": [
     {
-      "titolo": "Parte ufficialmente la preview season di Riftbound: Legacy a Convergence Fest",
-      "fonte": "playriftbound.com (pagina ufficiale \"Products and Sets into 2027\"); StarCityGames (Riftbound 2027 Set Release Schedule); icv2.com",
+      "titolo": "Convergence Fest a Las Vegas: si disputa il primo Campionato Regionale Nordamericano di Riftbound",
+      "fonte": "playriftbound.com (comunicato ufficiale Riot/Riftbound), riftbound.gg, StarCityGames",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "brief": "Le anteprime di carte del sesto set, Riftbound: Legacy, sono partite durante Convergence Fest (13-15 dicembre 2026) a Las Vegas e proseguiranno a gennaio 2027 fino all'uscita mondiale fissata per il 29 gennaio 2027 (Pre-Rift dal 22 al 28 gennaio). Riot non ha ancora pubblicato un calendario preciso delle singole reveal di gennaio.",
-      "rilevanza": "È il primo set pensato esplicitamente per il Draft e il primo del 2027: utile a chi vuole pianificare preorder e capire come cambierà l'offerta per chi gioca in modo competitivo."
+      "brief": "Dall'11 al 13 dicembre, il Convergence Fest di Las Vegas ha ospitato, insieme al TFT Vegas Open, il primo Campionato Regionale Nordamericano di Riftbound: evento a inviti per i migliori giocatori usciti dai Regional Qualifier 2026, giocato in formato Standard con carte fino al set Radiance. Dopo 6 turni del Day 1, circa 120 giocatori avevano raggiunto un record di 4-2 e sono passati al Day 2; le fonti consultate non riportano il nome del vincitore finale, che resta da verificare sui canali ufficiali.",
+      "rilevanza": "I migliori 8 classificati del torneo ottengono l'invito al primo Campionato del Mondo di Riftbound (2027): è il primo vero banco di prova del nuovo circuito competitivo che porterà ai Mondiali, quindi definisce di fatto lo standard di gioco \"da torneo\" per i prossimi mesi."
     },
     {
-      "titolo": "Prima carta/Legend di Legacy mostrata in anteprima esclusiva su stampa di settore",
-      "fonte": "GamesRadar (reveal esclusiva legata a un Legend 'incentrato sull'equipaggiamento'); lorenzone.fr (sito francese che riporta le prime carte rivelate a Convergence Fest)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-14",
-      "brief": "In coincidenza con Convergence Fest, alcune testate di settore (tra cui una in lingua francese) hanno pubblicato reveal esclusive di singole carte del set Legacy, tra cui un Legend descritto come incentrato sulla meccanica dell'equipaggiamento. Non è stato possibile verificare il nome esatto della carta né confermare i dettagli con una seconda fonte indipendente in inglese.",
-      "rilevanza": "Prime informazioni concrete, seppur parziali, sulle meccaniche di Legacy: interessa chi segue da vicino l'evoluzione del gioco in vista del lancio di fine gennaio."
-    },
-    {
-      "titolo": "Il Regional Championship nordamericano di Las Vegas resta senza un vincitore pubblicato",
-      "fonte": "playriftbound.com (pagina ufficiale evento); ricerche multiple su riftbound.gg e sui canali Organized Play ufficiali",
+      "titolo": "Riftbound Legacy: al Convergence Fest parte la spoiler season del sesto set",
+      "fonte": "riftbound.gg, NerdSnack, CardGamer (fonti secondarie indipendenti che riprendono i reveal Riot al Convergence Fest)",
       "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-15",
+      "brief": "Tra il 13 e il 15 dicembre, al Convergence Fest, Riot ha mostrato le prime carte del sesto set \"Legacy\", crossover a tema League of Legends Classic. Sono state confermate 8 Leggende (Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere, Vladimir), con altre 4 non ancora annunciate e nuove anteprime previste a gennaio 2027. Le fonti divergono sul numero totale di carte del set (239 o 346, incluse circa 93 Showcase): il dato va considerato non confermato fino all'uscita.",
+      "rilevanza": "Per i collezionisti è la prima occasione concreta di vedere le carte del prossimo set prima dell'uscita; per i giocatori competitivi è il punto di partenza per iniziare a valutare quali Leggende e sinergie domineranno il prossimo meta."
+    },
+    {
+      "titolo": "Legacy introduce il Draft: primo set di Riftbound pensato per il formato limited, uscita il 29 gennaio 2027",
+      "fonte": "playriftbound.com, StarCityGames, riftbound.gg",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "brief": "Il torneo invito-only Standard con carte Radiance, conclusosi il 13 dicembre a Convergence Fest, assegna gli inviti al primo Campionato del Mondo di Riftbound ai migliori 8 classificati. A tre giorni dalla fine dell'evento, non risulta ancora pubblicato un recap ufficiale con il nome del vincitore o la Top 8 definitiva.",
-      "rilevanza": "È l'ultimo grande qualificante nordamericano prima dei Mondiali: chi segue la scena competitiva aspetta ancora di sapere chi si è qualificato e con quale deck."
+      "brief": "Nell'ambito delle informazioni ribadite e ampliate al Convergence Fest, Riot ha confermato che Legacy sarà il primo set di Riftbound costruito esplicitamente per il Draft, con un formato limited ufficialmente supportato e bustine che dedicano uno slot fisso, con probabilità di circa 50/50, a una carta Leggenda o Battlefield al posto di un Comune. Il lancio mondiale è previsto per il 29 gennaio 2027, con eventi Pre-Rift dal 22 al 28 gennaio.",
+      "rilevanza": "È il cambiamento di design più rilevante da quando Riftbound è uscito: l'arrivo del Draft apre un formato completamente nuovo per i giocatori abituati solo al Constructed, con ricadute dirette su come si aprono le bustine e su cosa conviene collezionare."
     },
     {
-      "titolo": "riftdecks.com pubblica il tier list dei Legend per il metagame di dicembre 2026",
-      "fonte": "riftdecks.com (tier list \"Riftbound Meta Tier List December 2026\")",
+      "titolo": "Terza ondata di ban: fuori Riven, Zhonya's Hourglass e altre 6 carte dal formato Standard/2v2",
+      "fonte": "playriftbound.com (comunicato ufficiale Riot/Riftbound), riftbound.gg, CardGamer",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-23",
+      "brief": "Riot ha reso effettivo dal 23 novembre 2026 un nuovo round di ban che colpisce 8 carte (tra cui Riven Broken Blade, Zhonya's Hourglass, Nocturne Horrifying, Rhasa the Sunderer, Brynhir Thundersong, Dazzling Aurora, Stellacorn Herder, Baited Hook) e 2 Battlefield (Emperor's Dais, Star Spring) nei formati Standard e 2v2 del set Radiance. È il terzo giro di ban ufficiale dal lancio del gioco, dopo quelli di marzo e settembre 2026; i circuiti coreano e cinese tradizionale mantengono queste carte legali fino all'uscita locale di Radiance. Non rientra nelle ultime 48 ore in senso stretto, ma resta l'aggiornamento di bilanciamento più recente e ancora attivamente discusso in vista del Campionato Regionale.",
+      "rilevanza": "Ha ridisegnato il meta competitivo proprio alla vigilia dei grandi tornei di dicembre, eliminando mazzi e strategie che erano diventati dominanti: è un riferimento imprescindibile per chi si prepara ai tornei di inizio 2027."
+    },
+    {
+      "titolo": "Decklist della community a inizio dicembre: Fiora, Lucian, Ekko e Viktor tra le Leggende più giocate su Radiance",
+      "fonte": "riftdecks.com (aggregatore di decklist inviate dalla community)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-14",
-      "brief": "L'aggregatore di decklist riftdecks.com ha aggiornato il proprio tier list dei Legend per dicembre, con dati che in alcuni casi divergono da quelli di pagine precedenti dello stesso sito (ad esempio sulla quota di metagame di Vex, Gloomist, indicata sia intorno al 6-7% in tier A sia al 3,9% in tier C a seconda del filtro usato). Nessuna fonte ufficiale Riot conferma questi numeri.",
-      "rilevanza": "Primo polso, non ufficiale, di come si sta muovendo il meta Radiance dopo il Regional Championship: utile ai giocatori competitivi per orientare le scelte di mazzo nei tornei nei negozi locali."
-    },
-    {
-      "titolo": "Parte la seconda finestra della Summoner Skirmish nei negozi locali",
-      "fonte": "playriftbound.com / UVS Games (calendario Organized Play Radiance)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-14",
-      "brief": "Dopo la prima finestra (9 novembre - 13 dicembre 2026), la Radiance Summoner Skirmish è entrata nel suo secondo ciclo di tornei settimanali nei negozi locali (LGS), in programma dal 14 dicembre 2026 al 17 gennaio 2027, prima dell'arrivo del set Legacy a fine gennaio.",
-      "rilevanza": "Riguarda da vicino chi gioca nei tornei locali: segna quando ripartono premi e promo collegati a Radiance prima del cambio di set."
-    },
-    {
-      "titolo": "Il bundle 'Gift of the Rift' arriva al retail proprio nella finestra di inizio dicembre",
-      "fonte": "ricerche aggregate su calendari di uscita Riftbound (icv2.com e fonti di settore)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il bundle natalizio Gift of the Rift, che raccoglie booster di Origins, Spiritforged, Unleashed, Vendetta e Radiance più una carta promo in alternate art di Akali, è arrivato negli scaffali il 4 dicembre 2026, poco prima della finestra di Convergence Fest.",
-      "rilevanza": "Prodotto pensato per i regali natalizi e per chi vuole recuperare carte dei set precedenti: segnala come Riot continui a presidiare il periodo di shopping di dicembre anche sul lato collezionismo."
+      "data_fatto": "2026-12-08",
+      "brief": "Le decklist caricate spontaneamente dai giocatori su riftdecks.com tra il 6 e l'8 dicembre, quasi tutte costruite sul set Radiance, mostrano come Leggende ricorrenti Fiora, Lucian, Ekko, Viktor, Kennen e Rek'Sai. Si tratta di invii non verificati e non di un report ufficiale di torneo, per cui vanno letti come un'indicazione di tendenza e non come una classifica affidabile del meta; un precedente tier list di fine ottobre/inizio novembre di riftbound.gg indicava invece Riven come Leggenda più forte in assoluto, prima della sua messa al bando del 23 novembre.",
+      "rilevanza": "Offre ai giocatori un primo polso, da prendere con cautela, di quali mazzi si stiano affermando dopo l'ultima ondata di ban e proprio nel periodo che precede il Campionato Regionale, utile per chi sta preparando una lista per i prossimi tornei."
     }
   ]
 }

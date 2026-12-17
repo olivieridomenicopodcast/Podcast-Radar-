@@ -1,45 +1,45 @@
 {
-  "generato_il": "2026-12-16",
+  "generato_il": "2026-12-17",
   "notizie": [
     {
-      "titolo": "GTA 6 trionfa ai The Game Awards 2026: otto premi, incluso Gioco dell'Anno",
-      "fonte": "Fastweb, Multiplayer.it, Smartworld.it, Tecnoandroid",
+      "titolo": "Zerocalcare interviene su \"patentino antifascista\" nel giorno di chiusura di Più Libri Più Liberi",
+      "fonte": "L'Espresso",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Alla cerimonia dei The Game Awards 2026, tenutasi il 10 dicembre al Peacock Theater di Los Angeles, GTA 6 ha vinto il Gioco dell'Anno e altri sette premi, ritirati da Rob Nelson di Rockstar North. Il Best Multiplayer Game è invece andato a Big Walk. L'evento è stato seguito e commentato in diretta da numerosi content creator e canali gaming italiani (tra cui Multiplayer.it e Tom's Hardware), che hanno pubblicato reazioni e analisi del trionfo di Rockstar.",
-      "rilevanza": "È l'evento gaming più seguito dell'anno: genera automaticamente video reazione, dirette commento e dibattiti nella community italiana sui social, materiale enorme per chi copre il mondo videoludico."
+      "data_fatto": "2026-12-08",
+      "brief": "Nell'ultimo giorno della fiera romana Più Libri Più Liberi, il fumettista e content creator Zerocalcare ha tenuto un monologo in Auditorium toccando il tema del cosiddetto \"patentino antifascista\", espressione oggetto di polemica politica e mediatica in quei giorni. L'intervento è stato ripreso da L'Espresso.",
+      "rilevanza": "Zerocalcare è una delle figure più seguite della cultura nerd/fumetto italiana anche sui social: ogni suo intervento pubblico genera ampio dibattito nella community e viene ripreso da creator e pagine di settore."
     },
     {
-      "titolo": "Nintendo Switch 2 Winter Tour: tappe nei centri commerciali italiani fino al 20 dicembre",
-      "fonte": "TechPrincess, Sisal.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Il tour gratuito di Nintendo Switch 2 nei centri commerciali italiani, partito il 20 novembre, prosegue con tappe a Orio al Serio e Modena (11-13 dicembre) e si chiuderà a Marcianise (18-20 dicembre), permettendo al pubblico di provare gratis i titoli esclusivi della console.",
-      "rilevanza": "Eventi di questo tipo sono spesso coperti da creator e famiglie di content creator locali con vlog e stories, e offrono spunti di contenuto 'sul campo' per chi segue il mondo videoludico in Italia."
-    },
-    {
-      "titolo": "Jump Festa 2027: svelato il programma completo con 34 serie su tre palchi",
-      "fonte": "Siliconera, Gematsu, AnimeHunch",
+      "titolo": "The Game Awards 2026: GTA 6 vince il Gioco dell'Anno, grande materiale per la community gaming italiana",
+      "fonte": "TweakTown; copertura ripresa anche da testate italiane (Multiplayer.it, Smartworld.it)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Jump Festa 2027 si terrà il 19 e 20 dicembre al Makuhari Messe di Chiba (Giappone): il programma ufficiale conferma 34 serie coinvolte, tra cui One Piece, Naruto, Kagurabachi e Sakamoto Days, distribuite su tre palchi tematici. Essendo l'evento ancora da svolgersi al momento della ricerca, non sono disponibili i contenuti degli annunci veri e propri.",
-      "rilevanza": "È l'appuntamento annuale più atteso dai fan manga/anime: la community e i creator italiani di settore si preparano già a seguirlo in diretta e a commentarne gli annunci nei prossimi giorni."
+      "data_fatto": "2026-12-11",
+      "brief": "Alla cerimonia dei The Game Awards, andata in onda tra il 10 e l'11 dicembre, Grand Theft Auto VI ha vinto il Gioco dell'Anno insieme ad altri sette premi. L'evento è tradizionalmente seguito in diretta e commentato da streamer e YouTuber gaming di tutto il mondo, Italia inclusa.",
+      "rilevanza": "È l'evento dell'anno per la community videoludica: genera reazioni, dirette-commento e dibattiti tra i content creator italiani di settore, anche se non è stato possibile verificare in modo specifico e nominale quali singoli creator italiani abbiano reagito nelle ultime 48 ore."
     },
     {
-      "titolo": "COMICON Napoli 2027: annunciati i primi ospiti internazionali e i prezzi dei biglietti",
-      "fonte": "Napolike.it",
+      "titolo": "Polemica in Italia per le riprese di \"Beast Games\" di MrBeast dentro il Colosseo",
+      "fonte": "Il Post; Open.online; Greenme; Quotidiano Nazionale; Focus Junior; Panorama",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-11",
+      "brief": "Il content creator statunitense MrBeast (Jimmy Donaldson) ha girato due notti di riprese per la terza stagione del suo reality \"Beast Games\" all'interno del Colosseo, autorizzate dal Parco Archeologico del Colosseo (ente del Ministero della Cultura) ma senza un preventivo coinvolgimento del Comune di Roma. L'assessore capitolino alla Cultura Massimiliano Smeriglio ha criticato la mancata consultazione; il Ministero ha difeso la scelta come \"espressione della cultura popolare contemporanea\", mentre il ministro del Turismo Mazzi ha sollevato dubbi sulle condizioni economiche dell'accordo (cifre discordanti tra i 2 e i 50 milioni di euro a seconda delle fonti).",
+      "rilevanza": "MrBeast non è un creator italiano, ma la vicenda ha acceso un ampio dibattito politico e mediatico in Italia sul rapporto tra grandi content creator internazionali, istituzioni e patrimonio culturale, diventando un tema molto discusso anche nella community italiana di content creator, gaming e YouTube che segue le dinamiche dei creator più seguiti al mondo."
+    },
+    {
+      "titolo": "Nasce la Italian Esports Week: prima edizione a Roma il 22 gennaio 2027",
+      "fonte": "Win.gg",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-04",
+      "brief": "L'Associazione Italiana Esports (ITESPA), insieme a World Esports Consortium, Esports World Federation ed Esports Academy Network, ha annunciato la prima edizione di \"Italian Esports Week\", conferenza dal titolo \"Esports, institutions and the local community\" in programma a Palazzo Valentini (Roma) il 22 gennaio 2027, con panel e networking su normativa esports, coinvolgimento dei giovani e presentazione del Mediterranean Esports Championship 2027.",
+      "rilevanza": "È il primo grande evento istituzionale dedicato all'ecosistema esports/gaming italiano annunciato in questo periodo, un contesto che coinvolge direttamente creator, streamer e organizzazioni esports italiane (come Mkers) che animano la scena gaming/nerd nazionale, anche se l'articolo non elenca ancora nomi specifici di content creator confermati come relatori."
+    },
+    {
+      "titolo": "GTA 6 e l'economia dei content creator: lo studio Kapwing ripreso da SpazioGames",
+      "fonte": "SpazioGames (sulla base di uno studio Kapwing)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-14",
-      "brief": "Il COMICON di Napoli, in programma dal 29 aprile al 2 maggio 2027 alla Mostra d'Oltremare, ha reso noti i primi sette ospiti internazionali tra manga, fumetti e videogiochi, i prezzi di biglietti/abbonamenti/Master Pass e alcune iniziative su didattica per le scuole campane e accessibilità per il pubblico non vedente. Non è stata reperita una seconda fonte indipendente che riporti gli stessi dettagli nello stesso momento.",
-      "rilevanza": "Il Comicon è uno dei principali hub italiani di incontro tra fumetti, manga e videogiochi: gli annunci sugli ospiti sono tradizionalmente ripresi e commentati dai creator e dalle community nerd italiane."
-    },
-    {
-      "titolo": "Milan Games Week & Cartoomics: fissate le date dell'edizione 2027",
-      "fonte": "CantonFair.net (listing evento), confronto con copertura edizione 2026 (Sky TG24, Affaritaliani, Multiplayer.it)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-15",
-      "brief": "Secondo un listing fieristico, la prossima edizione di Milan Games Week & Cartoomics (organizzata da Fiera Milano con Fandango Club Creators) è calendarizzata dal 26 al 28 novembre 2027 a Fiera Milano Rho, sulla scia dell'edizione 2026 che ha richiamato oltre 130.000 visitatori. Non è stato possibile verificare con una fonte ufficiale dell'organizzazione quando esattamente questa data 2027 sia stata resa pubblica, quindi va trattata con cautela.",
-      "rilevanza": "È una delle fiere italiane di riferimento per videogiochi e fumetti: la data, anche se lontana, è già materiale utile per chi pianifica contenuti e presenze in fiera nel 2027."
+      "data_fatto": "2026-12-02",
+      "brief": "SpazioGames ha ripreso una stima dell'agenzia Kapwing secondo cui i venti principali content creator legati a GTA 6 avrebbero incassato complessivamente circa 2,76 milioni di dollari tra YouTube e Twitch, con MrBeast e IShowSpeed in testa alla classifica e lo spagnolo IlloJuan a trainare la crescita su Twitch. L'articolo precisa che si tratta di stime di mercato e non di dati ufficiali confermati dai creator.",
+      "rilevanza": "Il fenomeno GTA 6, già presente nel radar per i The Game Awards, alimenta anche il dibattito sul peso economico dei content creator nel settore videoludico, un tema seguito con attenzione dalla stampa italiana di settore (SpazioGames) e discusso dalla community di streamer e youtuber italiani che producono contenuti sullo stesso gioco."
     }
   ]
 }

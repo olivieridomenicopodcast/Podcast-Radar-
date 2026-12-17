@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-16",
+  "generato_il": "2026-12-17",
   "citta": "Pesaro",
-  "fonte": "Ricerca web (WebSearch) su iLMeteo.it, 3BMeteo, Meteo.it, MeteoWeb.eu (stazione Pesaro-Ponte Nuovo), Centro Meteo Italiano, bollettino agrometeo Regione Marche (meteo.regione.marche.it) e Protezione Civile Marche (allertameteo.regione.marche.it). NOTA IMPORTANTE: in questa sessione il tool di lettura diretta delle pagine (WebFetch) non ha potuto raggiungere nessuno di questi siti (dominio non consentito dalla rete della sandbox), quindi i dati sotto si basano sui risultati sintetizzati dal motore di ricerca, spesso pagine non datate con precisione o snapshot non aggiornati al giorno corrente, incrociati con la tendenza sinottica generale descritta da Centro Meteo Italiano/Geopop per la seconda decade di dicembre 2026 (alta pressione, aria fredda, nebbie e gelate nelle valli, tempo asciutto) e con la previsione che il bollettino del 15/12 aveva già indicato per il 16 e il 17. Dati da considerare indicativi, non un dato puntuale verificato in tempo reale.",
+  "fonte": "Dati basati su sintesi di ricerca web (WebSearch), non su lettura diretta pagina per pagina: il WebFetch verso ilmeteo.it, 3bmeteo.com, meteo.it e meteo.regione.marche.it non e' risultato raggiungibile da questa sessione (DNS non risolto / dominio non abilitato). Le previsioni riportate sono ricavate dagli snippet di ricerca di iLMeteo.it, 3BMeteo, Meteo.it, Meteo.ANSA.it (Aeronautica Militare/ANSA), Tempo Italia, Meteoplanet. Per il bollettino agrometeo della Regione Marche (meteo.regione.marche.it) e per le allerte della Protezione Civile Marche (allertameteo.regione.marche.it) l'archivio indicizzato dai motori di ricerca si ferma a giugno 2026 e non sono stati trovati bollettini o allerte attive specifiche per il 17-19 dicembre 2026; l'ultima allerta reperita (vento, arancione) risale a meta' novembre 2026. Le fonti consultate mostrano valori non perfettamente coincidenti tra loro (normale variabilita' tra modelli/provider), per cui i valori riportati sono una sintesi/mediazione tra le fonti piu' recenti trovate.",
   "previsioni": [
     {
-      "data": "2026-12-16",
-      "temp_min_c": 5,
-      "temp_max_c": 8,
-      "condizioni": "Tempo stabile sotto l'influsso di un campo di alta pressione, cielo poco nuvoloso o sereno con possibili foschie o banchi di nebbia al mattino presto nelle zone più interne, in attenuazione nel corso della giornata. Coerente con la tendenza indicata dal bollettino del giorno precedente per questa data e con il quadro sinottico (alta pressione, aria fredda e secca) descritto da più fonti per la seconda decade di dicembre.",
-      "vento": "Debole, in prevalenza da nord-ovest/ovest, pochi km/h; nessuna indicazione di rinforzi.",
-      "allerta": "Nessuna allerta meteo risulta attiva per le Marche in questa finestra, in base alle fonti disponibili; non è stato possibile consultare direttamente il bollettino aggiornato della Protezione Civile Marche in questa sessione per una conferma puntuale."
-    },
-    {
       "data": "2026-12-17",
-      "temp_min_c": 6,
-      "temp_max_c": 11,
-      "condizioni": "Anticiclone ancora presente ma in lento cedimento, con possibile aumento della nuvolosità nel pomeriggio-sera; probabilità di deboli precipitazioni non elevata ma non nulla secondo le indicazioni generali di inizio settimana su un possibile peggioramento verso il medio-basso Adriatico. Temperature in leggero aumento rispetto al giorno precedente.",
-      "vento": "Da debole a moderato, possibile rinforzo dai quadranti meridionali/sud-orientali (Scirocco) in giornata, secondo lo schema tipico che precede i cedimenti anticiclonici sull'Adriatico.",
-      "allerta": "Nessuna allerta attiva reperita; dato da verificare più vicino alla data sul sito ufficiale allertameteo.regione.marche.it."
+      "temp_min_c": 7,
+      "temp_max_c": 14,
+      "condizioni": "Cielo da parzialmente nuvoloso a coperto, assenza di precipitazioni significative (una fonte, iLMeteo, riporta valori piu' bassi, 5-8 C, probabile scarto tra provider)",
+      "vento": "Debole/moderato da Sud-Sudovest / Sud-Sudest, circa 9-15 km/h, raffiche piu' forti nel pomeriggio",
+      "allerta": "Nessuna allerta meteo attiva risultante dalle ricerche effettuate per questa data"
     },
     {
       "data": "2026-12-18",
-      "temp_min_c": 7,
-      "temp_max_c": 12,
-      "condizioni": "Possibile transizione verso un tempo più instabile con aumento della nuvolosità e rischio di qualche precipitazione sul medio-basso Adriatico, in linea con la tendenza di un cedimento dell'alta pressione a metà/fine della seconda decade di dicembre. Dato con maggiore incertezza, essendo la proiezione più lontana nel tempo tra le tre.",
-      "vento": "Moderato, possibile orientamento dai quadranti meridionali in caso di peggioramento; da confermare vicino alla data.",
-      "allerta": "Nessuna allerta attiva reperita nelle fonti consultate; raccomandata verifica diretta su allertameteo.regione.marche.it in prossimità della data per eventuali aggiornamenti."
+      "temp_min_c": 9,
+      "temp_max_c": 16,
+      "condizioni": "Pioviggine/pioggia debole, probabilita' di precipitazione indicata tra il 48% e il 70% a seconda della fonte (accumulo stimato circa 1-2 mm)",
+      "vento": "Moderato meridionale (Sud/Sud-Sudovest)",
+      "allerta": "Nessuna allerta meteo attiva risultante dalle ricerche effettuate per questa data"
+    },
+    {
+      "data": "2026-12-19",
+      "temp_min_c": 11,
+      "temp_max_c": 16,
+      "condizioni": "Cielo nuvoloso con pioviggine leggera possibile, tempo mite per il periodo",
+      "vento": "Debole/moderato meridionale, circa 14 km/h, mare mosso",
+      "allerta": "Nessuna allerta meteo attiva risultante dalle ricerche effettuate per questa data"
     }
   ]
 }
