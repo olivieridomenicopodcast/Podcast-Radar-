@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-17",
+  "generato_il": "2026-12-18",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update: attivita solare bassa, buone chance di sporadic-E",
-      "fonte": "ARRL (The ARRL Solar Update)",
+      "titolo": "Bollettino ARRL Solar Update 52: attivita solare bassa, previsioni A/K per dicembre",
+      "fonte": "ARRL (arrl.org/news/the-arrl-solar-update-52)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-11",
-      "brief": "L'ultimo bollettino ARRL disponibile (datato 11 dicembre) prevede attivita solare bassa per la settimana 11-17 dicembre, con flusso solare in crescita da 68 a circa 75 e indice A medio di 7,4. Segnalata buona probabilita di propagazione sporadic-E utile per i contest di dicembre. Nota: nonostante la ricerca, non e stato trovato un bollettino ARRL piu recente (successivo all'11 dicembre) pubblicato nelle ultime 48 ore; questo resta il dato piu aggiornato reperito."
+      "brief": "Nessun bollettino ARRL piu recente e stato trovato nelle ultime 48 ore: l'ultimo disponibile resta il Solar Update n.52 dell'11 dicembre 2026. Descrive attivita solare bassa per la settimana 11-17 dicembre, con indice A planetario previsto in media 7,4 (valori 5,5,12,10,10,5,5) e indice K planetario in media 2,6 (2,2,4,3,3,2,2); NOAA SWPC conferma condizioni stabili e poche variazioni attese."
     },
     {
-      "titolo": "ARRL 10-Meter Contest disputato il 12-13 dicembre con assist della sporadic-E",
-      "fonte": "ARRL (The ARRL Letter, edizione 10 dicembre 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il contest ARRL 10 Meter si e svolto nel weekend del 12-13 dicembre 2026. I bollettini di propagazione pubblicati in vista dell'evento indicavano buone chance di apertura sporadic-E sui 10 metri, condizione favorevole per i partecipanti in Nord America ed Europa."
-    },
-    {
-      "titolo": "La FCC aumenta le tariffe di domanda per le licenze radioamatoriali",
-      "fonte": "ARRL (The ARRL Letter, edizione 10 dicembre 2026) / FCC",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "La FCC ha emesso un ordine il 3 dicembre 2026 che adegua all'inflazione le tariffe di domanda, incluse quelle per le licenze radioamatoriali, come richiesto dal Congresso. La notizia e stata ripresa dall'ARRL Letter del 10 dicembre. Si tratta di un adeguamento amministrativo, non di un aumento discrezionale."
-    },
-    {
-      "titolo": "ARRL VEC segnala problemi intermittenti nel sistema FCC ULS per le licenze",
-      "fonte": "ARRL (The ARRL Letter, edizione 10 dicembre 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "brief": "ARRL VEC ha segnalato allo staff FCC, a partire dal 1 dicembre 2026, problemi di elaborazione intermittenti nel sistema di licenze (ULS), che possono rallentare l'emissione o l'aggiornamento delle licenze radioamatoriali statunitensi. Utile per gli operatori USA in attesa di pratiche in corso."
-    },
-    {
-      "titolo": "Evento operativo ARRL \"All States On Board\" dal 23 al 31 dicembre",
-      "fonte": "ARRL (The ARRL Letter, edizione 10 dicembre 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "ARRL ha confermato l'iniziativa operativa \"All States On Board\", in programma dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026. Non e un contest a punteggio ma un'attivita di collegamento a tema, utile da segnalare come appuntamento imminente per gli ascoltatori."
-    },
-    {
-      "titolo": "DARC Christmas Contest in calendario per il 26 dicembre su 40 e 80 metri",
-      "fonte": "DX Zone (calendario contest)",
+      "titolo": "Concluso l'ARRL 10-Meter Contest 2026",
+      "fonte": "ARRL Letter (10 dicembre 2026), DX Zone",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-26",
-      "brief": "Il DARC Christmas Contest risulta in calendario sabato 26 dicembre 2026, dalle 08:30 alle 10:59 UTC, in CW e SSB sui 40 e 80 metri. Dato ripreso da un portale di settore (DX Zone) e non da un comunicato ufficiale del DARC, quindi da trattare come informazione di calendario da riverificare vicino alla data."
+      "data_fatto": "2026-12-13",
+      "brief": "Si e appena concluso l'ARRL 10-Meter Contest, svoltosi dalle 00:00 UTC di sabato 12 alle 23:59 UTC di domenica 13 dicembre 2026. L'evento e confermato sia dalla newsletter ARRL del 10 dicembre sia dal calendario di DX Zone. I risultati ufficiali non risultano ancora pubblicati sul portale contests.arrl.org."
     },
     {
-      "titolo": "Annunciata DXpedition alle Seychelles (S79/OL1T) dal 28 dicembre all'8 gennaio",
-      "fonte": "425 DX News (bollettino di meta 2026)",
+      "titolo": "In arrivo l'attivita ARRL \"All States On Board\" per fine anno",
+      "fonte": "ARRL (ARRL Letter)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-23",
+      "brief": "ARRL ha annunciato nel proprio notiziario l'attivita multi-banda \"All States On Board\", in programma dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026, pensata per favorire collegamenti con tutti gli stati USA durante le festivita. Evento imminente, non ancora iniziato alla data di stesura."
+    },
+    {
+      "titolo": "DXpedition C21GD da Nauru conclusa il 16 dicembre",
+      "fonte": "DX Zone",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-28",
-      "brief": "Secondo un bollettino 425 DX News, gli operatori OK6DJ e OK2ZA sarebbero attivi dalle Seychelles come S79/OL1T dal 28 dicembre 2026 all'8 gennaio 2027, su piu bande e modi. L'annuncio risale a un bollettino di alcuni mesi fa e non risulta confermato da fonti piu recenti ne da un comunicato ufficiale del team: da verificare prima di darne conferma definitiva in trasmissione."
+      "data_fatto": "2026-12-16",
+      "brief": "Secondo una sola fonte consultata (DX Zone), l'operatore giapponese JM1GDA avrebbe operato come C21GD da Nauru dal 10 al 16 dicembre 2026 su 10-80m in CW, FT4, FT8 e SSB. La pagina risultava aggiornata al 3 novembre e non sono stati trovati log online su Club Log o LoTW che confermino lo svolgimento effettivo dell'operazione."
+    },
+    {
+      "titolo": "Hamlib: nessuna novita nelle ultime 48 ore, ultima stabile resta la 4.7.2",
+      "fonte": "SourceForge (progetto Hamlib), advisory di sicurezza openSUSE",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-06-21",
+      "brief": "Non risultano release Hamlib nelle ultime 48 ore. L'ultima versione stabile resta la 4.7.2 (21 giugno 2026), che corregge una vulnerabilita di sicurezza nella gestione della memoria di rigctld (CVE-2026-54634), confermata anche da un advisory openSUSE del 30 giugno 2026. Snapshot di sviluppo del ramo master verso la futura versione 5.0 risultavano ancora attivi al 27 ottobre 2026."
+    },
+    {
+      "titolo": "Kenwood TM-D750/TM-D750S: ultimo annuncio hardware disponibile, non recente",
+      "fonte": "Kenwood (comunicato stampa ufficiale), JVCKENWOOD",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-07-30",
+      "brief": "Non ci sono novita hardware Kenwood nelle ultime 48 ore. L'ultimo annuncio ufficiale resta il ricetrasmettitore veicolare dual-band 144/430 MHz TM-D750/TM-D750S, presentato da Kenwood il 30 luglio 2026, con supporto APRS e una modalita D-STAR diretta tramite WLAN integrata; il prodotto e stato mostrato anche a Ham Fair Tokyo il 29-30 agosto 2026."
+    },
+    {
+      "titolo": "Normativa radioamatori in Italia: nessun decreto pubblicato, consultazione MIMIT ancora aperta",
+      "fonte": "MIMIT (Ministero delle Imprese e del Made in Italy)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2025-05-29",
+      "brief": "Non risulta alcun provvedimento normativo sui radioamatori adottato dal MIMIT a dicembre 2026. L'atto ufficiale piu recente reperito resta l'avviso del 29 maggio 2025 che ha aperto la consultazione pubblica sulla modifica dell'Allegato 26 del Codice delle comunicazioni elettroniche (D.Lgs. 259/2003); il decreto ministeriale definitivo non risulta ancora pubblicato."
     }
   ]
 }

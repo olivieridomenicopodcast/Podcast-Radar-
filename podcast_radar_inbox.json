@@ -1,137 +1,99 @@
 {
-  "generato_il": "2026-12-17",
+  "generato_il": "2026-12-18",
   "notizie": [
     {
-      "titolo": "Spotify lancia il Wrapped for Creators 2026 con il nuovo \"Video Reveal\"",
-      "fonte": "Spotify Newsroom; Tubefilter; PPC Land; Net Influencer; Tutkit",
+      "titolo": "Rode lancia le sue prime cuffie wireless con microfono integrato, pensate per i podcaster",
+      "fonte": "Rode.com (comunicato ufficiale); Sonicstate; TechRadar; PetaPixel; Newsshooter; ProVideoCoalition",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-12-02",
+      "data_fatto": "2026-12-08",
       "mercato": "Internazionale",
-      "brief": "Il 2 dicembre 2026 Spotify ha aperto il Wrapped for Creators 2026, il recap annuale dedicato ai podcaster, con nove categorie di riconoscimento (tra cui Growth Spurt, Breakout Show, Most Binged) e la novità \"Video Reveal\", un momento saliente dai contenuti video del creator nel 2026. Per vederlo serve un podcast distribuito su Spotify con almeno 3 ascolti qualificanti e 3 ascoltatori diversi, oltre all'accesso a Spotify for Creators.",
+      "brief": "Rode ha presentato a inizio dicembre 2026 le NTH-50 Wireless, le sue prime cuffie senza fili, con driver da 40mm, 32 ohm e microfono integrato pensato per chi registra podcast o fa streaming. Prezzo di lancio 249 dollari; le prime recensioni (PetaPixel, 15 dicembre) segnalano un buon isolamento passivo dell'auricolare ma l'assenza di cancellazione attiva del rumore.",
       "angoli_contenuto": [
-        "Come leggere il tuo Wrapped da creator per capire se il podcast sta davvero crescendo",
-        "I requisiti minimi per sbloccare il Wrapped (e perché molti principianti non lo vedono)",
-        "Perché anche nel recap annuale Spotify punta sempre di più sul video podcast"
+        "Cuffie wireless per registrare un podcast: quando ha senso e quando è solo marketing",
+        "Cosa guardare davvero in un paio di cuffie da editing (non il nome sulla scatola)",
+        "Gear check onesto: le nuove Rode NTH-50 Wireless valgono il prezzo per chi inizia?"
       ],
       "hook_tiktok": [
-        "Hai aperto Spotify Wrapped sperando in numeri pazzeschi e non ti si è nemmeno sbloccato? Ecco perché.",
-        "Ti aspettavi il tuo Wrapped da podcaster e Spotify ti ha risposto 'niente dati per te'? Parliamone.",
-        "Hai controllato il Wrapped del tuo podcast e hai scoperto tre ascoltatori: tua madre, tuo cugino e un bot? Respira, ti spiego cosa contano davvero quei numeri."
+        "Hai sempre registrato con le cuffie del telefono e ti chiedi perché in editing l'audio fa pena? Forse è ora di parlarne seriamente.",
+        "Odi i cavi che si attorcigliano proprio mentre stai registrando l'intro? C'è una novità che forse ti risolve il problema, ma non è magia.",
+        "Stai per spendere tutto il budget del podcast sul microfono più costoso dello store? Fermati un attimo, perché quello che ti manca forse sono le cuffie giuste."
       ]
     },
     {
-      "titolo": "Spotify taglia circa 400 posti di lavoro nonostante la crescita",
-      "fonte": "Music Business Worldwide; Stockanalysis.com; RouteNote; DJ Mag; American Bazaar; Office Chai",
-      "affidabilita": "Secondaria",
+      "titolo": "Acast compra Libsyn per 103 milioni di dollari e diventa il colosso dell'hosting podcast negli USA",
+      "fonte": "Podnews (comunicato ufficiale Acast); Dealroom.co; PPC Land; Net Influencer",
+      "affidabilita": "Primaria",
       "voto_in_target": 4,
-      "data_fatto": "2026-12-09",
+      "data_fatto": "2026-12-01",
       "mercato": "Internazionale",
-      "brief": "Il 9 dicembre 2026 Spotify ha annunciato circa 400 licenziamenti (il 5% della forza lavoro globale), con altri 250 tagli previsti nel 2027, in un memo dei co-CEO che parla di riorganizzazione per \"semplificare la leadership\". L'azienda chiude l'ufficio olandese e riduce l'ingegneria in Germania, nonostante ricavi in crescita del 16% e 788 milioni di utenti attivi mensili nel Q3 2026.",
+      "brief": "Il 1° dicembre 2026 Acast ha annunciato l'accordo per acquisire Libsyn, storica piattaforma di hosting podcast, per un valore d'impresa di circa 103 milioni di dollari. Libsyn ospita oltre 60.000 show con più di 525 milioni di ascolti trimestrali (dato al 30 settembre 2026); la chiusura è attesa entro fine 2026, senza cambiamenti immediati annunciati per chi già pubblica su Libsyn.",
       "angoli_contenuto": [
-        "Cosa significa per i podcaster se la piattaforma che usi si ristruttura (supporto, algoritmi, assistenza)",
-        "La lezione per chi dipende da una sola piattaforma: crescita aziendale non vuol dire stabilità per i creator",
-        "Perché conviene sempre diversificare distribuzione e monetizzazione del proprio show"
+        "Cosa succede davvero al tuo podcast se la piattaforma di hosting viene comprata da un'altra azienda",
+        "Come scegliere un host pensando anche a 'chi potrebbe comprarlo tra due anni'",
+        "Il mercato dell'hosting podcast si sta concentrando: cosa cambia per chi è indipendente"
       ],
       "hook_tiktok": [
-        "Hai messo tutto il tuo podcast su una sola piattaforma pensando 'tanto va bene così'? Spotify ha appena licenziato 400 persone, parliamone.",
-        "Ti sei mai chiesto cosa succede al tuo show se la piattaforma che usi si ristruttura? No? Bene, oggi lo scopriamo insieme.",
-        "Pensavi che più utenti ha Spotify più tranquillo sei tu come creator? Spoiler: non funziona proprio così."
+        "Hai scelto il tuo host podcast anni fa e non ci pensi più da allora, vero? Forse è il momento di ricontrollare chi lo possiede davvero.",
+        "Ti sei mai chiesto cosa succede al tuo feed RSS se la piattaforma che usi finisce comprata da un'altra? Non è fantascienza, succede.",
+        "Pensi che il tuo account di hosting sia una cosa fissa e tranquilla? Nel 2026 il mercato si sta concentrando più in fretta di quanto pensi."
       ]
     },
     {
-      "titolo": "Spreaker blocca i pagamenti ai podcaster per un problema con PayPal",
-      "fonte": "Podnews (comunicato ufficiale Spreaker)",
-      "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-12-05",
-      "mercato": "Italia",
-      "brief": "A inizio dicembre 2026 Spreaker, piattaforma di hosting podcast nata in Italia, ha dovuto ritardare i pagamenti ai creator per un blocco dell'account da parte di PayPal, di cui l'azienda dice di non conoscere il motivo esatto. I fondi sono tornati disponibili sabato 5 dicembre, ma alcuni pagamenti successivi sono falliti per motivi di sicurezza; Spreaker ha invitato chi è ancora in attesa a contattare l'assistenza via chat.",
-      "angoli_contenuto": [
-        "Cosa fare se i tuoi guadagni da podcast restano bloccati su una piattaforma di pagamento terza",
-        "Perché non conviene dipendere da un solo metodo di incasso per i ricavi del podcast",
-        "Trasparenza (o la sua assenza): cosa chiedere sempre a una piattaforma quando blocca i tuoi soldi"
-      ],
-      "hook_tiktok": [
-        "Hai aspettato il pagamento del tuo podcast e non è mai arrivato? Spreaker ha avuto un problema con PayPal e un sacco di creator sono rimasti a bocca asciutta.",
-        "Monetizzi il tuo show e ti fidi ciecamente di un solo metodo di pagamento? Questa storia potrebbe farti cambiare idea.",
-        "Hai controllato il conto aspettandoti i guadagni del podcast e hai trovato zero euro? Non sei l'unico, e c'è un motivo preciso."
-      ]
-    },
-    {
-      "titolo": "Il Festival del Podcasting festeggia dieci anni a Milano",
-      "fonte": "Il Sole 24 Ore; ItaliaOggi; Sky TG24; MilanoFinanza; Podnews",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 5,
-      "data_fatto": "2026-10-02",
-      "mercato": "Italia",
-      "brief": "Il 2 e 3 ottobre 2026 Milano ha ospitato il Summit del Festival del Podcasting, decimo anniversario della manifestazione, presso Cascina Triulza nel distretto MIND, con eventi satellite in varie città italiane dal 21 al 30 settembre. L'edizione ha visto il debutto del Premio Audioboost, primo riconoscimento del festival dedicato ai branded podcast di aziende e istituzioni.",
-      "angoli_contenuto": [
-        "Cosa si impara frequentando un festival di settore come networking, trend e contatti utili",
-        "Il branded podcast: cos'è e perché sempre più aziende italiane ci investono",
-        "Dieci anni di podcasting italiano: cosa è cambiato per chi vuole iniziare oggi"
-      ],
-      "hook_tiktok": [
-        "Hai sempre pensato che il podcasting in Italia fosse una nicchia per quattro gatti? C'è un festival che ha appena compiuto dieci anni e forse ti fa cambiare idea.",
-        "Ti stai chiedendo se vale la pena andare a un evento di settore invece di startene chiuso in cameretta a montare l'episodio? Risposta breve: sì.",
-        "Pensi che il tuo podcast interessi solo a te e a tua nonna? Il mercato italiano dell'audio ha appena festeggiato dieci anni di crescita, e riguarda anche te."
-      ]
-    },
-    {
-      "titolo": "I podcast in Italia arrivano a 18,5 milioni di ascoltatori nel 2026",
-      "fonte": "ItaliaOggi; Libero/Askanews (dato diffuso in occasione del Festival del Podcasting)",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-10-02",
-      "mercato": "Italia",
-      "brief": "Secondo il monitoraggio NielsenIQ per Audible, diffuso in concomitanza con il Festival del Podcasting, nel 2026 i podcast in Italia contano 18,5 milioni di ascoltatori (+80% rispetto al 2018), con una media di circa 5 ascolti al mese e sessioni da circa 27 minuti. Informarsi (43%) e approfondire (42%) restano le motivazioni principali, mentre l'intrattenimento sale al 41%.",
-      "angoli_contenuto": [
-        "Il mercato podcast italiano è più grande di quanto pensi: i numeri reali per chi vuole iniziare ora",
-        "Perché la gente ascolta podcast in Italia e come usare questo dato per scegliere il formato giusto",
-        "27 minuti a sessione: quanto dovrebbe durare davvero il tuo episodio secondo i dati"
-      ],
-      "hook_tiktok": [
-        "Hai paura che in Italia nessuno ascolti podcast e quindi non valga la pena iniziare? Ti sbagli, e i numeri lo dicono chiaro.",
-        "Ti stai ancora chiedendo se il podcasting in Italia sia morto prima di nascere? Spoiler: 18 milioni di persone non sono d'accordo con te.",
-        "Pensi che il tuo episodio da 15 minuti sia troppo corto o quello da un'ora troppo lungo? I dati dicono una cosa precisa, e forse ti sorprende."
-      ]
-    },
-    {
-      "titolo": "YouTube supera Spotify come piattaforma podcast più usata nel Regno Unito",
-      "fonte": "Edison Research; Search Engine Journal; Podnews; Barrett Media; eMarketer",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-10-08",
-      "mercato": "Europa",
-      "brief": "Secondo Edison Research, nel Regno Unito YouTube ha superato per la prima volta Spotify come servizio più usato dagli ascoltatori settimanali di podcast (29% contro 28%). Negli Stati Uniti YouTube resta stabilmente la fonte settimanale più usata per i podcast, davanti a Spotify e Apple Podcasts, confermando un trend ormai consolidato in più mercati.",
-      "angoli_contenuto": [
-        "Perché se fai un podcast oggi non puoi ignorare YouTube, anche se a te interessa solo l'audio",
-        "Audio vs video: cosa cambia nella produzione se il pubblico può anche guardarti",
-        "Come adattare lo stesso episodio per Spotify, Apple e YouTube senza raddoppiare il lavoro"
-      ],
-      "hook_tiktok": [
-        "Hai registrato il tuo podcast solo in audio pensando che tanto nessuno guarda i podcast? YouTube ha appena superato Spotify come piattaforma più usata, quindi forse è ora di ripensarci.",
-        "Ti sei mai chiesto perché il tuo podcast non cresce anche se l'audio è perfetto? Forse perché ormai la gente lo vuole guardare, non solo ascoltare.",
-        "Pensavi che comprare un buon microfono bastasse per fare un podcast nel 2026? C'è una telecamera di cui nessuno ti ha parlato, e si chiama YouTube."
-      ]
-    },
-    {
-      "titolo": "Audacity 4.0.2 corregge i crash e la corruzione dei progetti",
-      "fonte": "Audacity changelog ufficiale; Ubuntu Handbook; LinuxToday; Betanews; Phoronix",
-      "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-11-02",
+      "titolo": "Negli USA \"The Daily\" del New York Times scavalca \"Crime Junkie\" nella classifica podcast di novembre",
+      "fonte": "Barrett Media (dati Podtrac)",
+      "affidabilita": "Segnale debole",
+      "voto_in_target": 4,
+      "data_fatto": "2026-12-08",
       "mercato": "Internazionale",
-      "brief": "Audacity, tra gli editor audio gratuiti più usati da chi inizia a fare podcast, ha rilasciato il 2 novembre 2026 la versione 4.0.2, che corregge diversi crash e problemi di corruzione dei progetti emersi dopo il grande redesign dell'interfaccia (Audacity 4, su base Qt) uscito a settembre 2026. L'update ripristina anche il salvataggio automatico durante la registrazione e alcune scorciatoie da tastiera perse nel passaggio alla nuova versione.",
+      "brief": "Secondo le classifiche Podtrac di novembre 2026 riportate da Barrett Media l'8 dicembre, \"The Daily\" del New York Times ha superato \"Crime Junkie\" tra i podcast più ascoltati negli Stati Uniti, con anche Dan Bongino e Ben Shapiro nella top 20. Il dato arriva da un'unica fonte secondaria trovata in questa ricerca: da prendere con cautela finché non viene confermato da altre classifiche indipendenti.",
       "angoli_contenuto": [
-        "Se usi Audacity per montare il tuo podcast, aggiorna subito: ecco cosa risolve la 4.0.2",
-        "Audacity 4 ha cambiato tutto: conviene passare alla nuova interfaccia o meglio aspettare?",
-        "Perché controllare sempre i changelog del proprio editor prima di aggiornare a ridosso di una pubblicazione"
+        "Perché un podcast quotidiano di 20 minuti può battere il true crime nelle classifiche",
+        "Cosa puoi imparare dal formato \"episodio breve ogni giorno\" per il tuo show",
+        "Classifiche podcast: quanto contano davvero per chi sta iniziando adesso"
       ],
       "hook_tiktok": [
-        "Ti si è mai corrotto un intero progetto Audacity il giorno prima della pubblicazione? C'è un aggiornamento che risolve proprio quel problema, e forse ti serviva ieri.",
-        "Hai aggiornato Audacity e ora ti si pianta ogni cinque minuti? Non sei impazzito, è un bug noto, e l'hanno appena sistemato.",
-        "Monti ancora il tuo episodio con Audacity gratis sperando che vada tutto bene? Controlla subito se hai la versione giusta prima che ti salti un progetto."
+        "Pensi che il true crime sia l'unico genere che funziona davvero nei podcast? C'è una classifica fresca che la racconta diversa.",
+        "Hai presente quei podcast di 20 minuti che escono ogni singolo giorno e ti sembrano troppo semplici per funzionare? Ripensaci.",
+        "Stai confrontando il tuo show con i soliti nomi del true crime? Forse ti stai guardando nello specchio sbagliato."
+      ]
+    },
+    {
+      "titolo": "Descript aggiorna testo animato, cambio stile AI e modelli avatar per gli AI Speaker",
+      "fonte": "Remio.ai (sintesi non ufficiale del changelog Descript) — fonte unica, non il changelog ufficiale",
+      "affidabilita": "Segnale debole",
+      "voto_in_target": 6,
+      "data_fatto": "2026-12-07",
+      "mercato": "Internazionale",
+      "brief": "Un riepilogo pubblicato il 7 dicembre 2026 descrive aggiornamenti recenti di Descript relativi a novembre: testo animato generabile da porzioni selezionate dello script, la funzione \"Change preset\" per cambiare stile visivo consumando crediti AI, e nuove schede per gli AI Speaker con due modelli avatar aggiuntivi (Hedra e Creatify Aurora). Non è stato trovato il changelog ufficiale Descript che confermi questi dettagli: da verificare prima di darli per certi al 100%.",
+      "angoli_contenuto": [
+        "Se monti con Descript, le funzioni AI da provare per velocizzare l'editing del tuo podcast video",
+        "AI Speaker e avatar: fino a che punto ha senso 'clonare' voce e immagine per un podcast",
+        "Come restare aggiornato sulle novità del tuo editor senza perdere ore a cercarle"
+      ],
+      "hook_tiktok": [
+        "Passi ancora ore a tagliare a mano ogni 'ehm' dal tuo episodio? Forse il tuo editor ha già risolto il problema senza che tu lo sapessi.",
+        "Hai mai pensato di far parlare un tuo avatar al posto tuo in un video podcast? Qualche editor ci sta già lavorando sul serio.",
+        "Se usi Descript e non apri mai le note di aggiornamento, ti stai perdendo scorciatoie che ti farebbero risparmiare un sacco di tempo."
+      ]
+    },
+    {
+      "titolo": "Adobe rimuove il toggle per tornare a Enhance Speech v1, alcuni utenti protestano",
+      "fonte": "Community Adobe (forum feature-request), segnalazione del 10 dicembre 2026",
+      "affidabilita": "Segnale debole",
+      "voto_in_target": 6,
+      "data_fatto": "2026-12-10",
+      "mercato": "Internazionale",
+      "brief": "Un utente ha segnalato sul forum ufficiale Adobe, il 10 dicembre 2026, che l'opzione per tornare alla versione precedente (v1) di Enhance Speech è stata rimossa, lamentando che l'attuale v2 avrebbe rotto il proprio flusso di lavoro per voiceover professionali. È una segnalazione isolata su un forum, non una nota di rilascio ufficiale Adobe: un'indicazione da verificare, non un fatto confermato al 100%.",
+      "angoli_contenuto": [
+        "Perché non conviene affidarsi ciecamente a un solo strumento 'AI enhance' per ripulire l'audio",
+        "Cosa fare se un aggiornamento software ti rompe il flusso di lavoro a ridosso di una pubblicazione",
+        "Enhance Speech sì o no: quando la pulizia automatica dell'audio aiuta e quando rovina la voce"
+      ],
+      "hook_tiktok": [
+        "Hai mai lanciato un tool di pulizia audio e ritrovato la tua voce che sembra un robot triste? Non sei il solo, e forse c'è un motivo preciso.",
+        "Ti sei fidato di un aggiornamento automatico e ti si è rotto il flusso di montaggio il giorno prima della pubblicazione? Capita più spesso di quanto pensi.",
+        "Se usi l'AI per 'pulire' la voce e basta, forse ti stai perdendo un pezzo importante del controllo sul tuo audio."
       ]
     }
   ]

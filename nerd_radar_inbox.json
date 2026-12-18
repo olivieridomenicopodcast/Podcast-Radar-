@@ -1,61 +1,37 @@
 {
-  "generato_il": "2026-12-17",
+  "generato_il": "2026-12-18",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026: BioShock torna con Memento Mori e un remake, nuovo Armored Core e Ace Attorney: Next Chapter",
-      "fonte": "Game Informer, Video Games Chronicle, Wikipedia (The Game Awards 2026), Dexerto",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Alla cerimonia dei The Game Awards 2026 sono stati annunciati decine di giochi, tra cui BioShock: Memento Mori (nuovo capitolo mainline) insieme a un remake completo del primo BioShock, il nuovo Armored Core: Prisoner's Vigil di FromSoftware e la chiusura a sorpresa di Capcom con Ace Attorney: Next Chapter. Confermato anche Injustice 3 di NetherRealm, primo nuovo capitolo della serie dal 2017.",
-      "tipo": "annuncio videogiochi / evento premiazione"
-    },
-    {
-      "titolo": "Day of the Devs: The Game Awards 2026 Edition, 21 giochi indie in vetrina",
-      "fonte": "Video Games Chronicle, Game Informer, Siliconera, CGMagazine",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-09",
-      "brief": "Nella settimana dei The Game Awards 2026, Double Fine Productions e iam8bit hanno organizzato per il quarto anno consecutivo lo showcase indie Day of the Devs, con 21 giochi mostrati e 7 world premiere, tra cui i nuovi titoli Monster Chef, There Are No Ghosts at the Grand e Midnight Horde.",
-      "tipo": "annuncio videogiochi indie / evento"
-    },
-    {
-      "titolo": "PlayStation Plus, il catalogo di dicembre 2026 si arricchisce con Astro Bot, Mass Effect Legendary Edition e Dynasty Warriors: Origins",
-      "fonte": "Push Square, Gematsu, Engadget, GodIsAGeek",
+      "titolo": "Nintendo annuncia un Nintendo Direct dedicato a Metroid Ravenous per il 7 gennaio 2027",
+      "fonte": "Shacknews, GameInformer, Kotaku, Nintendo Everything, Siliconera, Inven Global",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-15",
-      "brief": "Sony ha aggiunto al Game Catalog di PlayStation Plus Extra e Premium titoli come Astro Bot, Mass Effect Legendary Edition e Dynasty Warriors: Origins a partire dal 15 dicembre 2026, mentre Ratchet & Clank e Tetris Forever restano riservati al livello Premium. Altri titoli del pacchetto Extra arriveranno il 22 dicembre.",
-      "tipo": "novità videogiochi / servizio in abbonamento"
+      "brief": "Nintendo ha annunciato tramite l'app Nintendo Today e i propri canali social un Nintendo Direct dedicato a Metroid Ravenous, in programma il 7 gennaio 2027 (circa 15 minuti di durata). Il titolo, rivelato per la prima volta nel Direct del settembre 2026, è un capitolo 2D in stile Metroidvania esclusivo per Nintendo Switch 2, con uscita fissata al 28 gennaio 2027.",
+      "tipo": "annuncio videogiochi"
     },
     {
-      "titolo": "Chaosium cancella la campagna crowdfunding di Call of Cthulhu: Old Ones Origins e rimborsa i backer",
-      "fonte": "ICv2, Wargamer, EN World, CoopBoardGames",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-09",
-      "brief": "Chaosium ha formalmente cancellato la campagna di crowdfunding su Gamefound per il gioco da tavolo Call of Cthulhu: Old Ones Origins, che aveva raccolto quasi 770.000 dollari da circa 2.979 sostenitori, dopo la condanna per reati sessuali a carico del designer del gioco. L'editore ha promesso il rimborso integrale, con pagamenti scaglionati fino a marzo 2027, e non esclude di rilanciare il progetto in futuro con una nuova campagna.",
-      "tipo": "notizia industria gioco da tavolo"
-    },
-    {
-      "titolo": "Lucca Comics & Games chiude l'edizione dei 60 anni e annuncia le date del 2027",
-      "fonte": "Fumettologica, Firenze Post, Movieplayer, iCrewPlay",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-01",
-      "brief": "Al termine della sessantesima edizione, gli organizzatori di Lucca Comics & Games hanno annunciato che la prossima edizione si terrà dal 28 ottobre al 1° novembre 2027, mantenendo il consueto formato di cinque giorni. Non sono ancora note le date di apertura della biglietteria né il programma 2027.",
-      "tipo": "evento fiera"
-    },
-    {
-      "titolo": "Gen Con conferma la 60ª edizione per il 5-8 agosto 2027 a Indianapolis",
-      "fonte": "Gen Con (pagina ufficiale \"When is Gen Con\"), Gaming Trend, Bleeding Cool",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
-      "brief": "Dopo il bilancio dell'edizione 2026, Gen Con ha ribadito sul proprio sito le date della prossima fiera: 5-8 agosto 2027 a Indianapolis, che sarà la 60ª edizione della convention. I biglietti per il 2027 saranno messi in vendita a inizio 2027.",
-      "tipo": "evento fiera"
-    },
-    {
-      "titolo": "SPIEL Essen 2027: le prime indicazioni parlano del 21-24 ottobre",
-      "fonte": "Aggregatori fieristici (Travel2Fair, Cantonfair, UK Games Expo); sito ufficiale spiel-essen.de non ancora aggiornato",
+      "titolo": "Nippon Ichi Software trasmette lo showcase \"UNTITLED// Lite\" del 17 dicembre",
+      "fonte": "Gematsu",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-14",
-      "brief": "Diversi siti di settore e aggregatori fieristici indicano il 21-24 ottobre 2027 come date della prossima edizione di SPIEL Essen, la più grande fiera europea dei giochi da tavolo. Il sito ufficiale della fiera, al momento della verifica, riporta ancora le date dell'edizione 2026 e segnala che le iscrizioni per il 2027 apriranno a fine gennaio, quindi la data non è da considerarsi ufficialmente confermata.",
-      "tipo": "evento fiera"
+      "data_fatto": "2026-12-17",
+      "brief": "Nippon Ichi Software (serie Disgaea) ha mandato in onda il 17 dicembre, sul proprio canale YouTube giapponese, l'evento \"UNTITLED// Lite\", annunciato come un aggiornamento su titoli già rivelati, con nuovi trailer e informazioni su sconti, senza che fosse promesso l'annuncio di un gioco del tutto nuovo. Non è stata trovata una seconda fonte indipendente che confermi i contenuti effettivamente mostrati.",
+      "tipo": "fiera di settore / evento showcase videogiochi"
+    },
+    {
+      "titolo": "Fire Emblem: Fortune's Weave, in arrivo la seconda ondata di DLC \"Godly Aid\"",
+      "fonte": "Gematsu",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-16",
+      "brief": "Secondo un calendario pubblicato da Gematsu, il 16 dicembre è prevista l'uscita della seconda ondata dell'Expansion Pass di Fire Emblem: Fortune's Weave, intitolata \"Godly Aid\". Non è stata reperita una seconda fonte indipendente che descriva nel dettaglio i contenuti del DLC.",
+      "tipo": "annuncio videogiochi (contenuto scaricabile)"
+    },
+    {
+      "titolo": "Touhou Koumakyou: New Classic, edizione fisica per Switch e Switch 2 il 17 dicembre in Giappone",
+      "fonte": "Gematsu",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-17",
+      "brief": "È stata segnalata per il 17 dicembre, sul mercato giapponese, l'uscita in edizione fisica per Nintendo Switch e Switch 2 di Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil. L'informazione proviene da una sola fonte consultata e non è stata confermata da altre testate.",
+      "tipo": "novità videogiochi (edizione fisica)"
     }
   ]
 }
