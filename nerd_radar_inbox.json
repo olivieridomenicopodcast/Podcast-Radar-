@@ -1,61 +1,61 @@
 {
-  "generato_il": "2026-12-17",
+  "generato_il": "2026-12-19",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026: BioShock torna con Memento Mori e un remake, nuovo Armored Core e Ace Attorney: Next Chapter",
-      "fonte": "Game Informer, Video Games Chronicle, Wikipedia (The Game Awards 2026), Dexerto",
+      "titolo": "The Game Awards 2026: GTA 6 trionfa, raffica di reveal",
+      "fonte": "Videogameschronicle, Kotaku, Dexerto, Game Informer, dotesports",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-10",
-      "brief": "Alla cerimonia dei The Game Awards 2026 sono stati annunciati decine di giochi, tra cui BioShock: Memento Mori (nuovo capitolo mainline) insieme a un remake completo del primo BioShock, il nuovo Armored Core: Prisoner's Vigil di FromSoftware e la chiusura a sorpresa di Capcom con Ace Attorney: Next Chapter. Confermato anche Injustice 3 di NetherRealm, primo nuovo capitolo della serie dal 2017.",
-      "tipo": "annuncio videogiochi / evento premiazione"
+      "brief": "Alla cerimonia del 10 dicembre al Peacock Theater di Los Angeles, condotta da Geoff Keighley, GTA 6 di Rockstar ha vinto Game of the Year e diversi altri premi. Tra gli annunci principali: The Duskbloods di FromSoftware (esclusiva Nintendo Switch 2, 18 marzo 2027), il trailer di Star Wars: Knights of the Old Republic Remake e la rivelazione di BioShock Memento Mori da parte di 2K.",
+      "tipo": "evento di settore / annunci multipli videogiochi"
     },
     {
-      "titolo": "Day of the Devs: The Game Awards 2026 Edition, 21 giochi indie in vetrina",
-      "fonte": "Video Games Chronicle, Game Informer, Siliconera, CGMagazine",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-09",
-      "brief": "Nella settimana dei The Game Awards 2026, Double Fine Productions e iam8bit hanno organizzato per il quarto anno consecutivo lo showcase indie Day of the Devs, con 21 giochi mostrati e 7 world premiere, tra cui i nuovi titoli Monster Chef, There Are No Ghosts at the Grand e Midnight Horde.",
-      "tipo": "annuncio videogiochi indie / evento"
-    },
-    {
-      "titolo": "PlayStation Plus, il catalogo di dicembre 2026 si arricchisce con Astro Bot, Mass Effect Legendary Edition e Dynasty Warriors: Origins",
-      "fonte": "Push Square, Gematsu, Engadget, GodIsAGeek",
+      "titolo": "Nintendo annuncia un Direct dedicato a Metroid Ravenous",
+      "fonte": "Multiplayer.it, Nintendo Everything, Keengamer, 9to5toys",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-15",
-      "brief": "Sony ha aggiunto al Game Catalog di PlayStation Plus Extra e Premium titoli come Astro Bot, Mass Effect Legendary Edition e Dynasty Warriors: Origins a partire dal 15 dicembre 2026, mentre Ratchet & Clank e Tetris Forever restano riservati al livello Premium. Altri titoli del pacchetto Extra arriveranno il 22 dicembre.",
-      "tipo": "novità videogiochi / servizio in abbonamento"
+      "brief": "Nintendo ha comunicato un Nintendo Direct interamente dedicato a Metroid Ravenous, in programma il 7 gennaio 2027 alle ore 15, della durata di circa 15 minuti, trasmesso su YouTube e sull'app Nintendo Today!. Il gioco, un nuovo capitolo 2D della serie rivelato a settembre 2026, uscirà in esclusiva su Switch 2 il 28 gennaio 2027.",
+      "tipo": "annuncio videogiochi / evento"
     },
     {
-      "titolo": "Chaosium cancella la campagna crowdfunding di Call of Cthulhu: Old Ones Origins e rimborsa i backer",
-      "fonte": "ICv2, Wargamer, EN World, CoopBoardGames",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-09",
-      "brief": "Chaosium ha formalmente cancellato la campagna di crowdfunding su Gamefound per il gioco da tavolo Call of Cthulhu: Old Ones Origins, che aveva raccolto quasi 770.000 dollari da circa 2.979 sostenitori, dopo la condanna per reati sessuali a carico del designer del gioco. L'editore ha promesso il rimborso integrale, con pagamenti scaglionati fino a marzo 2027, e non esclude di rilanciare il progetto in futuro con una nuova campagna.",
-      "tipo": "notizia industria gioco da tavolo"
-    },
-    {
-      "titolo": "Lucca Comics & Games chiude l'edizione dei 60 anni e annuncia le date del 2027",
-      "fonte": "Fumettologica, Firenze Post, Movieplayer, iCrewPlay",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-01",
-      "brief": "Al termine della sessantesima edizione, gli organizzatori di Lucca Comics & Games hanno annunciato che la prossima edizione si terrà dal 28 ottobre al 1° novembre 2027, mantenendo il consueto formato di cinque giorni. Non sono ancora note le date di apertura della biglietteria né il programma 2027.",
-      "tipo": "evento fiera"
-    },
-    {
-      "titolo": "Gen Con conferma la 60ª edizione per il 5-8 agosto 2027 a Indianapolis",
-      "fonte": "Gen Con (pagina ufficiale \"When is Gen Con\"), Gaming Trend, Bleeding Cool",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
-      "brief": "Dopo il bilancio dell'edizione 2026, Gen Con ha ribadito sul proprio sito le date della prossima fiera: 5-8 agosto 2027 a Indianapolis, che sarà la 60ª edizione della convention. I biglietti per il 2027 saranno messi in vendita a inizio 2027.",
-      "tipo": "evento fiera"
-    },
-    {
-      "titolo": "SPIEL Essen 2027: le prime indicazioni parlano del 21-24 ottobre",
-      "fonte": "Aggregatori fieristici (Travel2Fair, Cantonfair, UK Games Expo); sito ufficiale spiel-essen.de non ancora aggiornato",
+      "titolo": "Capcom trasmette uno speciale su Mega Man per il 40° anniversario",
+      "fonte": "Techloy (aggregatore di notizie gaming)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-14",
-      "brief": "Diversi siti di settore e aggregatori fieristici indicano il 21-24 ottobre 2027 come date della prossima edizione di SPIEL Essen, la più grande fiera europea dei giochi da tavolo. Il sito ufficiale della fiera, al momento della verifica, riporta ancora le date dell'edizione 2026 e segnala che le iscrizioni per il 2027 apriranno a fine gennaio, quindi la data non è da considerarsi ufficialmente confermata.",
-      "tipo": "evento fiera"
+      "data_fatto": "2026-12-16",
+      "brief": "Secondo una fonte aggregatrice, Capcom ha tenuto il 16 dicembre una trasmissione incentrata su Mega Man: Dual Override e sui piani legati al 40° anniversario del franchise. Non è stata trovata conferma diretta su un comunicato ufficiale Capcom né dettagli completi sui contenuti mostrati, quindi il dato va verificato sui canali ufficiali dell'azienda.",
+      "tipo": "annuncio videogiochi"
+    },
+    {
+      "titolo": "Rockstar pubblica un nuovo aggiornamento per GTA 6",
+      "fonte": "TweakTown, Xboxygen",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-08",
+      "brief": "Rockstar Games ha rilasciato un aggiornamento per GTA 6 su PS5 e Xbox Series X|S che corregge tre missioni con blocchi di progressione, migliora il salvataggio automatico e interviene su elementi grafici, livelli di ricercato e interazioni sulla mappa.",
+      "tipo": "aggiornamento post-lancio videogiochi"
+    },
+    {
+      "titolo": "Chaosium cancella il gioco da tavolo legato a un designer coinvolto in reati sessuali",
+      "fonte": "Wargamer (riassunto notizie dicembre 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-11",
+      "brief": "Chaosium ha annunciato la cancellazione definitiva di un gioco da tavolo ambientato nell'universo Cthulhu dopo che è emerso il coinvolgimento del designer in reati sessuali. L'editore ha promesso il rimborso del 100% a tutti i sostenitori della campagna di crowdfunding.",
+      "tipo": "gioco da tavolo / cancellazione"
+    },
+    {
+      "titolo": "Annunciata Arkham Horror: The Card Game – Digital Edition",
+      "fonte": "Gamespress (comunicato stampa), Wargamer",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Secret Plan e Tree Fort Games, in collaborazione con Fantasy Flight Games, hanno annunciato una versione digitale cooperativa di Arkham Horror: The Card Game, il noto gioco di carte horror cosmico da tavolo. L'uscita è prevista per il prossimo anno.",
+      "tipo": "gioco da tavolo (adattamento digitale)"
+    },
+    {
+      "titolo": "Lucca Comics & Games: confermate le date dell'edizione 2027",
+      "fonte": "Sena News",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-02",
+      "brief": "In chiusura della 60esima edizione 'Diamond', gli organizzatori di Lucca Comics & Games hanno confermato che l'edizione 2027 si terrà dal 28 ottobre al 1° novembre 2027. La fonte riporta anche l'apertura del nuovo Museo Internazionale del Fumetto, ma i dati sui visitatori dell'edizione 2026 sono discordanti tra le diverse pagine della stessa fonte (si legge sia 800.000 sia 345.000), quindi vanno considerati non verificati.",
+      "tipo": "fiera di settore"
     }
   ]
 }

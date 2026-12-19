@@ -1,137 +1,130 @@
 {
-  "generato_il": "2026-12-17",
+  "generato_il": "2026-12-19",
   "notizie": [
     {
-      "titolo": "Spotify lancia il Wrapped for Creators 2026 con il nuovo \"Video Reveal\"",
-      "fonte": "Spotify Newsroom; Tubefilter; PPC Land; Net Influencer; Tutkit",
+      "titolo": "Apple Podcasts lancia Replay, il \"Wrapped\" per chi ascolta podcast",
+      "fonte": "Apple Newsroom; MacRumors; Smartworld.it",
       "affidabilita": "Primaria",
-      "voto_in_target": 7,
+      "voto_in_target": 5,
+      "data_fatto": "2026-11-30",
+      "mercato": "Internazionale",
+      "brief": "Il 30 novembre Apple ha lanciato Podcasts Replay, un riepilogo annuale personale in stile Spotify Wrapped, con statistiche di ascolto individuali e classifiche 2026 condivisibili sui social. È la prima volta che Apple usa il brand \"Replay\" per Podcasts; le classifiche restano consultabili nella sezione \"Novità\" dell'app fino a fine dicembre/inizio febbraio.",
+      "angoli_contenuto": [
+        "Come sfruttare i riepiloghi annuali (Apple Replay, Spotify Wrapped) come contenuto social gratuito di fine anno per il proprio podcast",
+        "Cosa guardare davvero nelle statistiche di fine anno per capire se il podcast sta crescendo, distinguendo dati reali da vanity metric"
+      ],
+      "hook_tiktok": [
+        "Hai appena aperto il tuo Apple Podcasts Replay e ti senti un influencer per cinque secondi? Fermati un attimo prima di postarlo ovunque.",
+        "Ti sei guardato la classifica dei tuoi ascolti 2026 e hai pensato \"wow sono cresciuto\"? Forse hai solo riascoltato te stesso per controllare l'audio.",
+        "Apple ti ha appena regalato la scusa perfetta per un post sul tuo podcast senza sembrare disperato. Usala bene, non sprecarla con una foto sfocata."
+      ]
+    },
+    {
+      "titolo": "Spotify Wrapped for Creators 2026: nove categorie e il nuovo \"Video Reveal\"",
+      "fonte": "Spotify Newsroom; Tubefilter",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
       "data_fatto": "2026-12-02",
       "mercato": "Internazionale",
-      "brief": "Il 2 dicembre 2026 Spotify ha aperto il Wrapped for Creators 2026, il recap annuale dedicato ai podcaster, con nove categorie di riconoscimento (tra cui Growth Spurt, Breakout Show, Most Binged) e la novità \"Video Reveal\", un momento saliente dai contenuti video del creator nel 2026. Per vederlo serve un podcast distribuito su Spotify con almeno 3 ascolti qualificanti e 3 ascoltatori diversi, oltre all'accesso a Spotify for Creators.",
+      "brief": "Il 2 dicembre Spotify ha pubblicato il Wrapped for Creators 2026, report riservato a chi ha accesso alle analytics di Spotify for Creators. Assegna riconoscimenti in nove categorie (tra cui Growth Spurt, Breakout Show, Most Binged) e introduce il Video Reveal, che evidenzia il momento video più seguito dell'anno del creator.",
       "angoli_contenuto": [
-        "Come leggere il tuo Wrapped da creator per capire se il podcast sta davvero crescendo",
-        "I requisiti minimi per sbloccare il Wrapped (e perché molti principianti non lo vedono)",
-        "Perché anche nel recap annuale Spotify punta sempre di più sul video podcast"
+        "Come leggere il proprio Wrapped for Creators per capire se il pubblico è fedele o solo di passaggio, guardando le metriche su binge e ascolto nelle 24 ore",
+        "Perché Spotify spinge sempre più sul video anche per chi produce podcast solo audio"
       ],
       "hook_tiktok": [
-        "Hai aperto Spotify Wrapped sperando in numeri pazzeschi e non ti si è nemmeno sbloccato? Ecco perché.",
-        "Ti aspettavi il tuo Wrapped da podcaster e Spotify ti ha risposto 'niente dati per te'? Parliamone.",
-        "Hai controllato il Wrapped del tuo podcast e hai scoperto tre ascoltatori: tua madre, tuo cugino e un bot? Respira, ti spiego cosa contano davvero quei numeri."
+        "Hai ricevuto il tuo Wrapped da creator su Spotify e non sai se festeggiare o preoccuparti? Ti spiego cosa significano davvero quei numeri.",
+        "Ti hanno dato una medaglia virtuale tipo \"Breakout Show\" e ora ti senti la Beyoncé del podcasting? Calma, leggiamo insieme cosa conta sul serio.",
+        "Spotify ti premia per quanto in fretta la gente ti ascolta entro 24 ore dall'uscita. Se il tuo pubblico aspetta il weekend per ascoltarti, non è colpa tua: hanno una vita, pure loro."
       ]
     },
     {
-      "titolo": "Spotify taglia circa 400 posti di lavoro nonostante la crescita",
-      "fonte": "Music Business Worldwide; Stockanalysis.com; RouteNote; DJ Mag; American Bazaar; Office Chai",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 4,
-      "data_fatto": "2026-12-09",
-      "mercato": "Internazionale",
-      "brief": "Il 9 dicembre 2026 Spotify ha annunciato circa 400 licenziamenti (il 5% della forza lavoro globale), con altri 250 tagli previsti nel 2027, in un memo dei co-CEO che parla di riorganizzazione per \"semplificare la leadership\". L'azienda chiude l'ufficio olandese e riduce l'ingegneria in Germania, nonostante ricavi in crescita del 16% e 788 milioni di utenti attivi mensili nel Q3 2026.",
-      "angoli_contenuto": [
-        "Cosa significa per i podcaster se la piattaforma che usi si ristruttura (supporto, algoritmi, assistenza)",
-        "La lezione per chi dipende da una sola piattaforma: crescita aziendale non vuol dire stabilità per i creator",
-        "Perché conviene sempre diversificare distribuzione e monetizzazione del proprio show"
-      ],
-      "hook_tiktok": [
-        "Hai messo tutto il tuo podcast su una sola piattaforma pensando 'tanto va bene così'? Spotify ha appena licenziato 400 persone, parliamone.",
-        "Ti sei mai chiesto cosa succede al tuo show se la piattaforma che usi si ristruttura? No? Bene, oggi lo scopriamo insieme.",
-        "Pensavi che più utenti ha Spotify più tranquillo sei tu come creator? Spoiler: non funziona proprio così."
-      ]
-    },
-    {
-      "titolo": "Spreaker blocca i pagamenti ai podcaster per un problema con PayPal",
-      "fonte": "Podnews (comunicato ufficiale Spreaker)",
-      "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-12-05",
-      "mercato": "Italia",
-      "brief": "A inizio dicembre 2026 Spreaker, piattaforma di hosting podcast nata in Italia, ha dovuto ritardare i pagamenti ai creator per un blocco dell'account da parte di PayPal, di cui l'azienda dice di non conoscere il motivo esatto. I fondi sono tornati disponibili sabato 5 dicembre, ma alcuni pagamenti successivi sono falliti per motivi di sicurezza; Spreaker ha invitato chi è ancora in attesa a contattare l'assistenza via chat.",
-      "angoli_contenuto": [
-        "Cosa fare se i tuoi guadagni da podcast restano bloccati su una piattaforma di pagamento terza",
-        "Perché non conviene dipendere da un solo metodo di incasso per i ricavi del podcast",
-        "Trasparenza (o la sua assenza): cosa chiedere sempre a una piattaforma quando blocca i tuoi soldi"
-      ],
-      "hook_tiktok": [
-        "Hai aspettato il pagamento del tuo podcast e non è mai arrivato? Spreaker ha avuto un problema con PayPal e un sacco di creator sono rimasti a bocca asciutta.",
-        "Monetizzi il tuo show e ti fidi ciecamente di un solo metodo di pagamento? Questa storia potrebbe farti cambiare idea.",
-        "Hai controllato il conto aspettandoti i guadagni del podcast e hai trovato zero euro? Non sei l'unico, e c'è un motivo preciso."
-      ]
-    },
-    {
-      "titolo": "Il Festival del Podcasting festeggia dieci anni a Milano",
-      "fonte": "Il Sole 24 Ore; ItaliaOggi; Sky TG24; MilanoFinanza; Podnews",
+      "titolo": "Spotify Wrapped Italia 2026: i podcast più ascoltati nel nostro paese",
+      "fonte": "Smartworld.it (dati Spotify)",
       "affidabilita": "Secondaria",
       "voto_in_target": 5,
-      "data_fatto": "2026-10-02",
+      "data_fatto": "2026-12-02",
       "mercato": "Italia",
-      "brief": "Il 2 e 3 ottobre 2026 Milano ha ospitato il Summit del Festival del Podcasting, decimo anniversario della manifestazione, presso Cascina Triulza nel distretto MIND, con eventi satellite in varie città italiane dal 21 al 30 settembre. L'edizione ha visto il debutto del Premio Audioboost, primo riconoscimento del festival dedicato ai branded podcast di aziende e istituzioni.",
+      "brief": "Nella classifica italiana di Spotify Wrapped 2026, pubblicata il 2 dicembre, il podcast più ascoltato risulta Elisa True Crime, seguito da Passa dal BSMT e PULP Podcast. A livello globale il podio vede Diary of a CEO e The Mel Robbins Podcast tra i primi posti.",
       "angoli_contenuto": [
-        "Cosa si impara frequentando un festival di settore come networking, trend e contatti utili",
-        "Il branded podcast: cos'è e perché sempre più aziende italiane ci investono",
-        "Dieci anni di podcasting italiano: cosa è cambiato per chi vuole iniziare oggi"
+        "Cosa hanno in comune i podcast italiani più ascoltati del 2026 (true crime, intrattenimento, conversazione) e cosa dice del gusto del pubblico italiano",
+        "Analisi tecnica del montaggio e del sound design dei podcast italiani di punta: cosa si può imparare da loro"
       ],
       "hook_tiktok": [
-        "Hai sempre pensato che il podcasting in Italia fosse una nicchia per quattro gatti? C'è un festival che ha appena compiuto dieci anni e forse ti fa cambiare idea.",
-        "Ti stai chiedendo se vale la pena andare a un evento di settore invece di startene chiuso in cameretta a montare l'episodio? Risposta breve: sì.",
-        "Pensi che il tuo podcast interessi solo a te e a tua nonna? Il mercato italiano dell'audio ha appena festeggiato dieci anni di crescita, e riguarda anche te."
+        "Hai scoperto che il podcast più ascoltato in Italia nel 2026 è un true crime e pensi \"ovviamente\"? Sì ovvio, ma non è un caso, e te lo spiego.",
+        "Stai pensando di fare un podcast true crime perché \"tanto funzionano sempre\"? Guarda prima quanto lavoro di montaggio c'è dietro quelli che sfondano davvero.",
+        "Se il tuo podcast non è in nessuna classifica, respira: nemmeno il 99% dei podcast italiani lo è, e va benissimo lo stesso."
       ]
     },
     {
-      "titolo": "I podcast in Italia arrivano a 18,5 milioni di ascoltatori nel 2026",
-      "fonte": "ItaliaOggi; Libero/Askanews (dato diffuso in occasione del Festival del Podcasting)",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-10-02",
-      "mercato": "Italia",
-      "brief": "Secondo il monitoraggio NielsenIQ per Audible, diffuso in concomitanza con il Festival del Podcasting, nel 2026 i podcast in Italia contano 18,5 milioni di ascoltatori (+80% rispetto al 2018), con una media di circa 5 ascolti al mese e sessioni da circa 27 minuti. Informarsi (43%) e approfondire (42%) restano le motivazioni principali, mentre l'intrattenimento sale al 41%.",
-      "angoli_contenuto": [
-        "Il mercato podcast italiano è più grande di quanto pensi: i numeri reali per chi vuole iniziare ora",
-        "Perché la gente ascolta podcast in Italia e come usare questo dato per scegliere il formato giusto",
-        "27 minuti a sessione: quanto dovrebbe durare davvero il tuo episodio secondo i dati"
-      ],
-      "hook_tiktok": [
-        "Hai paura che in Italia nessuno ascolti podcast e quindi non valga la pena iniziare? Ti sbagli, e i numeri lo dicono chiaro.",
-        "Ti stai ancora chiedendo se il podcasting in Italia sia morto prima di nascere? Spoiler: 18 milioni di persone non sono d'accordo con te.",
-        "Pensi che il tuo episodio da 15 minuti sia troppo corto o quello da un'ora troppo lungo? I dati dicono una cosa precisa, e forse ti sorprende."
-      ]
-    },
-    {
-      "titolo": "YouTube supera Spotify come piattaforma podcast più usata nel Regno Unito",
-      "fonte": "Edison Research; Search Engine Journal; Podnews; Barrett Media; eMarketer",
+      "titolo": "Spotify: in Italia il consumo di video podcast quasi raddoppia, arriva il Partner Program",
+      "fonte": "askanews (ripreso da Unione Sarda e La Voce di New York); Smartworld.it",
       "affidabilita": "Secondaria",
       "voto_in_target": 8,
-      "data_fatto": "2026-10-08",
-      "mercato": "Europa",
-      "brief": "Secondo Edison Research, nel Regno Unito YouTube ha superato per la prima volta Spotify come servizio più usato dagli ascoltatori settimanali di podcast (29% contro 28%). Negli Stati Uniti YouTube resta stabilmente la fonte settimanale più usata per i podcast, davanti a Spotify e Apple Podcasts, confermando un trend ormai consolidato in più mercati.",
+      "data_fatto": "2026-10-20",
+      "mercato": "Italia",
+      "brief": "Spotify ha annunciato a Milano, durante Spotify NEXT e il Video Podcast Club, che il consumo di video podcast in Italia è cresciuto del 97% in un anno, rendendo il paese il sesto mercato al mondo per adozione video. Contestualmente arriva lo Spotify Partner Program anche per i creator italiani, con monetizzazione via abbonamenti Premium, pubblicità nel piano free e il 100% dei ricavi dalle sponsorizzazioni integrate gestite dai creator stessi.",
       "angoli_contenuto": [
-        "Perché se fai un podcast oggi non puoi ignorare YouTube, anche se a te interessa solo l'audio",
-        "Audio vs video: cosa cambia nella produzione se il pubblico può anche guardarti",
-        "Come adattare lo stesso episodio per Spotify, Apple e YouTube senza raddoppiare il lavoro"
+        "Perché conviene iniziare a registrare anche in video un podcast nato solo audio: cosa serve davvero per partire (webcam, luce, setup minimo)",
+        "Come funziona in pratica la monetizzazione via Spotify Partner Program in Italia e a chi conviene davvero"
       ],
       "hook_tiktok": [
-        "Hai registrato il tuo podcast solo in audio pensando che tanto nessuno guarda i podcast? YouTube ha appena superato Spotify come piattaforma più usata, quindi forse è ora di ripensarci.",
-        "Ti sei mai chiesto perché il tuo podcast non cresce anche se l'audio è perfetto? Forse perché ormai la gente lo vuole guardare, non solo ascoltare.",
-        "Pensavi che comprare un buon microfono bastasse per fare un podcast nel 2026? C'è una telecamera di cui nessuno ti ha parlato, e si chiama YouTube."
+        "Fai ancora il podcast senza telecamera perché \"tanto chi lo guarda\"? In Italia il consumo di video podcast è quasi raddoppiato in un anno, forse è ora di accendere la webcam.",
+        "Pensi che il video podcast sia una moda americana che in Italia non attacca? I numeri di Spotify dicono il contrario, e parecchio.",
+        "Hai sentito \"Spotify ora paga anche i podcast italiani\" e sei già pronto a licenziarti? Calma, leggiamo insieme come funziona prima di fare follie."
       ]
     },
     {
-      "titolo": "Audacity 4.0.2 corregge i crash e la corruzione dei progetti",
-      "fonte": "Audacity changelog ufficiale; Ubuntu Handbook; LinuxToday; Betanews; Phoronix",
+      "titolo": "Festival del Podcasting a Milano: dieci anni e 18,5 milioni di ascoltatori in Italia",
+      "fonte": "Sky TG24; Il Sole 24 Ore; ItaliaOggi; Mentelocale",
       "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-11-02",
-      "mercato": "Internazionale",
-      "brief": "Audacity, tra gli editor audio gratuiti più usati da chi inizia a fare podcast, ha rilasciato il 2 novembre 2026 la versione 4.0.2, che corregge diversi crash e problemi di corruzione dei progetti emersi dopo il grande redesign dell'interfaccia (Audacity 4, su base Qt) uscito a settembre 2026. L'update ripristina anche il salvataggio automatico durante la registrazione e alcune scorciatoie da tastiera perse nel passaggio alla nuova versione.",
+      "voto_in_target": 7,
+      "data_fatto": "2026-10-02",
+      "mercato": "Italia",
+      "brief": "Il 2 e 3 ottobre si è svolta a Cascina Triulza (Milano) l'edizione che celebra i dieci anni del Festival del Podcasting, con una giornata interamente dedicata all'industry (marketing, discoverability, video podcast, distribuzione, monetizzazione, intelligenza artificiale). Durante l'evento è stata presentata una ricerca NielsenIQ commissionata da Audible secondo cui gli ascoltatori di podcast in Italia nel 2026 sono 18,5 milioni.",
       "angoli_contenuto": [
-        "Se usi Audacity per montare il tuo podcast, aggiorna subito: ecco cosa risolve la 4.0.2",
-        "Audacity 4 ha cambiato tutto: conviene passare alla nuova interfaccia o meglio aspettare?",
-        "Perché controllare sempre i changelog del proprio editor prima di aggiornare a ridosso di una pubblicazione"
+        "Cosa dicono i dati NielsenIQ/Audible sul pubblico italiano dei podcast: chi ascolta, quanto e perché (informarsi prima ancora che intrattenersi)",
+        "I temi dell'industry discussi al Festival del Podcasting 2026 come bussola per chi parte oggi: discoverability e monetizzazione prima di tutto"
       ],
       "hook_tiktok": [
-        "Ti si è mai corrotto un intero progetto Audacity il giorno prima della pubblicazione? C'è un aggiornamento che risolve proprio quel problema, e forse ti serviva ieri.",
-        "Hai aggiornato Audacity e ora ti si pianta ogni cinque minuti? Non sei impazzito, è un bug noto, e l'hanno appena sistemato.",
-        "Monti ancora il tuo episodio con Audacity gratis sperando che vada tutto bene? Controlla subito se hai la versione giusta prima che ti salti un progetto."
+        "Pensi che fare podcast in Italia sia roba di nicchia per quattro gatti? Siamo 18 milioni e mezzo di ascoltatori, forse il gatto nella nicchia sei tu che non hai ancora iniziato.",
+        "Sei andato a un evento sul podcasting pensando di scoprire il trucco magico per diventare virale? Spoiler: il tema principale era la discoverability, cioè farsi trovare, non farsi notare per magia.",
+        "Ti chiedi se in Italia la gente ascolta ancora podcast o è già finita la moda? Decimo anno di festival e il pubblico è ancora cresciuto, quindi no, non è finita."
+      ]
+    },
+    {
+      "titolo": "YouTube penalizza gli Short ricaricati e spinge sui contenuti originali ritagliati dai podcast",
+      "fonte": "YouTube Creator Insider (Rene Ritchie); Android Authority; Digital Trends; PPC Land; Search Engine Journal",
+      "affidabilita": "Primaria",
+      "voto_in_target": 8,
+      "data_fatto": "2026-10-01",
+      "mercato": "Internazionale",
+      "brief": "Dal 1° ottobre YouTube ha cambiato il sistema di raccomandazione degli Shorts per favorire i contenuti originali rispetto alle clip ricaricate da altri. Non è un divieto di clippare: chi pubblica per primo la clip originale da YouTube Studio (ad esempio tagliando il proprio episodio podcast orizzontale in verticale) ha priorità di distribuzione rispetto a chi la ripubblica altrove.",
+      "angoli_contenuto": [
+        "Perché ora conviene tagliare da soli i propri Short dal podcast invece di lasciare che lo facciano fan o altri account: l'algoritmo premia chi pubblica per primo",
+        "Guida pratica all'uso dello strumento di YouTube Studio che trasforma un episodio orizzontale in clip verticali con sottotitoli automatici"
+      ],
+      "hook_tiktok": [
+        "Lasci che siano i fan a tagliare le clip del tuo podcast e ripubblicarle al posto tuo? Da ottobre YouTube li penalizza e premia solo chi pubblica l'originale per primo: tocca a te.",
+        "Hai un podcast girato in orizzontale e pensi che il verticale non ti serva? YouTube ora ti regala letteralmente lo strumento per tagliarlo da solo in automatico, approfittane finché è gratis.",
+        "Ti sei lamentato che le tue clip fanno meno visualizzazioni di quelle ricaricate da altri account? Non è sfortuna: è l'algoritmo che ora premia chi pubblica l'originale per primo."
+      ]
+    },
+    {
+      "titolo": "Spotify adotta la tecnologia video di Apple per i podcast: verso un formato comune",
+      "fonte": "9to5Mac; MacRumors; Engadget; RouteNote",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-05-14",
+      "mercato": "Internazionale",
+      "brief": "Spotify ha annunciato che Spotify for Creators e Megaphone adotteranno l'HLS (HTTP Live Streaming) di Apple per i video podcast, lo stesso standard introdotto da Apple Podcasts a inizio 2026, per permettere di pubblicare un solo file video valido su entrambe le piattaforme invece di esportare formati diversi. Al momento dell'annuncio Spotify non ha indicato una data precisa di rollout, ma ha garantito che i feed RSS solo audio restano comunque disponibili per le app che non supportano HLS. È una notizia dei mesi scorsi, ma il rollout era previsto proseguire nella seconda parte del 2026, quindi resta un tema tecnico ancora attuale per chi monta video podcast.",
+      "angoli_contenuto": [
+        "Cosa cambia in pratica per chi monta video podcast: verso un export unico per Spotify e Apple invece del doppio lavoro",
+        "Perché chi fa solo audio non deve preoccuparsi: l'RSS audio-only resta comunque garantito"
+      ],
+      "hook_tiktok": [
+        "Sei stanco di esportare il tuo video podcast in due formati diversi per Spotify e Apple? Le due piattaforme si stanno finalmente mettendo d'accordo su uno standard comune, prima o poi ti semplificheranno la vita davvero.",
+        "Fai ancora solo audio e hai paura che tra un anno ti obblighino al video? Respira: Spotify ha garantito che il feed RSS solo audio resta, nessuno ti costringe a comprare una webcam oggi.",
+        "Pensavi che l'incubo di esportare file video per ogni piattaforma fosse solo un tuo problema personale? No, è un problema così grande che Apple e Spotify si sono dovuti mettere d'accordo su una tecnologia in comune."
       ]
     }
   ]

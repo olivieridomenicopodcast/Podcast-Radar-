@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-17",
+  "generato_il": "2026-12-19",
   "notizie": [
     {
-      "titolo": "ARRL Solar Update: attivita solare bassa, buone chance di sporadic-E",
-      "fonte": "ARRL (The ARRL Solar Update)",
+      "titolo": "Attività solare bassa, condizioni HF stabili secondo ARRL",
+      "fonte": "ARRL (The ARRL Solar Update n. 52)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-11",
-      "brief": "L'ultimo bollettino ARRL disponibile (datato 11 dicembre) prevede attivita solare bassa per la settimana 11-17 dicembre, con flusso solare in crescita da 68 a circa 75 e indice A medio di 7,4. Segnalata buona probabilita di propagazione sporadic-E utile per i contest di dicembre. Nota: nonostante la ricerca, non e stato trovato un bollettino ARRL piu recente (successivo all'11 dicembre) pubblicato nelle ultime 48 ore; questo resta il dato piu aggiornato reperito."
+      "brief": "Il bollettino ARRL Solar Update n. 52 segnala attività solare bassa, con previsione di continuità nei giorni successivi. L'indice planetario A previsto per l'11-17 dicembre ha una media di 7,4 (K medio 2,6) e il flusso solare a 10,7 cm è stimato tra 110 e 125. Condizioni stabili, non favorevoli ad aperture eccezionali sulle bande alte."
     },
     {
-      "titolo": "ARRL 10-Meter Contest disputato il 12-13 dicembre con assist della sporadic-E",
-      "fonte": "ARRL (The ARRL Letter, edizione 10 dicembre 2026)",
+      "titolo": "NOAA emette watch per tempesta geomagnetica G1",
+      "fonte": "NOAA Space Weather Prediction Center (messaggi WATA20-1141/1142)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-12",
-      "brief": "Il contest ARRL 10 Meter si e svolto nel weekend del 12-13 dicembre 2026. I bollettini di propagazione pubblicati in vista dell'evento indicavano buone chance di apertura sporadic-E sui 10 metri, condizione favorevole per i partecipanti in Nord America ed Europa."
+      "data_fatto": "2026-12-02",
+      "brief": "Il NOAA SWPC ha emesso un watch per tempesta geomagnetica minore di classe G1, con condizioni previste per il 4-5 dicembre 2026 dopo un primo avviso del 1° dicembre. Impatto atteso limitato sulla propagazione, più sensibile alle alte latitudini."
     },
     {
-      "titolo": "La FCC aumenta le tariffe di domanda per le licenze radioamatoriali",
-      "fonte": "ARRL (The ARRL Letter, edizione 10 dicembre 2026) / FCC",
+      "titolo": "Domani il Rookie Roundup CW di ARRL",
+      "fonte": "ARRL Contest Calendar / pagina ufficiale Rookie Roundup",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-20",
+      "brief": "Il 20 dicembre 2026 (terza domenica del mese, 1800-2359 UTC) si tiene l'edizione CW del Rookie Roundup ARRL, contest pensato per i radioamatori con meno di tre anni di licenza per fare pratica operativa in CW sulle bande HF."
+    },
+    {
+      "titolo": "Si è svolto l'ARRL 10-Meter Contest, risultati non ancora pubblicati",
+      "fonte": "ARRL Letter (edizione del 10 dicembre 2026) / ARRL Contest Calendar",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-13",
+      "brief": "Il weekend del 12-13 dicembre 2026 si è svolto l'ARRL 10-Meter Contest. Alla data odierna i risultati ufficiali non risultano ancora pubblicati su contests.arrl.org; la relazione completa è attesa più avanti su QST, come avvenuto per l'edizione 2025."
+    },
+    {
+      "titolo": "FCC adegua all'inflazione le tariffe per le licenze radioamatoriali",
+      "fonte": "FCC (ordine del 3 dicembre 2026), riportato da ARRL Letter",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-03",
-      "brief": "La FCC ha emesso un ordine il 3 dicembre 2026 che adegua all'inflazione le tariffe di domanda, incluse quelle per le licenze radioamatoriali, come richiesto dal Congresso. La notizia e stata ripresa dall'ARRL Letter del 10 dicembre. Si tratta di un adeguamento amministrativo, non di un aumento discrezionale."
+      "brief": "La FCC ha pubblicato un ordine che aggiorna per inflazione le tariffe di deposito delle domande, incluse quelle relative alle licenze di radioamatore. In parallelo, ARRL VEC ha segnalato alla FCC problemi intermittenti nell'elaborazione elettronica delle pratiche a partire dal 1° dicembre 2026."
     },
     {
-      "titolo": "ARRL VEC segnala problemi intermittenti nel sistema FCC ULS per le licenze",
-      "fonte": "ARRL (The ARRL Letter, edizione 10 dicembre 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "brief": "ARRL VEC ha segnalato allo staff FCC, a partire dal 1 dicembre 2026, problemi di elaborazione intermittenti nel sistema di licenze (ULS), che possono rallentare l'emissione o l'aggiornamento delle licenze radioamatoriali statunitensi. Utile per gli operatori USA in attesa di pratiche in corso."
-    },
-    {
-      "titolo": "Evento operativo ARRL \"All States On Board\" dal 23 al 31 dicembre",
-      "fonte": "ARRL (The ARRL Letter, edizione 10 dicembre 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "ARRL ha confermato l'iniziativa operativa \"All States On Board\", in programma dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026. Non e un contest a punteggio ma un'attivita di collegamento a tema, utile da segnalare come appuntamento imminente per gli ascoltatori."
-    },
-    {
-      "titolo": "DARC Christmas Contest in calendario per il 26 dicembre su 40 e 80 metri",
-      "fonte": "DX Zone (calendario contest)",
+      "titolo": "DXpedition a Christmas Island (VK9XY) conclusa a inizio dicembre",
+      "fonte": "Bollettini DX (sintesi di fonti aggregate, settembre 2026)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-26",
-      "brief": "Il DARC Christmas Contest risulta in calendario sabato 26 dicembre 2026, dalle 08:30 alle 10:59 UTC, in CW e SSB sui 40 e 80 metri. Dato ripreso da un portale di settore (DX Zone) e non da un comunicato ufficiale del DARC, quindi da trattare come informazione di calendario da riverificare vicino alla data."
+      "data_fatto": "2026-12-04",
+      "brief": "La DXpedition VK9XY su Christmas Island (OC-002), attiva dal 16 novembre, si è conclusa il 4 dicembre 2026. L'operazione prevedeva anche turni operativi da remoto riservati a giovani operatori. Non risultano nuove grandi DXpedition annunciate come attive nelle ultime 48 ore."
     },
     {
-      "titolo": "Annunciata DXpedition alle Seychelles (S79/OL1T) dal 28 dicembre all'8 gennaio",
-      "fonte": "425 DX News (bollettino di meta 2026)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-28",
-      "brief": "Secondo un bollettino 425 DX News, gli operatori OK6DJ e OK2ZA sarebbero attivi dalle Seychelles come S79/OL1T dal 28 dicembre 2026 all'8 gennaio 2027, su piu bande e modi. L'annuncio risale a un bollettino di alcuni mesi fa e non risulta confermato da fonti piu recenti ne da un comunicato ufficiale del team: da verificare prima di darne conferma definitiva in trasmissione."
+      "titolo": "Hamlib 4.7.2: ultimo rilascio stabile con fix di sicurezza",
+      "fonte": "Tracker pacchetti FreeBSD/Debian/openSUSE (non annuncio ufficiale del progetto)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-06-21",
+      "brief": "L'ultima versione stabile individuata della libreria Hamlib, usata per il controllo remoto di ricetrasmettitori, è la 4.7.2 (21 giugno 2026), distribuita nei repository Debian/FreeBSD/openSUSE anche come correzione per la CVE-2026-54634. Non è stata trovata una release più recente né una data certa per Hamlib 5.0.0, per cui non è una notizia delle ultime 48 ore ma il dato più aggiornato verificabile."
     }
   ]
 }
