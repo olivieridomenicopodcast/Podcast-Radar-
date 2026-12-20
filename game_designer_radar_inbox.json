@@ -1,113 +1,185 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-20",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce lo studio party game Cocktail Games",
-      "fonte": "ICv2; comunicato investor relations Asmodee",
+      "titolo": "Asmodee acquisisce lo studio francese Cocktail Games (Bomb Busters, Trio, Top Ten)",
+      "fonte": "ICv2, Dealroom, Gus&Co",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-01",
       "paese": "Estero",
       "categoria": "fusioni e acquisizioni",
-      "brief": "Asmodee ha annunciato l'acquisizione di Cocktail Games, studio francese dietro Bomb Busters, Trio e Top Ten, già distribuito da anni dalla rete Asmodee. Per un editore italiano è l'ennesimo segnale di concentrazione del segmento party game attorno ai grandi gruppi, con meno spazio per la distribuzione indipendente di questo genere."
+      "brief": "Asmodee ha annunciato l'acquisizione di Cocktail Games, piccolo studio francese (circa 6 dipendenti, ~10 milioni di euro di fatturato) già distribuito da Asmodee per circa il 40% delle vendite. L'operazione rientra nella strategia di espansione nei party/social game, dopo gli acquisti di ATM Gaming e Welcome To…. Valore dell'operazione non divulgato."
     },
     {
-      "titolo": "Shut Up & Sit Down replica alle accuse dell'ex editor Tom Brewster",
-      "fonte": "Wargamer",
+      "titolo": "Wizards of the Coast (Hasbro) firma l'accordo per acquisire Hero Forge",
+      "fonte": "ICv2, Nerdist, comunicato Hasbro",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-03",
+      "paese": "Estero",
+      "categoria": "fusioni e acquisizioni",
+      "brief": "Hasbro/Wizards of the Coast acquisirà Hero Forge, la piattaforma di personalizzazione 3D di miniature, per integrarla con D&D Beyond e permettere di stampare i propri personaggi. L'operazione non è ancora chiusa: il closing è atteso nel primo trimestre 2027, termini finanziari non resi noti."
+    },
+    {
+      "titolo": "Chaosium cancella Call of Cthulhu: Old Ones Origins e rimborsa i backer dopo la condanna del designer",
+      "fonte": "ICv2, Wargamer, blog ufficiale Chaosium",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-09",
+      "paese": "Estero",
+      "categoria": "crowdfunding",
+      "brief": "Chaosium ha cancellato il gioco da tavolo crowdfunded Call of Cthulhu: Old Ones Origins (769.861$ raccolti da 2.979 backer) dopo la condanna penale del designer Samuel William Bailey per gravi reati su minori. L'editore ha promesso il rimborso integrale a tutti i backer, con restituzioni scaglionate entro marzo 2027, e valuta un eventuale rilancio del progetto senza il designer coinvolto."
+    },
+    {
+      "titolo": "Mattel annuncia UNO: The Legend of Zelda per il canale hobby",
+      "fonte": "ICv2",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-03",
       "paese": "Estero",
-      "categoria": "persone / media di settore",
-      "brief": "Il canale critico SUSD, tra i più seguiti nel settore anglofono, ha risposto pubblicamente a commenti definiti \"inflammatory and unfair\" da parte dell'ex editor Tom Brewster, in uscita dalla redazione. Da tenere d'occhio per chi cura le relazioni con la stampa di settore internazionale."
+      "categoria": "licensing",
+      "brief": "Mattel porterà nei negozi specializzati una versione a tema The Legend of Zelda del classico UNO, con uscita prevista per il 20 gennaio 2027 (19,99$). Novità principale: una carta speciale \"Triforza\" per scegliere il colore in gioco. Esiste già un'edizione Zelda di UNO precedente; non è chiaro dalle fonti se questa sia una riedizione o un prodotto distinto."
     },
     {
-      "titolo": "Annunciata una versione digitale di Arkham Horror: The Card Game",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
+      "titolo": "PAX Unplugged 2026: Fantasy Flight Games rivela Arkham Horror: The Card Game – Digital Edition",
+      "fonte": "comunicato Fantasy Flight Games, BoardGameQuest, GamingTrend",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
       "paese": "Estero",
-      "categoria": "digitalizzazione",
-      "brief": "È stata annunciata una trasposizione digitale del living card game Arkham Horror, con un possibile porting PC indicato dalla stampa come particolarmente adatto al titolo. Conferma l'interesse crescente dei grandi publisher per le versioni digitali dei giochi di carte/da tavolo come canale complementare al retail fisico."
+      "categoria": "fiera",
+      "brief": "Alla fiera PAX Unplugged di Philadelphia (4-6 dicembre) Fantasy Flight Games ha presentato la versione digitale di Arkham Horror: The Card Game e dato aggiornamenti su Star Wars: Unlimited, incluso il decimo set \"Legacy of Skywalker\". Tra gli espositori anche Cephalofair Games, Capstone Games e Dice Throne."
     },
     {
-      "titolo": "Chaosium cancella un gioco su Cthulhu dopo la condanna del designer",
-      "fonte": "Wargamer (che riprende una comunicazione di Chaosium)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "paese": "Estero",
-      "categoria": "persone / governance editoriale",
-      "brief": "Chaosium ha cancellato un progetto di gioco da tavolo ambientato nei Miti di Cthulhu dopo che il designer coinvolto è risultato condannato per reati a sfondo sessuale, impegnandosi al rimborso integrale dei backer. Un caso-scuola sulla due diligence verso collaboratori esterni, tema sempre più sentito anche tra i piccoli editori italiani che lavorano con freelance."
-    },
-    {
-      "titolo": "Polemica sui crediti autoriali del sequel di Magical Athlete",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "paese": "Estero",
-      "categoria": "persone / crediti autore",
-      "brief": "L'editore del gioco di corse Magical Athlete ha modificato i crediti autoriali del sequel \"Second Wind\" dopo critiche online. L'episodio riaccende il dibattito, rilevante anche per i designer italiani, su trasparenza e corretto riconoscimento in scatola del lavoro di design, grafica e sviluppo."
-    },
-    {
-      "titolo": "The Pokémon Company sostituisce una carta difettosa della 30th Celebration",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "paese": "Estero",
-      "categoria": "produzione / controllo qualità",
-      "brief": "The Pokémon Company ha sostituito una carta pregiata della serie 30th Celebration, stimata attorno ai 3.500 dollari, per un errore di fabbricazione. Pur essendo un caso TCG e non board game in senso stretto, è un promemoria sull'importanza del controllo qualità in stampa per chi lavora con tirature premium."
-    },
-    {
-      "titolo": "Svelato Star Wars Rolliverse, nuovo filler di dadi e carte",
-      "fonte": "ICv2",
+      "titolo": "CATAN: On the Road finalista ai Toy of the Year Awards 2027",
+      "fonte": "comunicato stampa CATAN/Asmodee",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-14",
+      "data_fatto": "2026-12-02",
       "paese": "Estero",
-      "categoria": "annuncio gioco / licensing",
-      "brief": "Rivelato un nuovo filler a licenza Star Wars basato su dadi e carte, con uscita retail prevista nel primo trimestre 2027. Conferma la strategia dei grandi publisher di presidiare la fascia mass market dei giochi veloci a licenza, segmento su cui competono anche diversi distributori italiani nei canali GDO e giocattolo."
+      "categoria": "premi",
+      "brief": "CATAN: On the Road è stato selezionato come finalista nella categoria Game of the Year dei Toy of the Year Awards 2027; la votazione del pubblico su toyawards.org resta aperta fino al 7 gennaio 2027. Notizia di marketing/branding più che di design, ma utile per chi segue il posizionamento commerciale del franchise CATAN."
     },
     {
-      "titolo": "Nuove sottoclassi di terze parti su D&D Beyond criticate per squilibrio",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-16",
+      "titolo": "Bandai anticipa (non confermato ufficialmente) il booster set FB14 'Another World' per Dragon Ball Super Card Game: Fusion World",
+      "fonte": "ICv2, ripreso da Polkastarter",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-07",
       "paese": "Estero",
-      "categoria": "contenuti di terze parti / marketplace digitale",
-      "brief": "Wizards of the Coast ha pubblicato su D&D Beyond nuove sottoclassi di terze parti, criticate dalla community per squilibri meccanici. Il caso mostra le tensioni dei marketplace digitali di contenuti licenziati, modello che inizia a interessare da vicino anche editori italiani di giochi di ruolo."
+      "categoria": "annuncio gioco",
+      "brief": "Secondo ICv2 Bandai avrebbe anticipato informazioni sul set FB14 \"Another World\" per Dragon Ball Super Fusion World, ma al 7 dicembre le pagine ufficiali inglese e giapponese del gioco non mostravano ancora il set. Dato da trattare con cautela, in attesa di conferma ufficiale Bandai."
     },
     {
-      "titolo": "Lucca Comics & Games 2026: le novità degli editori nell'area giochi da tavolo",
-      "fonte": "SpazioGames",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
-      "paese": "Italia",
-      "categoria": "fiera / annuncio gioco",
-      "brief": "Alla 60ª edizione di Lucca Comics & Games (28 ottobre-1 novembre 2026) Mattel ha presentato tra gli altri Wiped Out, Odd Logic e Liar's UNO, Giochi Uniti ha portato The Social Contract realizzato con Factanza, e Spin Master ha mostrato una versione da tavolo di Tetris. Un buon termometro di cosa i grandi publisher ritengono vendibile sul mercato italiano generalista."
+      "titolo": "Gen Con conferma le date dell'edizione 2027 (5-8 agosto, Indianapolis)",
+      "fonte": "calendario ufficiale Gen Con",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-15",
+      "paese": "Estero",
+      "categoria": "fiera",
+      "brief": "Gen Con ha confermato che la 60ª edizione si terrà dal 5 all'8 agosto 2027 all'Indiana Convention Center di Indianapolis, con le date delle edizioni successive (2028-2030) già fissate nel calendario ufficiale."
     },
     {
-      "titolo": "Gioco dell'Anno 2026: 70 titoli in gara da 29 editori a Lucca",
-      "fonte": "SpazioGames",
+      "titolo": "Steve Jackson Games: Sabrina Gonzalez nuova CEO, Allison Page promossa COO",
+      "fonte": "ICv2, GodIsAGeek",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-09-01",
-      "paese": "Italia",
-      "categoria": "premio / editori italiani",
-      "brief": "Per l'edizione 2026 del premio Gioco dell'Anno, legato a Lucca Comics & Games, sono stati messi in gara 70 titoli presentati da 29 editori, suddivisi in 50 giochi da tavolo e 20 giochi di ruolo. Una fotografia utile della varietà e del numero di publisher italiani attivi nella produzione annuale."
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "Steve Jackson Games ha nominato Sabrina Gonzalez (nel board dal 2021) nuova CEO, con Allison Page promossa a COO. Steve Jackson, fondatore e presidente, lascia il ruolo di CEO ad interim per tornare a design e sviluppo giochi. Notizia non delle ultime 48-72 ore, inclusa per la sua rilevanza sulla leadership di un editore storico."
     },
     {
-      "titolo": "A Lucca una mostra dedicata ai giochi 'legacy' a Palazzo Guinigi",
-      "fonte": "SpazioGames / Cinefilos.it",
+      "titolo": "Shut Up & Sit Down: l'ex caporedattore Tom Brewster lancia il canale solista Trusty Store",
+      "fonte": "Wargamer (unica fonte individuata)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-02",
+      "paese": "Estero",
+      "categoria": "persone",
+      "brief": "Tom Brewster, ex editor del noto canale critico Shut Up & Sit Down, ha lanciato il canale YouTube Trusty Store dedicato ai giochi da tavolo. L'annuncio ha innescato un botta e risposta pubblico con Matt Lees (SU&SD), che ha definito l'uscita \"poco professionale\"; le due versioni dei fatti divergono e non sono verificabili da fonti indipendenti."
+    },
+    {
+      "titolo": "Lucca Comics & Games annuncia le date dell'edizione 2027 (28 ottobre - 1 novembre)",
+      "fonte": "comunicato organizzatori, ripreso da Senal News",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-02",
+      "paese": "Italia",
+      "categoria": "fiera",
+      "brief": "Al termine della 60ª edizione \"Diamond\" (800.000 visitatori), gli organizzatori di Lucca Comics & Games hanno annunciato che l'edizione 2027 si terrà dal 28 ottobre al 1° novembre 2027, nella stessa collocazione di fine ottobre dell'edizione appena conclusa."
+    },
+    {
+      "titolo": "Rebirth di Reiner Knizia vince il Gioco dell'Anno 2026 a Lucca Comics & Games",
+      "fonte": "Gus&Co, BoardGameWire, SpazioGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-29",
+      "paese": "Italia",
+      "categoria": "premi",
+      "brief": "Rebirth di Reiner Knizia ha vinto il Gioco dell'Anno 2026 a Lucca Comics & Games, battendo finalisti come Art Society, Bomb Busters, Echoes of Time e Thunder Road Vendetta; Paolo Mori è stato nominato Autore dell'Anno. Il gioco aveva già vinto il Kennerspiel des Jahres a luglio, completando una tripletta storica per Knizia nei premi tedeschi. Non ho trovato conferma diretta sul sito ufficiale del premio, solo fonti giornalistiche."
+    },
+    {
+      "titolo": "Premio Archimede 2027 (Studiogiochi): aperte le iscrizioni per prototipi di giochi da tavolo inediti",
+      "fonte": "bando ufficiale Studiogiochi",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-01-15",
+      "paese": "Italia",
+      "categoria": "concorso e persone",
+      "brief": "Studiogiochi ha pubblicato il bando del Premio Archimede 2027, concorso per autori di giochi da tavolo inediti dedicato ad Alex Randolph, con invio prototipi entro il 28 febbraio 2027 e finale a settembre 2027 a Venezia. Tra i premi, il Trofeo SAZ Italia dà diritto a un ingresso gratuito a IdeaG Parma, l'incontro nazionale degli autori di giochi organizzato dal gruppo italiano SAZ."
+    },
+    {
+      "titolo": "COMBO Festival 2026: a Milano la seconda edizione dedicata ai giochi da tavolo contemporanei",
+      "fonte": "Fuorisalone.it, Mentelocale, Assogiocattoli",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-10-03",
       "paese": "Italia",
-      "categoria": "mostra / evento",
-      "brief": "Per il 60° anniversario, Lucca Comics & Games ha allestito a Palazzo Guinigi una mostra dedicata al tema 'Legacy', il filone di giochi la cui plancia si modifica in modo permanente partita dopo partita. Segnale di attenzione culturale crescente, in Italia, verso le meccaniche legacy e la narrazione persistente, oggi centrali per molti designer emergenti."
+      "categoria": "fiera",
+      "brief": "Il COMBO Festival si è tenuto il 3-4 ottobre 2026 a Morel Milano, organizzato da Ludo Labo, Studiolabo e Cranio Creations con il patrocinio del Comune di Milano. L'evento assegna un premio dedicato al design dei giochi da tavolo (qualità del design, innovazione, ergonomia ed estetica); il nome ufficiale del premio varia a seconda delle fonti consultate e andrebbe verificato."
     },
     {
-      "titolo": "Premio Archimede 2027: tra i riconoscimenti un ingresso omaggio a IdeaG Parma",
-      "fonte": "Studiogiochi.com",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2027-02-28",
+      "titolo": "Horrible Guild porta Rocking Raft nel retail nordamericano",
+      "fonte": "ICv2, Zatu Games",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-23",
       "paese": "Italia",
-      "categoria": "concorso / ricerca editore",
-      "brief": "Il bando del Premio Archimede 2027 fissa al 28 febbraio 2027 la scadenza per l'invio dei progetti e a metà settembre 2027, a Venezia, la cerimonia finale; tra i premi compare anche un ingresso gratuito di una giornata alla fiera IdeaG di Parma. È l'unico riferimento verificato trovato su IdeaG in questa ricerca: non è stato possibile confermare in modo indipendente date e sede dell'edizione 2026/2027 della fiera, da verificare direttamente con gli organizzatori."
+      "categoria": "localizzazione e distribuzione estero",
+      "brief": "L'editore italiano Horrible Guild ha lanciato nel canale retail nordamericano Rocking Raft, gioco di destrezza per 2-4 giocatori dagli autori de Il Dilemma della Regina. Segnala la presenza crescente di publisher italiani nel mercato hobby internazionale."
+    },
+    {
+      "titolo": "Play Festival del Gioco 2026 trasloca da Modena a Bologna dopo dieci anni",
+      "fonte": "sito ufficiale Play Festival, Sisal",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-05-22",
+      "paese": "Italia",
+      "categoria": "fiera",
+      "brief": "La 17ª edizione di Play – Festival del Gioco, storicamente ospitata a ModenaFiere, si è svolta per la prima volta a BolognaFiere dal 22 al 24 maggio 2026. Non risultano ancora annunciate data e sede dell'edizione 2027: utile tenerlo monitorato per chi segue la geografia delle fiere italiane di settore."
+    },
+    {
+      "titolo": "Need Games presenta il piano editoriale con Alien RPG Evolved, Lancer e Shadowdark in italiano",
+      "fonte": "SpazioGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-04-01",
+      "paese": "Italia",
+      "categoria": "localizzazione",
+      "brief": "L'editore Need Games ha presentato al primo Live'N'Play un piano editoriale che include l'edizione italiana di Alien RPG \"Evolved\" (in collaborazione con Free League Publishing), Lancer, Shadowdark e la nuova collana \"Need Bites!\" dedicata a giochi compatti e facili da trasportare. Data esatta della presentazione non specificata con precisione nella fonte."
+    },
+    {
+      "titolo": "Raven Distribution porta in Italia su licenza Chaosium gli starter set di Pendragon, RuneQuest e Call of Cthulhu",
+      "fonte": "blog ufficiale Chaosium",
+      "affidabilita": "Primaria",
+      "data_fatto": "2025-03-15",
+      "paese": "Italia",
+      "categoria": "localizzazione",
+      "brief": "Chaosium ha confermato che il distributore italiano Raven Distribution (Imola) pubblica su licenza le versioni italiane degli starter set di Pendragon, RuneQuest e Call of Cthulhu, oltre a un cofanetto per il 40° anniversario di Call of Cthulhu. Notizia non recentissima ma rilevante per chi segue le localizzazioni di giochi di ruolo in Italia; le date di uscita effettive non sono state verificate in questa ricerca."
+    },
+    {
+      "titolo": "IdeaG, l'incontro nazionale degli autori di giochi da tavolo organizzato dal gruppo italiano SAZ",
+      "fonte": "Spieleautorenzunft (SAZ), Studiogiochi",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-01-15",
+      "paese": "Italia",
+      "categoria": "persone e fiera",
+      "brief": "IdeaG è l'incontro nazionale degli autori di giochi da tavolo in Italia, storicamente organizzato a Parma e collegato a SAZ Italia (il gruppo italiano della Spieleautorenzunft tedesca, guidato in passato da Walter Obert e Paolo Mori). Non è stata trovata conferma ufficiale su data e sede della prossima edizione: il bando del Premio Archimede 2027 cita genericamente \"IdeaG Parma\" come riferimento, ma per informazioni aggiornate occorre consultare i canali SAZ Italia/Studiogiochi."
+    },
+    {
+      "titolo": "Gioco dell'Anno 2026: 70 titoli in gara da 29 editori a Lucca Comics & Games",
+      "fonte": "SpazioGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-15",
+      "paese": "Italia",
+      "categoria": "premi",
+      "brief": "Per l'edizione 2026 del premio Gioco dell'Anno di Lucca Comics & Games erano in gara 70 titoli presentati da 29 editori, suddivisi in 50 giochi da tavolo e 20 giochi di ruolo: un indicatore della vivacità del mercato editoriale italiano osservato dal lato publisher."
     }
   ]
 }

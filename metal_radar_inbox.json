@@ -1,40 +1,47 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-20",
   "notizie": [
     {
-      "titolo": "Knife pubblica il nuovo album 'Into Your Nightmare'",
-      "fonte": "Napalm Records, Metal Forces Magazine",
+      "titolo": "Cannibal Corpse annuncia il tour europeo 2027 con Deicide e Kataklysm, tappa anche a Milano",
+      "fonte": "Blabbermouth.net / Impericon",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-18",
-      "brief": "La band tedesca Knife ha pubblicato tramite Napalm Records il nuovo album in studio 'Into Your Nightmare', seguito di 'Heaven Into Dust' (2023). L'etichetta lo descrive come il lavoro finora più aggressivo e cupo della band."
-    },
-    {
-      "titolo": "Unto Others annunciano il quarto album 'Nothing Lasts Forever'",
-      "fonte": "Metal Injection, Distorted Sound Magazine, Chaoszine, Grande Rock",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-15",
-      "brief": "La band gothic metal/metalcore statunitense Unto Others ha annunciato il nuovo album 'Nothing Lasts Forever', in uscita il 19 marzo 2027 per l'etichetta BLKIIBLK Records (debutto su questa label), pubblicando contestualmente il primo singolo con video 'Negative Charge'."
-    },
-    {
-      "titolo": "Metal Injection segnala le nuove uscite metalcore/deathcore della settimana",
-      "fonte": "Metal Injection (rubrica Tracks of the Week)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Nella sua rubrica settimanale del 18 dicembre, Metal Injection segnala tra i brani più rilevanti nuovi singoli di band metalcore/deathcore, tra cui 'Magnolia' di Silent Planet, 'Faking My Death to Get to Heaven' di Palisades e 'Rope Burn' di A Skylit Drive. È una selezione editoriale, non un comunicato ufficiale delle band."
-    },
-    {
-      "titolo": "Hollow Front pubblica l'album 'No Love Without Despair'",
-      "fonte": "Metal-Collision (rassegna uscite metal di dicembre 2026)",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-11",
-      "brief": "Secondo una rassegna delle uscite metal di dicembre, la band metalcore Hollow Front ha pubblicato il nuovo full-length 'No Love Without Despair'. Non è stata trovata una conferma diretta tramite comunicato ufficiale di etichetta o band, quindi il dettaglio resta da verificare con fonte primaria."
+      "brief": "Cannibal Corpse ha annunciato un tour europeo per l'autunno 2027 insieme a Deicide e Kataklysm. Tra le date comunicate figura anche l'Italia, con un concerto il 25 settembre 2027 all'Alcatraz di Milano. I biglietti sono in vendita dal 14 dicembre 2026."
     },
     {
-      "titolo": "Currents pubblicano il video del singolo 'Lost'",
-      "fonte": "Metal Injection",
+      "titolo": "I Knife pubblicano il nuovo album \"Into Your Nightmare\"",
+      "fonte": "Napalm Records / Metal Temple",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-05",
-      "brief": "La band metalcore statunitense Currents (Connecticut) ha pubblicato il video ufficiale del nuovo singolo 'Lost', anticipazione del prossimo album 'Our Fates Lie in Tandem'. Al momento le fonti non riportano una data di uscita certa e confermata per il disco."
+      "data_fatto": "2026-12-18",
+      "brief": "La band tedesca Knife ha pubblicato il 18 dicembre 2026 il suo terzo album in studio, \"Into Your Nightmare\", tramite Napalm Records. Il disco segue \"Heaven Into Dust\" del 2023 ed è descritto dall'etichetta come il lavoro più pesante e oscuro della band finora."
+    },
+    {
+      "titolo": "The Erinyes pubblicano il secondo album \"Hide and Seek\"",
+      "fonte": "Metal Insider (etichetta Frontiers Records)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-18",
+      "brief": "Il trio symphonic metal The Erinyes, con membri provenienti da Elyose, Semblant e Alterium, ha pubblicato il secondo album \"Hide and Seek\" per l'etichetta Frontiers Records nella settimana del 18 dicembre 2026."
+    },
+    {
+      "titolo": "In arrivo \"Wild Hunt\", nuovo album folk metal dei Manntra",
+      "fonte": "Loudwire (calendario uscite)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-25",
+      "brief": "La band folk metal Manntra pubblicherà il nuovo album \"Wild Hunt\" il 25 dicembre 2026 tramite Napalm Records, secondo il calendario delle uscite discografiche compilato da Loudwire."
+    },
+    {
+      "titolo": "Underoath annunciano il tour europeo primavera 2027 con Saosin: tappa a Milano",
+      "fonte": "Blabbermouth.net / Melodic Magazine",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-16",
+      "brief": "I metalcore Underoath hanno annunciato un tour europeo per la primavera 2027 con il supporto di Saosin e I Promised The World. Tra le date è confermata anche una tappa italiana, il 17 aprile 2027 all'Alcatraz di Milano."
+    },
+    {
+      "titolo": "Death Angel: il cantante Mark Osegueda spinge per un nuovo album in studio",
+      "fonte": "Blabbermouth.net",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-11",
+      "brief": "In una dichiarazione riportata da Blabbermouth l'11 dicembre 2026, il cantante dei Death Angel Mark Osegueda ha detto che è ormai tempo di pubblicare un nuovo album in studio della band. Si tratta per ora solo di un desiderio espresso dal frontman, non di un annuncio ufficiale di nuova musica."
     }
   ]
 }

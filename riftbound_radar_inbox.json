@@ -1,53 +1,53 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-20",
   "notizie": [
     {
-      "titolo": "Riftbound Organized Play annuncia novità sul Premier Play 2027",
-      "fonte": "Riftbound Organized Play (account X ufficiale), confermato da Star City Games e playriftbound.com",
+      "titolo": "Kennen vince il North America Regional Championship di Las Vegas",
+      "fonte": "playriftbound.com (comunicato ufficiale Riot, \"Best-Ofs for the North American Championship\") e Shonen TCG",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-16",
-      "brief": "Riot/Riftbound Organized Play ha annunciato che negli eventi Premier del 2027 i side event \"Premium\" diventeranno gratuiti; chi aveva già acquistato il relativo pass riceverà un rimborso a gennaio. Sono state comunicate anche le prime date di vendita dei pass 2027 e un test di premi \"Prize Wall\" con Leggendari placcati casuali e sigillati alle tappe Regional di Madrid e Philadelphia.",
-      "rilevanza": "Cambia concretamente il costo di partecipazione ai tornei ufficiali 2027 e introduce per la prima volta un meccanismo di premio a sorpresa, un dettaglio che interessa sia i giocatori competitivi sia i collezionisti attenti al valore dei premi fisici."
-    },
-    {
-      "titolo": "A Turtle vince il Campionato Regionale Nord Americano con Kennen",
-      "fonte": "Shonen TCG; riftbound.gg; recap ufficiale Riftbound (\"Best-Ofs\" del Campionato Nord Americano)",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-13",
-      "brief": "Al Campionato Regionale Nord Americano, disputato dall'11 al 13 dicembre 2026 a Las Vegas nell'ambito del Convergence Fest, il giocatore noto come \"A Turtle\" ha vinto il titolo con un mazzo basato sulla Leggenda Kennen, battendo Collin K per 2-1 in finale. Riot ha pubblicato un recap ufficiale dei migliori mazzi del torneo attorno al 17 dicembre, non consultabile integralmente in questa ricerca.",
-      "rilevanza": "Conferma Kennen tra le Leggende più competitive del momento in formato Standard: un'informazione diretta per chi costruisce mazzi torneo o segue la scena pro di Riftbound."
+      "brief": "Il North America Regional Championship si è tenuto a Las Vegas dall'11 al 13 dicembre nell'ambito del Convergence Fest. Il giocatore noto come \"A Turtle\", con un mazzo basato su Kennen, ha sconfitto Collin K per 2-1 in finale, aggiudicandosi il titolo e 10.000 dollari di montepremi. Il numero esatto di partecipanti varia tra le fonti (tra circa 373 e 396 a seconda del sito), dettaglio non confermato in modo univoco.",
+      "rilevanza": "Conferma Kennen come legend di punta nel meta competitivo attuale e definisce gli ultimi qualificati al World Showcase di Shanghai: utile per chi segue la scena agonistica e vuole orientare le proprie scelte di mazzo."
     },
     {
-      "titolo": "Al via la preview season di Riftbound: Legacy, uscita fissata al 29 gennaio 2027",
-      "fonte": "playriftbound.com (Riftbound Organized Play, articolo \"Legacy Preview Season\")",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Riot ha pubblicato il calendario ufficiale delle anteprime per Riftbound: Legacy, la sesta espansione: le rivelazioni, iniziate il 13 dicembre al Convergence Fest, proseguiranno a ritmo pieno dal 4 gennaio 2027. L'uscita mondiale del set è fissata al 29 gennaio 2027, con eventi Pre-Rift dal 22 al 28 gennaio.",
-      "rilevanza": "Dà a giocatori e collezionisti una tempistica chiara per organizzare preordini ed eventi di lancio del prossimo set, oltre a far ripartire il ciclo di hype sulle nuove carte."
-    },
-    {
-      "titolo": "Svelato Piltovan Demolisher: nuovo tipo di carta \"Gear Unit\" e possibile record di costo",
-      "fonte": "Shonen TCG; Cardgamer.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Tra le carte di Legacy mostrate al Convergence Fest, Piltovan Demolisher introdurrebbe un nuovo tipo di carta, \"Gear Unit\", con un costo di 13 energia: se confermato, sarebbe il costo più alto mai visto su una carta di Riftbound (il precedente record era 12). Il dettaglio non risulta ancora confermato sui canali ufficiali Riot consultati in questa ricerca.",
-      "rilevanza": "Un nuovo tipo di carta e un possibile costo record suggeriscono l'arrivo di dinamiche inedite (es. deck orientati al controllo o al \"ramp\"), un tema seguito da vicino da chi analizza il design delle carte in vista del set 6."
-    },
-    {
-      "titolo": "Legacy: confermate finora le Leggende Lux e Singed",
-      "fonte": "Shonen TCG; riftbound.gg",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-13",
-      "brief": "Tra le anteprime di Legacy risultano confermate come Leggende giocabili Lux e Singed (quest'ultimo finora visto solo in variante alternate-art), su un totale previsto di 12 Leggende per il set. Le fonti consultate non concordano sul numero esatto di carte totali del set (239 secondo una fonte, 346 secondo un'altra), quindi questo dato resta da verificare.",
-      "rilevanza": "Sapere quali Leggende arriveranno orienta le scelte di preordine e le aspettative di valore sulle nuove carte rare per i collezionisti."
-    },
-    {
-      "titolo": "La ban list di fine novembre continua a pesare sul meta competitivo attuale",
-      "fonte": "playriftbound.com (annuncio ufficiale \"Radiance Ban List Updates\"); cardgamer.com; riftbound.gg",
+      "titolo": "Ban list di Radiance aggiornata: fuori otto carte (tra cui Riven) e due campi di battaglia",
+      "fonte": "playriftbound.com (comunicato ufficiale Riot, \"Radiance Ban List Updates\"), confermato da Cardgamer e riftbound.gg",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "brief": "Dal 23 novembre 2026 sono ufficialmente banditi nei formati Standard e 2v2 dieci tra carte e campi di battaglia, incluse Riven - Broken Blade e Zhonya's Hourglass. Il cambiamento ha contribuito a ridisegnare il meta visto poi in campo al Campionato di Las Vegas di dicembre, dove Nasus, Kennen e Fiora risultavano tra i mazzi con le percentuali di vittoria più alte secondo le analisi disponibili.",
-      "rilevanza": "Spiega il contesto dietro i risultati dei tornei di dicembre (incluso il torneo vinto con Kennen): un elemento utile per chi vuole capire le scelte di deck-building attualmente premianti."
+      "brief": "Dal 23 novembre è in vigore per Standard e 2v2 Constructed un nuovo giro di ban che colpisce, tra le altre, Riven - Broken Blade, Zhonya's Hourglass, Nocturne - Horrifying, Rhasa the Sunderer e Brynhir Thundersong. Le fonti secondarie concordano su un totale di circa otto carte più due campi di battaglia, ma i conteggi esatti variano leggermente da sito a sito; una fonte indica come causa la presenza di Riven nel 43% dei mazzi registrati al Regional Championship europeo, dettaglio però non confermato dalla fonte ufficiale Riot. L'aggiornamento non si applica ai circuiti coreano e cinese tradizionale.",
+      "rilevanza": "Cambia in modo sostanziale il meta competitivo corrente: chi gioca o colleziona deve verificare la legalità delle proprie carte prima dei prossimi tornei Standard e 2v2."
+    },
+    {
+      "titolo": "Svelato Singed come nuovo Legend del sesto set, Riftbound: Legacy",
+      "fonte": "riftbound.gg e Shonen TCG (siti fan/specializzati, non canali ufficiali Riot)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-13",
+      "brief": "Durante il Convergence Fest di Las Vegas Riot ha aperto la stagione di anteprime del sesto set, Riftbound: Legacy, mostrando Singed, Mad Chemist come nuovo Legend (domini Fury/Mind). Le anteprime proseguiranno fino a gennaio 2027. Le fonti non concordano sul numero totale di Legend e carte finora rivelate (c'è chi parla di 2 Legend su 12 e chi ne elenca già otto diversi), quindi questi numeri vanno considerati provvisori e non ufficialmente certificati.",
+      "rilevanza": "Prima informazione concreta sui contenuti del prossimo set, utile per chi pianifica acquisti o costruzione di mazzi in vista del lancio di gennaio."
+    },
+    {
+      "titolo": "Legacy uscirà il 29 gennaio 2027, una settimana dopo il World Showcase di Shanghai",
+      "fonte": "playriftbound.com (pagina ufficiale \"Riftbound World Showcase\") e Shonen TCG",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-13",
+      "brief": "La pagina ufficiale di Riftbound conferma che il World Showcase si terrà a Shanghai il 22-23 gennaio 2027, con un montepremi complessivo che fonti secondarie indicano in 100.000 dollari; i giocatori qualificati (top 8 di ogni Regional Championship 2026) dovranno presentare tre mazzi Constructed senza domini sovrapposti e potranno usare carte del set Legacy, che uscirà ufficialmente solo il 29 gennaio, una settimana dopo l'evento. Non è chiaro dalle fonti consultate se il World Showcase coincida con il \"World Championship\" citato nella roadmap 2027 di Riot o sia un evento distinto: punto non confermato.",
+      "rilevanza": "Rilevante per i giocatori competitivi qualificati tramite i Regional Championship 2026 e per chi vuole seguire l'evento che incoronerà il primo campione mondiale di Riftbound."
+    },
+    {
+      "titolo": "Report meta comunitario del 17 dicembre: quali legend scegliere nei tornei regionali del weekend",
+      "fonte": "riftbound.gg (sito fan della rete DotGG)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-17",
+      "brief": "Il report \"Best Decks for Radiance\" pubblicato il 17 dicembre su riftbound.gg consiglia, per i tornei regionali del weekend (come lo Showdown in Brasile e un evento in Messico il 19 dicembre), di scegliere legend provenienti dai set Unleashed, Vendetta o Radiance. Le classifiche dettagliate dei mazzi sono riservate agli abbonati premium del sito e non sono quindi verificabili nel dettaglio in questa ricerca.",
+      "rilevanza": "Indicazione utile ma non ufficiale sulle tendenze del meta percepite dalla community in vista dei tornei regionali di fine dicembre; va trattata come opinione di un singolo sito, non come dato certificato da Riot."
+    },
+    {
+      "titolo": "Gift of the Rift Bundle: il primo prodotto per l'anniversario di Riftbound, disponibile dal 4 dicembre",
+      "fonte": "TCG Rumors e TCG Sealed Alerts (siti fan/specializzati)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Il bundle \"Gift of the Rift\", uscito il 4 dicembre, riunisce contenuti dei cinque set pubblicati da Riot nel 2026 insieme ad accessori e a una carta promo esclusiva: un'Akali alt-art nella versione inglese e un Kennen alt-art in quella cinese. Le fonti non concordano sul prezzo esatto (109 o 110 dollari), dettaglio non confermato da un comunicato ufficiale Riot reperito in questa ricerca.",
+      "rilevanza": "Prodotto rilevante per i collezionisti che vogliono recuperare in un unico box le carte delle uscite 2026, ma prezzo e composizione esatta andrebbero verificati sul canale ufficiale Riot prima dell'acquisto."
     }
   ]
 }

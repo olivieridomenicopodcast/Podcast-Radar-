@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-20",
   "citta": "Pesaro",
-  "fonte": "Sintesi da iLMeteo.it, Meteo.it, 3BMeteo, TempoItalia e bollettino regionale Marche (meteo.regione.marche.it / allertameteo.regione.marche.it), oltre al bollettino nazionale Protezione Civile del 19/12/2026. Le fonti divergono soprattutto per il 19 dicembre: un bollettino citava min 5°C/max 11°C con pioggia sparsa, mentre TempoItalia indicava 12-15°C nuvoloso; è stato adottato un valore intermedio. Per il 20 e 21 dicembre le fonti (Meteo.it, iLMeteo.it, TempoItalia) sono abbastanza concordi, con lieve divergenza sulle massime (15-17°C il 20, 12-14°C il 21); anche qui si è fatta una media. Dati di vento solo parzialmente disponibili (3BMeteo indicava vento da sud 9-16 km/h nei giorni precedenti; Meteo.it segnalava vento forte per il 20 dicembre).",
+  "fonte": "Sintesi da iLMeteo.it, Meteo.it, 3BMeteo, TempoItalia, DayItalianews (ripresa iLMeteo) e Sicilianews24 (bollettino nazionale regione-per-regione), con tentativo di verifica diretta su meteo.regione.marche.it e allertameteo.regione.marche.it per il bollettino e le allerte della Protezione Civile Marche; questi due siti regionali non erano raggiungibili direttamente dalla sessione per restrizioni di rete, quindi i dati su eventuali allerte si basano sugli articoli di cronaca meteo che li citano. Per il 20/12 i valori puntuali (6°C/11°C, nuvoloso con piogge sparse, vento da sud) provengono da un bollettino regione-per-regione pubblicato in data odierna; si segnala che una stima diffusa il giorno precedente indicava per il 20/12 valori più alti (11-16°C), poi rivisti al ribasso nelle previsioni più aggiornate, adottate qui. Per il 21/12 e 22/12 non è stato possibile reperire un bollettino puntuale per la sola città di Pesaro: le fonti concordano su un nuovo peggioramento con piogge e vento in rinforzo a cavallo tra il 21 e il 22/12 (terza perturbazione atlantica / nuovo ciclone in arrivo dal 22/12, con accumuli stimati 15-30 mm/24h sul versante adriatico secondo iLMeteo/DayItalianews e TempoItalia), ma divergono sull'intensità attesa esattamente sulla costa (un'analisi di MeteoLive ipotizza che la fascia costiera adriatica tra Romagna, Marche e Puglia possa restare relativamente più asciutta rispetto all'entroterra, dove l'aria umida scaricherebbe prima). Le temperature per 21/12 e 22/12 sono quindi una stima intermedia coerente con la tendenza generale indicata per il medio Adriatico, in assenza di un valore puntuale certificato per Pesaro. Nessuna allerta della Protezione Civile Marche risulta formalmente attiva per queste tre date nelle fonti raggiunte al momento della ricerca (le ultime allerte reperite, di livello arancione per vento, risalgono a metà/fine novembre 2026); si raccomanda comunque la verifica diretta su allertameteo.regione.marche.it data l'instabilità in arrivo.",
   "previsioni": [
     {
-      "data": "2026-12-19",
-      "temp_min_c": 8,
-      "temp_max_c": 13,
-      "condizioni": "Cielo nuvoloso o molto nuvoloso, con piogge deboli e sparse, più probabili nel pomeriggio; sulla costa alternanza di nubi e schiarite",
-      "vento": "Debole/moderato da sud-ovest, 9-16 km/h circa",
-      "allerta": "Non risulta nessuna allerta attiva della Protezione Civile Marche per questa data in base alle ricerche effettuate (il bollettino nazionale del 19/12 segnala allerta gialla in altre 9 regioni italiane, ma le Marche non sono incluse)"
-    },
-    {
       "data": "2026-12-20",
-      "temp_min_c": 11,
-      "temp_max_c": 16,
-      "condizioni": "Cielo molto nuvoloso con nubi e piovaschi (precipitazioni deboli, circa 1-2 mm)",
-      "vento": "Vento in rinforzo, teso/forte (fonti indicano raffiche sostenute); direzione prevalente da sud/sud-ovest",
-      "allerta": "Non risulta nessuna allerta attiva della Protezione Civile Marche per questa data in base alle ricerche effettuate"
+      "temp_min_c": 6,
+      "temp_max_c": 11,
+      "condizioni": "Cielo nuvoloso con piogge sparse, più probabili nelle zone interne e settentrionali della regione; sulla costa (Pesaro) alternanza di brevi piovaschi deboli (accumuli attorno a 0,2-0,4 mm) e pause asciutte, mare mosso",
+      "vento": "Moderato da sud-sudest al mattino, tendente a rinforzare e a disporsi da sud nel pomeriggio",
+      "allerta": "Non risulta nessuna allerta attiva della Protezione Civile Marche per questa data in base alle fonti consultate"
     },
     {
       "data": "2026-12-21",
-      "temp_min_c": 9,
-      "temp_max_c": 13,
-      "condizioni": "Cielo nuvoloso, in attenuazione delle precipitazioni rispetto al giorno precedente",
-      "vento": "Moderato, in attenuazione rispetto al giorno precedente, direzione variabile da nord-ovest",
-      "allerta": "Non risulta nessuna allerta attiva della Protezione Civile Marche per questa data in base alle ricerche effettuate"
+      "temp_min_c": 7,
+      "temp_max_c": 12,
+      "condizioni": "Cielo nuvoloso con schiarite; fase intermedia tra due perturbazioni, con possibilità di deboli piogge o rovesci sparsi soprattutto nella seconda parte della giornata",
+      "vento": "Moderato a tratti teso, da sud/sud-sudest, in rinforzo verso sera in vista del peggioramento successivo",
+      "allerta": "Nessuna allerta ufficiale della Protezione Civile Marche rilevata per questa data; i bollettini segnalano però una tendenza a nuove perturbazioni in arrivo entro il 22/12"
+    },
+    {
+      "data": "2026-12-22",
+      "temp_min_c": 7,
+      "temp_max_c": 11,
+      "condizioni": "Peggioramento con arrivo di una nuova perturbazione atlantica/bassa pressione; cielo molto nuvoloso o coperto con piogge, localmente anche moderate, estese anche al versante adriatico (Pesaro compresa), sebbene con minore intensità rispetto all'entroterra secondo alcune fonti",
+      "vento": "In rinforzo, da moderato a teso/forte da sud-sudest, possibile mare mosso o molto mosso con mareggiate lungo la costa",
+      "allerta": "Nessuna allerta della Protezione Civile Marche formalmente rilevata nelle fonti al momento della ricerca, ma le previsioni indicano una fase di maltempo in intensificazione: si consiglia di verificare gli aggiornamenti su allertameteo.regione.marche.it in prossimità della data"
     }
   ]
 }

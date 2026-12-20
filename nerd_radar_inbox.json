@@ -1,60 +1,60 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-20",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026: GTA 6 trionfa, raffica di reveal",
-      "fonte": "Videogameschronicle, Kotaku, Dexerto, Game Informer, dotesports",
+      "titolo": "2K annuncia il remake di BioShock e il nuovo capitolo Memento Mori",
+      "fonte": "The Game Awards 2026 / copertura stampa (Insider Gaming, GamesBeat, Gematsu, Geekculture)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-10",
-      "brief": "Alla cerimonia del 10 dicembre al Peacock Theater di Los Angeles, condotta da Geoff Keighley, GTA 6 di Rockstar ha vinto Game of the Year e diversi altri premi. Tra gli annunci principali: The Duskbloods di FromSoftware (esclusiva Nintendo Switch 2, 18 marzo 2027), il trailer di Star Wars: Knights of the Old Republic Remake e la rivelazione di BioShock Memento Mori da parte di 2K.",
-      "tipo": "evento di settore / annunci multipli videogiochi"
-    },
-    {
-      "titolo": "Nintendo annuncia un Direct dedicato a Metroid Ravenous",
-      "fonte": "Multiplayer.it, Nintendo Everything, Keengamer, 9to5toys",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-15",
-      "brief": "Nintendo ha comunicato un Nintendo Direct interamente dedicato a Metroid Ravenous, in programma il 7 gennaio 2027 alle ore 15, della durata di circa 15 minuti, trasmesso su YouTube e sull'app Nintendo Today!. Il gioco, un nuovo capitolo 2D della serie rivelato a settembre 2026, uscirà in esclusiva su Switch 2 il 28 gennaio 2027.",
-      "tipo": "annuncio videogiochi / evento"
-    },
-    {
-      "titolo": "Capcom trasmette uno speciale su Mega Man per il 40° anniversario",
-      "fonte": "Techloy (aggregatore di notizie gaming)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-16",
-      "brief": "Secondo una fonte aggregatrice, Capcom ha tenuto il 16 dicembre una trasmissione incentrata su Mega Man: Dual Override e sui piani legati al 40° anniversario del franchise. Non è stata trovata conferma diretta su un comunicato ufficiale Capcom né dettagli completi sui contenuti mostrati, quindi il dato va verificato sui canali ufficiali dell'azienda.",
+      "brief": "Durante The Game Awards 2026, 2K ha rivelato un remake costruito da zero di BioShock (2007), con uscita prevista per l'inizio del 2028 su PS5, Xbox Series X|S e PC. È stato annunciato anche un nuovo capitolo della serie, BioShock: Memento Mori, sviluppato dallo studio Lightkeeper (ex Cloud Chamber), senza ancora una data di uscita.",
       "tipo": "annuncio videogiochi"
     },
     {
-      "titolo": "Rockstar pubblica un nuovo aggiornamento per GTA 6",
-      "fonte": "TweakTown, Xboxygen",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Rockstar Games ha rilasciato un aggiornamento per GTA 6 su PS5 e Xbox Series X|S che corregge tre missioni con blocchi di progressione, migliora il salvataggio automatico e interviene su elementi grafici, livelli di ricercato e interazioni sulla mappa.",
-      "tipo": "aggiornamento post-lancio videogiochi"
+      "titolo": "Crystal Dynamics annuncia The Lord of the Rings: Legolas",
+      "fonte": "The Game Awards 2026 / copertura stampa (Gematsu, TechRadar, Shacknews)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-10",
+      "brief": "Lo studio di Tomb Raider, Crystal Dynamics, ha svelato The Lord of the Rings: Legolas, un gioco action-adventure in terza persona ambientato nella Terra di Mezzo che racconta le origini dell'elfo prima della Compagnia dell'Anello. Il gioco è sviluppato insieme a Middle-earth Enterprises; non sono ancora state comunicate data di uscita o piattaforme.",
+      "tipo": "annuncio videogiochi"
     },
     {
-      "titolo": "Chaosium cancella il gioco da tavolo legato a un designer coinvolto in reati sessuali",
-      "fonte": "Wargamer (riassunto notizie dicembre 2026)",
+      "titolo": "Svelato Tomb Raider: Legacy of Atlantis, in uscita nell'estate 2027",
+      "fonte": "The Game Awards 2026 / copertura stampa (Multiplayer.it, Everyeye)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "Sempre ai The Game Awards 2026 è stato mostrato un trailer di Tomb Raider: Legacy of Atlantis, nuovo capitolo della serie con uscita annunciata per l'estate 2027. I dettagli su piattaforme e gameplay restano limitati a quanto mostrato nel trailer di reveal.",
+      "tipo": "annuncio videogiochi"
+    },
+    {
+      "titolo": "Humankind II: confermata la data di uscita al 16 marzo 2027",
+      "fonte": "The Game Awards 2026 / copertura stampa (Techprincess, Multiplayer.it)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "Ai The Game Awards 2026 è stato mostrato un nuovo trailer di Humankind II, strategico 4X sequel di Humankind, con conferma della data di uscita fissata al 16 marzo 2027.",
+      "tipo": "annuncio videogiochi"
+    },
+    {
+      "titolo": "Square Enix lancia in Giappone Dragon Quest Monster Shogi: Let's Catch Monsters",
+      "fonte": "Siliconera / Gamer.ne.jp",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-18",
+      "brief": "Square Enix ha messo in vendita in Giappone Dragon Quest Monster Shogi: Let's Catch Monsters, una versione semplificata di shogi pensata per i più piccoli, con tavoliere ridotto a griglia 3x4 e pezzi ispirati ai mostri della serie Dragon Quest. Il prezzo al lancio è di 2.420 yen; al momento non è stata annunciata una distribuzione fuori dal Giappone.",
+      "tipo": "gioco da tavolo"
+    },
+    {
+      "titolo": "Assassin's Creed: Animus, il gioco da tavolo di Mantic Games, arriva in negozio",
+      "fonte": "ICv2",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-11",
-      "brief": "Chaosium ha annunciato la cancellazione definitiva di un gioco da tavolo ambientato nell'universo Cthulhu dopo che è emerso il coinvolgimento del designer in reati sessuali. L'editore ha promesso il rimborso del 100% a tutti i sostenitori della campagna di crowdfunding.",
-      "tipo": "gioco da tavolo / cancellazione"
+      "brief": "Mantic Games, in collaborazione con Ubisoft, ha portato in distribuzione retail Assassin's Creed: Animus, gioco da tavolo per 2-4 giocatori nato da una campagna Kickstarter, con personaggi storici della saga come Altair, Ezio, Connor ed Eivor. Alcune fonti riportano tempistiche di spedizione ai backer leggermente diverse (tra ottobre e dicembre 2026), quindi la data esatta di arrivo nei negozi non è del tutto uniforme tra le fonti.",
+      "tipo": "gioco da tavolo"
     },
     {
-      "titolo": "Annunciata Arkham Horror: The Card Game – Digital Edition",
-      "fonte": "Gamespress (comunicato stampa), Wargamer",
+      "titolo": "Milan Games Week & Cartoomics annuncia le date dell'edizione 2027",
+      "fonte": "Il Sole 24 Ore",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Secret Plan e Tree Fort Games, in collaborazione con Fantasy Flight Games, hanno annunciato una versione digitale cooperativa di Arkham Horror: The Card Game, il noto gioco di carte horror cosmico da tavolo. L'uscita è prevista per il prossimo anno.",
-      "tipo": "gioco da tavolo (adattamento digitale)"
-    },
-    {
-      "titolo": "Lucca Comics & Games: confermate le date dell'edizione 2027",
-      "fonte": "Sena News",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-02",
-      "brief": "In chiusura della 60esima edizione 'Diamond', gli organizzatori di Lucca Comics & Games hanno confermato che l'edizione 2027 si terrà dal 28 ottobre al 1° novembre 2027. La fonte riporta anche l'apertura del nuovo Museo Internazionale del Fumetto, ma i dati sui visitatori dell'edizione 2026 sono discordanti tra le diverse pagine della stessa fonte (si legge sia 800.000 sia 345.000), quindi vanno considerati non verificati.",
+      "data_fatto": "2026-11-29",
+      "brief": "Dopo la chiusura dell'edizione 2026 (27-29 novembre, oltre 130.000 visitatori a Fiera Milano Rho), gli organizzatori hanno confermato che Milan Games Week & Cartoomics tornerà dal 26 al 28 novembre 2027, sempre a Fiera Milano.",
       "tipo": "fiera di settore"
     }
   ]

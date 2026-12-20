@@ -1,28 +1,28 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-20",
   "notizie": [
     {
       "titolo": "Zerocalcare interviene sul 'patentino antifascista' a Più Libri Più Liberi",
-      "fonte": "L'Espresso; Editoriale Domani",
+      "fonte": "L'Espresso; Editoriale Domani; Libero Quotidiano",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-08",
-      "brief": "Il fumettista e content creator Zerocalcare ha tenuto un monologo all'Auditorium della fiera romana Più Libri Più Liberi, intervenendo sul cosiddetto 'patentino antifascista' evocato da parte della politica e della stampa, in appoggio a un appello di alcuni editori. L'intervento è stato ripreso da L'Espresso; in un'intervista collegata a Editoriale Domani l'autore ha dichiarato di non riuscire più a 'fare da megafono' a istanze collettive come un tempo.",
+      "brief": "Il fumettista e content creator Zerocalcare ha tenuto un monologo all'Auditorium della fiera romana Più Libri Più Liberi (Nuvola dell'Eur, 4-8 dicembre), davanti a una sala piena, intervenendo sul cosiddetto 'patentino antifascista' legato al ritiro, da parte dell'Associazione Italiana Editori, di un impegno pubblico contro il fascismo nei contratti della fiera. Ha chiesto all'AIE di chiarire l'accaduto e di trovare una soluzione per le prossime edizioni.",
       "rilevanza": "Zerocalcare è una delle figure più seguite della cultura fumettistica e pop italiana (fumetti, podcast, serie Netflix); le sue dichiarazioni pubbliche generano sempre ampio dibattito nella community nerd e fumettistica italiana."
     },
     {
-      "titolo": "Lucca Comics & Games conferma le date dell'edizione 2027 dopo il record della Diamond Edition",
-      "fonte": "Senal News",
+      "titolo": "Pera Toons tra gli ospiti di Più Libri Più Liberi con 'Missione risata'",
+      "fonte": "Programma ufficiale della fiera Più Libri Più Liberi; Libreriamo; IBS",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-02",
-      "brief": "Alla chiusura della 60ª edizione ('Diamond Edition') di Lucca Comics & Games, che ha registrato circa 800.000 visitatori, gli organizzatori hanno annunciato che l'edizione 2027 si terrà dal 28 ottobre al 1° novembre.",
-      "rilevanza": "Lucca Comics & Games è l'evento di riferimento per creator, editori e community italiane di fumetti, manga, giochi da tavolo e videogiochi: la conferma delle date 2027 è un'informazione che riguarda direttamente la programmazione dei content creator nerd italiani per il prossimo anno."
+      "data_fatto": "2026-12-04",
+      "brief": "Il fumettista e youtuber Alessandro Perugini, in arte Pera Toons, è stato tra gli ospiti annunciati nel programma di Più Libri Più Liberi (Roma, Nuvola dell'Eur, 4-8 dicembre), per presentare il suo libro 'Missione risata' (Tunué), nuovo capitolo delle sue storie a base di freddure e giochi linguistici nate sui social e diventate un caso editoriale.",
+      "rilevanza": "Pera Toons rappresenta l'incrocio tra fumetto, YouTube e social, un modello di content creation nerd molto seguito dal pubblico più giovane in Italia; la sua presenza in una fiera editoriale nazionale conferma il peso culturale raggiunto dai creator di origine web nel settore fumetti."
     },
     {
       "titolo": "The Game Awards 2026: GTA VI Gioco dell'Anno, iShowSpeed 'Content Creator of the Year'",
       "fonte": "Multiplayer.it; Tom's Hardware Italia; Hypebeast Italia",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-10",
-      "brief": "Ai The Game Awards 2026 (Peacock Theater, Los Angeles) GTA VI di Rockstar Games ha vinto il premio Gioco dell'Anno, mentre iShowSpeed ha vinto il premio 'Content Creator of the Year' battendo altri candidati internazionali. L'evento è stato trasmesso in diretta gratuita su YouTube, Twitch e Kick, con co-streaming ufficiali consentiti, ed è stato seguito e commentato in diretta dalle principali testate italiane di settore.",
+      "brief": "Ai The Game Awards 2026 (Peacock Theater, Los Angeles) GTA VI di Rockstar Games ha vinto il premio Gioco dell'Anno, mentre iShowSpeed ha vinto il premio 'Content Creator of the Year' battendo altri candidati internazionali. L'evento, con circa 205 milioni di spettatori complessivi, è stato trasmesso in diretta gratuita su YouTube, Twitch e Kick, con co-streaming ufficiali consentiti, ed è stato seguito e commentato in diretta dalle principali testate italiane di settore.",
       "rilevanza": "È l'evento più seguito dell'anno dalla community videoludica mondiale e italiana; la categoria dedicata ai content creator e la possibilità di co-streaming lo rendono un momento centrale anche per i creator italiani che coprono il settore gaming."
     },
     {
@@ -32,6 +32,14 @@
       "data_fatto": "2026-12-08",
       "brief": "Twitch ha rilasciato il suo riepilogo annuale 'Recap 2026' (nelle versioni Viewer, Streamer e Community), con GTA VI tra i contenuti più in evidenza della piattaforma nel corso dell'anno.",
       "rilevanza": "Il Recap è uno strumento molto condiviso ogni dicembre anche dagli streamer e dagli spettatori italiani sui social, ed è spesso usato dai content creator per raccontare la propria crescita annuale sulla piattaforma."
+    },
+    {
+      "titolo": "Lucca Comics & Games conferma le date dell'edizione 2027 dopo il record della Diamond Edition",
+      "fonte": "Senal News",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-02",
+      "brief": "Alla chiusura della 60ª edizione ('Diamond Edition') di Lucca Comics & Games, che ha registrato circa 800.000 visitatori, gli organizzatori hanno annunciato che l'edizione 2027 si terrà dal 28 ottobre al 1° novembre.",
+      "rilevanza": "Lucca Comics & Games è l'evento di riferimento per creator, editori e community italiane di fumetti, manga, giochi da tavolo e videogiochi: la conferma delle date 2027 è un'informazione che riguarda direttamente la programmazione dei content creator nerd italiani per il prossimo anno."
     },
     {
       "titolo": "Kurolily, streamer italiana, racconta a Forbes Italia il rapporto tra AI e community nel gaming",
