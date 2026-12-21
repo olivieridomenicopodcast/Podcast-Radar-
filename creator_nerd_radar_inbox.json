@@ -1,45 +1,37 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-21",
   "notizie": [
     {
-      "titolo": "Zerocalcare interviene sul 'patentino antifascista' a Più Libri Più Liberi",
-      "fonte": "L'Espresso; Editoriale Domani",
+      "titolo": "Zerocalcare interviene a Più Libri Più Liberi sulla polemica del \"patentino antifascista\"",
+      "fonte": "L'Espresso (lespresso.it)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-08",
+      "brief": "Il fumettista e content creator Zerocalcare è intervenuto all'ultima giornata della fiera romana del libro \"Più Libri Più Liberi\" (8 dicembre 2026), affrontando la polemica sul cosiddetto \"patentino antifascista\" e rivolgendo un appello agli editori. Notizia di qualche giorno fuori dalla finestra stretta di 48 ore, inclusa ampliando a tutto dicembre 2026.",
+      "rilevanza": "Zerocalcare è uno dei fumettisti/content creator italiani più seguiti e influenti nella cultura pop e fumettistica; i suoi interventi pubblici generano sempre ampio dibattito nella community italiana di fumetti e cultura nerd."
+    },
+    {
+      "titolo": "\"A Ondate\", il film d'animazione legato a Zerocalcare, arriva su Netflix",
+      "fonte": "about.netflix.com; eroicafenice.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-11",
+      "brief": "Il film d'animazione \"A Ondate\" (tratto dal fumetto di AJ Dungo, con il coinvolgimento di Zerocalcare), anticipato il 5 dicembre a \"Più Libri Più Liberi\", è disponibile su Netflix dall'11 dicembre 2026 in quasi tutti i paesi. Notizia di qualche giorno fuori dalla finestra stretta, inclusa ampliando a tutto dicembre 2026.",
+      "rilevanza": "Conferma il peso crescente dei fumettisti/content creator italiani nell'industria dell'animazione globale e l'interesse della community fumetti/manga italiana per i progetti Netflix legati a nomi noti come Zerocalcare."
+    },
+    {
+      "titolo": "Gskianto, maratona streaming no-stop su Twitch tra le più lunghe della community italiana",
+      "fonte": "Streamscharts.com; Twitchmetrics.net; newsletter \"zio\" (Substack, Vincenzo Marino)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-21",
+      "brief": "Il canale Twitch dello streamer italiano Gskianto (oltre 1 milione di follower, Twitch Partner, Just Chatting) risulta aver trasmesso oltre 700 ore negli ultimi 30 giorni secondo Streamscharts, segno di una maratona live quasi ininterrotta in corso da settimane; una precedente maratona dello stesso creator con MatteoHS era durata 33 giorni consecutivi. Solo fonti aggregatrici/statistiche più una newsletter indipendente, nessuna conferma di data esatta di inizio/fine da testate giornalistiche: dato da verificare direttamente sul canale.",
+      "rilevanza": "Le maratone streaming no-stop sono un fenomeno ricorrente e dibattuto nella community italiana di Twitch, al centro di discussioni su salute mentale dei creator, engagement e modelli di crescita dei canali."
+    },
+    {
+      "titolo": "Andrea Galeazzi pubblica la sua guida ai gadget nerd e geek per Natale 2026",
+      "fonte": "andreagaleazzi.com",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Il fumettista e content creator Zerocalcare ha tenuto un monologo all'Auditorium della fiera romana Più Libri Più Liberi, intervenendo sul cosiddetto 'patentino antifascista' evocato da parte della politica e della stampa, in appoggio a un appello di alcuni editori. L'intervento è stato ripreso da L'Espresso; in un'intervista collegata a Editoriale Domani l'autore ha dichiarato di non riuscire più a 'fare da megafono' a istanze collettive come un tempo.",
-      "rilevanza": "Zerocalcare è una delle figure più seguite della cultura fumettistica e pop italiana (fumetti, podcast, serie Netflix); le sue dichiarazioni pubbliche generano sempre ampio dibattito nella community nerd e fumettistica italiana."
-    },
-    {
-      "titolo": "Lucca Comics & Games conferma le date dell'edizione 2027 dopo il record della Diamond Edition",
-      "fonte": "Senal News",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-02",
-      "brief": "Alla chiusura della 60ª edizione ('Diamond Edition') di Lucca Comics & Games, che ha registrato circa 800.000 visitatori, gli organizzatori hanno annunciato che l'edizione 2027 si terrà dal 28 ottobre al 1° novembre.",
-      "rilevanza": "Lucca Comics & Games è l'evento di riferimento per creator, editori e community italiane di fumetti, manga, giochi da tavolo e videogiochi: la conferma delle date 2027 è un'informazione che riguarda direttamente la programmazione dei content creator nerd italiani per il prossimo anno."
-    },
-    {
-      "titolo": "The Game Awards 2026: GTA VI Gioco dell'Anno, iShowSpeed 'Content Creator of the Year'",
-      "fonte": "Multiplayer.it; Tom's Hardware Italia; Hypebeast Italia",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Ai The Game Awards 2026 (Peacock Theater, Los Angeles) GTA VI di Rockstar Games ha vinto il premio Gioco dell'Anno, mentre iShowSpeed ha vinto il premio 'Content Creator of the Year' battendo altri candidati internazionali. L'evento è stato trasmesso in diretta gratuita su YouTube, Twitch e Kick, con co-streaming ufficiali consentiti, ed è stato seguito e commentato in diretta dalle principali testate italiane di settore.",
-      "rilevanza": "È l'evento più seguito dell'anno dalla community videoludica mondiale e italiana; la categoria dedicata ai content creator e la possibilità di co-streaming lo rendono un momento centrale anche per i creator italiani che coprono il settore gaming."
-    },
-    {
-      "titolo": "Twitch pubblica il Recap 2026, con GTA VI protagonista",
-      "fonte": "Tubefilter",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Twitch ha rilasciato il suo riepilogo annuale 'Recap 2026' (nelle versioni Viewer, Streamer e Community), con GTA VI tra i contenuti più in evidenza della piattaforma nel corso dell'anno.",
-      "rilevanza": "Il Recap è uno strumento molto condiviso ogni dicembre anche dagli streamer e dagli spettatori italiani sui social, ed è spesso usato dai content creator per raccontare la propria crescita annuale sulla piattaforma."
-    },
-    {
-      "titolo": "Kurolily, streamer italiana, racconta a Forbes Italia il rapporto tra AI e community nel gaming",
-      "fonte": "Forbes Italia",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-23",
-      "brief": "Forbes Italia ha pubblicato un'intervista alla streamer italiana Kurolily (content creator Twitch, nota soprattutto per i contenuti su Palworld) incentrata su come intelligenza artificiale e dinamiche di community stiano cambiando il mondo del gaming.",
-      "rilevanza": "Kurolily è una delle streamer italiane più seguite nel settore gaming; l'intervista è una delle poche prese di posizione pubbliche e tracciabili di una creator italiana del comparto sul tema AI, oggi molto dibattuto nella community."
+      "data_fatto": "2026-12-15",
+      "brief": "Il blogger/content creator tech Andrea Galeazzi ha pubblicato sul proprio sito la guida \"I gadget nerd e geek per Natale 2026\", undici idee regalo scelte personalmente e dichiaratamente senza sponsorizzazioni (\"No ADV\"), con prezzi che vanno da 5-8 a 80-90 euro. La data esatta di pubblicazione non è stata confermata con precisione (stimata a metà dicembre 2026 in base al contenuto stagionale): va considerata approssimativa.",
+      "rilevanza": "Esempio di come i content creator tech/nerd italiani indipendenti continuino a produrre contenuti editoriali (no ADV) per la community geek nel periodo natalizio, un formato ricorrente e molto seguito ogni anno."
     }
   ]
 }

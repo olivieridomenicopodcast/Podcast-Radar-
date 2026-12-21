@@ -1,113 +1,113 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-21",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce lo studio party game Cocktail Games",
-      "fonte": "ICv2; comunicato investor relations Asmodee",
+      "titolo": "Chaosium cancella il crowdfunding di Call of Cthulhu: Old Ones Origins e rimborsa 770.000 dollari",
+      "fonte": "ICv2; BoardGameWire; Wargamer; EN World",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-09",
+      "paese": "USA",
+      "categoria": "Annuncio editore",
+      "brief": "Chaosium ferma la produzione dopo la condanna penale del designer e promette il rimborso integrale a circa 2.979 backer su Gamefound, in rate fino a marzo 2027. Notizia di circa 12 giorni fa (oltre la finestra 48h/7gg, qui riportata perché confermata da più fonti indipendenti). Per chi firma accordi con autori esterni è un caso scuola su clausole morali/di condotta nei contratti e sulla gestione del rischio reputazionale nel crowdfunding."
+    },
+    {
+      "titolo": "Hachette acquisisce una quota di maggioranza nella piattaforma di gioco online Game Park",
+      "fonte": "BoardGameWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "paese": "Francia",
+      "categoria": "Annuncio editore",
+      "brief": "Dopo l'investimento di Asmodee in Board Game Arena, anche Hachette punta sul gioco da tavolo digitale acquisendo la maggioranza di Game Park; il fondatore resta alla guida. Notizia di 11 giorni fa, oltre la finestra richiesta, da fonte singola ma di settore affidabile. Segnale che i grandi editori trattano il digitale come business parallelo, non solo promozionale, utile a chi progetta giochi digital-friendly."
+    },
+    {
+      "titolo": "PAX Unplugged 2026 registra affluenza ed espositori record, in arrivo l'espansione a Houston",
+      "fonte": "BoardGameWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-09",
+      "paese": "USA",
+      "categoria": "Fiera/evento",
+      "brief": "La fiera di Philadelphia (4-6 dicembre) chiude con numeri in crescita; annunciata una nuova tappa a Houston nel giugno 2027. Notizia di 12 giorni fa, oltre la finestra richiesta. Per i designer indipendenti nordamericani è un nuovo appuntamento dove proporre prototipi e cercare publisher."
+    },
+    {
+      "titolo": "Asmodee acquisisce l'editore francese Cocktail Games (Bomb Busters, Trio, Sushi Go!)",
+      "fonte": "BoardGameWire; ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-01",
+      "paese": "Francia",
+      "categoria": "Annuncio editore",
+      "brief": "Cocktail Games, noto per Sushi Go! e Hanabi, con circa 10 milioni di euro di ricavi annui, entra nel gruppo Asmodee. Notizia di 20 giorni fa, confermata da due fonti indipendenti. Conferma la politica di M&A di Asmodee sui cataloghi di party/family game leggeri, terreno su cui competono anche piccoli studi europei per attirare l'attenzione dei grandi gruppi."
+    },
+    {
+      "titolo": "Tom Brewster lascia Shut Up & Sit Down e lancia il canale indipendente Trusty Store",
+      "fonte": "BoardGameWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-02",
+      "paese": "Regno Unito",
+      "categoria": "Persone/industria",
+      "brief": "L'ex editor di uno dei canali critici più seguiti del settore lascia dopo divergenze sulla direzione del business e avvia un progetto su Patreon, con i primi contenuti previsti a gennaio. Notizia di 19 giorni fa. Per i publisher è un nuovo interlocutore mediatico indipendente da monitorare per recensioni e anteprime."
+    },
+    {
+      "titolo": "Un report di settore fotografa i trend dei giochi da tavolo su licenza nel 2026",
+      "fonte": "License Global",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-17",
+      "paese": "Internazionale",
+      "categoria": "Catalogo/novità",
+      "brief": "L'analisi individua tendenze come ambientazioni romantasy e formati pop-up tra i giochi da tavolo con licenza di brand. Notizia nella finestra dei 7 giorni. Utile per chi valuta un pitch a un brand holder o progetta un tie-in, indicando dove si sta spostando la domanda del mercato licensing."
+    },
+    {
+      "titolo": "Il wargame fantascientifico 'Age of Tyrants' torna in produzione dopo anni di stallo",
+      "fonte": "Wargamer",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-14",
+      "paese": "Internazionale",
+      "categoria": "Catalogo/novità",
+      "brief": "Un progetto di wargame epico fermo da tempo viene rilanciato. Notizia al limite della finestra di 7 giorni. Per i designer di wargame/miniature è un esempio di come un prototipo congelato possa tornare in produzione con il giusto partner editoriale, anche dopo anni di sospensione."
+    },
+    {
+      "titolo": "Il creatore di Disney Lorcana anticipa un nuovo, misterioso gioco di carte collezionabili",
+      "fonte": "Wargamer",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-17",
+      "paese": "USA",
+      "categoria": "Catalogo/novità",
+      "brief": "Solo un teaser senza dettagli su meccaniche o editore, nessuna conferma incrociata da altre fonti: va trattato come rumor. Per chi progetta TCG è comunque un segnale di movimento in un segmento molto redditizio, da tenere d'occhio nelle prossime settimane."
+    },
+    {
+      "titolo": "Fantasy Flight Games mostra la nuova edizione Core Set di Marvel Champions: The Card Game",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-09",
+      "paese": "USA",
+      "categoria": "Catalogo/novità",
+      "brief": "La nuova edizione del living card game cooperativo targato Asmodee/Fantasy Flight arriva nei negozi in primavera 2027. Notizia di 12 giorni fa. Caso di riferimento su come un publisher importante gestisce il refresh di un LCG di successo mantenendo la compatibilità con l'ecosistema esistente."
+    },
+    {
+      "titolo": "Asmodee e CMYK presentano Grabble, party game low-cost da 15 minuti",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-09",
+      "paese": "Internazionale",
+      "categoria": "Catalogo/novità",
+      "brief": "Nuovo party game pensato per partite rapide e un prezzo di vendita contenuto. Notizia di 12 giorni fa. Conferma l'interesse dei grandi editori per il segmento dei party game 'mordi e fuggi', nicchia dove anche piccoli studi indipendenti possono proporsi con prototipi veloci da testare."
+    },
+    {
+      "titolo": "Cranio Creations annulla la localizzazione italiana di Emberleaf",
+      "fonte": "craniocreations.it (comunicato ufficiale dell'editore)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-01",
-      "paese": "Estero",
-      "categoria": "fusioni e acquisizioni",
-      "brief": "Asmodee ha annunciato l'acquisizione di Cocktail Games, studio francese dietro Bomb Busters, Trio e Top Ten, già distribuito da anni dalla rete Asmodee. Per un editore italiano è l'ennesimo segnale di concentrazione del segmento party game attorno ai grandi gruppi, con meno spazio per la distribuzione indipendente di questo genere."
-    },
-    {
-      "titolo": "Shut Up & Sit Down replica alle accuse dell'ex editor Tom Brewster",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-03",
-      "paese": "Estero",
-      "categoria": "persone / media di settore",
-      "brief": "Il canale critico SUSD, tra i più seguiti nel settore anglofono, ha risposto pubblicamente a commenti definiti \"inflammatory and unfair\" da parte dell'ex editor Tom Brewster, in uscita dalla redazione. Da tenere d'occhio per chi cura le relazioni con la stampa di settore internazionale."
-    },
-    {
-      "titolo": "Annunciata una versione digitale di Arkham Horror: The Card Game",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "paese": "Estero",
-      "categoria": "digitalizzazione",
-      "brief": "È stata annunciata una trasposizione digitale del living card game Arkham Horror, con un possibile porting PC indicato dalla stampa come particolarmente adatto al titolo. Conferma l'interesse crescente dei grandi publisher per le versioni digitali dei giochi di carte/da tavolo come canale complementare al retail fisico."
-    },
-    {
-      "titolo": "Chaosium cancella un gioco su Cthulhu dopo la condanna del designer",
-      "fonte": "Wargamer (che riprende una comunicazione di Chaosium)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "paese": "Estero",
-      "categoria": "persone / governance editoriale",
-      "brief": "Chaosium ha cancellato un progetto di gioco da tavolo ambientato nei Miti di Cthulhu dopo che il designer coinvolto è risultato condannato per reati a sfondo sessuale, impegnandosi al rimborso integrale dei backer. Un caso-scuola sulla due diligence verso collaboratori esterni, tema sempre più sentito anche tra i piccoli editori italiani che lavorano con freelance."
-    },
-    {
-      "titolo": "Polemica sui crediti autoriali del sequel di Magical Athlete",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "paese": "Estero",
-      "categoria": "persone / crediti autore",
-      "brief": "L'editore del gioco di corse Magical Athlete ha modificato i crediti autoriali del sequel \"Second Wind\" dopo critiche online. L'episodio riaccende il dibattito, rilevante anche per i designer italiani, su trasparenza e corretto riconoscimento in scatola del lavoro di design, grafica e sviluppo."
-    },
-    {
-      "titolo": "The Pokémon Company sostituisce una carta difettosa della 30th Celebration",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "paese": "Estero",
-      "categoria": "produzione / controllo qualità",
-      "brief": "The Pokémon Company ha sostituito una carta pregiata della serie 30th Celebration, stimata attorno ai 3.500 dollari, per un errore di fabbricazione. Pur essendo un caso TCG e non board game in senso stretto, è un promemoria sull'importanza del controllo qualità in stampa per chi lavora con tirature premium."
-    },
-    {
-      "titolo": "Svelato Star Wars Rolliverse, nuovo filler di dadi e carte",
-      "fonte": "ICv2",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-14",
-      "paese": "Estero",
-      "categoria": "annuncio gioco / licensing",
-      "brief": "Rivelato un nuovo filler a licenza Star Wars basato su dadi e carte, con uscita retail prevista nel primo trimestre 2027. Conferma la strategia dei grandi publisher di presidiare la fascia mass market dei giochi veloci a licenza, segmento su cui competono anche diversi distributori italiani nei canali GDO e giocattolo."
-    },
-    {
-      "titolo": "Nuove sottoclassi di terze parti su D&D Beyond criticate per squilibrio",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-16",
-      "paese": "Estero",
-      "categoria": "contenuti di terze parti / marketplace digitale",
-      "brief": "Wizards of the Coast ha pubblicato su D&D Beyond nuove sottoclassi di terze parti, criticate dalla community per squilibri meccanici. Il caso mostra le tensioni dei marketplace digitali di contenuti licenziati, modello che inizia a interessare da vicino anche editori italiani di giochi di ruolo."
-    },
-    {
-      "titolo": "Lucca Comics & Games 2026: le novità degli editori nell'area giochi da tavolo",
-      "fonte": "SpazioGames",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-28",
       "paese": "Italia",
-      "categoria": "fiera / annuncio gioco",
-      "brief": "Alla 60ª edizione di Lucca Comics & Games (28 ottobre-1 novembre 2026) Mattel ha presentato tra gli altri Wiped Out, Odd Logic e Liar's UNO, Giochi Uniti ha portato The Social Contract realizzato con Factanza, e Spin Master ha mostrato una versione da tavolo di Tetris. Un buon termometro di cosa i grandi publisher ritengono vendibile sul mercato italiano generalista."
+      "categoria": "Localizzazione",
+      "brief": "L'editore milanese comunica sul proprio sito l'annullamento della versione italiana del gioco Emberleaf, già annunciata in precedenza. Notizia di 20 giorni fa, oltre la finestra richiesta, ma da fonte primaria certa. Promemoria concreto per chi lavora a localizzazioni: gli accordi di licenza/traduzione possono saltare anche dopo l'annuncio pubblico, con ricadute su preordini e pianificazione di catalogo."
     },
     {
-      "titolo": "Gioco dell'Anno 2026: 70 titoli in gara da 29 editori a Lucca",
-      "fonte": "SpazioGames",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-01",
-      "paese": "Italia",
-      "categoria": "premio / editori italiani",
-      "brief": "Per l'edizione 2026 del premio Gioco dell'Anno, legato a Lucca Comics & Games, sono stati messi in gara 70 titoli presentati da 29 editori, suddivisi in 50 giochi da tavolo e 20 giochi di ruolo. Una fotografia utile della varietà e del numero di publisher italiani attivi nella produzione annuale."
-    },
-    {
-      "titolo": "A Lucca una mostra dedicata ai giochi 'legacy' a Palazzo Guinigi",
-      "fonte": "SpazioGames / Cinefilos.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-03",
-      "paese": "Italia",
-      "categoria": "mostra / evento",
-      "brief": "Per il 60° anniversario, Lucca Comics & Games ha allestito a Palazzo Guinigi una mostra dedicata al tema 'Legacy', il filone di giochi la cui plancia si modifica in modo permanente partita dopo partita. Segnale di attenzione culturale crescente, in Italia, verso le meccaniche legacy e la narrazione persistente, oggi centrali per molti designer emergenti."
-    },
-    {
-      "titolo": "Premio Archimede 2027: tra i riconoscimenti un ingresso omaggio a IdeaG Parma",
-      "fonte": "Studiogiochi.com",
+      "titolo": "A Lucca Comics & Games 2026 Rebirth di Reiner Knizia vince il Gioco dell'Anno, Paolo Mori nominato Designer of the Year",
+      "fonte": "Gus&Co",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2027-02-28",
+      "data_fatto": "2026-10-29",
       "paese": "Italia",
-      "categoria": "concorso / ricerca editore",
-      "brief": "Il bando del Premio Archimede 2027 fissa al 28 febbraio 2027 la scadenza per l'invio dei progetti e a metà settembre 2027, a Venezia, la cerimonia finale; tra i premi compare anche un ingresso gratuito di una giornata alla fiera IdeaG di Parma. È l'unico riferimento verificato trovato su IdeaG in questa ricerca: non è stato possibile confermare in modo indipendente date e sede dell'edizione 2026/2027 della fiera, da verificare direttamente con gli organizzatori."
+      "categoria": "Persone/industria",
+      "brief": "Nonostante ricerche mirate aggiuntive, risulta confermata da un'unica fonte (il blog francese Gus&Co, in due articoli separati su premio Gioco dell'Anno e Designer of the Year): nessuna testata italiana consultata riporta esplicitamente il nome del vincitore. Rebirth avrebbe vinto il Gioco dell'Anno 2026 e Paolo Mori sarebbe stato nominato autore dell'anno. Notizia di quasi due mesi fa e da fonte singola: resta un segnale debole fino a conferma su canali ufficiali Lucca Comics & Games o testate italiane di settore."
     }
   ]
 }

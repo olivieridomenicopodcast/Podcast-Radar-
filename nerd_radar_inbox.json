@@ -1,61 +1,53 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-21",
   "notizie": [
     {
-      "titolo": "The Game Awards 2026: GTA 6 trionfa, raffica di reveal",
-      "fonte": "Videogameschronicle, Kotaku, Dexerto, Game Informer, dotesports",
+      "titolo": "Jump Festa 2026 in corso a Chiba con nuovi annunci su giochi e anime",
+      "fonte": "Gematsu; Multiplayer.it; AnimeClick",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Alla cerimonia del 10 dicembre al Peacock Theater di Los Angeles, condotta da Geoff Keighley, GTA 6 di Rockstar ha vinto Game of the Year e diversi altri premi. Tra gli annunci principali: The Duskbloods di FromSoftware (esclusiva Nintendo Switch 2, 18 marzo 2027), il trailer di Star Wars: Knights of the Old Republic Remake e la rivelazione di BioShock Memento Mori da parte di 2K.",
-      "tipo": "evento di settore / annunci multipli videogiochi"
+      "data_fatto": "2026-12-20",
+      "brief": "La fiera giapponese Jump Festa 2026 si svolge il 20-21 dicembre al Makuhari Messe di Chiba. Tra gli annunci lato videogiochi figurano BLEACH Mirrors High (nuovo titolo mobile Bandai Namco) e KochiKame: Ryo-san's Billion-yen (simulatore pixel art di Kairosoft/Shueisha Games), oltre a numerosi reveal su anime e manga.",
+      "tipo": "Fiera"
     },
     {
-      "titolo": "Nintendo annuncia un Direct dedicato a Metroid Ravenous",
-      "fonte": "Multiplayer.it, Nintendo Everything, Keengamer, 9to5toys",
+      "titolo": "Nintendo annuncia un Direct interamente dedicato al film live-action di The Legend of Zelda",
+      "fonte": "Shacknews; GamesBeat; Nintendo Everything; Multiplayer.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-18",
+      "brief": "Nintendo ha annunciato il 18 dicembre, tramite un messaggio di Shigeru Miyamoto, un Nintendo Direct dedicato esclusivamente al film live-action di The Legend of Zelda, in onda il 22 dicembre. Mostrerà le prime immagini del film, la cui uscita nelle sale è fissata per il 30 aprile 2027. Notizia di qualche giorno fuori dalla finestra di 48 ore, inclusa ampliando la finestra come previsto.",
+      "tipo": "Annuncio evento/videogioco"
+    },
+    {
+      "titolo": "Squadron 42 ottiene finalmente una data di uscita: 30 giugno 2027",
+      "fonte": "GamesBeat; Wccftech; TechPowerUp; Instant Gaming",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-16",
+      "brief": "Cloud Imperium Games ha annunciato con un nuovo trailer che Squadron 42, l'attesissima campagna single player dell'universo Star Citizen, uscirà il 30 giugno 2027 su PC (Steam e piattaforma RSI), con supporto VR al day one. Prezzo e preordini non sono ancora stati comunicati. Notizia di qualche giorno fuori dalle 48 ore, inclusa ampliando la finestra.",
+      "tipo": "Annuncio videogioco"
+    },
+    {
+      "titolo": "Nintendo annuncia un Direct dedicato a Metroid Ravenous per il 7 gennaio 2027",
+      "fonte": "Shacknews; Beebom; Multiplayer.it",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-15",
-      "brief": "Nintendo ha comunicato un Nintendo Direct interamente dedicato a Metroid Ravenous, in programma il 7 gennaio 2027 alle ore 15, della durata di circa 15 minuti, trasmesso su YouTube e sull'app Nintendo Today!. Il gioco, un nuovo capitolo 2D della serie rivelato a settembre 2026, uscirà in esclusiva su Switch 2 il 28 gennaio 2027.",
-      "tipo": "annuncio videogiochi / evento"
+      "brief": "Nintendo ha annunciato il 15 dicembre, tramite l'app Nintendo Today, un Direct di circa 15 minuti interamente dedicato a Metroid Ravenous, in onda il 7 gennaio 2027. Il gioco, sequel di Metroid Dread sviluppato da MercurySteam, uscirà in esclusiva per Nintendo Switch 2 il 28 gennaio 2027. Notizia inclusa ampliando la finestra a circa una settimana.",
+      "tipo": "Annuncio videogioco"
     },
     {
-      "titolo": "Capcom trasmette uno speciale su Mega Man per il 40° anniversario",
-      "fonte": "Techloy (aggregatore di notizie gaming)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-16",
-      "brief": "Secondo una fonte aggregatrice, Capcom ha tenuto il 16 dicembre una trasmissione incentrata su Mega Man: Dual Override e sui piani legati al 40° anniversario del franchise. Non è stata trovata conferma diretta su un comunicato ufficiale Capcom né dettagli completi sui contenuti mostrati, quindi il dato va verificato sui canali ufficiali dell'azienda.",
-      "tipo": "annuncio videogiochi"
-    },
-    {
-      "titolo": "Rockstar pubblica un nuovo aggiornamento per GTA 6",
-      "fonte": "TweakTown, Xboxygen",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Rockstar Games ha rilasciato un aggiornamento per GTA 6 su PS5 e Xbox Series X|S che corregge tre missioni con blocchi di progressione, migliora il salvataggio automatico e interviene su elementi grafici, livelli di ricercato e interazioni sulla mappa.",
-      "tipo": "aggiornamento post-lancio videogiochi"
-    },
-    {
-      "titolo": "Chaosium cancella il gioco da tavolo legato a un designer coinvolto in reati sessuali",
-      "fonte": "Wargamer (riassunto notizie dicembre 2026)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Chaosium ha annunciato la cancellazione definitiva di un gioco da tavolo ambientato nell'universo Cthulhu dopo che è emerso il coinvolgimento del designer in reati sessuali. L'editore ha promesso il rimborso del 100% a tutti i sostenitori della campagna di crowdfunding.",
-      "tipo": "gioco da tavolo / cancellazione"
-    },
-    {
-      "titolo": "Annunciata Arkham Horror: The Card Game – Digital Edition",
-      "fonte": "Gamespress (comunicato stampa), Wargamer",
+      "titolo": "Annunciato Tainted Grail: A King Foretold, capitolo finale della saga",
+      "fonte": "Gematsu; RPGSite; Multiplayer.it; Instant Gaming",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Secret Plan e Tree Fort Games, in collaborazione con Fantasy Flight Games, hanno annunciato una versione digitale cooperativa di Arkham Horror: The Card Game, il noto gioco di carte horror cosmico da tavolo. L'uscita è prevista per il prossimo anno.",
-      "tipo": "gioco da tavolo (adattamento digitale)"
+      "data_fatto": "2026-12-15",
+      "brief": "Il trailer di reveal, presentato in anteprima su IGN, ha svelato Tainted Grail: A King Foretold, GDR dark fantasy spin-off/successore spirituale di The Fall of Avalon, in arrivo nella primavera 2027 su PC, PS5 e Xbox Series X|S al prezzo di 29,99 dollari. Non serve aver giocato il capitolo precedente. Notizia inclusa ampliando la finestra a circa una settimana.",
+      "tipo": "Annuncio videogioco"
     },
     {
-      "titolo": "Lucca Comics & Games: confermate le date dell'edizione 2027",
-      "fonte": "Sena News",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-02",
-      "brief": "In chiusura della 60esima edizione 'Diamond', gli organizzatori di Lucca Comics & Games hanno confermato che l'edizione 2027 si terrà dal 28 ottobre al 1° novembre 2027. La fonte riporta anche l'apertura del nuovo Museo Internazionale del Fumetto, ma i dati sui visitatori dell'edizione 2026 sono discordanti tra le diverse pagine della stessa fonte (si legge sia 800.000 sia 345.000), quindi vanno considerati non verificati.",
-      "tipo": "fiera di settore"
+      "titolo": "Hinterland mostra il primo gameplay di Blackfrost: The Long Dark 2",
+      "fonte": "PCGamer; GamingOnLinux; Instant Gaming",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-16",
+      "brief": "Hinterland Studio ha pubblicato circa 20 minuti di gameplay inedito del sequel di The Long Dark, incentrato sul nuovo sistema di accensione e gestione del fuoco e sul taglio degli alberi. Il gioco, ora atteso in accesso anticipato nel 2027 (rispetto alla finestra 2026 annunciata in precedenza), introduce anche elementi survival psicologici e meccaniche co-op. Notizia inclusa ampliando la finestra a circa una settimana.",
+      "tipo": "Annuncio videogioco"
     }
   ]
 }

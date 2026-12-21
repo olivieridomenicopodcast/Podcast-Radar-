@@ -1,53 +1,53 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-21",
   "notizie": [
     {
-      "titolo": "Riftbound Organized Play annuncia novità sul Premier Play 2027",
-      "fonte": "Riftbound Organized Play (account X ufficiale), confermato da Star City Games e playriftbound.com",
+      "titolo": "Il Campionato Regionale Nordamericano di Las Vegas va a un mazzo Kennen",
+      "fonte": "Riot Games - pagina ufficiale Riftbound ('Vegas' Top Decks'); Shonen TCG",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-16",
-      "brief": "Riot/Riftbound Organized Play ha annunciato che negli eventi Premier del 2027 i side event \"Premium\" diventeranno gratuiti; chi aveva già acquistato il relativo pass riceverà un rimborso a gennaio. Sono state comunicate anche le prime date di vendita dei pass 2027 e un test di premi \"Prize Wall\" con Leggendari placcati casuali e sigillati alle tappe Regional di Madrid e Philadelphia.",
-      "rilevanza": "Cambia concretamente il costo di partecipazione ai tornei ufficiali 2027 e introduce per la prima volta un meccanismo di premio a sorpresa, un dettaglio che interessa sia i giocatori competitivi sia i collezionisti attenti al valore dei premi fisici."
-    },
-    {
-      "titolo": "A Turtle vince il Campionato Regionale Nord Americano con Kennen",
-      "fonte": "Shonen TCG; riftbound.gg; recap ufficiale Riftbound (\"Best-Ofs\" del Campionato Nord Americano)",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-13",
-      "brief": "Al Campionato Regionale Nord Americano, disputato dall'11 al 13 dicembre 2026 a Las Vegas nell'ambito del Convergence Fest, il giocatore noto come \"A Turtle\" ha vinto il titolo con un mazzo basato sulla Leggenda Kennen, battendo Collin K per 2-1 in finale. Riot ha pubblicato un recap ufficiale dei migliori mazzi del torneo attorno al 17 dicembre, non consultabile integralmente in questa ricerca.",
-      "rilevanza": "Conferma Kennen tra le Leggende più competitive del momento in formato Standard: un'informazione diretta per chi costruisce mazzi torneo o segue la scena pro di Riftbound."
+      "brief": "Al Convergence Fest di Las Vegas (11-13 dicembre) il Campionato Regionale Nordamericano è stato vinto dal giocatore 'A Turtle' (team ASC) con un mazzo basato sulla Legend Kennen, che ha superato Collin K (100 Thieves) per 2-1 in finale, su un campo di circa 370-395 giocatori. Nota metodologica: non sono emerse notizie Riftbound verificate strettamente nelle ultime 48 ore (19-21 dicembre); la finestra è stata quindi ampliata a circa 8 giorni (13-21 dicembre 2026), includendo solo fatti confermati.",
+      "rilevanza": "È il torneo Premier Play più importante delle ultime settimane e il primo Regionale giocato dopo il ban di Riven (23 novembre): conferma Kennen come legend competitiva di riferimento e qualifica i top 8 al Riftbound World Showcase di Shanghai."
     },
     {
-      "titolo": "Al via la preview season di Riftbound: Legacy, uscita fissata al 29 gennaio 2027",
-      "fonte": "playriftbound.com (Riftbound Organized Play, articolo \"Legacy Preview Season\")",
+      "titolo": "Rivelato il Set 6 'Legacy': prime anteprime al Convergence Fest, poi pausa fino al 4 gennaio",
+      "fonte": "playriftbound.com (Riot Games); CardGamer; StarCityGames",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Riot ha pubblicato il calendario ufficiale delle anteprime per Riftbound: Legacy, la sesta espansione: le rivelazioni, iniziate il 13 dicembre al Convergence Fest, proseguiranno a ritmo pieno dal 4 gennaio 2027. L'uscita mondiale del set è fissata al 29 gennaio 2027, con eventi Pre-Rift dal 22 al 28 gennaio.",
-      "rilevanza": "Dà a giocatori e collezionisti una tempistica chiara per organizzare preordini ed eventi di lancio del prossimo set, oltre a far ripartire il ciclo di hype sulle nuove carte."
-    },
-    {
-      "titolo": "Svelato Piltovan Demolisher: nuovo tipo di carta \"Gear Unit\" e possibile record di costo",
-      "fonte": "Shonen TCG; Cardgamer.com",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-13",
-      "brief": "Tra le carte di Legacy mostrate al Convergence Fest, Piltovan Demolisher introdurrebbe un nuovo tipo di carta, \"Gear Unit\", con un costo di 13 energia: se confermato, sarebbe il costo più alto mai visto su una carta di Riftbound (il precedente record era 12). Il dettaglio non risulta ancora confermato sui canali ufficiali Riot consultati in questa ricerca.",
-      "rilevanza": "Un nuovo tipo di carta e un possibile costo record suggeriscono l'arrivo di dinamiche inedite (es. deck orientati al controllo o al \"ramp\"), un tema seguito da vicino da chi analizza il design delle carte in vista del set 6."
+      "brief": "Riot ha mostrato le prime carte del sesto set, 'Legacy' (uscita prevista il 29 gennaio 2027), durante il Convergence Fest. Il set introduce il draft come formato ufficiale e sostituisce lo slot Comune con uno slot Legend/Battlefield; tra le nuove Legend annunciate figurano Ashe, Garen, Lux e Tryndamere. Riot ha confermato che il ciclo regolare di anteprime riprenderà solo dal 4 gennaio 2027.",
+      "rilevanza": "È l'annuncio di prodotto più rilevante del momento per collezionisti e giocatori: definisce le prossime uscite e un cambio di formato (focus sul draft) che inciderà su deck-building e valore delle carte."
     },
     {
-      "titolo": "Legacy: confermate finora le Leggende Lux e Singed",
-      "fonte": "Shonen TCG; riftbound.gg",
+      "titolo": "Las Vegas conferma i qualificati al Riftbound World Showcase di Shanghai",
+      "fonte": "playriftbound.com (Riot Games); Shonen TCG",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-13",
+      "brief": "Con la conclusione del Regionale di Las Vegas, Riot ha ribadito che gli 8 migliori classificati di ogni Campionato Regionale 2026 ottengono l'invito al Riftbound World Showcase di Shanghai (22-23 gennaio 2027), evento da 24 giocatori con montepremi di 100.000 dollari.",
+      "rilevanza": "Chiude il quadro della stagione competitiva 2026 e indica quali giocatori e mazzi seguire nelle prossime settimane come riferimento del meta in vista dell'evento di chiusura stagionale."
+    },
+    {
+      "titolo": "Il report meta 'Will Vegas Shape the Metagame' conferma Draven ancora dominante",
+      "fonte": "riftbound.gg (report del 17 dicembre 2026); Riot Games ('Vegas' Top Decks')",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-17",
+      "brief": "Il sito di analisi comunitaria riftbound.gg ha pubblicato un report che conferma Draven come legend di fascia Tier 1 anche dopo il ban di Riven del 23 novembre, con Master Yi al terzo posto per winrate complessivo nel formato Radiance. Il report segnala anche tornei Showdown Series imminenti (tra cui uno in Messico il 19 dicembre) che potrebbero spostare l'attenzione su legend di Unleashed, Vendetta o Radiance. I dettagli completi dei mazzi sono dietro paywall premium.",
+      "rilevanza": "Indica ai giocatori competitivi quali mazzi restano forti dopo i ban e quali tornei minori monitorare per anticipare l'evoluzione del meta prima del World Showcase di gennaio."
+    },
+    {
+      "titolo": "Il campione di Las Vegas: il ban di Riven ha dimezzato la presenza di Draven nel meta",
+      "fonte": "Sheep Esports (intervista al vincitore 'Samdsherman'); riftbound.gg",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-14",
+      "brief": "In un'intervista post-torneo, il vincitore della tappa di Las Vegas ha dichiarato che senza il ban di Riven e delle altre carte rimosse il 23 novembre, i mazzi Draven avrebbero probabilmente superato il 50% del metagame sia a Bologna sia a Las Vegas; con il ban in vigore, la loro quota è scesa a circa il 15%.",
+      "rilevanza": "È una testimonianza diretta dall'ambiente competitivo che valida l'efficacia del ban deciso da Riot e aiuta i giocatori a capire quanto Draven resti comunque un'opzione forte, anche se ridimensionata."
+    },
+    {
+      "titolo": "La tier list di dicembre 2026 post-ban premia Vex, Gloomist",
+      "fonte": "riftdecks.com (tier list dicembre 2026)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-13",
-      "brief": "Tra le anteprime di Legacy risultano confermate come Leggende giocabili Lux e Singed (quest'ultimo finora visto solo in variante alternate-art), su un totale previsto di 12 Leggende per il set. Le fonti consultate non concordano sul numero esatto di carte totali del set (239 secondo una fonte, 346 secondo un'altra), quindi questo dato resta da verificare.",
-      "rilevanza": "Sapere quali Leggende arriveranno orienta le scelte di preordine e le aspettative di valore sulle nuove carte rare per i collezionisti."
-    },
-    {
-      "titolo": "La ban list di fine novembre continua a pesare sul meta competitivo attuale",
-      "fonte": "playriftbound.com (annuncio ufficiale \"Radiance Ban List Updates\"); cardgamer.com; riftbound.gg",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-23",
-      "brief": "Dal 23 novembre 2026 sono ufficialmente banditi nei formati Standard e 2v2 dieci tra carte e campi di battaglia, incluse Riven - Broken Blade e Zhonya's Hourglass. Il cambiamento ha contribuito a ridisegnare il meta visto poi in campo al Campionato di Las Vegas di dicembre, dove Nasus, Kennen e Fiora risultavano tra i mazzi con le percentuali di vittoria più alte secondo le analisi disponibili.",
-      "rilevanza": "Spiega il contesto dietro i risultati dei tornei di dicembre (incluso il torneo vinto con Kennen): un elemento utile per chi vuole capire le scelte di deck-building attualmente premianti."
+      "data_fatto": "2026-12-15",
+      "brief": "La tier list di riftdecks.com relativa al metagame di dicembre 2026 (dopo il ban di Riven) colloca la Legend Vex, Gloomist in fascia A con circa il 6,8% di meta share su un campione di centinaia di mazzi registrati, calcolato incrociando presenza nel meta e tasso di conversione nei tornei.",
+      "rilevanza": "Offre un'indicazione, da una sola fonte di analytics comunitaria e quindi da trattare con cautela, su quali legend di fascia media stiano guadagnando terreno nel meta di Radiance dopo i ban e dopo Las Vegas, utile per chi costruisce mazzi in vista del World Showcase."
     }
   ]
 }

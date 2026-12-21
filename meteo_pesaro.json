@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-19",
+  "generato_il": "2026-12-21",
   "citta": "Pesaro",
-  "fonte": "Sintesi da iLMeteo.it, Meteo.it, 3BMeteo, TempoItalia e bollettino regionale Marche (meteo.regione.marche.it / allertameteo.regione.marche.it), oltre al bollettino nazionale Protezione Civile del 19/12/2026. Le fonti divergono soprattutto per il 19 dicembre: un bollettino citava min 5°C/max 11°C con pioggia sparsa, mentre TempoItalia indicava 12-15°C nuvoloso; è stato adottato un valore intermedio. Per il 20 e 21 dicembre le fonti (Meteo.it, iLMeteo.it, TempoItalia) sono abbastanza concordi, con lieve divergenza sulle massime (15-17°C il 20, 12-14°C il 21); anche qui si è fatta una media. Dati di vento solo parzialmente disponibili (3BMeteo indicava vento da sud 9-16 km/h nei giorni precedenti; Meteo.it segnalava vento forte per il 20 dicembre).",
+  "fonte": "Dati raccolti tramite ricerca web incrociando più fonti (meteo.it, ilmeteo.it, 3bmeteo.com, AccuWeather, Meteoplanet/MeteoHorizon per l'area di Pesaro-Urbino) e verificando il portale ufficiale della Protezione Civile Marche (allertameteo.regione.marche.it / meteo.regione.marche.it) per eventuali allerte attive. Le fonti numeriche disponibili divergevano leggermente (es. MeteoHorizon indicava min/max 5/10°C per il 21/12 e 3/9°C per il 22-23/12; Meteoplanet per un comune limitrofo indicava min/max 8,4/11,9°C per il 21/12; AccuWeather indicava massime intorno a 11-12°C con piogge il 22/12, minime intorno a 6-7°C): sono stati riconciliati calcolando una media dei valori riportati dalle diverse fonti per ciascun giorno, come in un bollettino di sintesi. Più fonti (meteo.it, AccuWeather) concordano su un 21 dicembre ventoso con forte tramontana/bora da nord e mare molto mosso, seguito da un peggioramento con piogge deboli/sparse tra il 22 e il 23 dicembre in un contesto di tempo mite ma instabile (nuove perturbazioni atlantiche). Nessun bollettino di allerta della Protezione Civile Marche specificamente datato al 21-23 dicembre 2026 è risultato nelle ricerche; il bollettino più recente reperito (riferito a metà novembre 2026) indicava comunque criticità verde (nessuna allerta) per il rischio idraulico/costiero, coerente con l'assenza di allerte attive per queste date.",
   "previsioni": [
     {
-      "data": "2026-12-19",
-      "temp_min_c": 8,
-      "temp_max_c": 13,
-      "condizioni": "Cielo nuvoloso o molto nuvoloso, con piogge deboli e sparse, più probabili nel pomeriggio; sulla costa alternanza di nubi e schiarite",
-      "vento": "Debole/moderato da sud-ovest, 9-16 km/h circa",
-      "allerta": "Non risulta nessuna allerta attiva della Protezione Civile Marche per questa data in base alle ricerche effettuate (il bollettino nazionale del 19/12 segnala allerta gialla in altre 9 regioni italiane, ma le Marche non sono incluse)"
-    },
-    {
-      "data": "2026-12-20",
-      "temp_min_c": 11,
-      "temp_max_c": 16,
-      "condizioni": "Cielo molto nuvoloso con nubi e piovaschi (precipitazioni deboli, circa 1-2 mm)",
-      "vento": "Vento in rinforzo, teso/forte (fonti indicano raffiche sostenute); direzione prevalente da sud/sud-ovest",
-      "allerta": "Non risulta nessuna allerta attiva della Protezione Civile Marche per questa data in base alle ricerche effettuate"
-    },
-    {
       "data": "2026-12-21",
-      "temp_min_c": 9,
-      "temp_max_c": 13,
-      "condizioni": "Cielo nuvoloso, in attenuazione delle precipitazioni rispetto al giorno precedente",
-      "vento": "Moderato, in attenuazione rispetto al giorno precedente, direzione variabile da nord-ovest",
-      "allerta": "Non risulta nessuna allerta attiva della Protezione Civile Marche per questa data in base alle ricerche effettuate"
+      "temp_min_c": 7,
+      "temp_max_c": 11,
+      "condizioni": "Variabile, ventoso, cielo nuvoloso con rovesci sparsi alternati a schiarite",
+      "vento": "Forte tramontana/bora da nord, raffiche intense soprattutto in Appennino; mare Adriatico molto mosso",
+      "allerta": "Nessuna allerta meteo della Protezione Civile Marche risultata attiva per questa data"
+    },
+    {
+      "data": "2026-12-22",
+      "temp_min_c": 4,
+      "temp_max_c": 10,
+      "condizioni": "Nuvoloso con piogge deboli o intermittenti, clima mite ma instabile",
+      "vento": "Moderato, prevalentemente da nord-ovest, in attenuazione rispetto al giorno precedente",
+      "allerta": "Nessuna allerta meteo della Protezione Civile Marche risultata attiva per questa data"
+    },
+    {
+      "data": "2026-12-23",
+      "temp_min_c": 3,
+      "temp_max_c": 9,
+      "condizioni": "Cielo variabile/nuvoloso con possibili foschie o nebbie al mattino, miglioramento nel pomeriggio",
+      "vento": "Debole, in ulteriore attenuazione",
+      "allerta": "Nessuna allerta meteo della Protezione Civile Marche risultata attiva per questa data"
     }
   ]
 }
