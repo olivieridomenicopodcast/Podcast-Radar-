@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-21",
+  "generato_il": "2026-12-22",
   "citta": "Pesaro",
-  "fonte": "Dati raccolti tramite ricerca web incrociando più fonti (meteo.it, ilmeteo.it, 3bmeteo.com, AccuWeather, Meteoplanet/MeteoHorizon per l'area di Pesaro-Urbino) e verificando il portale ufficiale della Protezione Civile Marche (allertameteo.regione.marche.it / meteo.regione.marche.it) per eventuali allerte attive. Le fonti numeriche disponibili divergevano leggermente (es. MeteoHorizon indicava min/max 5/10°C per il 21/12 e 3/9°C per il 22-23/12; Meteoplanet per un comune limitrofo indicava min/max 8,4/11,9°C per il 21/12; AccuWeather indicava massime intorno a 11-12°C con piogge il 22/12, minime intorno a 6-7°C): sono stati riconciliati calcolando una media dei valori riportati dalle diverse fonti per ciascun giorno, come in un bollettino di sintesi. Più fonti (meteo.it, AccuWeather) concordano su un 21 dicembre ventoso con forte tramontana/bora da nord e mare molto mosso, seguito da un peggioramento con piogge deboli/sparse tra il 22 e il 23 dicembre in un contesto di tempo mite ma instabile (nuove perturbazioni atlantiche). Nessun bollettino di allerta della Protezione Civile Marche specificamente datato al 21-23 dicembre 2026 è risultato nelle ricerche; il bollettino più recente reperito (riferito a metà novembre 2026) indicava comunque criticità verde (nessuna allerta) per il rischio idraulico/costiero, coerente con l'assenza di allerte attive per queste date.",
+  "fonte": "Dati raccolti ed incrociati tramite ricerche web su più portali meteo per la zona di Pesaro (provincia di Pesaro e Urbino, Marche): Ansa Meteo, Meteoplanet, Tempoitalia, iLMeteo, 3BMeteo, Meteo.it e Meteoatlas, oltre a notizie di sintesi su tendenza Marche/Italia (Centro Meteo Italiano, Il Meteo.net, Il Resto del Carlino) per il contesto delle perturbazioni di metà/fine dicembre 2026. Il fetch diretto ai siti non è stato possibile in questa sessione cloud per restrizioni di rete, quindi i dati provengono dagli estratti indicizzati dal motore di ricerca. Per ciascun giorno i valori numerici di temperatura min/max forniti dalle diverse fonti sono stati mediati (arrotondando al grado intero) quando divergenti, per ottenere un valore di sintesi plausibile da bollettino. Per l'allerta meteo, non è stata reperita alcuna allerta della Protezione Civile Marche (allertameteo.regione.marche.it) attiva per le date 22-24 dicembre 2026 relativa alla zona costiera di Pesaro-Urbino: gli ultimi avvisi di allerta trovati (gialla/arancione per vento e idrogeologico) risalgono a metà novembre 2026, quindi non attuali. Le fonti concordano su un contesto di tempo instabile a inizio/metà settimana con tendenza a miglioramento verso le festività (possibile rimonta anticiclonica), ma con stime giorno per giorno che restano indicative data la distanza temporale della previsione.",
   "previsioni": [
     {
-      "data": "2026-12-21",
-      "temp_min_c": 7,
-      "temp_max_c": 11,
-      "condizioni": "Variabile, ventoso, cielo nuvoloso con rovesci sparsi alternati a schiarite",
-      "vento": "Forte tramontana/bora da nord, raffiche intense soprattutto in Appennino; mare Adriatico molto mosso",
-      "allerta": "Nessuna allerta meteo della Protezione Civile Marche risultata attiva per questa data"
-    },
-    {
       "data": "2026-12-22",
-      "temp_min_c": 4,
-      "temp_max_c": 10,
-      "condizioni": "Nuvoloso con piogge deboli o intermittenti, clima mite ma instabile",
-      "vento": "Moderato, prevalentemente da nord-ovest, in attenuazione rispetto al giorno precedente",
-      "allerta": "Nessuna allerta meteo della Protezione Civile Marche risultata attiva per questa data"
+      "temp_min_c": 8,
+      "temp_max_c": 12,
+      "condizioni": "Giornata tendenzialmente asciutta con cielo da poco nuvoloso a variabile; non si escludono locali pioviggini isolate, più probabili secondo alcune fonti che secondo altre",
+      "vento": "Debole o moderato, prevalentemente dai quadranti occidentali/nord-occidentali (Ponente/Maestrale), 10-18 km/h",
+      "allerta": "Nessuna allerta attiva della Protezione Civile Marche per la zona di Pesaro e Urbino alla data odierna"
     },
     {
       "data": "2026-12-23",
-      "temp_min_c": 3,
-      "temp_max_c": 9,
-      "condizioni": "Cielo variabile/nuvoloso con possibili foschie o nebbie al mattino, miglioramento nel pomeriggio",
-      "vento": "Debole, in ulteriore attenuazione",
-      "allerta": "Nessuna allerta meteo della Protezione Civile Marche risultata attiva per questa data"
+      "temp_min_c": 7,
+      "temp_max_c": 10,
+      "condizioni": "Cielo nuvoloso con pioviggine o pioggia debole intermittente, possibile aumento della copertura nuvolosa nel corso della giornata",
+      "vento": "Debole o moderato, in prevalenza da ovest/ponente",
+      "allerta": "Nessuna allerta attiva risultante dai bollettini consultati; condizioni di instabilità ordinaria, non a livello di allerta"
+    },
+    {
+      "data": "2026-12-24",
+      "temp_min_c": 8,
+      "temp_max_c": 11,
+      "condizioni": "Tempo variabile: possibili piogge deboli specie al mattino, seguite da parziali schiarite nel pomeriggio; cielo da poco nuvoloso a nuvoloso a seconda della fonte",
+      "vento": "Debole o moderato dai quadranti occidentali",
+      "allerta": "Nessuna allerta attiva; le fonti segnalano una tendenza verso un miglioramento con possibile rimonta anticiclonica in prossimità delle festività natalizie"
     }
   ]
 }

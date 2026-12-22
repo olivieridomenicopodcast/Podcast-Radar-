@@ -1,113 +1,185 @@
 {
-  "generato_il": "2026-12-21",
+  "generato_il": "2026-12-22",
   "notizie": [
     {
-      "titolo": "Chaosium cancella il crowdfunding di Call of Cthulhu: Old Ones Origins e rimborsa 770.000 dollari",
-      "fonte": "ICv2; BoardGameWire; Wargamer; EN World",
-      "affidabilita": "Secondaria",
+      "titolo": "Chaosium cancella Call of Cthulhu: Old Ones Origins",
+      "fonte": "Chaosium (comunicato ufficiale); ICv2; Wargamer; Co-op Board Games; EN World",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-09",
       "paese": "USA",
       "categoria": "Annuncio editore",
-      "brief": "Chaosium ferma la produzione dopo la condanna penale del designer e promette il rimborso integrale a circa 2.979 backer su Gamefound, in rate fino a marzo 2027. Notizia di circa 12 giorni fa (oltre la finestra 48h/7gg, qui riportata perché confermata da più fonti indipendenti). Per chi firma accordi con autori esterni è un caso scuola su clausole morali/di condotta nei contratti e sulla gestione del rischio reputazionale nel crowdfunding."
+      "brief": "Chaosium ha cancellato ufficialmente la campagna Gamefound di Call of Cthulhu: Old Ones Origins dopo che il designer Samuel Bailey è stato condannato per reati sessuali su minori, rimborsando il 100% dei quasi 770.000 dollari raccolti da 2.979 backer. Per chi progetta giochi è un segnale che i publisher stanno irrigidendo le clausole contrattuali su condotta e controlli sui designer, con possibili ricadute su contratti e due diligence anche per autori emergenti."
     },
     {
-      "titolo": "Hachette acquisisce una quota di maggioranza nella piattaforma di gioco online Game Park",
-      "fonte": "BoardGameWire",
+      "titolo": "PAX Unplugged 2026: affluenza ed espositori record",
+      "fonte": "GamesBeat; BoardGameQuest; Co-op Board Games; Gaming Trend",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-06",
+      "paese": "USA",
+      "categoria": "Fiera/evento",
+      "brief": "La fiera di Filadelfia (4-6 dicembre) ha registrato affluenza ed espositori record, con anteprime come Frosted Blooms di Bruno Cathala, Oil Rock e Medico di Stefan Feld, ed espositori tra cui Cephalofair Games, Capstone Games e Dice Throne. Conferma che le fiere di settore USA di media taglia restano un canale vivo per mostrare prototipi e creare contatti con publisher mid-size, non solo Gen Con o Essen."
+    },
+    {
+      "titolo": "CMYK corregge i crediti di Magical Athlete: Second Wind",
+      "fonte": "Wargamer",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-30",
+      "paese": "Internazionale",
+      "categoria": "Persone/industria",
+      "brief": "Il designer Peer Sylvester ha segnalato che la scatola di Second Wind non citava Takashi Ishida, autore del Magical Athlete originale (2003), nonostante CMYK e Richard Garfield avessero sviluppato l'espansione sul suo sistema di regole; l'editore ha accettato di aggiungere 'Original game by Takashi Ishida' dalla prossima ristampa. Caso scuola per i designer: anche quando un publisher aggiorna un gioco altrui, la paternità creativa va riconosciuta esplicitamente in scatola."
+    },
+    {
+      "titolo": "Steamforged Games sotto accusa per il silenzio sulle campagne crowdfunding",
+      "fonte": "Wargamer; Spikeybits; Archyde",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-09-01",
+      "paese": "Regno Unito",
+      "categoria": "Persone/industria",
+      "brief": "Companies House ha emesso avvisi di cancellazione d'ufficio per Steamforged Games Ltd e la sua holding, mentre il publisher ha nove campagne crowdfunding ancora da evadere (tra cui Euthia e Monster Hunter World: Iceborne); l'editore partner Feurland Spiele ha dichiarato di aver 'perso fiducia' nell'azienda. Situazione segnalata ancora attiva nelle settimane successive: utile monito per chi valuta un publisher partner per co-produzioni o licenze in crowdfunding, sulla necessità di verificarne solidità finanziaria e storico di consegne."
+    },
+    {
+      "titolo": "Monster Couch avvia il playtest pubblico di Wyrmspan su Steam",
+      "fonte": "Stonemaier Games (comunicato); ICv2",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-24",
+      "paese": "USA",
+      "categoria": "Catalogo/novità",
+      "brief": "Stonemaier Games e Monster Couch hanno annunciato il primo playtest pubblico della trasposizione digitale di Wyrmspan su Steam (10-14 dicembre), seconda conversione digitale della serie Span dopo Wingspan. Caso utile di roadmap cartaceo-digitale per designer: adattamento affidato a uno studio terzo specializzato, con playtest pubblico come strumento di marketing e raccolta feedback pre-lancio."
+    },
+    {
+      "titolo": "Allplay porta Zoo Vadis di Reiner Knizia al retail generalista",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "paese": "USA",
+      "categoria": "Catalogo/novità",
+      "brief": "Allplay, tramite la distribuzione Asmodee, porta al retail generalista Zoo Vadis di Reiner Knizia (uscito nel 2023 con Bitewing Games) a 55 dollari, con lancio annunciato per il 31 dicembre 2026. Esempio di 'seconda vita' commerciale per un gioco d'autore già pubblicato da un piccolo editore: un distributore più grande ne rileva la diffusione mass-market, strada percorribile anche per autori italiani con titoli già editi da publisher minori."
+    },
+    {
+      "titolo": "CMYK porta Grabble al retail tramite Asmodee",
+      "fonte": "ICv2; Opinionated Gamers; Meeple Mountain",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-10",
       "paese": "Francia",
-      "categoria": "Annuncio editore",
-      "brief": "Dopo l'investimento di Asmodee in Board Game Arena, anche Hachette punta sul gioco da tavolo digitale acquisendo la maggioranza di Game Park; il fondatore resta alla guida. Notizia di 11 giorni fa, oltre la finestra richiesta, da fonte singola ma di settore affidabile. Segnale che i grandi editori trattano il digitale come business parallelo, non solo promozionale, utile a chi progetta giochi digital-friendly."
+      "categoria": "Catalogo/novità",
+      "brief": "Grabble, party/dexterity game di Naoki Fukuda pubblicato da CMYK (erede ideale di Nuts a GoGo!), arriverà al retail USA l'8 gennaio 2027 a 24,99 dollari via Asmodee. Conferma la tendenza dei grandi distributori a puntare su party game rapidi (10-15 minuti) con componentistica fisica distintiva come leva di scaffale: territorio aperto per prototipi semplici con un 'gimmick' tattile riconoscibile."
     },
     {
-      "titolo": "PAX Unplugged 2026 registra affluenza ed espositori record, in arrivo l'espansione a Houston",
-      "fonte": "BoardGameWire",
+      "titolo": "Hachette Boardgames rafforza il lancio natalizio 2026",
+      "fonte": "Bleeding Cool",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-09",
-      "paese": "USA",
-      "categoria": "Fiera/evento",
-      "brief": "La fiera di Philadelphia (4-6 dicembre) chiude con numeri in crescita; annunciata una nuova tappa a Houston nel giugno 2027. Notizia di 12 giorni fa, oltre la finestra richiesta. Per i designer indipendenti nordamericani è un nuovo appuntamento dove proporre prototipi e cercare publisher."
-    },
-    {
-      "titolo": "Asmodee acquisisce l'editore francese Cocktail Games (Bomb Busters, Trio, Sushi Go!)",
-      "fonte": "BoardGameWire; ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
+      "data_fatto": "2026-11-15",
       "paese": "Francia",
-      "categoria": "Annuncio editore",
-      "brief": "Cocktail Games, noto per Sushi Go! e Hanabi, con circa 10 milioni di euro di ricavi annui, entra nel gruppo Asmodee. Notizia di 20 giorni fa, confermata da due fonti indipendenti. Conferma la politica di M&A di Asmodee sui cataloghi di party/family game leggeri, terreno su cui competono anche piccoli studi europei per attirare l'attenzione dei grandi gruppi."
-    },
-    {
-      "titolo": "Tom Brewster lascia Shut Up & Sit Down e lancia il canale indipendente Trusty Store",
-      "fonte": "BoardGameWire",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-02",
-      "paese": "Regno Unito",
-      "categoria": "Persone/industria",
-      "brief": "L'ex editor di uno dei canali critici più seguiti del settore lascia dopo divergenze sulla direzione del business e avvia un progetto su Patreon, con i primi contenuti previsti a gennaio. Notizia di 19 giorni fa. Per i publisher è un nuovo interlocutore mediatico indipendente da monitorare per recensioni e anteprime."
-    },
-    {
-      "titolo": "Un report di settore fotografa i trend dei giochi da tavolo su licenza nel 2026",
-      "fonte": "License Global",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-17",
-      "paese": "Internazionale",
       "categoria": "Catalogo/novità",
-      "brief": "L'analisi individua tendenze come ambientazioni romantasy e formati pop-up tra i giochi da tavolo con licenza di brand. Notizia nella finestra dei 7 giorni. Utile per chi valuta un pitch a un brand holder o progetta un tie-in, indicando dove si sta spostando la domanda del mercato licensing."
+      "brief": "Hachette Boardgames ha lanciato per le feste 2026 titoli come il deckbuilder a due giocatori Tag Team: Arthur's Legacy, il mystery game Kronologic: Babylon 2500 e il family game Golfie! (data dell'articolo non confermata con precisione, riferita al periodo natalizio). Indicatore utile di cosa un grande editore europeo cerca per il Natale: deckbuilder leggeri, family/party accessibili e un pizzico di tema mistery con meccaniche semplici."
     },
     {
-      "titolo": "Il wargame fantascientifico 'Age of Tyrants' torna in produzione dopo anni di stallo",
-      "fonte": "Wargamer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-14",
-      "paese": "Internazionale",
-      "categoria": "Catalogo/novità",
-      "brief": "Un progetto di wargame epico fermo da tempo viene rilanciato. Notizia al limite della finestra di 7 giorni. Per i designer di wargame/miniature è un esempio di come un prototipo congelato possa tornare in produzione con il giusto partner editoriale, anche dopo anni di sospensione."
-    },
-    {
-      "titolo": "Il creatore di Disney Lorcana anticipa un nuovo, misterioso gioco di carte collezionabili",
-      "fonte": "Wargamer",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-17",
-      "paese": "USA",
-      "categoria": "Catalogo/novità",
-      "brief": "Solo un teaser senza dettagli su meccaniche o editore, nessuna conferma incrociata da altre fonti: va trattato come rumor. Per chi progetta TCG è comunque un segnale di movimento in un segmento molto redditizio, da tenere d'occhio nelle prossime settimane."
-    },
-    {
-      "titolo": "Fantasy Flight Games mostra la nuova edizione Core Set di Marvel Champions: The Card Game",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-09",
-      "paese": "USA",
-      "categoria": "Catalogo/novità",
-      "brief": "La nuova edizione del living card game cooperativo targato Asmodee/Fantasy Flight arriva nei negozi in primavera 2027. Notizia di 12 giorni fa. Caso di riferimento su come un publisher importante gestisce il refresh di un LCG di successo mantenendo la compatibilità con l'ecosistema esistente."
-    },
-    {
-      "titolo": "Asmodee e CMYK presentano Grabble, party game low-cost da 15 minuti",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-09",
-      "paese": "Internazionale",
-      "categoria": "Catalogo/novità",
-      "brief": "Nuovo party game pensato per partite rapide e un prezzo di vendita contenuto. Notizia di 12 giorni fa. Conferma l'interesse dei grandi editori per il segmento dei party game 'mordi e fuggi', nicchia dove anche piccoli studi indipendenti possono proporsi con prototipi veloci da testare."
-    },
-    {
-      "titolo": "Cranio Creations annulla la localizzazione italiana di Emberleaf",
-      "fonte": "craniocreations.it (comunicato ufficiale dell'editore)",
+      "titolo": "Spielwarenmesse 2027: date e trend ufficiali annunciati",
+      "fonte": "Spielwarenmesse (comunicato ufficiale); Toy Book; PR Newswire",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "paese": "Italia",
-      "categoria": "Localizzazione",
-      "brief": "L'editore milanese comunica sul proprio sito l'annullamento della versione italiana del gioco Emberleaf, già annunciata in precedenza. Notizia di 20 giorni fa, oltre la finestra richiesta, ma da fonte primaria certa. Promemoria concreto per chi lavora a localizzazioni: gli accordi di licenza/traduzione possono saltare anche dopo l'annuncio pubblico, con ricadute su preordini e pianificazione di catalogo."
+      "data_fatto": "2026-11-26",
+      "paese": "Germania",
+      "categoria": "Fiera/evento",
+      "brief": "La 76ª Spielwarenmesse si terrà dal 2 al 6 febbraio 2027 a Norimberga, con un nuovo gruppo merceologico 'Manufacturing Services' e due ToyTrend 2027 ufficiali: 'Beyond Limits' (potenziale terapeutico del gioco) e 'License to Play' (licenze). Non è una fiera B2C come Essen, ma resta il termometro B2B su cui i publisher orientano cataloghi e licenze: utile contesto per chi propone giochi educativi/terapeutici o basati su licenze."
     },
     {
-      "titolo": "A Lucca Comics & Games 2026 Rebirth di Reiner Knizia vince il Gioco dell'Anno, Paolo Mori nominato Designer of the Year",
-      "fonte": "Gus&Co",
+      "titolo": "GAMA, tensioni sulla leadership dell'associazione di settore USA",
+      "fonte": "BoardGameWire (newsletter)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-11-01",
+      "paese": "USA",
+      "categoria": "Persone/industria",
+      "brief": "Secondo la newsletter BoardGameWire, il contratto del direttore della Game Manufacturers Association (GAMA) non sarebbe stato rinnovato, a poche settimane da un piano per rendere l'associazione 'epicentro' del settore globale. Notizia da fonte unica e data non confermata con precisione: segnala comunque instabilità in un organismo di riferimento per fiere (Gen Con) e rapporti editori-distributori USA."
+    },
+    {
+      "titolo": "Lucca Comics & Games 2026: Rebirth Gioco dell'Anno, Paolo Mori Designer of the Year",
+      "fonte": "gusandco.net; SpazioGames",
       "affidabilita": "Segnale debole",
       "data_fatto": "2026-10-29",
       "paese": "Italia",
+      "categoria": "Fiera/evento",
+      "brief": "Al festival di Lucca (28 ottobre-1 novembre), su 70 titoli in gara da 29 editori, il Gioco dell'Anno 2026 sarebbe andato a Rebirth di Reiner Knizia, con Paolo Mori premiato come Board Game Designer of the Year 2026; il dato sul vincitore è confermato da una sola fonte (in francese) e andrebbe verificato sul sito ufficiale. Resta comunque il premio nazionale più visibile a cui un autore italiano può ambire con un gioco pubblicato, e la rosa dei finalisti (Art Society, Bomb Busters, Echoes of Time) indica i generi oggi premiati dalla critica di settore."
+    },
+    {
+      "titolo": "Nasce a Milano il Combo Festival di Pedine, Dadi e Carte",
+      "fonte": "mentelocale.it; fuorisalone.it; assogiocattoli.eu; Il Sole 24 Ore",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-03",
+      "paese": "Italia",
+      "categoria": "Fiera/evento",
+      "brief": "Prima edizione del Combo Festival (3-4 ottobre, Morel Milano), organizzata da Ludo Labo, Studiolabo e Cranio Creations con il patrocinio del Comune di Milano: oltre 40 case editrici presenti, 35 novità in anteprima assoluta in vista di Essen Spiel. Nuovo appuntamento italiano, accanto a Lucca e Modena/Bologna Play, dove intercettare editori e media prima della grande fiera tedesca."
+    },
+    {
+      "titolo": "Premio Archimede 2027: bando aperto per prototipi inediti",
+      "fonte": "Studiogiochi.com (bando ufficiale)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-01-15",
+      "paese": "Italia",
+      "categoria": "IdeaG/contest designer",
+      "brief": "Studiogiochi (Venezia) ha pubblicato il bando del Premio Archimede 2027, concorso storico aperto a singoli autori o team senza limiti di età o residenza: i prototipi vanno spediti entro il 28 febbraio 2027, con finale indicativa a metà settembre 2027 a Venezia (contatto: archimede@studiogiochi.com). Una delle vetrine italiane più solide per un designer alle prime armi, perché mette in palio visibilità diretta davanti a editori e stampa di settore."
+    },
+    {
+      "titolo": "Combo Festival: 'Proto-soccorso' e premio con iscrizione a IdeaG",
+      "fonte": "mentelocale.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-03",
+      "paese": "Italia",
+      "categoria": "IdeaG/contest designer",
+      "brief": "Al Combo Festival di Milano è stato attivato il 'Proto-soccorso', spazio patrocinato da SAZ Italia dove chi sviluppa un prototipo può confrontarsi con autori esperti; un concorso a tema Pinocchio metteva in palio l'iscrizione gratuita a IdeaG, lo storico incontro nazionale autori-editori organizzato da SAZ Italia (tradizionalmente a Parma, 18ª edizione svoltasi il 1-2 aprile 2023). Non è stata reperita una data ufficiale per la prossima edizione IdeaG: chi progetta giochi dovrebbe monitorare SAZ Italia/idea-g.it per il prossimo annuncio."
+    },
+    {
+      "titolo": "Milan Games Week & Cartoomics 2026: date e area giochi da tavolo",
+      "fonte": "Sisal.it; Multiplayer.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-27",
+      "paese": "Italia",
+      "categoria": "Fiera/evento",
+      "brief": "L'edizione 2026 si è tenuta dal 27 al 29 novembre a Fiera Milano, con l'area 'Unplugged' dedicata ai giochi da tavolo accanto ai padiglioni videoludici. Vetrina generalista verso il grande pubblico, diversa da Lucca o dal Combo Festival (più verticali sul settore): interessante per chi propone giochi family/gateway con forte richiamo IP o mediatico."
+    },
+    {
+      "titolo": "dV Games presenta il nuovo logo per i 25 anni di attività",
+      "fonte": "ICv2",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-09-16",
+      "paese": "Italia",
       "categoria": "Persone/industria",
-      "brief": "Nonostante ricerche mirate aggiuntive, risulta confermata da un'unica fonte (il blog francese Gus&Co, in due articoli separati su premio Gioco dell'Anno e Designer of the Year): nessuna testata italiana consultata riporta esplicitamente il nome del vincitore. Rebirth avrebbe vinto il Gioco dell'Anno 2026 e Paolo Mori sarebbe stato nominato autore dell'anno. Notizia di quasi due mesi fa e da fonte singola: resta un segnale debole fino a conferma su canali ufficiali Lucca Comics & Games o testate italiane di settore."
+      "brief": "In occasione del 25° anniversario, la società nata come daVinci Editrice/dV Giochi e poi fusa con Ghenos Games ha presentato un nuovo logo di brand, con il CEO Roberto Corbelli che parla di una nuova fase aziendale. Per gli autori che collaborano o vogliono proporre giochi a dV Games/Ghenos è un segnale di riposizionamento d'immagine che spesso anticipa un aggiornamento delle linee editoriali (family vs. hobby/import)."
+    },
+    {
+      "titolo": "Asmodee Italia: fatturato 2025 a 28,6 milioni di euro (+26%)",
+      "fonte": "Money.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-06-01",
+      "paese": "Italia",
+      "categoria": "Persone/industria",
+      "brief": "Secondo una ricostruzione di Money.it sul gruppo Asmodee, la filiale italiana ha chiuso il 2025 con un fatturato di 28,6 milioni di euro, in crescita del 26% sull'anno precedente (data esatta dell'articolo non confermata con precisione). Per chi propone giochi ad Asmodee Italia è un'ulteriore conferma che la filiale locale cresce più della media di gruppo, con margine potenziale per ampliare le linee editoriali localizzate."
+    },
+    {
+      "titolo": "Need Games! annuncia il piano editoriale 2026, focus gioco di ruolo",
+      "fonte": "SpazioGames",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-02-01",
+      "paese": "Italia",
+      "categoria": "Catalogo/novità",
+      "brief": "L'editore italiano Need Games! ha presentato il piano 2026 con l'edizione italiana di Alien RPG, Lancer e Shadowdark, oltre a nuove collane dedicate al gioco di ruolo (data esatta dell'annuncio non confermata con precisione). Pur trattandosi soprattutto di GdR, segnala per i designer ibridi uno spazio potenziale per proposte narrative/light-RPG da affiancare a un gioco da tavolo, in un catalogo che si amplia oltre l'offerta originaria."
+    },
+    {
+      "titolo": "Cranio Creations apre ai fan con una 'community challenge' su Barrage",
+      "fonte": "Frogames.it (comunicato Cranio Creations)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-02-15",
+      "paese": "Italia",
+      "categoria": "IdeaG/contest designer",
+      "brief": "Cranio Creations ha lanciato un contest comunitario legato a Barrage, invitando i fan a proporre un nuovo Dirigente (Executive Officer) mancante dal gioco, con il vincitore chiamato a lavorare fianco a fianco con i designer originali per l'uscita ufficiale (scadenza invii 15 febbraio 2026). Pur non essendo un contest per un gioco completo, mostra un format di 'open design' replicabile da un editore italiano medio-grande per coinvolgere la community anche su espansioni minori, non solo sul gioco base."
+    },
+    {
+      "titolo": "GateOnGames: 10 anni di attività, intervista a Mario Cortese",
+      "fonte": "podcast di settore (contenuto non verificato su fonte primaria)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-03-08",
+      "paese": "Italia",
+      "categoria": "Persone/industria",
+      "brief": "Un episodio podcast dell'8 marzo 2026, '10 anni con GateOnGames: tutti i segreti e i retroscena insieme a Mario Cortese', ripercorre il decennale della casa editrice, senza che i contenuti specifici siano stati verificati su fonte primaria. Per chi vuole proporre un gioco a GateOnGames, conoscere il percorso e il posizionamento del fondatore (storicamente orientato a giochi di carte/party accessibili) resta un passo utile prima di un contatto diretto."
     }
   ]
 }
