@@ -1,45 +1,53 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-23",
   "notizie": [
     {
-      "titolo": "Kennen trionfa al Regional Championship nordamericano di Las Vegas",
-      "fonte": "Riftbound (riftbound.leagueoflegends.com/playriftbound.com) - \"Vegas' Top Decks\"; Shonen TCG; Riftbound.gg",
+      "titolo": "Il Top 8 del Regional di Las Vegas mostra un meta sorprendentemente vario, con Rek'Sai rivelazione del torneo",
+      "fonte": "playriftbound.com - \"Vegas' Top Decks\"; mobalytics.gg",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "brief": "Al Regional Championship del Nord America, svoltosi l'11-13 dicembre 2026 a Las Vegas durante il Convergence Fest, il giocatore A Turtle ha vinto il torneo (373 partecipanti, record 12-1-2) pilotando Kennen, Heart of the Tempest, battendo Collin K per 2-1 in finale. Kennen ha registrato il più alto tasso di presenza nei Top 8 tra tutte le Leggende dell'evento.",
-      "rilevanza": "Conferma Kennen come Leggenda dominante nel meta Standard attuale (ha vinto anche il Regional Championship europeo di novembre) ed è un riferimento utile per chi costruisce mazzi competitivi."
+      "brief": "Oltre alla vittoria di Kennen gia' nota, il recap ufficiale \"Vegas' Top Decks\" del Regional Championship nordamericano (Las Vegas, 11-13 dicembre 2026) evidenzia che il Top 8 ha schierato sette Legend diverse (Kennen, Sett, Rek'Sai, Azir, Nasus, Vex e Fiora, con Kennen unica doppia presenza). Rek'Sai, Void Burrower e' indicata come la scelta a sorpresa dell'evento: circa 10 dei suoi 11 giocatori hanno raggiunto il Day 2.",
+      "rilevanza": "Segnala che, dopo i ban del 23 novembre su Riven e altre carte dominanti, il meta Standard si e' diversificato notevolmente: utile per chi vuole evitare mazzi gia' saturi e cercare un'alternativa meno giocata ma competitiva come Rek'Sai."
     },
     {
-      "titolo": "Riftbound: Legacy, il sesto set, apre la stagione spoiler al Convergence Fest",
-      "fonte": "Riftbound.gg (sneak peek spoiler); playriftbound.com; Riftbound Zone; Bleeding Cool; NerdSnack",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Al Convergence Fest (11-13 dicembre 2026) Riot ha avviato la stagione di spoiler per Riftbound: Legacy, il sesto set, pensato esplicitamente per il draft. Sono state confermate 8 Leggende campione (tra cui Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere, Vladimir) con altre in arrivo; il set uscirà il 29 gennaio 2027 con eventi Pre-Rift nei negozi dal 22 al 28 gennaio. Riftbound Zone riporta che le nuove rivelazioni riprenderanno dal 4 gennaio 2027 dopo una pausa natalizia.",
-      "rilevanza": "È la prima vera finestra di anteprima su carte e meccaniche del prossimo set, informazione essenziale per chi vuole pianificare preorder, pre-release e draft di Legacy."
-    },
-    {
-      "titolo": "Lanciato il bundle del primo anniversario \"Gift of the Rift\"",
-      "fonte": "TCG Rumors; TCG Sealed Alerts; playriftbound.com",
+      "titolo": "L'organizzazione esport 100 Thieves entra nel competitivo di Riftbound firmando il team Challenger TCG",
+      "fonte": "Insider Gaming; esports.gg",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il 4 dicembre 2026 Riot ha lanciato il Gift of the Rift Bundle per il primo anniversario di Riftbound: una scatola che raccoglie booster dei cinque set usciti nel 2026 (Origins, Spiritforged, Unleashed, Vendetta, Radiance), con MSRP riportato tra 109 e 110 dollari a seconda della fonte. La versione inglese include una promo alt-art esclusiva di Akali, mentre quella cinese ha al suo posto una promo di Kennen.",
-      "rilevanza": "Prodotto da collezione utile per recuperare carte e promo dei set passati senza comprare ogni espansione singolarmente; interessa più i collezionisti che i giocatori competitivi."
+      "data_fatto": "2026-12-15",
+      "brief": "100 Thieves ha annunciato (data esatta non confermata ufficialmente dai due outlet, collocabile a ridosso del Convergence Fest di meta' dicembre 2026) l'ingresso nei TCG competitivi firmando Challenger TCG, uno dei team nordamericani di punta di Riftbound: fondatore e due co-owner piu' quattro giocatori competeranno come \"100 Thieves Challenger\"/\"100TCG\" a tutti gli eventi 2027, a partire dal Convergence Fest di Las Vegas.",
+      "rilevanza": "Primo ingresso di un'organizzazione esport storica (ex LCS) nella scena competitiva di Riftbound: segnale che il gioco sta attirando investimenti strutturati in vista della prima stagione mondiale 2027."
     },
     {
-      "titolo": "Il Regional di Las Vegas assegna gli ultimi inviti al primo World Championship di Riftbound",
-      "fonte": "playriftbound.com - \"Riftbound World Showcase\"; Shonen TCG; Strafe",
-      "affidabilita": "Primaria",
+      "titolo": "Dubbi tra i collezionisti sul reprint di Riftbound: Origins, Riot non conferma nuove ristampe",
+      "fonte": "Shonen TCG (che cita un post di \"Riftbound Report\"); dati prezzi TCGCSV",
+      "affidabilita": "Segnale debole",
       "data_fatto": "2026-12-13",
-      "brief": "Con la conclusione del Regional Championship nordamericano a Las Vegas (13 dicembre 2026), gli otto giocatori del Top 8 si sono qualificati per il Riftbound World Showcase, la finale che incoronerà il primo Campione del Mondo del gioco, in programma il 22-23 gennaio 2027 a Shanghai con un montepremi da 100.000 dollari. I partecipanti giocheranno con tre mazzi Constructed che non possono condividere Domini.",
-      "rilevanza": "Segna la chiusura della prima stagione competitiva di Riftbound e indica quali archetipi e Leggende arriveranno sul palco mondiale, dato centrale per chi segue la scena agonistica del gioco."
+      "brief": "Secondo un resoconto di seconda mano circolato il 13 dicembre, l'Executive Producer Chengran Chai avrebbe dichiarato che Riot \"al momento\" non ha piani per ulteriori ristampe di Origins, in apparente contraddizione con un post ufficiale di Riot del 31 marzo 2026 che parlava di ristampe \"non ultime\". Il booster display di Origins risulta esaurito sullo store ufficiale Riot a 119,99 dollari.",
+      "rilevanza": "Se confermato, l'esaurimento permanente di Origins farebbe salire ulteriormente i prezzi secondari del set di lancio, un tema sensibile per i collezionisti italiani che cercano ancora le carte del primo set."
     },
     {
-      "titolo": "La ban list \"Radiance\" resta il riferimento per il meta Standard attuale",
-      "fonte": "playriftbound.com - \"Radiance Ban List Updates\"; Riftbound.gg",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-23",
-      "brief": "Nota: fatto antecedente alla finestra dei 10 giorni richiesta, incluso perché è l'aggiornamento di bilanciamento più recente e tuttora in vigore durante gli eventi di dicembre. Il 23 novembre 2026 Riot ha bandito otto carte e due battlefield da Standard e 2v2 Constructed, tra cui Riven, Broken Blade, Zhonya's Hourglass e Rhasa the Sunderer, introducendo inoltre liste di bando separate per i diversi circuiti competitivi.",
-      "rilevanza": "Definisce le carte attualmente illegali nei tornei sanzionati, informazione indispensabile per chi costruisce un mazzo Standard o 2v2 in vista dei prossimi eventi, incluso il World Showcase."
+      "titolo": "Riftbound: Legacy, la stagione spoiler conferma 10 carte su 239 e un nuovo record di costo energia",
+      "fonte": "Shonen TCG - \"Riftbound Legacy Spoilers\"",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-14",
+      "brief": "A pochi giorni dall'avvio della stagione spoiler al Convergence Fest, risultano rivelate 10 delle 239 carte totali del sesto set Legacy (in uscita il 29 gennaio 2027). Tra le novita' spicca un Piltovan Demolisher da 13 di costo energia, nuovo record per il gioco, oltre alla conferma di quattro Champion Deck: Tryndamere, Ashe, Lux e Garen.",
+      "rilevanza": "Prime indicazioni concrete sul power level delle carte di Legacy, utili per chi vuole iniziare a pianificare preorder e strategie di draft (il set e' pensato appositamente per quel formato) prima del lancio di fine gennaio."
+    },
+    {
+      "titolo": "Tier list di dicembre 2026: Vex, Gloomist sale in Tier A nel metagame post-ban di Radiance",
+      "fonte": "riftdecks.com - \"Riftbound Meta Tier List December 2026\"",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-23",
+      "brief": "La tier list comunitaria di riftdecks.com, aggiornata a dicembre 2026 sui dati dei tornei successivi ai ban del 23 novembre, colloca Vex, Gloomist in Tier A con una meta share del 6,8% e un winrate del 56% su un campione di oltre 1.200 partite registrate.",
+      "rilevanza": "E' una risorsa aggregata (non un singolo evento) che da' un'istantanea di cosa i giocatori stanno effettivamente portando ai tornei locali italiani ed europei in queste settimane, utile per orientare gli acquisti di carte in vista del nuovo anno."
+    },
+    {
+      "titolo": "Riftbound: The Reckoning, settimo set, confermato per il 30 aprile 2027 con tema \"Awaken the Ancients\"",
+      "fonte": "icv2.com; theouterhaven.net; cardgamer.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-08-04",
+      "brief": "Nota: annuncio originario di agosto 2026, ripreso nei resoconti recenti sulla roadmap 2027 insieme a Legacy. The Reckoning porterebbe 264 carte incentrate su alcuni dei Campioni piu' iconici di League of Legends, tra cui Aurelion Sol, Cho'Gath, Shyvana, Vayne e Zilean, con eventi Pre-Rift previsti dal 23 al 29 aprile 2027.",
+      "rilevanza": "Permette ai giocatori italiani di pianificare gli acquisti su un orizzonte piu' lungo, sapendo gia' quali Campioni arriveranno nel set successivo a Legacy e quando aspettarsi il prossimo ciclo di spoiler e pre-release."
     }
   ]
 }

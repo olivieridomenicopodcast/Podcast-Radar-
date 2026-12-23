@@ -1,54 +1,47 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-23",
   "notizie": [
     {
-      "titolo": "Allerta NOAA per tempesta geomagnetica minore G1",
-      "fonte": "NOAA SWPC (messaggi WATA20-1143 e WATA20-1145, riportati da DEFCONLevel); Space Weather Prediction Center (swpc.noaa.gov)",
+      "titolo": "Nuovo watch NOAA per tempesta geomagnetica G1 tra il 20 e il 21 dicembre",
+      "fonte": "NOAA SWPC (messaggio WATA20-1145, 18 dicembre 2026), ripreso da fonti secondarie che rilanciano i bollettini ufficiali",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-18",
-      "brief": "NOAA ha emesso watch per tempesta geomagnetica di categoria G1 (minore) il 17 e il 18 dicembre, con indice Kp massimo previsto a 5 per il periodo 18-20 dicembre. Per i radioamatori HF questo significa possibile assorbimento aumentato alle latitudini più alte e condizioni leggermente instabili sulle bande alte."
+      "brief": "Il 18 dicembre NOAA SWPC ha emesso un nuovo watch per tempesta geomagnetica di categoria G1 (minore), con finestra di arrivo prevista tra il 20 e il 21 dicembre 2026. Per gli operatori HF ciò comporta possibile assorbimento polare aumentato e instabilità sulle bande alte nei giorni intorno al weekend. La notizia è stata verificata solo tramite rilanci secondari dei bollettini NOAA, non sul testo ufficiale SWPC consultato direttamente, quindi va trattata con la relativa cautela."
     },
     {
-      "titolo": "ARRL Solar Update: condizioni HF nella norma",
-      "fonte": "ARRL Solar Update (arrl.org/news/the-arrl-solar-update)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-17",
-      "brief": "Il bollettino solare ARRL per la settimana 11-17 dicembre riporta un Planetary A Index previsto di 5,5,12,10,10,5,5 (media 7,4) e un K index medio di 2,6. L'Australian Space Weather Forecasting Centre prevede propagazione HF perlopiù normale nei giorni successivi, con possibili degradazioni alle alte latitudini."
-    },
-    {
-      "titolo": "GB2RS: ritorno del servizio Spectrum NoVs e chiusura natalizia RSGB",
+      "titolo": "GB2RS: ripristino Spectrum NoVs e chiusura natalizia della sede RSGB",
       "fonte": "RSGB GB2RS News, bollettino del 20 dicembre 2026 (rsgb.org)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-20",
-      "brief": "Il notiziario GB2RS del 20 dicembre annuncia il pieno ripristino del servizio Spectrum NoVs sul sito RSGB. La sede RSGB chiuderà alle 14:00 del 24 dicembre e riaprirà alle 8:30 del 4 gennaio 2027; il termine per inviare contributi al bollettino del 27 dicembre è fissato alle 10:00 del 22 dicembre."
+      "brief": "Il notiziario GB2RS del 20 dicembre conferma il pieno ripristino del servizio Spectrum NoVs sul sito RSGB e annuncia la chiusura della sede per le festività dalle 14:00 del 24 dicembre fino alle 8:30 del 4 gennaio 2027. Il termine per inviare contributi al bollettino del 27 dicembre è fissato alle 10:00 di martedì 22 dicembre."
     },
     {
-      "titolo": "Webinar ARRL su VOACAP per le previsioni di propagazione HF",
-      "fonte": "ARRL Letter, edizione del 3 dicembre 2026 (arrl.org)",
+      "titolo": "ARRL On The Air Live: sessione pratica su SDR a basso costo",
+      "fonte": "ARRL On The Air Live / ARRL Learning Center (arrl.org)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-22",
-      "brief": "L'ARRL Letter del 3 dicembre promuove una sessione formativa su VOACAP Online, fissata per il 22 dicembre 2026 presso l'ARRL Learning Center, dedicata alla costruzione e lettura delle previsioni di propagazione HF."
+      "brief": "Il 22 dicembre 2026 l'ARRL ha tenuto una sessione 'On The Air Live' condotta da Wayne Greene, KB4DSF, dedicata all'analisi di segnali RF con un economico dongle SDR, software SDR gratuito e strumenti di editing audio, proseguendo un programma didattico iniziato a settembre 2026."
     },
     {
-      "titolo": "Evento ARRL 'All States on Board' dal 23 al 31 dicembre",
-      "fonte": "ARRL Letter, edizione del 10 dicembre 2026 (arrl.org)",
+      "titolo": "Al via l'evento di fine anno ARRL 'All States on Board'",
+      "fonte": "ARRL Letter (arrl.org), citato anche da HamDaily Newsletter (edizione del 18 dicembre 2026)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-23",
-      "brief": "L'ARRL Letter del 10 dicembre annuncia l'attività 'All States on Board', in programma dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026, come evento di fine anno rivolto agli operatori radioamatoriali statunitensi."
+      "brief": "Prende il via oggi, 23 dicembre, l'attività di fine anno 'All States on Board', gran finale delle celebrazioni America250, che si protrarrà fino alle 23:59 UTC del 31 dicembre 2026 ed è rivolta agli operatori radioamatoriali statunitensi."
     },
     {
-      "titolo": "DX-pedition TO2FY dalla Guyana Francese",
-      "fonte": "425 DX News (bollettino non datato con certezza, dato da verificare)",
+      "titolo": "Ungheria al vaglio per nuove frequenze aggiuntive in 40 metri",
+      "fonte": "Amateur Radio Newsline Report 2564, ripreso da HamDaily Newsletter (edizione del 18 dicembre 2026)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-22",
-      "brief": "Secondo un bollettino 425 DX News l'operatore F4GPK sarà nuovamente attivo come TO2FY da Kourou, Guyana Francese, dal 22 dicembre 2026 al 15 gennaio 2027. La data esatta del bollettino di origine non è stata confermata nella ricerca, quindi il dato va trattato con cautela."
+      "data_fatto": "2026-12-18",
+      "brief": "Un titolo del notiziario Amateur Radio Newsline (report 2564) segnala che l'Ungheria starebbe valutando l'assegnazione di frequenze aggiuntive in banda 40 metri ai radioamatori. Non è stato possibile reperire il testo integrale del notiziario né dettagli su quali frequenze esatte o sullo stato del provvedimento: il dato resta da verificare presso fonte primaria (NMHH/arnewsline.org)."
     },
     {
-      "titolo": "FCC adegua le tariffe per le licenze radioamatoriali statunitensi",
-      "fonte": "ARRL Letter, edizione del 10 dicembre 2026, che riporta un ordine FCC del 3 dicembre 2026 (arrl.org)",
+      "titolo": "ARRL Solar Update: ultimo bollettino propagazione HF disponibile",
+      "fonte": "ARRL Solar Update n. 52 (arrl.org/news/the-arrl-solar-update-52)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "La FCC ha pubblicato il 3 dicembre 2026 un ordine che adegua all'inflazione le tariffe per le domande di licenza, incluse quelle per le licenze radioamatoriali, come richiesto dal Congresso. Notizia riportata dall'ARRL Letter del 10 dicembre; la finestra temporale qui è più ampia delle 48 ore richieste perché è l'ultimo aggiornamento normativo disponibile nelle fonti consultate."
+      "data_fatto": "2026-12-11",
+      "brief": "Il bollettino solare ARRL più recente reperito nelle ricerche (edizione 52, relativa alla settimana 11-17 dicembre) riporta attività solare bassa e condizioni geomagnetiche attese da quiete a instabili, con Planetary A Index medio previsto di 7,4 e K index medio di 2,6. Alla data della ricerca non risultano edizioni successive pubblicate, quindi questo resta il quadro propagativo ufficiale più aggiornato individuato."
     }
   ]
 }

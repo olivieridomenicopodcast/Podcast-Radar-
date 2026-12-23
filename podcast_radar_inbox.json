@@ -1,137 +1,137 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-23",
   "notizie": [
     {
-      "titolo": "Acast compra Libsyn per 103 milioni di dollari",
-      "fonte": "Podnews (comunicato); Barrett Media; PPC Land; Net Influencer; Dealroom.co",
+      "titolo": "YouTube: il podcast in salotto sfonda i 900 milioni di ore viste in TV",
+      "fonte": "YouTube Blog (comunicato ufficiale, recap 2026); Tubefilter; RouteNote/Music Ally; The Hype Magazine",
       "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-12-01",
+      "voto_in_target": 7,
+      "data_fatto": "2026-12-15",
       "mercato": "Internazionale",
-      "brief": "Acast ha annunciato l'acquisizione di Libsyn, storica piattaforma di hosting podcast USA, per circa 103 milioni di dollari. La migrazione tecnica dei podcast Libsyn verso la piattaforma Acast è prevista in circa 18 mesi, con il brand Libsyn destinato a sparire nel tempo. Il closing è atteso entro fine 2026; più fonti indipendenti confermano cifra e tempistiche, anche se differiscono leggermente su alcuni dettagli finanziari.",
+      "brief": "Nel recap di fine anno pubblicato il 15 dicembre 2026, YouTube dichiara che a ottobre 2026 gli utenti hanno guardato oltre 900 milioni di ore di podcast sugli schermi TV, circa il 29% in più rispetto a ottobre 2025 (quando erano circa 700 milioni). Show come 'Rotten Mango' e 'Kill Tony' vengono citati come traino della crescita. YouTube stessa precisa che il dato copre tutti gli schermi, non solo le TV, e non rende pubblico il metodo di calcolo completo; più testate indipendenti riportano lo stesso numero.",
       "angoli_contenuto": [
-        "Guida pratica: cosa controllare prima di scegliere un hosting podcast (portabilità RSS, export, policy in caso di fusione)",
-        "Cosa succede davvero quando il tuo hosting cambia proprietà: rischi e cose da monitorare",
-        "Perché conviene non legarsi mai in modo irreversibile a una sola piattaforma di distribuzione"
+        "Perché registrare pensando anche allo schermo TV, non solo al telefono, aiuta la distribuzione del tuo show su YouTube",
+        "Cosa significa per un podcast di nicchia la crescita del consumo 'da salotto': non serve essere virali su TikTok per crescere",
+        "I limiti dei numeri aggregati di YouTube: come leggerli senza farsi illudere sulle reali dimensioni del fenomeno"
       ],
       "hook_tiktok": [
-        "Se il tuo podcast è ospitato su Libsyn, siediti un attimo: lo hanno appena venduto a un concorrente.",
-        "Hai scelto l'hosting del podcast tanto per fare, 'sono tutti uguali'? Questa notizia ti sta già smentendo.",
-        "Due aziende di hosting si fondono e il tuo feed RSS sta per traslocare senza che tu abbia firmato niente."
+        "Hai sempre pensato che il podcast si ascolti solo in cuffia mentre lavi i piatti? Novecento milioni di ore dicono che la gente se lo guarda dal divano, telecomando alla mano.",
+        "Se stai ancora registrando il tuo podcast guardando solo lo schermo del telefono, forse è il momento di pensare anche a chi te lo guarda in TV.",
+        "Pensavi che la TV fosse morta e che fossero tutti su TikTok? Il podcast in salotto sta dicendo esattamente il contrario."
       ]
     },
     {
-      "titolo": "Spotify Wrapped Italia: lo stesso true crime vince da 4 anni",
-      "fonte": "Rockit.it; La Capitale News; Rolling Stone Italia; Forbes Italia",
+      "titolo": "Spotify lancia il Wrapped per i creator podcast, non solo per chi ascolta",
+      "fonte": "Spotify Newsroom (comunicato ufficiale); Tubefilter",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-12-02",
+      "mercato": "Internazionale",
+      "brief": "Il 2 dicembre 2026 Spotify ha pubblicato Wrapped for Creators 2026, la versione del recap annuale pensata per chi pubblica podcast (e musica) sulla piattaforma, con premi in nove categorie (tra cui Most Popular e Breakout Show) e una nuova funzione 'Video Reveal' che estrae un momento clou dai contenuti video dell'anno del creator. È disponibile per chi ha accesso a Spotify for Creators, quindi anche per i podcaster italiani iscritti alla piattaforma.",
+      "angoli_contenuto": [
+        "Come leggere il tuo Wrapped for Creators per capire cosa ha funzionato davvero nel tuo podcast quest'anno",
+        "Perché le piattaforme regalano sempre più strumenti di auto-celebrazione ai creator, e come sfruttarli come contenuto promozionale",
+        "Video Reveal: un motivo in più per registrare sempre anche il video, pure se poi pubblichi solo l'audio"
+      ],
+      "hook_tiktok": [
+        "Hai aperto Spotify sperando nel tuo Wrapped personale e invece ti è comparso quello da creator: eccoti quello che dice davvero di te.",
+        "Se il tuo podcast ha avuto un anno anonimo, il Wrapped for Creators te lo ricorda con nove categorie di premi che probabilmente non vincerai.",
+        "Spotify ti regala un video riassunto del tuo anno da podcaster: un motivo in più per smettere di vergognarti della telecamera."
+      ]
+    },
+    {
+      "titolo": "Il video podcast in Italia raddoppia in un anno: Spotify lo festeggia a Milano",
+      "fonte": "Askanews (sindacato, ripreso da La Voce di New York e Unione Sarda); TecnoAndroid; SmartWorld; Startupitalia",
       "affidabilita": "Secondaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-12-02",
-      "mercato": "Italia",
-      "brief": "Con lo Spotify Wrapped 2026, 'Elisa True Crime' si conferma il podcast più ascoltato in Italia per il quarto anno consecutivo; al terzo posto 'Indagini' di Stefano Nazzi. Più testate italiane riportano gli stessi dati, segno di un dominio stabile del genere true crime negli ascolti italiani su Spotify. Non è disponibile in queste fonti la top 10 completa.",
-      "angoli_contenuto": [
-        "Cosa ha fatto bene un podcast true crime italiano per restare primo per 4 anni di fila: formato, cadenza, voce narrante",
-        "Il true crime continua a dominare in Italia: come trovare un'angolazione originale senza inseguire la moda",
-        "Leggere il proprio Spotify Wrapped for Creators: oltre ai download, cosa dicono i dati di fedeltà degli ascoltatori"
-      ],
-      "hook_tiktok": [
-        "Hai aperto il tuo Spotify Wrapped sperando di trovare il tuo podcast e invece hai ritrovato per la quarta volta lo stesso true crime.",
-        "Pensavi che il true crime in Italia fosse ormai saturo? Vince la classifica podcast da quattro anni di fila.",
-        "Se il tuo show non è comparso nella tua Wrapped personale, tranquillo: la maggior parte dei podcast non ci entra."
-      ]
-    },
-    {
-      "titolo": "Apple Podcasts lancia il suo 'Wrapped': Replay 2026",
-      "fonte": "MacStories; SmartWorld.it; AbsoluteGeeks",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-11-30",
-      "mercato": "Internazionale",
-      "brief": "Apple ha lanciato Replay '26, il riepilogo annuale di ascolto podcast simile allo Spotify Wrapped, disponibile su iPhone/iPad fino al 1° febbraio 2027 tramite l'app Podcast o podcasts.apple.com/replay. Non tutti gli utenti lo ricevono: serve superare una soglia minima di riproduzioni e tempo di ascolto, soglie che Apple non rende pubbliche. La notizia risale a fine novembre, non a dicembre: la includo allargando la finestra temporale perché resta attiva e rilevante fino a febbraio.",
-      "angoli_contenuto": [
-        "Perché ti conviene puntare su episodi completati e non solo scaricati, ora che le piattaforme premiano l'ascolto reale nei recap",
-        "Come usare i recap di fine anno di Spotify/Apple come contenuto promozionale gratuito per il tuo show",
-        "Apple insegue Spotify sui dati per i creator: cosa significa per chi pubblica solo su Apple Podcasts"
-      ],
-      "hook_tiktok": [
-        "Hai aspettato il tuo Replay di Apple Podcasts e non ti è mai arrivato? Ecco probabilmente perché.",
-        "Apple ha copiato lo Spotify Wrapped, ma il tuo podcast potrebbe comunque restare fuori dal recap.",
-        "Se pensavi bastasse pubblicare un episodio per finire nei riepiloghi di fine anno, Apple ti sta per deludere."
-      ]
-    },
-    {
-      "titolo": "Spotify Partner Program: in Italia si guadagna con le pubblicità del podcast",
-      "fonte": "Spotify Newsroom (comunicato ufficiale); SmartWorld.it; support.spotify.com",
-      "affidabilita": "Primaria",
-      "voto_in_target": 8,
       "data_fatto": "2026-10-20",
       "mercato": "Italia",
-      "brief": "Dal 20 ottobre 2026 il Partner Program di Spotify, che permette ai podcaster di monetizzare tramite pubblicità automatizzata, è attivo anche in Italia (Spotify l'aveva annunciato il 17 settembre come parte di un'espansione a oltre 35 mercati). Requisiti minimi: show distribuito su Spotify for Creators, almeno 3 episodi pubblicati. Spotify trattiene il 50% dei ricavi pubblicitari automatizzati, mentre per le sponsorizzazioni dirette il creator tiene il 100%. In parallelo sono arrivate anche le Memberships, con il 90% dei ricavi ai creator. La notizia ha oltre due mesi mentre è ancora la novità di monetizzazione più rilevante e attuale per chi fa podcast in Italia.",
+      "brief": "Il 20 ottobre 2026, all'evento Spotify NEXT a Milano, l'azienda ha reso noto che le ore di visione di video podcast in Italia sono cresciute del 97% in un anno, con l'Italia sesta al mondo per adozione del formato video. Più testate italiane indipendenti confermano i numeri (dichiarati da Spotify, non verificati in modo indipendente), legati al contestuale arrivo nel Paese del Partner Program e delle Memberships per i creator.",
       "angoli_contenuto": [
-        "Come funziona davvero la monetizzazione pubblicitaria di Spotify per un podcast italiano, requisiti compresi",
-        "Memberships vs pubblicità automatizzata: due modelli di guadagno, due strategie di contenuto diverse",
-        "Checklist pre-candidatura al Partner Program: cosa sistemare nel tuo show prima di pensare ai soldi"
+        "Il video podcast in Italia non è più un esperimento: dati alla mano, conviene iniziare a filmare le registrazioni",
+        "Cosa cambia per chi finora ha fatto solo audio, ora che Spotify spinge così tanto sul video",
+        "Come iniziare a video-registrare un podcast con un budget minimo, partendo da quello che hai già"
       ],
       "hook_tiktok": [
-        "Hai sentito che su Spotify si guadagna col podcast e hai già immaginato la macchina nuova: fermati un attimo.",
-        "Bastano tre episodi pubblicati per entrare nel programma che paga i podcast, ma prima leggi bene le condizioni.",
-        "Se pensi che monetizzare un podcast sia solo 'metterci delle pubblicità', Spotify ti sta per far cambiare idea."
+        "Hai sempre detto che il video podcast in Italia non lo guarda nessuno? Le ore di visione sono quasi raddoppiate in un anno, forse è ora di aggiornare la battuta.",
+        "Se non hai ancora comprato una telecamera per il tuo podcast perché 'tanto qui si ascolta solo', questo dato ti sta per far cambiare idea.",
+        "Spotify festeggia a Milano la crescita del video podcast italiano: tu nel frattempo stai ancora registrando con lo schermo nero."
       ]
     },
     {
-      "titolo": "YouTube rende più facile trasformare il podcast in Shorts",
-      "fonte": "eMarketer; Search Engine Journal",
+      "titolo": "L'associazione dei professionisti del podcast avverte: migrazione, skip degli annunci e misurazione sono i rischi del momento",
+      "fonte": "Tubefilter; Podnews (comunicato ufficiale Podcast Professionals Association)",
       "affidabilita": "Secondaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-11-12",
-      "mercato": "USA",
-      "brief": "Il 12 novembre 2026 TeamYouTube ha annunciato in un post della community per creator podcast che lo strumento clip di YouTube Studio ora trasforma automaticamente un momento scelto da un episodio in 16:9 in uno Short verticale con sottotitoli automatici, senza penalizzazioni algoritmiche. YouTube continua però a sconsigliare di inserire Shorts e clip nella playlist principale del podcast. Due fonti di settore indipendenti confermano la notizia, anche se non è di questa settimana.",
+      "voto_in_target": 5,
+      "data_fatto": "2026-11-30",
+      "mercato": "Internazionale",
+      "brief": "A fine novembre 2026 la Podcast Professionals Association ha pubblicato una dichiarazione di fine anno che individua tre 'potenziali elementi di disturbo' per l'industria: la migrazione dei podcast tra piattaforme di hosting, la diffusione di tecnologie che permettono di saltare gli annunci pubblicitari e la mancanza di standard di misurazione condivisi e trasparenti. L'associazione chiede l'adozione universale del proprio Codice di Pratica sulla migrazione dei podcast. La notizia è ripresa sia da Tubefilter sia dal comunicato ufficiale su Podnews.",
       "angoli_contenuto": [
-        "Come sfruttare il nuovo strumento clip di YouTube senza sacrificare la crescita del podcast long form",
-        "Perché YouTube non vuole Shorts e clip nella playlist del tuo show (e dove metterli invece)",
-        "Vale la pena investire in grafiche e montaggio per le clip verticali se non portano download diretti?"
+        "Cosa vuol dire per un podcast piccolo se gli ascoltatori iniziano a saltare sistematicamente gli annunci",
+        "Perché cambiare hosting non è mai un'operazione neutra: il problema della 'migrazione' visto dall'industria",
+        "La misurazione degli ascolti resta un problema irrisolto: come non fidarti ciecamente dei numeri che vedi in dashboard"
       ],
       "hook_tiktok": [
-        "Hai passato ore a tagliare il tuo podcast in pezzettini verticali e YouTube ti dice che forse li stavi mettendo nel posto sbagliato.",
-        "Se pensi che uno Short virale ti porti dritto ascoltatori sul podcast, questa statistica ti rovina la giornata.",
-        "YouTube ti regala lo strumento per tagliare il podcast in automatico: comodo, finché non leggi dove ti dice di NON infilare quei pezzi."
+        "Se pensi che il tuo unico problema sia trovare ascoltatori, l'industria del podcast ti ricorda che il vero casino è capire quanti sono davvero.",
+        "Hai mai controllato cosa succede ai tuoi numeri quando cambi hosting? L'associazione di settore dice che è uno dei rischi più seri del momento.",
+        "Gli ascoltatori che saltano la pubblicità del tuo podcast non sono un'invenzione tua: è ufficialmente uno dei problemi che l'industria sta cercando di risolvere."
       ]
     },
     {
-      "titolo": "Descript aggiunge il testo animato personalizzabile",
-      "fonte": "Remio.ai (sintesi dell'update ufficiale Descript di dicembre)",
+      "titolo": "SiriusXM porta a casa 'Giggly Squad' con un contratto da oltre 140 milioni di dollari",
+      "fonte": "SiriusXM Blog (comunicato ufficiale, senza cifra); Digiday; Entertainment Now (citando Jarvey); PlayPodcast",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-09-16",
+      "mercato": "Internazionale",
+      "brief": "Il 16 settembre 2026 SiriusXM ha annunciato un accordo pluriennale ed esclusivo per distribuire 'Giggly Squad', il podcast di Hannah Berner e Paige DeSorbo, dopo una gara al rialzo tra più operatori. SiriusXM non ha confermato la cifra, ma la stampa di settore riporta valori tra 140 e 160 milioni di dollari su quattro anni: le fonti concordano sull'ordine di grandezza ma non sulla cifra esatta, segno di quanto pesino ormai i contratti per i podcast-fenomeno nati in modo indipendente.",
+      "angoli_contenuto": [
+        "Quanto può valere davvero un podcast nato in autonomia: il caso Giggly Squad come metro di paragone, irraggiungibile ma istruttivo",
+        "Perché le grandi reti comprano show già affermati invece di crearne di nuovi: cosa significa per chi parte oggi da zero",
+        "La differenza tra 'il mio podcast cresce' e 'il mio podcast vale qualcosa': due obiettivi diversi, due strategie diverse"
+      ],
+      "hook_tiktok": [
+        "Hai appena pubblicato il tuo podcast e già sogni il contratto milionario? Negli Stati Uniti ne hanno appena firmato uno da centosessanta milioni, tu intanto concentrati sull'episodio due.",
+        "Se pensi che fare podcast sia solo un hobby, qualcuno l'ha appena venduto per una cifra con otto zeri: giusto per farti sognare un pochino, non per deprimerti.",
+        "Due amiche che chiacchierano in un podcast valgono oggi più di centoquaranta milioni di dollari: la tua chat vocale con l'amico del bar resta gratis."
+      ]
+    },
+    {
+      "titolo": "In Italia il 36% ha ascoltato un podcast, ma occhio: ogni studio dà un numero diverso",
+      "fonte": "Confcommercio Milano (comunicato Osservatorio Impresa Cultura Italia-SWG, 13 marzo 2026); Studenti.it; LifestyleBlog.it; confronto con NielsenIQ/Audible e Ipsos",
       "affidabilita": "Segnale debole",
       "voto_in_target": 5,
-      "data_fatto": "2026-12-07",
-      "mercato": "Internazionale",
-      "brief": "Nel riepilogo pubblicato il 7 dicembre 2026, Descript descrive miglioramenti introdotti a novembre, tra cui testo animato personalizzabile tramite 'Change preset' per i video podcast, che consuma gli AI credits del piano. La fonte è secondaria e unica (nessuna conferma incrociata trovata), quindi va considerata un segnale debole, da verificare sul sito ufficiale Descript.",
+      "data_fatto": "2026-03-13",
+      "mercato": "Italia",
+      "brief": "Secondo l'Osservatorio Impresa Cultura Italia-Confcommercio con SWG (comunicato del 13 marzo 2026, riferito a dicembre 2025), il 36% degli italiani ha ascoltato almeno un podcast, sei punti percentuali in più rispetto al 2022. Nello stesso periodo altre rilevazioni danno cifre diverse: NielsenIQ per Audible parla di 18,5 milioni di ascoltatori nell'ultimo anno, Ipsos del 41% nella fascia 16-60 anni negli ultimi 30 giorni. Le differenze dipendono dalle definizioni di 'ascoltatore' usate da ciascuno studio; la notizia è datata ma resta il riferimento Confcommercio più citato sul tema in Italia.",
       "angoli_contenuto": [
-        "Testo animato nei video podcast: quando aiuta la leggibilità e quando distrae dal contenuto",
-        "Come gestire il budget di 'crediti AI' dei tool di editing senza sorprese in fattura",
-        "Dal podcast solo audio al clip video: cosa serve davvero per non sembrare amatoriali"
+        "Perché due studi sullo stesso mercato italiano danno due numeri diversi: come leggere le statistiche sul podcasting senza farsi abbindolare",
+        "Cosa significa davvero '36% degli italiani ascolta podcast' per chi sta decidendo se lanciarsi",
+        "Il trucco per capire se una statistica sui podcast è seria: guarda sempre come viene definito 'ascoltatore'"
       ],
       "hook_tiktok": [
-        "Hai appena scoperto il testo animato su Descript e lo stai già mettendo ovunque: ecco quando NON usarlo.",
-        "Se il montatore ti ha chiesto più crediti AI questo mese, forse è colpa di quell'animazione che hai attivato senza pensarci.",
-        "Pensavi che il testo che balla sullo schermo rendesse il video podcast più professionale? Dipende da quanto ne abusi."
+        "Hai letto che il 36% degli italiani ascolta podcast e ti sei già rassicurato? Un altro studio sullo stesso periodo dice 41%, un altro ancora parla di milioni di persone: nessuno mente, contano solo in modo diverso.",
+        "Se stai decidendo se aprire un podcast basandoti su una sola statistica letta su internet, fermati: ogni istituto in Italia conta gli ascoltatori a modo suo.",
+        "Il numero di italiani che ascoltano podcast cambia a seconda di chi lo misura: tranquillo, non sei tu che hai capito male la statistica."
       ]
     },
     {
-      "titolo": "In Italia 18,5 milioni ascoltano podcast, secondo NielsenIQ/Audible",
-      "fonte": "Sky TG24; Il Sole 24 Ore; ItaliaOggi; Podnews (comunicato Festival del Podcasting)",
+      "titolo": "Adobe Podcast Premium sparisce come abbonamento a sé: dal 30 agosto 2026 si passa a Firefly Pro",
+      "fonte": "Adobe (pagina ufficiale Premium plan change FAQ; guide Adobe Podcast 'What's new' marzo 2026)",
       "affidabilita": "Primaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-10-02",
-      "mercato": "Italia",
-      "brief": "Al Festival del Podcasting di Milano (decima edizione, Summit il 2-3 ottobre 2026 al MIND), il monitoraggio NielsenIQ per Audible ha certificato 18,5 milioni di ascoltatori podcast in Italia nell'ultimo anno, con una media di 5 ascolti al mese e sessioni di circa 27 minuti. Il dato è ripreso da più testate italiane indipendenti. La notizia è di inizio ottobre: la includo allargando la finestra richiesta perché è il riferimento di mercato italiano più citato in questo periodo e utile per chi valuta se e come lanciare un podcast in Italia.",
+      "voto_in_target": 5,
+      "data_fatto": "2026-08-30",
+      "mercato": "Internazionale",
+      "brief": "Dal 30 agosto 2026 Adobe non vende più Adobe Podcast Premium come piano autonomo ai nuovi iscritti, che vengono indirizzati verso Firefly Pro, il piano che include anche le funzioni podcast; chi era già abbonato a Premium mantiene l'accesso al proprio piano attuale. In parallelo, a marzo 2026 Adobe aveva aggiornato Podcast Studio con caricamento multitraccia e sincronizzazione automatica di audio e video di più ospiti, oltre a un Enhance Speech con più controllo sui singoli elementi del suono. La notizia è datata ma resta rilevante per chi sceglie ora uno strumento di editing e non trova fonti giornalistiche indipendenti che la confermino, solo le pagine ufficiali Adobe.",
       "angoli_contenuto": [
-        "18,5 milioni di italiani ascoltano podcast: c'è ancora spazio per uno show di nicchia?",
-        "Cosa dicono i dati su frequenza e durata media d'ascolto per calibrare la lunghezza giusta dei tuoi episodi",
-        "Perché un evento come il Festival del Podcasting conta anche per chi fa podcast da casa, non solo per l'industry"
+        "Prima di abbonarti a un tool di editing audio, controlla sempre cosa succede se l'azienda cambia piano tariffario: è già successo con Adobe Podcast",
+        "Caricamento multitraccia con sync automatico: una funzione che ti fa risparmiare ore di allineamento manuale in post-produzione",
+        "Perché sempre più tool di editing ti spingono verso abbonamenti 'tutto incluso' con AI invece che verso un singolo prodotto dedicato"
       ],
       "hook_tiktok": [
-        "Se pensi che in Italia nessuno ascolti i podcast, 18,5 milioni di persone ti stanno dando torto.",
-        "Hai mollato il tuo podcast perché 'tanto in Italia non lo ascolta nessuno'? Dovevi aspettare questo numero.",
-        "Gli italiani ascoltano podcast 5 volte al mese per circa 27 minuti a sessione: il tuo episodio da un'ora e mezza inizia a scricchiolare."
+        "Se stavi per abbonarti ad Adobe Podcast Premium, sappi che da fine agosto quel piano da solo non lo vendono più ai nuovi utenti: ti tocca il pacchetto più grande.",
+        "Hai sincronizzato a mano l'audio dei tuoi ospiti per ore? Adobe ora lo fa in automatico, peccato tu l'abbia scoperto solo adesso.",
+        "Pensavi di aver scelto per sempre il tuo tool di editing? Le aziende cambiano piano quando vogliono, tu nel frattempo resta libero di cambiare idea pure tu."
       ]
     }
   ]

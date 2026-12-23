@@ -1,37 +1,53 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-23",
   "notizie": [
     {
-      "titolo": "Zerocalcare torna a Più Libri Più Liberi e sfida gli editori sul \"patentino antifascista\"",
-      "fonte": "L'Espresso; Editoriale Domani; Libero Quotidiano",
+      "titolo": "Jump Festa 2027 infiamma la community anime/manga italiana: nuova stagione e film per Dandadan, arco \"Assassini\" per Chainsaw Man",
+      "fonte": "AnimeClick.it; Multiplayer.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-20",
+      "brief": "Il 19 e 20 dicembre, al Makuhari Messe di Chiba, si è tenuto Jump Festa 2027, con una raffica di annunci su serie molto seguite anche in Italia: una terza stagione e un film per Dandadan, la conferma che l'arco \"Assassini\" di Chainsaw Man diventerà una serie TV, oltre a novità su Kagurabachi. AnimeClick e Multiplayer.it hanno ripreso e commentato gli annunci per il pubblico italiano nelle ore immediatamente successive all'evento.",
+      "rilevanza": "Jump Festa è l'evento che ogni anno detta l'agenda di discussione di youtuber, podcaster e pagine social italiane dedicate ad anime e manga; gli annunci su titoli fenomeno come Dandadan e Chainsaw Man generano subito reaction, traduzioni e dibattiti nella community nerd italiana."
+    },
+    {
+      "titolo": "Lucca Comics & Games chiude l'edizione del 60° anniversario e annuncia le date del 2027",
+      "fonte": "Lucca Crea (comunicato ufficiale); Rolling Stone Italia; Multiplayer.it",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Nell'ultimo giorno della fiera dell'editoria indipendente Più Libri Più Liberi, alla Nuvola di Roma, il fumettista e content creator Zerocalcare è tornato sul palco dopo l'assenza dell'edizione precedente. Ha aperto il suo intervento partendo dal cosiddetto \"patentino antifascista\" evocato in precedenza da Giorgia Meloni, chiedendo all'Associazione Italiana Editori di chiarire la propria posizione sul tema.",
-      "rilevanza": "Zerocalcare è una delle figure più seguite della cultura pop e del fumetto italiano, con un pubblico enorme su social e Netflix; i suoi interventi pubblici alimentano sempre un ampio dibattito nella community fumettistica e nerd italiana."
+      "data_fatto": "2026-11-01",
+      "brief": "La 60ª edizione di Lucca Comics & Games, a tema \"Legacy\", si è chiusa il 1° novembre con circa 345.000 presenze tra paganti e accreditati, oltre sessantamila in più rispetto al 2025 secondo Rolling Stone Italia. L'organizzazione ha contestualmente annunciato le date dell'edizione 2027, dal 28 ottobre al 1° novembre.",
+      "rilevanza": "Lucca è il principale appuntamento italiano ed europeo per fumetti, manga, giochi da tavolo e cultura pop, nonché il luogo dove si concentrano ogni anno la maggior parte delle collaborazioni e delle apparizioni pubbliche dei content creator nerd italiani; i dati di affluenza sono un termometro della salute del settore."
     },
     {
-      "titolo": "Il Post pubblica la sua classifica dei fumetti più interessanti del 2026",
-      "fonte": "Il Post",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Il Post ha pubblicato la consueta rassegna di fine anno dedicata ai fumetti più rilevanti pubblicati in Italia nel 2026, una selezione che incrocia i titoli più citati nelle liste di settore e tra i premiati ai principali riconoscimenti dell'anno, tra cui la raccolta Panini in volume unico firmata da Taiyo Matsumoto e Cyril Pedrosa.",
-      "rilevanza": "Le classifiche di fine anno di testate come Il Post, insieme a quelle di siti specializzati come Fumettologica e AnimeClick, orientano acquisti e discussioni della community fumetti/manga italiana nel periodo natalizio."
+      "titolo": "AnimeClick Awards 2026: assegnati a Lucca i premi scelti dalla community italiana di anime e manga",
+      "fonte": "AnimeClick.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-10-29",
+      "brief": "Il 29 ottobre, a Palazzo Guinigi durante Lucca Comics & Games, si sono svolti gli AnimeClick Awards 2026, con premiazione trasmessa in diretta sui canali Twitch e YouTube del sito. Tra i riconoscimenti, The Apothecary Diaries come miglior serie per gli utenti e Chainsaw Man: The Movie - Reze Arc come miglior film uscito in Italia nel 2025.",
+      "rilevanza": "AnimeClick è uno dei principali hub della community italiana di anime e manga e i suoi premi, votati direttamente dagli utenti, sono un indicatore diretto dei gusti e dei dibattiti della fanbase nerd italiana; l'evento è anche gestito come contenuto streaming dal sito stesso."
     },
     {
-      "titolo": "The Game Awards 2026 segnano un record di pubblico, ampia eco anche sui siti italiani",
-      "fonte": "Multiplayer.it; cut.pro; sito ufficiale The Game Awards",
+      "titolo": "Milan Games Week & Cartoomics 2026: tre giorni di videogiochi, fumetti e cultura pop con Matthew Modine tra gli ospiti",
+      "fonte": "Sky TG24; Mentelocale.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Geoff Keighley ha annunciato che l'edizione 2026 dei Game Awards ha totalizzato 205 milioni di spettatori complessivi, in crescita di circa il 20% sull'anno precedente, con quasi 30mila co-stream attivati da creator di tutto il mondo tramite la funzione ufficiale di Twitch. La notizia è stata ripresa dai principali siti italiani di settore come Multiplayer.it.",
-      "rilevanza": "I Game Awards sono tra gli appuntamenti più seguiti dalla community videoludica, e il co-stream è ormai parte integrante di come i creator, inclusi quelli italiani, commentano l'evento in diretta con il proprio pubblico (non trovata conferma di nomi specifici di creator italiani tra i co-streamer)."
+      "data_fatto": "2026-11-29",
+      "brief": "Dal 27 al 29 novembre, a Fiera Milano, si è svolta l'edizione 2026 di Milan Games Week & Cartoomics, evento che unisce videogiochi, fumetti, cinema, serie tv e cosplay. Tra gli ospiti annunciati figurava l'attore Matthew Modine.",
+      "rilevanza": "È una delle fiere italiane più grandi dedicate alla cultura pop e ai videogiochi, tradizionale occasione di incontri, panel e contenuti dal vivo per content creator e streamer italiani del settore."
     },
     {
-      "titolo": "Twitch pubblica il Recap 2026, con GTA VI grande protagonista",
-      "fonte": "Tubefilter; Dexerto; Dot Esports; blog ufficiale Twitch",
+      "titolo": "Parma Comics & Games 2026 arriva alla seconda edizione tra videogiochi, fumetti, cosplay e K-pop",
+      "fonte": "Voloscontato.it",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-06",
+      "brief": "Il 5 e 6 dicembre, negli spazi delle Fiere di Parma, si è tenuta la seconda edizione di Parma Comics & Games 2026, evento dedicato a videogiochi, fumetti e cosplay con anche una sezione a tema K-pop. La fonte trovata è un sito di cronaca locale/eventi e non una testata specializzata, quindi il dato va considerato un segnale da confermare con altre fonti.",
+      "rilevanza": "Mostra la proliferazione, anche fuori dai grandi poli come Lucca e Milano, di eventi nerd locali che diventano terreno di incontro e contenuti per creator e appassionati di fumetti e videogiochi sul territorio italiano."
+    },
+    {
+      "titolo": "YouTube pubblica il Culture & Trends Report 2026: GTA VI e Mondiali tra i grandi protagonisti, in arrivo una nuova ondata di creator",
+      "fonte": "blog.youtube; Tubefilter",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Twitch ha rilasciato l'8 dicembre 2026 il proprio Recap annuale, nelle tre versioni Viewer, Streamer e Community Recap, che riassumono i dati dell'anno per spettatori e creator. La Community Recap evidenzia in particolare le statistiche legate al lancio di GTA VI come uno dei momenti più rilevanti del 2026 sulla piattaforma.",
-      "rilevanza": "Il Recap è uno strumento molto condiviso sui social anche dai creator italiani di videogiochi, che lo usano per mostrare alla propria community la crescita del canale nel corso dell'anno, anche se non è stata trovata un'elaborazione Italia-specifica confermata."
+      "data_fatto": "2026-12-01",
+      "brief": "YouTube ha diffuso il suo report annuale Culture & Trends 2026, che individua GTA VI e i Mondiali di calcio tra i momenti che hanno maggiormente guidato le conversazioni sulla piattaforma nel 2026, insieme all'emergere di una nuova generazione di creator. Il report è globale: non è stata trovata una sezione dedicata specificamente all'Italia.",
+      "rilevanza": "I report annuali di YouTube sono spesso ripresi e commentati dai creator italiani di gaming e cultura pop per inquadrare le tendenze dell'anno e il posizionamento dei propri contenuti rispetto ai fenomeni globali, anche in assenza di dati Italia-specifici ufficiali."
     }
   ]
 }
