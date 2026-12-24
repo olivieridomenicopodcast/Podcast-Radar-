@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-24",
   "notizie": [
     {
-      "titolo": "Allerta NOAA per tempesta geomagnetica minore G1",
-      "fonte": "NOAA SWPC (messaggi WATA20-1143 e WATA20-1145, riportati da DEFCONLevel); Space Weather Prediction Center (swpc.noaa.gov)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "NOAA ha emesso watch per tempesta geomagnetica di categoria G1 (minore) il 17 e il 18 dicembre, con indice Kp massimo previsto a 5 per il periodo 18-20 dicembre. Per i radioamatori HF questo significa possibile assorbimento aumentato alle latitudini più alte e condizioni leggermente instabili sulle bande alte."
-    },
-    {
-      "titolo": "ARRL Solar Update: condizioni HF nella norma",
-      "fonte": "ARRL Solar Update (arrl.org/news/the-arrl-solar-update)",
+      "titolo": "ARRL Solar Update: attività solare bassa, condizioni HF stabili",
+      "fonte": "ARRL Solar Update #52 (basato su dati NOAA SWPC)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-17",
-      "brief": "Il bollettino solare ARRL per la settimana 11-17 dicembre riporta un Planetary A Index previsto di 5,5,12,10,10,5,5 (media 7,4) e un K index medio di 2,6. L'Australian Space Weather Forecasting Centre prevede propagazione HF perlopiù normale nei giorni successivi, con possibili degradazioni alle alte latitudini."
+      "data_fatto": "2026-12-11",
+      "brief": "Il bollettino ARRL Solar Update n.52 segnala attività solare bassa nella settimana e previsioni di stabilità nei giorni successivi. Indice A planetario medio previsto 7,4 e indice K medio 2,6 per il periodo 11-17 dicembre 2026. È il bollettino più recente reperito (il n.53 non risulta ancora pubblicato/indicizzato al 24 dicembre), quindi va considerato come riferimento più recente disponibile, non come dato aggiornato a oggi."
     },
     {
-      "titolo": "GB2RS: ritorno del servizio Spectrum NoVs e chiusura natalizia RSGB",
-      "fonte": "RSGB GB2RS News, bollettino del 20 dicembre 2026 (rsgb.org)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-20",
-      "brief": "Il notiziario GB2RS del 20 dicembre annuncia il pieno ripristino del servizio Spectrum NoVs sul sito RSGB. La sede RSGB chiuderà alle 14:00 del 24 dicembre e riaprirà alle 8:30 del 4 gennaio 2027; il termine per inviare contributi al bollettino del 27 dicembre è fissato alle 10:00 del 22 dicembre."
-    },
-    {
-      "titolo": "Webinar ARRL su VOACAP per le previsioni di propagazione HF",
-      "fonte": "ARRL Letter, edizione del 3 dicembre 2026 (arrl.org)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-22",
-      "brief": "L'ARRL Letter del 3 dicembre promuove una sessione formativa su VOACAP Online, fissata per il 22 dicembre 2026 presso l'ARRL Learning Center, dedicata alla costruzione e lettura delle previsioni di propagazione HF."
-    },
-    {
-      "titolo": "Evento ARRL 'All States on Board' dal 23 al 31 dicembre",
-      "fonte": "ARRL Letter, edizione del 10 dicembre 2026 (arrl.org)",
+      "titolo": "ARRL lancia l'evento operativo \"All States On Board\"",
+      "fonte": "ARRL Letter (edizione del 10 dicembre 2026)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-23",
-      "brief": "L'ARRL Letter del 10 dicembre annuncia l'attività 'All States on Board', in programma dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026, come evento di fine anno rivolto agli operatori radioamatoriali statunitensi."
+      "brief": "ARRL ha annunciato l'attività operativa \"All States On Board\", in corso dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026. È un'iniziativa di attivazione su più bande rivolta ai radioamatori statunitensi, annunciata nell'ARRL Letter del 10 dicembre; non risultano ancora report sui risultati, essendo l'evento appena iniziato."
     },
     {
-      "titolo": "DX-pedition TO2FY dalla Guyana Francese",
-      "fonte": "425 DX News (bollettino non datato con certezza, dato da verificare)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-22",
-      "brief": "Secondo un bollettino 425 DX News l'operatore F4GPK sarà nuovamente attivo come TO2FY da Kourou, Guyana Francese, dal 22 dicembre 2026 al 15 gennaio 2027. La data esatta del bollettino di origine non è stata confermata nella ricerca, quindi il dato va trattato con cautela."
+      "titolo": "RAC Canada Winter Contest fissato per il 27 dicembre",
+      "fonte": "Radio Amateurs of Canada (RAC) - documentazione contest 2026",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-27",
+      "brief": "Il RAC Canada Winter Contest 2026 è programmato per domenica 27 dicembre, dalle 00:00:00 alle 23:59:59 UTC, come indicato nella documentazione dei contest RAC e confermato dal contest manager uscente Bart Ritchie/VE3JM. Al momento della ricerca il regolamento dedicato 2026 non risultava ancora pubblicato separatamente sul sito RAC, solo citato in altri documenti del club."
     },
     {
-      "titolo": "FCC adegua le tariffe per le licenze radioamatoriali statunitensi",
-      "fonte": "ARRL Letter, edizione del 10 dicembre 2026, che riporta un ordine FCC del 3 dicembre 2026 (arrl.org)",
+      "titolo": "JVCKENWOOD festeggia 80 anni, annuncia un secondo modello amatoriale celebrativo",
+      "fonte": "PR Times/Response.jp (comunicato JVCKENWOOD); Phileweb",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-21",
+      "brief": "Il 21 dicembre 2026 JVCKENWOOD ha annunciato l'80° anniversario della Kasuga Wireless Electric Shokai, l'azienda da cui discende Kenwood, aprendo una pagina speciale \"KENWOOD IDENTITY\" e un piano celebrativo triennale 2026-2028. La seconda uscita commemorativa sarà una ricetrasmittente amatoriale, con prenotazioni annunciate per la primavera 2027; modello e specifiche non sono ancora stati resi noti."
+    },
+    {
+      "titolo": "RSGB ripristina il servizio online per le NoV di spettro",
+      "fonte": "RSGB / GB2RS News (bollettino del 20 dicembre 2026)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-20",
+      "brief": "Il notiziario GB2RS del 20 dicembre 2026 annuncia il ripristino completo del servizio per le richieste online di NoV (Notice of Variation) di spettro sul sito RSGB, dopo i problemi tecnici segnalati nei mesi precedenti. La sede RSGB chiuderà alle 14:00 di giovedì 24 dicembre per le festività natalizie, con riapertura lunedì 4 gennaio 2027."
+    },
+    {
+      "titolo": "FCC adegua le tariffe di licenza all'inflazione, mentre persistono problemi di elaborazione pratiche VEC",
+      "fonte": "ARRL Letter (edizione del 10 dicembre 2026)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-03",
-      "brief": "La FCC ha pubblicato il 3 dicembre 2026 un ordine che adegua all'inflazione le tariffe per le domande di licenza, incluse quelle per le licenze radioamatoriali, come richiesto dal Congresso. Notizia riportata dall'ARRL Letter del 10 dicembre; la finestra temporale qui è più ampia delle 48 ore richieste perché è l'ultimo aggiornamento normativo disponibile nelle fonti consultate."
+      "brief": "La FCC ha pubblicato il 3 dicembre 2026 un ordine di adeguamento all'inflazione delle tariffe applicabili alle domande, incluse quelle di licenza radioamatoriale. In parallelo, ARRL VEC ha segnalato alla FCC, a partire dal 1° dicembre 2026, problemi intermittenti nell'elaborazione automatica delle pratiche di licenza ed esame; non risultano, al momento della ricerca, conferme di completa risoluzione."
+    },
+    {
+      "titolo": "Annunciata DX-pedition S79/OL1T alle Seychelles per fine dicembre",
+      "fonte": "DXZone (segnalazione originaria DXNL/DARC)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-09",
+      "brief": "Gli operatori OL1T (Rudi, OK2ZA) e OK6DJ sono annunciati in attivazione come S79/OL1T dalle Isole Interne delle Seychelles (IOTA AF-024) dal 28 dicembre 2026 all'8 gennaio 2027. La QSL sarà gestita via OK6DJ, LoTW e OQRS Club Log; alla data dell'ultimo aggiornamento (9 dicembre) nessun log era stato ancora caricato. Trovata una sola fonte indipendente, quindi il dato va considerato da verificare."
     }
   ]
 }

@@ -1,45 +1,61 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-24",
   "notizie": [
     {
-      "titolo": "Nintendo annuncia un Direct dedicato al film live-action di Zelda",
-      "fonte": "Shacknews; GameInformer; GGRecon; Multiplayer.it",
+      "titolo": "Nintendo Direct dedicato al film di Zelda: svelato il primo trailer e il cast",
+      "fonte": "Nintendo (Direct ufficiale); Game Informer; GamesBeat; Video Games Chronicle; 9to5toys",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-22",
+      "brief": "Nintendo ha trasmesso il 22 dicembre un Direct interamente dedicato al film live-action di The Legend of Zelda, mostrando il primo trailer ufficiale incentrato sulla Triforza e confermando il cast: Benjamin Evan Ainsworth è Link, Bo Bragason è Zelda. Miyamoto ha ricordato Sam Neill, scomparso, interprete di Re Rhoam. Il film uscirà nei cinema il 30 aprile 2027; nel Direct non sono stati annunciati videogiochi.",
+      "tipo": "Annuncio (cinema legato a videogioco)"
+    },
+    {
+      "titolo": "IO Interactive e Amazon MGM confermano il sequel di 007 First Light",
+      "fonte": "IO Interactive/Amazon MGM Studios (comunicato ufficiale); Gematsu; Game Informer; TechRadar; Shacknews",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-18",
-      "brief": "Nintendo ha annunciato un Direct interamente dedicato al film live-action di The Legend of Zelda, in onda proprio oggi 22 dicembre 2026 alle 6:00 PT. Sarà il primo sguardo alle immagini del film, nei cinema dal 30 aprile 2027. L'annuncio è stato dato sui canali social Nintendo il 18 dicembre.",
-      "tipo": "Annuncio evento (Nintendo Direct)"
-    },
-    {
-      "titolo": "Un Nintendo Direct sarà dedicato a Metroid Ravenous",
-      "fonte": "Shacknews; GameInformer; Nintendo Everything; Beebom",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-15",
-      "brief": "Nintendo ha annunciato un Direct di circa 15 minuti interamente dedicato a Metroid Ravenous, in programma per il 7 gennaio 2027 alle 6:00 PT, circa tre settimane prima del lancio del gioco su Switch 2 fissato per il 28 gennaio 2027. Notizia di una settimana fa, inclusa ampliando la finestra di ricerca come consentito dalle istruzioni.",
+      "brief": "IO Interactive e Amazon MGM Studios hanno annunciato lo sviluppo di un sequel, ancora senza titolo, di 007 First Light, spinti dal successo del primo capitolo (oltre 5 milioni di copie vendute riportate dagli editori). Patrick Gibson dovrebbe tornare nei panni di James Bond. Nessuna data di uscita o piattaforme sono state comunicate.",
       "tipo": "Annuncio videogioco"
     },
     {
-      "titolo": "Tainted Grail: A King Foretold, annunciato il nuovo RPG standalone",
-      "fonte": "Gematsu; Multiplayer.it; Wccftech; RPGSite; Player.one",
+      "titolo": "Jump Festa 2027: Bandai Namco annuncia Naruto Ninja Duel in versione globale",
+      "fonte": "Siliconera; Gematsu; Outlook Respawn",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-15",
-      "brief": "Questline e Awaken Realms hanno annunciato Tainted Grail: A King Foretold, RPG standalone ambientato nel mondo di Tainted Grail, definito l'avventura finale della serie. Arriverà in primavera 2027 su PC (Steam/Microsoft Store), PS5 e Xbox Series X|S, con mondo open world e 50 dungeon. Notizia di una settimana fa, inclusa ampliando la finestra di ricerca come consentito.",
+      "data_fatto": "2026-12-19",
+      "brief": "Alla fiera Jump Festa 2027, svoltasi il 19 e 20 dicembre al Makuhari Messe di Chiba, Bandai Namco ha presentato Naruto Ninja Duel, versione internazionale del picchiaduro mobile Naruto Mobile, in arrivo su iOS e Android nel 2027 e già provabile allo stand. Mostrati anche BLEACH Mirrors High e titoli Digimon UP.",
       "tipo": "Annuncio videogioco"
     },
     {
-      "titolo": "Jump Festa 2027 va in scena a Chiba con 34 serie Shueisha",
-      "fonte": "Gematsu; Siliconera; Anime Corner; Critical Hits",
+      "titolo": "Un gioco da tavolo di Golden Kamuy svelato allo stand Shueisha Games",
+      "fonte": "Finalweapon.net",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-19",
+      "brief": "Sempre a Jump Festa 2027, lo stand di Shueisha Games avrebbe offerto vendite anticipate di un gioco da tavolo ispirato a Golden Kamuy, oltre a titoli videoludici come Jujutsu Kaisen Rumble: Survivaton. La notizia è riportata da una sola fonte individuata in questa ricerca: dettagli su regole, editore occidentale e data di distribuzione internazionale restano da verificare.",
+      "tipo": "Annuncio gioco da tavolo"
+    },
+    {
+      "titolo": "Gen Con conferma le date 2027: dal 5 all'8 agosto a Indianapolis",
+      "fonte": "Gencon.com (sito ufficiale); GamingTrend; Visit Hamilton County",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-20",
-      "brief": "Si è svolta il 19 e 20 dicembre 2026 al Makuhari Messe di Chiba la fiera Jump Festa 2027, con 34 serie Shueisha distribuite su tre palchi. Il Jump Super Stage ha ospitato 15 titoli tra cui One Piece, Naruto (con reunion del cast vocale storico), Jujutsu Kaisen e Chainsaw Man; Dragon Ball è risultato assente dal programma.",
+      "data_fatto": "2027-08-05",
+      "brief": "Gen Con, la maggiore fiera statunitense di giochi da tavolo e di ruolo, tornerà all'Indiana Convention Center di Indianapolis dal 5 all'8 agosto 2027 per la sua 60esima edizione, dopo un'edizione 2026 da record di affluenza (oltre 74.000 presenze secondo una fonte). Non è stato possibile verificare la data esatta del comunicato ufficiale di conferma.",
       "tipo": "Fiera"
     },
     {
-      "titolo": "Bandai Namco e Square Enix in mostra a Jump Festa 2027 con nuovi videogiochi",
-      "fonte": "Gematsu",
+      "titolo": "Lucca Comics & Games: fissate (in via preliminare) le date dell'edizione 2027",
+      "fonte": "SenalNews",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-20",
-      "brief": "Tra gli stand videoludici di Jump Festa 2027 figurano Bandai Namco, Shueisha Games e Square Enix, con titoli giocabili come One Piece: Grand Gourmet, Jujutsu Kaisen Rumble: Survivaton e HOSHiN ENGi Re:surrection. Informazione riscontrata su una sola fonte di settore, da confermare con altre testate.",
-      "tipo": "Annuncio videogioco"
+      "data_fatto": "2026-11-02",
+      "brief": "Al termine della 60esima edizione \"Diamond\" di Lucca Comics & Games, che avrebbe registrato circa 800.000 visitatori, gli organizzatori avrebbero annunciato le date della prossima edizione: dal 28 ottobre al 1° novembre 2027. La notizia è stata trovata su una sola fonte in questa ricerca; andrebbe confermata sul sito ufficiale luccacomicsandgames.com.",
+      "tipo": "Fiera"
+    },
+    {
+      "titolo": "SPIEL Essen 2027 indicato dal 21 al 24 ottobre a Essen",
+      "fonte": "Showsbee; Cantonfair; Travel2Fair",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2027-10-21",
+      "brief": "Diverse directory fieristiche indicano per SPIEL Essen 2027, la più grande fiera europea dei giochi da tavolo, le date dal 21 al 24 ottobre 2027 a Essen (Germania), con registrazione espositori prevista da fine gennaio. Il sito ufficiale spiel-essen.de, al momento della verifica, mostrava ancora materiali dell'edizione 2026: la data va quindi considerata da confermare con la fonte primaria.",
+      "tipo": "Fiera"
     }
   ]
 }

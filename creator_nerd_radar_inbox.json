@@ -1,37 +1,45 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-24",
   "notizie": [
     {
-      "titolo": "Zerocalcare torna a Più Libri Più Liberi e sfida gli editori sul \"patentino antifascista\"",
+      "titolo": "Zerocalcare torna a Più Libri Più Liberi e rilancia la polemica sul \"patentino antifascista\"",
       "fonte": "L'Espresso; Editoriale Domani; Libero Quotidiano",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Nell'ultimo giorno della fiera dell'editoria indipendente Più Libri Più Liberi, alla Nuvola di Roma, il fumettista e content creator Zerocalcare è tornato sul palco dopo l'assenza dell'edizione precedente. Ha aperto il suo intervento partendo dal cosiddetto \"patentino antifascista\" evocato in precedenza da Giorgia Meloni, chiedendo all'Associazione Italiana Editori di chiarire la propria posizione sul tema.",
-      "rilevanza": "Zerocalcare è una delle figure più seguite della cultura pop e del fumetto italiano, con un pubblico enorme su social e Netflix; i suoi interventi pubblici alimentano sempre un ampio dibattito nella community fumettistica e nerd italiana."
-    },
-    {
-      "titolo": "Il Post pubblica la sua classifica dei fumetti più interessanti del 2026",
-      "fonte": "Il Post",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Il Post ha pubblicato la consueta rassegna di fine anno dedicata ai fumetti più rilevanti pubblicati in Italia nel 2026, una selezione che incrocia i titoli più citati nelle liste di settore e tra i premiati ai principali riconoscimenti dell'anno, tra cui la raccolta Panini in volume unico firmata da Taiyo Matsumoto e Cyril Pedrosa.",
-      "rilevanza": "Le classifiche di fine anno di testate come Il Post, insieme a quelle di siti specializzati come Fumettologica e AnimeClick, orientano acquisti e discussioni della community fumetti/manga italiana nel periodo natalizio."
+      "data_fatto": "2026-12-08",
+      "brief": "Nell'ultimo giorno della fiera dell'editoria indipendente Più Libri Più Liberi, alla Nuvola di Roma, il fumettista Zerocalcare è tornato sul palco davanti a un auditorium pieno, dopo aver disertato l'edizione 2025 per la presenza tra gli espositori della casa editrice Passaggio al Bosco. Nel monologo ha rilanciato la polemica sul cosiddetto \"patentino antifascista\" legato a una dichiarazione di Giorgia Meloni. Le testate riportano l'episodio con tagli diversi: L'Espresso e Domani lo presentano come un attacco al governo, Libero in chiave polemica (\"fa il bullo in fiera\").",
+      "rilevanza": "Zerocalcare resta la figura più seguita e politicamente esposta della scena fumettistica/nerd italiana; i suoi interventi pubblici orientano spesso il dibattito della community su editoria, censura e indipendenza culturale."
     },
     {
-      "titolo": "The Game Awards 2026 segnano un record di pubblico, ampia eco anche sui siti italiani",
-      "fonte": "Multiplayer.it; cut.pro; sito ufficiale The Game Awards",
+      "titolo": "Zerocalcare modera l'incontro con AJ Dungo per l'anteprima italiana di \"A Ondate\"",
+      "fonte": "Eroica Fenice",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-05",
+      "brief": "Il 5 dicembre, durante Più Libri Più Liberi a Roma, è stata proiettata in anteprima \"A Ondate\" (titolo originale \"In Waves\"), il film d'animazione Netflix tratto dalla graphic novel dell'autore statunitense AJ Dungo (pubblicata in Italia da BAO Publishing). A moderare l'incontro con Dungo, collegato da remoto, è stato Zerocalcare. La notizia è stata trovata su una sola fonte in questa ricerca e andrebbe confermata con una seconda testata.",
+      "rilevanza": "Conferma il ruolo di Zerocalcare come punto di riferimento e \"ambasciatore\" del fumetto internazionale per il pubblico italiano, oltre il suo lavoro da autore."
+    },
+    {
+      "titolo": "\"A Ondate\", il film Netflix tratto da una graphic novel, disponibile in streaming dall'11 dicembre",
+      "fonte": "Netflix (Tudum, comunicato ufficiale); Eroica Fenice; Cinefilos.it",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-11",
-      "brief": "Geoff Keighley ha annunciato che l'edizione 2026 dei Game Awards ha totalizzato 205 milioni di spettatori complessivi, in crescita di circa il 20% sull'anno precedente, con quasi 30mila co-stream attivati da creator di tutto il mondo tramite la funzione ufficiale di Twitch. La notizia è stata ripresa dai principali siti italiani di settore come Multiplayer.it.",
-      "rilevanza": "I Game Awards sono tra gli appuntamenti più seguiti dalla community videoludica, e il co-stream è ormai parte integrante di come i creator, inclusi quelli italiani, commentano l'evento in diretta con il proprio pubblico (non trovata conferma di nomi specifici di creator italiani tra i co-streamer)."
+      "brief": "\"A Ondate\" (In Waves), diretto da Phuong Mai Nguyen e tratto dalla graphic novel autobiografica di AJ Dungo, è arrivato su Netflix l'11 dicembre in tutti i paesi tranne Francia e Belgio, dopo aver aperto la Semaine de la Critique al Festival di Cannes 2026. BAO Publishing ha pubblicato una nuova edizione del fumetto lo stesso giorno.",
+      "rilevanza": "È un altro segnale della crescente attenzione di Netflix verso l'animazione per adulti tratta da graphic novel, un filone che in Italia passa spesso per autori e fumetti legati a BAO Publishing, editore di riferimento per la cultura nerd/fumettistica italiana."
     },
     {
-      "titolo": "Twitch pubblica il Recap 2026, con GTA VI grande protagonista",
-      "fonte": "Tubefilter; Dexerto; Dot Esports; blog ufficiale Twitch",
+      "titolo": "Twitch, il futuro CEO Stephen Gillett: \"Non voglio AI slop sulla piattaforma\"",
+      "fonte": "Multiplayer.it; Dexerto",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Twitch ha rilasciato l'8 dicembre 2026 il proprio Recap annuale, nelle tre versioni Viewer, Streamer e Community Recap, che riassumono i dati dell'anno per spettatori e creator. La Community Recap evidenzia in particolare le statistiche legate al lancio di GTA VI come uno dei momenti più rilevanti del 2026 sulla piattaforma.",
-      "rilevanza": "Il Recap è uno strumento molto condiviso sui social anche dai creator italiani di videogiochi, che lo usano per mostrare alla propria community la crescita del canale nel corso dell'anno, anche se non è stata trovata un'elaborazione Italia-specifica confermata."
+      "data_fatto": "2026-12-21",
+      "brief": "Stephen Gillett, che assumerà la carica di CEO di Twitch da gennaio 2027, ha dichiarato durante una propria diretta di non voler contenuti generati in massa dall'intelligenza artificiale (\"AI slop\") sulla piattaforma, definendo il fenomeno pericoloso se lasciato degenerare. Si è detto invece favorevole a un uso dell'IA per aiutare il pubblico a scoprire nuovi creator e per velocizzare i pagamenti, senza però annunciare policy concrete: dice di voler prima capire su cosa stanno lavorando gli ingegneri della piattaforma.",
+      "rilevanza": "Riguarda direttamente il futuro di una delle piattaforme principali per gli streamer italiani di videogiochi, ed è già ripreso dai siti di settore italiani come Multiplayer.it."
+    },
+    {
+      "titolo": "VeniceEsport 2026: tre giorni di videogiochi, esport e cosplay a Forte Marghera",
+      "fonte": "WeRoad; VoloScontato",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-20",
+      "brief": "Dal 18 al 20 dicembre si è svolta a Forte Marghera, a Venezia Mestre, la manifestazione VeniceEsport: tornei esport, prove di videogiochi e titoli indie, un'area mercato con creator, hobbisti e collezionisti, oltre a spazio dedicato al cosplay. Le uniche fonti reperite in questa ricerca sono piattaforme di eventi/turismo, non testate di settore specializzate: il programma dettagliato dei creator ospiti non è stato confermato.",
+      "rilevanza": "È uno degli appuntamenti di chiusura dell'anno per la community gaming e cosplay del Nord-Est italiano, punto d'incontro locale per creator e appassionati nerd."
     }
   ]
 }
