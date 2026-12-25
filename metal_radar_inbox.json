@@ -1,40 +1,54 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-25",
   "notizie": [
     {
-      "titolo": "Cannibal Corpse annunciano il tour europeo 2027 con Deicide e Kataklysm (tappa a Milano)",
-      "fonte": "Blabbermouth; Impericon; Mentelocale.it; Rockol.it",
+      "titolo": "Manowar tornano in Italia con due date del tour \"Kings of Metal Fighting the World\"",
+      "fonte": "manowar.com (comunicato ufficiale)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-15",
+      "brief": "Manowar hanno confermato il ritorno in Italia con due serate del tour mondiale, una delle quali, venerdì 26 marzo 2027, dedicata all'esecuzione integrale dell'album 'Kings of Metal'. La città e la data della seconda tappa italiana non risultano ancora precisate nelle fonti consultate; la data dell'annuncio è una stima basata sull'indicizzazione della notizia."
+    },
+    {
+      "titolo": "Dream Theater: due date italiane a novembre 2027, prevendita generale dal 4 dicembre",
+      "fonte": "mentelocale.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Dream Theater suoneranno all'Unipol Forum di Assago (MI) sabato 13 novembre 2027 e al Palazzo dello Sport di Roma domenica 14 novembre 2027. La vendita generale dei biglietti tramite Mc2 Live e Vivaticket è partita alle 10:00 del 4 dicembre 2026."
+    },
+    {
+      "titolo": "Cannibal Corpse annunciano il tour europeo 2027 con Deicide e Kataklysm, tappa unica a Milano",
+      "fonte": "Blabbermouth; Impericon; Mentelocale.it",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-11",
-      "brief": "L'11 dicembre 2026 Cannibal Corpse hanno annunciato un tour europeo di circa 24 date tra settembre e ottobre 2027, con Deicide e Kataklysm come supporto. Il tour parte il 21 settembre da Bruxelles; l'unica tappa italiana è confermata per sabato 25 settembre 2027 all'Alcatraz di Milano, con apertura porte/opening act dalle 19:00."
+      "brief": "Cannibal Corpse hanno annunciato circa 24 date del tour europeo 2027 con Deicide e Kataklysm come supporto, in partenza il 21 settembre da Bruxelles. L'unica tappa italiana è confermata per sabato 25 settembre 2027 all'Alcatraz di Milano."
     },
     {
-      "titolo": "Soulfly annunciano 35 date nel tour americano della primavera 2027 con Nailbomb e Incite",
-      "fonte": "Blabbermouth; Metal Injection; Loudersound",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Il 18 dicembre 2026 Soulfly hanno annunciato un tour headliner di 35 date negli USA per la primavera 2027, con Nailbomb e Incite come supporto: Max Cavalera è impegnato in doppio ruolo tra Soulfly e Nailbomb. Il tour parte l'11 aprile a Santa Ana (California) e include tappe festival come Welcome To Rockville, Milwaukee Metal Fest e Sonic Temple, chiudendo il 22 maggio ad Albuquerque."
+      "titolo": "Powerwolf annunciano il \"Moral & Madness\" World Tour 2027",
+      "fonte": "Blabbermouth",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-09",
+      "brief": "Powerwolf hanno rivelato un tour europeo per l'autunno 2027, legato a un nuovo album in arrivo e a una nuova produzione scenica che la band promette più ambiziosa delle precedenti. Non risultano ancora confermate date italiane specifiche nelle fonti consultate."
     },
     {
-      "titolo": "Old Man's Child firmano con Napalm Records e annunciano tour europeo 2027 con Septicflesh",
+      "titolo": "Old Man's Child firmano con Napalm Records, tour europeo 2027 con Septicflesh",
       "fonte": "Blabbermouth",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-08",
-      "brief": "La notizia risale all'8 dicembre 2026 (circa due settimane fa, quindi oltre la finestra delle 48 ore ma segnalata per rilevanza): la black metal band norvegese Old Man's Child, guidata da Galder (ex Dimmu Borgir), ha firmato un contratto mondiale con Napalm Records. Annunciato anche un co-headline tour europeo di autunno 2027 con Septicflesh, oltre a date festival estive 2027 in Islanda, Finlandia e Germania; la band prevede di entrare in studio quest'inverno per l'ottavo album."
+      "brief": "La black metal band norvegese Old Man's Child, guidata da Galder (ex Dimmu Borgir), ha firmato un contratto mondiale con Napalm Records e annunciato un co-headline tour europeo d'autunno 2027 con Septicflesh e Hellripper, oltre a date festival estive in Islanda, Finlandia e Germania. La band prevede di entrare in studio nell'inverno 2026-2027 per l'ottavo album."
     },
     {
-      "titolo": "Primus annunciano il tour statunitense della primavera 2027 con Amigo the Devil",
-      "fonte": "Blabbermouth; Metal Injection; Loudersound",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-16",
-      "brief": "A metà dicembre 2026 Primus hanno annunciato un tour di 14 date negli USA per maggio 2027, con Amigo the Devil come supporto in quasi tutte le tappe. Si parte l'8 maggio a San Antonio e si chiude il 29 maggio a Sandy (Utah), con tappa anche al Red Rocks Amphitheatre il 28 maggio. Prevendita artista dal 16 dicembre, vendita generale dal 18 dicembre 2026; seguirà un tour estivo in Europa/UK."
-    },
-    {
-      "titolo": "Green Lung: \"Necropolitan\" eletto album dell'anno 2026 da Metal Hammer",
+      "titolo": "Green Lung: \"Necropolitan\" eletto disco dell'anno 2026 da Metal Hammer, band in tour a dicembre",
       "fonte": "Loudersound/Metal Hammer",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-15",
-      "brief": "Nella classifica di fine anno di Metal Hammer, \"Necropolitan\" dei Green Lung (uscito l'11 settembre 2026 per Nuclear Blast) è stato nominato album dell'anno 2026, davanti a Mastodon (\"Marrow Deep\") e Converge. Nota di trasparenza: la data esatta di pubblicazione della classifica non è confermata dalle fonti consultate; il 15 dicembre 2026 è una stima basata sul periodo in cui altre liste di fine anno del settore (es. Stereogum, datata 8 dicembre) sono uscite."
+      "brief": "\"Necropolitan\" dei Green Lung (uscito l'11 settembre 2026 per Nuclear Blast) è stato nominato album dell'anno 2026 da Metal Hammer, davanti a Mastodon e Converge. La band è inoltre in tour europeo proprio a dicembre, con High On Fire e Gnome come supporto. La data esatta della classifica non è confermata con precisione dalle fonti consultate."
+    },
+    {
+      "titolo": "Motocultor Across Europe Tour attraverserà 11 paesi tra gennaio e febbraio 2027",
+      "fonte": "Copertura di settore (fonte secondaria, dettagli da confermare sul sito ufficiale del tour)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-10",
+      "brief": "È stato annunciato il Motocultor Across Europe Tour, in programma dal 7 gennaio al 6 febbraio 2027 attraverso undici paesi europei. La line-up completa e le eventuali tappe italiane non risultano confermate in una fonte indipendente ulteriore: dato da verificare prima di promuoverlo come notizia certa."
     }
   ]
 }

@@ -1,54 +1,48 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-25",
   "notizie": [
     {
-      "titolo": "Allerta NOAA per tempesta geomagnetica minore G1",
-      "fonte": "NOAA SWPC (messaggi WATA20-1143 e WATA20-1145, riportati da DEFCONLevel); Space Weather Prediction Center (swpc.noaa.gov)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "NOAA ha emesso watch per tempesta geomagnetica di categoria G1 (minore) il 17 e il 18 dicembre, con indice Kp massimo previsto a 5 per il periodo 18-20 dicembre. Per i radioamatori HF questo significa possibile assorbimento aumentato alle latitudini più alte e condizioni leggermente instabili sulle bande alte."
-    },
-    {
-      "titolo": "ARRL Solar Update: condizioni HF nella norma",
-      "fonte": "ARRL Solar Update (arrl.org/news/the-arrl-solar-update)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-17",
-      "brief": "Il bollettino solare ARRL per la settimana 11-17 dicembre riporta un Planetary A Index previsto di 5,5,12,10,10,5,5 (media 7,4) e un K index medio di 2,6. L'Australian Space Weather Forecasting Centre prevede propagazione HF perlopiù normale nei giorni successivi, con possibili degradazioni alle alte latitudini."
-    },
-    {
-      "titolo": "GB2RS: ritorno del servizio Spectrum NoVs e chiusura natalizia RSGB",
-      "fonte": "RSGB GB2RS News, bollettino del 20 dicembre 2026 (rsgb.org)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-20",
-      "brief": "Il notiziario GB2RS del 20 dicembre annuncia il pieno ripristino del servizio Spectrum NoVs sul sito RSGB. La sede RSGB chiuderà alle 14:00 del 24 dicembre e riaprirà alle 8:30 del 4 gennaio 2027; il termine per inviare contributi al bollettino del 27 dicembre è fissato alle 10:00 del 22 dicembre."
-    },
-    {
-      "titolo": "Webinar ARRL su VOACAP per le previsioni di propagazione HF",
-      "fonte": "ARRL Letter, edizione del 3 dicembre 2026 (arrl.org)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-22",
-      "brief": "L'ARRL Letter del 3 dicembre promuove una sessione formativa su VOACAP Online, fissata per il 22 dicembre 2026 presso l'ARRL Learning Center, dedicata alla costruzione e lettura delle previsioni di propagazione HF."
-    },
-    {
-      "titolo": "Evento ARRL 'All States on Board' dal 23 al 31 dicembre",
+      "titolo": "ARRL \"All States on Board\" in corso fino al 31 dicembre",
       "fonte": "ARRL Letter, edizione del 10 dicembre 2026 (arrl.org)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-23",
-      "brief": "L'ARRL Letter del 10 dicembre annuncia l'attività 'All States on Board', in programma dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026, come evento di fine anno rivolto agli operatori radioamatoriali statunitensi."
+      "brief": "L'attività di fine anno 'All States on Board', annunciata dall'ARRL Letter del 10 dicembre, è partita alle 0000 UTC del 23 dicembre e prosegue fino alle 2359 UTC del 31 dicembre 2026. È un'attività radioamatoriale rivolta soprattutto agli operatori statunitensi, pensata per chiudere l'anno con contatti dedicati a tutti gli stati USA."
     },
     {
-      "titolo": "DX-pedition TO2FY dalla Guyana Francese",
-      "fonte": "425 DX News (bollettino non datato con certezza, dato da verificare)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-22",
-      "brief": "Secondo un bollettino 425 DX News l'operatore F4GPK sarà nuovamente attivo come TO2FY da Kourou, Guyana Francese, dal 22 dicembre 2026 al 15 gennaio 2027. La data esatta del bollettino di origine non è stata confermata nella ricerca, quindi il dato va trattato con cautela."
-    },
-    {
-      "titolo": "FCC adegua le tariffe per le licenze radioamatoriali statunitensi",
-      "fonte": "ARRL Letter, edizione del 10 dicembre 2026, che riporta un ordine FCC del 3 dicembre 2026 (arrl.org)",
+      "titolo": "IARU Region 1 pubblica una guida sul Cyber Resilience Act europeo",
+      "fonte": "ARI (ari.it); documento IARU-R1 sul Regolamento UE 2024/2847",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "La FCC ha pubblicato il 3 dicembre 2026 un ordine che adegua all'inflazione le tariffe per le domande di licenza, incluse quelle per le licenze radioamatoriali, come richiesto dal Congresso. Notizia riportata dall'ARRL Letter del 10 dicembre; la finestra temporale qui è più ampia delle 48 ore richieste perché è l'ultimo aggiornamento normativo disponibile nelle fonti consultate."
+      "data_fatto": "2026-12-15",
+      "brief": "ARI riporta che la IARU Region 1 ha diffuso una guida dedicata al Cyber Resilience Act (Regolamento UE 2024/2847), con indicazioni su quali attività radioamatoriali ricadono nel suo campo di applicazione e quali no. La data di pubblicazione esatta del documento non è confermata con precisione nelle fonti consultate.",
+      "data_fatto_nota": "da verificare su ari.it la data precisa di pubblicazione"
+    },
+    {
+      "titolo": "DX-pedition pianificata a Desecheo (KP5/NP3VI)",
+      "fonte": "425 DX News (bollettino di fine 2025, dati da confermare per l'operazione effettiva)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-20",
+      "brief": "Un bollettino DX descrive un'operazione pianificata dall'isola di Desecheo, Porto Rico, di circa 30 giorni consecutivi su 160-6 metri. Le date esatte dell'attivazione non sono confermate con certezza in questa ricerca: fonte unica e non recentissima, da verificare direttamente sul sito ufficiale della spedizione prima di darla per attiva."
+    },
+    {
+      "titolo": "ARRL 10-Meter Contest concluso il 12-13 dicembre con banda ancora aperta",
+      "fonte": "ARRL Contest Update; risultati ARRL International DX Phone Contest 2026",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-13",
+      "brief": "Il contest ARRL 10 metri del 12-13 dicembre si è chiuso in un contesto di propagazione ancora favorevole sulle bande alte, descritto dai resoconti di settore come una delle ultime edizioni a beneficiare pienamente dell'attuale ciclo solare 25, ormai in fase calante. Per dicembre e i prossimi mesi è quindi plausibile una minore apertura di 15-10 metri rispetto agli ultimi anni, anche se questa è una lettura di tendenza e non una previsione verificata per singolo giorno."
+    },
+    {
+      "titolo": "Il regolamento IAC di ARI chiude l'anno solare 2026 il 31 dicembre",
+      "fonte": "contest.ari.it (regolamento ufficiale IAC - Italian Activity Contest 2026)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-31",
+      "brief": "Il regolamento ufficiale dell'Italian Activity Contest (IAC) di ARI copre l'intero anno solare 2026 e si chiude il 31 dicembre; lo stesso vale per i Trofei VHF/UHF/SHF e per il Trofeo ARI 50 MHz. Per chi partecipa a questi contest, gli ultimi giorni dell'anno sono utili per consolidare il punteggio prima della chiusura; il calendario e i regolamenti 2027 non risultano ancora pubblicati su contest.ari.it."
+    },
+    {
+      "titolo": "Nessun contest ARI ufficiale individuato per fine dicembre / inizio gennaio",
+      "fonte": "qsl.net/ik0xcc (calendario VHF-UHF-SHF di terze parti, non ufficiale ARI)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-06",
+      "brief": "Un calendario amatoriale di terze parti segnala il Contest Vecchiacchi Memorial Day (VHF il 5 dicembre, UHF/SHF il 6 dicembre), ma non risultano altri contest italiani ufficiali ARI programmati tra la fine di dicembre 2026 e l'inizio di gennaio 2027 nelle fonti consultate: il calendario 2027 di contest.ari.it non è ancora online."
     }
   ]
 }
