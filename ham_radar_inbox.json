@@ -1,54 +1,47 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-26",
   "notizie": [
     {
-      "titolo": "Allerta NOAA per tempesta geomagnetica minore G1",
-      "fonte": "NOAA SWPC (messaggi WATA20-1143 e WATA20-1145, riportati da DEFCONLevel); Space Weather Prediction Center (swpc.noaa.gov)",
+      "titolo": "Allerta NOAA per tempesta geomagnetica minore G1 a ridosso del Natale",
+      "fonte": "NOAA SWPC (messaggio WATA20-1147); defconlevel.com (mirror del bollettino NOAA)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "NOAA ha emesso watch per tempesta geomagnetica di categoria G1 (minore) il 17 e il 18 dicembre, con indice Kp massimo previsto a 5 per il periodo 18-20 dicembre. Per i radioamatori HF questo significa possibile assorbimento aumentato alle latitudini più alte e condizioni leggermente instabili sulle bande alte."
+      "data_fatto": "2026-12-24",
+      "brief": "Il 24 dicembre alle 17:35 UTC NOAA ha emesso un watch per tempesta geomagnetica di categoria G1 (minore) prevista per il 25 dicembre, con ritorno a condizioni di quiete (sotto G1) il 26 e 27 dicembre. Il dato è stato trovato tramite un mirror di terze parti del messaggio ufficiale NOAA, non verificato direttamente sulla pagina swpc.noaa.gov, quindi classificato come Secondaria nonostante la fonte primaria citata sia ufficiale."
     },
     {
-      "titolo": "ARRL Solar Update: condizioni HF nella norma",
-      "fonte": "ARRL Solar Update (arrl.org/news/the-arrl-solar-update)",
+      "titolo": "RAC Canada Winter Contest in programma per il 27 dicembre 2026",
+      "fonte": "Radio Amateurs of Canada (rac.ca, regolamento ufficiale 2026)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-17",
-      "brief": "Il bollettino solare ARRL per la settimana 11-17 dicembre riporta un Planetary A Index previsto di 5,5,12,10,10,5,5 (media 7,4) e un K index medio di 2,6. L'Australian Space Weather Forecasting Centre prevede propagazione HF perlopiù normale nei giorni successivi, con possibili degradazioni alle alte latitudini."
+      "data_fatto": "2026-12-27",
+      "brief": "Il RAC Canada Winter Contest si svolgerà domenica 27 dicembre 2026 dalle 00:00 alle 23:59:59 UTC, gestito dal contest manager Vlad Milutinovic VE3JM. È un contest imminente, con premio speciale (targa Sam Ferris VE5SF) per il miglior operatore singolo straniero."
     },
     {
-      "titolo": "GB2RS: ritorno del servizio Spectrum NoVs e chiusura natalizia RSGB",
-      "fonte": "RSGB GB2RS News, bollettino del 20 dicembre 2026 (rsgb.org)",
+      "titolo": "ARRL Solar Update n. 52: attività solare bassa, propagazione HF stabile ma modesta",
+      "fonte": "ARRL (The ARRL Solar Update #52, a cura di OK1HH)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-11",
+      "brief": "L'ultimo bollettino ARRL indicizzato (n. 52, datato 11 dicembre 2026) riporta attività solare bassa, con indice planetario A medio previsto di 7,4 e indice K medio di 2,6 per la settimana 11-17 dicembre. Non risultano indicizzate edizioni più recenti; incluso come il dato ufficiale di propagazione più aggiornato reperibile, pur non rientrando nelle ultime 48 ore."
+    },
+    {
+      "titolo": "GB2RS (RSGB): ripristino del servizio NoVs di spettro e chiusura natalizia della sede",
+      "fonte": "RSGB (GB2RS News, bollettino del 20 dicembre 2026; rsgb.org)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-20",
-      "brief": "Il notiziario GB2RS del 20 dicembre annuncia il pieno ripristino del servizio Spectrum NoVs sul sito RSGB. La sede RSGB chiuderà alle 14:00 del 24 dicembre e riaprirà alle 8:30 del 4 gennaio 2027; il termine per inviare contributi al bollettino del 27 dicembre è fissato alle 10:00 del 22 dicembre."
+      "brief": "Il bollettino GB2RS del 20 dicembre 2026 annuncia il pieno ripristino del servizio di notifiche di variazione (NoVs) per lo spettro sul sito RSGB. Comunica inoltre la chiusura della sede RSGB dalle 14:00 del 24 dicembre fino alle 8:30 del 4 gennaio 2027, con scadenza per i contributi al bollettino del 27 dicembre fissata alle 10:00 del 22 dicembre."
     },
     {
-      "titolo": "Webinar ARRL su VOACAP per le previsioni di propagazione HF",
-      "fonte": "ARRL Letter, edizione del 3 dicembre 2026 (arrl.org)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-22",
-      "brief": "L'ARRL Letter del 3 dicembre promuove una sessione formativa su VOACAP Online, fissata per il 22 dicembre 2026 presso l'ARRL Learning Center, dedicata alla costruzione e lettura delle previsioni di propagazione HF."
+      "titolo": "Hamlib vince il 'Amateur Radio Software Award 2026'",
+      "fonte": "ICQ Podcast / Amateur Radio Newsline (arnewsline.org); SourceForge mailing list Hamlib-developer",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-05-01",
+      "brief": "La libreria open source Hamlib, molto usata per il controllo remoto di ricetrasmettitori (CAT) tramite software come logger e app SDR, è stata nominata vincitrice del premio 2026 per il miglior software radioamatoriale. L'ultima versione stabile rilevata è la 4.7.2 (21 giugno 2026); è in corso lo sviluppo della versione 5.0, che introdurrà cambiamenti API/ABI non retrocompatibili. Notizia datata, inclusa come segnale di rilievo sul fronte software/SDR in assenza di aggiornamenti più recenti."
     },
     {
-      "titolo": "Evento ARRL 'All States on Board' dal 23 al 31 dicembre",
-      "fonte": "ARRL Letter, edizione del 10 dicembre 2026 (arrl.org)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-23",
-      "brief": "L'ARRL Letter del 10 dicembre annuncia l'attività 'All States on Board', in programma dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026, come evento di fine anno rivolto agli operatori radioamatoriali statunitensi."
-    },
-    {
-      "titolo": "DX-pedition TO2FY dalla Guyana Francese",
-      "fonte": "425 DX News (bollettino non datato con certezza, dato da verificare)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-22",
-      "brief": "Secondo un bollettino 425 DX News l'operatore F4GPK sarà nuovamente attivo come TO2FY da Kourou, Guyana Francese, dal 22 dicembre 2026 al 15 gennaio 2027. La data esatta del bollettino di origine non è stata confermata nella ricerca, quindi il dato va trattato con cautela."
-    },
-    {
-      "titolo": "FCC adegua le tariffe per le licenze radioamatoriali statunitensi",
-      "fonte": "ARRL Letter, edizione del 10 dicembre 2026, che riporta un ordine FCC del 3 dicembre 2026 (arrl.org)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "brief": "La FCC ha pubblicato il 3 dicembre 2026 un ordine che adegua all'inflazione le tariffe per le domande di licenza, incluse quelle per le licenze radioamatoriali, come richiesto dal Congresso. Notizia riportata dall'ARRL Letter del 10 dicembre; la finestra temporale qui è più ampia delle 48 ore richieste perché è l'ultimo aggiornamento normativo disponibile nelle fonti consultate."
+      "titolo": "JVCKenwood festeggia 80 anni: annunciato un secondo modello commemorativo di ricetrasmettitore amatoriale",
+      "fonte": "Phileweb.com; Response.jp (comunicato JVCKenwood del 21 dicembre 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-21",
+      "brief": "Il 21 dicembre 2026 JVCKenwood ha celebrato 80 anni dalla fondazione (ex Kasuga Musen Denki Shokai, origine del marchio Kenwood) con il lancio di prodotti commemorativi. È stato annunciato un secondo modello commemorativo dedicato al mondo radioamatoriale, con prenotazioni previste per la primavera 2027; dettagli su nome del modello, specifiche e prezzo non ancora resi noti."
     }
   ]
 }

@@ -1,37 +1,53 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-26",
   "notizie": [
     {
-      "titolo": "Zerocalcare torna a Più Libri Più Liberi e sfida gli editori sul \"patentino antifascista\"",
-      "fonte": "L'Espresso; Editoriale Domani; Libero Quotidiano",
+      "titolo": "Rai lancia V/BE, nuovo brand dedicato a fumetti, anime e cultura pop con content creator italiani come Sio e Pera Toons",
+      "fonte": "Fumettologica; AnimeClick.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-20",
+      "brief": "Rai Kids ha annunciato V/BE, un brand multipiattaforma pensato per i ragazzi 10-14 anni, con anime e una programmazione costruita anche sui social insieme a creator/fumettisti italiani come Pera Toons (Alessandro Perugini) e SIO, oltre a Arianna Craviotto, Giulia Sara Salmeni e Giulia Izzo. Le fonti divergono sulla data esatta di debutto (gennaio o febbraio 2027).",
+      "rilevanza": "Segna l'ingresso ufficiale di noti webcomic artist/content creator italiani della scena nerd in un progetto TV generalista Rai, un ponte tra cultura pop online e media tradizionali molto discusso nella community dei fumetti italiani."
+    },
+    {
+      "titolo": "Dario Moccia raccoglie oltre 373.000 euro su Twitch per Telethon con la 'Maratona Ricostituente'",
+      "fonte": "Quotidiano.net",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-22",
+      "brief": "Lo streamer pisano Dario Moccia, tra i content creator più noti d'Italia, ha chiuso la sua raccolta fondi live su Twitch in concomitanza con la maratona TV Telethon (14-22 dicembre 2026), superando i 350.000 euro di donazioni con un assegno finale di 373.000 euro.",
+      "rilevanza": "Esempio concreto di come i grandi streamer italiani mobilitino la propria community per cause benefiche, un tema ricorrente di orgoglio e discussione nella scena Twitch/YouTube italiana."
+    },
+    {
+      "titolo": "GTA VI vince il Game of the Year ai The Game Awards 2026 e viene incoronato anche da IGN",
+      "fonte": "Multiplayer.it; SpazioGames; Tom's Hardware; SmartWorld",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Nell'ultimo giorno della fiera dell'editoria indipendente Più Libri Più Liberi, alla Nuvola di Roma, il fumettista e content creator Zerocalcare è tornato sul palco dopo l'assenza dell'edizione precedente. Ha aperto il suo intervento partendo dal cosiddetto \"patentino antifascista\" evocato in precedenza da Giorgia Meloni, chiedendo all'Associazione Italiana Editori di chiarire la propria posizione sul tema.",
-      "rilevanza": "Zerocalcare è una delle figure più seguite della cultura pop e del fumetto italiano, con un pubblico enorme su social e Netflix; i suoi interventi pubblici alimentano sempre un ampio dibattito nella community fumettistica e nerd italiana."
+      "data_fatto": "2026-12-10",
+      "brief": "Nella notte tra il 10 e l'11 dicembre, Grand Theft Auto VI ha vinto il Game of the Year ai The Game Awards 2026 (8 premi su 9 nomination, il titolo con più premi nella storia dell'evento). Il 21 dicembre anche IGN lo ha nominato gioco dell'anno 2026.",
+      "rilevanza": "È l'argomento dominante nei canali YouTube/Twitch e nei podcast gaming italiani da metà dicembre, con reazioni, video di analisi e dibattiti sulla legittimità del premio che continuano ancora a fine mese."
     },
     {
-      "titolo": "Il Post pubblica la sua classifica dei fumetti più interessanti del 2026",
-      "fonte": "Il Post",
+      "titolo": "SpazioGames apre il sondaggio dei lettori per il GOTY (Game of the Year) 2026",
+      "fonte": "SpazioGames.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Il Post ha pubblicato la consueta rassegna di fine anno dedicata ai fumetti più rilevanti pubblicati in Italia nel 2026, una selezione che incrocia i titoli più citati nelle liste di settore e tra i premiati ai principali riconoscimenti dell'anno, tra cui la raccolta Panini in volume unico firmata da Taiyo Matsumoto e Cyril Pedrosa.",
-      "rilevanza": "Le classifiche di fine anno di testate come Il Post, insieme a quelle di siti specializzati come Fumettologica e AnimeClick, orientano acquisti e discussioni della community fumetti/manga italiana nel periodo natalizio."
+      "data_fatto": "2026-12-21",
+      "brief": "La redazione di SpazioGames ha pubblicato la propria classifica dei migliori videogiochi del 2026 e aperto un sondaggio per far votare ai lettori il GOTY di community, format tipico di fine anno per i siti italiani di settore.",
+      "rilevanza": "Rappresenta il tradizionale rito di fine anno della community videoludica italiana, che alimenta discussioni e classifiche condivise anche dai content creator sui propri canali."
     },
     {
-      "titolo": "The Game Awards 2026 segnano un record di pubblico, ampia eco anche sui siti italiani",
-      "fonte": "Multiplayer.it; cut.pro; sito ufficiale The Game Awards",
+      "titolo": "Goblins.net segnala su Kickstarter il gioco da tavolo italiano 'Spiders' Nests' ambientato nella Liberazione d'Italia",
+      "fonte": "Goblins.net (rubrica 'Kalcio d'inizio!')",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Geoff Keighley ha annunciato che l'edizione 2026 dei Game Awards ha totalizzato 205 milioni di spettatori complessivi, in crescita di circa il 20% sull'anno precedente, con quasi 30mila co-stream attivati da creator di tutto il mondo tramite la funzione ufficiale di Twitch. La notizia è stata ripresa dai principali siti italiani di settore come Multiplayer.it.",
-      "rilevanza": "I Game Awards sono tra gli appuntamenti più seguiti dalla community videoludica, e il co-stream è ormai parte integrante di come i creator, inclusi quelli italiani, commentano l'evento in diretta con il proprio pubblico (non trovata conferma di nomi specifici di creator italiani tra i co-streamer)."
+      "data_fatto": "2026-12-03",
+      "brief": "La rubrica 'Kalcio d'inizio!' di inizio dicembre 2026 su Goblins.net, portale italiano dedicato ai giochi da tavolo, ha segnalato la campagna Kickstarter di 'Spiders' Nests', gioco di Luca Veluttini e Mirco Zanoni (Aleph Game Studio) ambientato durante la Liberazione d'Italia, con scadenza di raccolta fondi il 17 dicembre.",
+      "rilevanza": "Esempio di come la stampa/community italiana di giochi da tavolo segua e promuova progetti di autori ed editori indipendenti nazionali, sostenendo il crowdfunding ludico tricolore."
     },
     {
-      "titolo": "Twitch pubblica il Recap 2026, con GTA VI grande protagonista",
-      "fonte": "Tubefilter; Dexerto; Dot Esports; blog ufficiale Twitch",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Twitch ha rilasciato l'8 dicembre 2026 il proprio Recap annuale, nelle tre versioni Viewer, Streamer e Community Recap, che riassumono i dati dell'anno per spettatori e creator. La Community Recap evidenzia in particolare le statistiche legate al lancio di GTA VI come uno dei momenti più rilevanti del 2026 sulla piattaforma.",
-      "rilevanza": "Il Recap è uno strumento molto condiviso sui social anche dai creator italiani di videogiochi, che lo usano per mostrare alla propria community la crescita del canale nel corso dell'anno, anche se non è stata trovata un'elaborazione Italia-specifica confermata."
+      "titolo": "Annunciato 'Naruto: Shadow Rising', nuovo manga di Kishimoto: forte eco tra i canali manga italiani",
+      "fonte": "Fumettologica.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-19",
+      "brief": "Masashi Kishimoto disegnerà una nuova serie, 'Naruto: Shadow Rising', in uscita nel 2027 su Weekly Shonen Jump, la stessa rivista dell'opera originale (1999-2014). L'annuncio è stato ripreso rapidamente anche dalle testate italiane di settore.",
+      "rilevanza": "Notizia di portata globale ma con enorme risonanza tra i content creator italiani di manga/anime (YouTube, TikTok, Twitch), che nei giorni successivi hanno pubblicato reazioni, analisi e speculazioni."
     }
   ]
 }

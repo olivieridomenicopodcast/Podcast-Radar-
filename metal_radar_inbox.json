@@ -1,40 +1,54 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-26",
   "notizie": [
     {
-      "titolo": "Cannibal Corpse annunciano il tour europeo 2027 con Deicide e Kataklysm (tappa a Milano)",
-      "fonte": "Blabbermouth; Impericon; Mentelocale.it; Rockol.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "L'11 dicembre 2026 Cannibal Corpse hanno annunciato un tour europeo di circa 24 date tra settembre e ottobre 2027, con Deicide e Kataklysm come supporto. Il tour parte il 21 settembre da Bruxelles; l'unica tappa italiana è confermata per sabato 25 settembre 2027 all'Alcatraz di Milano, con apertura porte/opening act dalle 19:00."
-    },
-    {
-      "titolo": "Soulfly annunciano 35 date nel tour americano della primavera 2027 con Nailbomb e Incite",
-      "fonte": "Blabbermouth; Metal Injection; Loudersound",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-18",
-      "brief": "Il 18 dicembre 2026 Soulfly hanno annunciato un tour headliner di 35 date negli USA per la primavera 2027, con Nailbomb e Incite come supporto: Max Cavalera è impegnato in doppio ruolo tra Soulfly e Nailbomb. Il tour parte l'11 aprile a Santa Ana (California) e include tappe festival come Welcome To Rockville, Milwaukee Metal Fest e Sonic Temple, chiudendo il 22 maggio ad Albuquerque."
-    },
-    {
-      "titolo": "Old Man's Child firmano con Napalm Records e annunciano tour europeo 2027 con Septicflesh",
+      "titolo": "As I Lay Dying pubblica il singolo \"Relentless\" in vista del nuovo album omonimo",
       "fonte": "Blabbermouth",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "La notizia risale all'8 dicembre 2026 (circa due settimane fa, quindi oltre la finestra delle 48 ore ma segnalata per rilevanza): la black metal band norvegese Old Man's Child, guidata da Galder (ex Dimmu Borgir), ha firmato un contratto mondiale con Napalm Records. Annunciato anche un co-headline tour europeo di autunno 2027 con Septicflesh, oltre a date festival estive 2027 in Islanda, Finlandia e Germania; la band prevede di entrare in studio quest'inverno per l'ottavo album."
-    },
-    {
-      "titolo": "Primus annunciano il tour statunitense della primavera 2027 con Amigo the Devil",
-      "fonte": "Blabbermouth; Metal Injection; Loudersound",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-16",
-      "brief": "A metà dicembre 2026 Primus hanno annunciato un tour di 14 date negli USA per maggio 2027, con Amigo the Devil come supporto in quasi tutte le tappe. Si parte l'8 maggio a San Antonio e si chiude il 29 maggio a Sandy (Utah), con tappa anche al Red Rocks Amphitheatre il 28 maggio. Prevendita artista dal 16 dicembre, vendita generale dal 18 dicembre 2026; seguirà un tour estivo in Europa/UK."
-    },
-    {
-      "titolo": "Green Lung: \"Necropolitan\" eletto album dell'anno 2026 da Metal Hammer",
-      "fonte": "Loudersound/Metal Hammer",
-      "affidabilita": "Secondaria",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-15",
-      "brief": "Nella classifica di fine anno di Metal Hammer, \"Necropolitan\" dei Green Lung (uscito l'11 settembre 2026 per Nuclear Blast) è stato nominato album dell'anno 2026, davanti a Mastodon (\"Marrow Deep\") e Converge. Nota di trasparenza: la data esatta di pubblicazione della classifica non è confermata dalle fonti consultate; il 15 dicembre 2026 è una stima basata sul periodo in cui altre liste di fine anno del settore (es. Stereogum, datata 8 dicembre) sono uscite."
+      "brief": "La band metalcore ha condiviso il brano \"Relentless\", nuovo estratto dall'album omonimo in uscita il 5 febbraio 2027 via Napalm Records, dopo i singoli precedenti \"Polarized\" e \"Retribution\". Notizia di qualche giorno fa, inclusa perché riguarda il disco più atteso della band dopo i cambi di formazione recenti."
+    },
+    {
+      "titolo": "Petals of Carrion annunciano l'album d'esordio \"If Only Once More, Make It Last Forever\"",
+      "fonte": "Stereogum",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-21",
+      "brief": "La band metalcore straight-edge di Philadelphia ha annunciato il primo full-length, in uscita a febbraio su DAZE, condividendo la title-track. Notizia confermata da una sola fonte reperita, quindi da trattare con cautela."
+    },
+    {
+      "titolo": "Killswitch Engage annunciano il ritorno in Europa nel 2027, incluso uno show speciale a Wacken",
+      "fonte": "The Music Universe; RTTNews; Foro3D",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-19",
+      "brief": "La band ha annunciato date festival europee per la primavera/estate 2027, con uno show speciale al Wacken Open Air per il 25° anniversario dell'album \"Alive or Just Breathing\", più tre date headline club (Wiesbaden, Monaco, Aarau) con After The Burial e Adept come supporto. Non è stato reperito un comunicato ufficiale diretto della band tra le fonti consultate."
+    },
+    {
+      "titolo": "The Devil Wears Prada: pubblicheranno nel 2027 le tracce scartate delle session di \"Flowers\"",
+      "fonte": "Blabbermouth",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-06",
+      "brief": "Mike Hranica e Jeremy DePoyster hanno rivelato che la band completerà e pubblicherà materiale extra dalle session dell'album \"Flowers\" (uscito a novembre 2025) nel corso del 2027, insieme a un tour con The Plot In You, festival estivi europei e un giro nordamericano."
+    },
+    {
+      "titolo": "Whitechapel: unica data italiana del \"Burn Forever European Tour 2027\" a Milano",
+      "fonte": "Blabbermouth; Mentelocale; Rocksound",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-03-09",
+      "brief": "La band deathcore suonerà il 9 febbraio 2027 ai Magazzini Generali di Milano, unica tappa italiana del tour europeo con Sylosis e 200 Stab Wounds/Tribal Gaze come supporto. L'annuncio originale risale a marzo 2026, incluso perché riguarda una data concreta e vicina nel calendario dei concerti raggiungibili dall'Italia."
+    },
+    {
+      "titolo": "Motionless in White: unica tappa italiana 2027 al Carroponte di Milano",
+      "fonte": "Lambgoat; Mentelocale; Rockol; Metal Injection",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-09-14",
+      "brief": "La band gothic metal/metalcore suonerà il 16 giugno 2027 al Carroponte di Sesto San Giovanni (Milano), prima tappa italiana del loro tour europeo headline del 2027. Annuncio non recente, incluso perché riguarda l'unico concerto italiano confermato della band nel 2027."
+    },
+    {
+      "titolo": "Parkway Drive tornano in Italia nel 2027 dopo otto anni, headliner al Ferrara Summer Festival",
+      "fonte": "Mentelocale; Festivalinfo",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-01",
+      "brief": "La band australiana chiuderà la giornata di domenica 20 giugno 2027 al Ferrara Summer Festival, prima data italiana dopo otto anni; nello stesso periodo europeo suoneranno anche al Graspop Metal Meeting e al Rock am Ring 2027. Dettagli su palco/venue esatto e vendita biglietti non confermati nelle fonti consultate."
     }
   ]
 }

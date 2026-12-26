@@ -1,45 +1,53 @@
 {
-  "generato_il": "2026-12-22",
+  "generato_il": "2026-12-26",
   "notizie": [
     {
-      "titolo": "Kennen trionfa al Regional Championship nordamericano di Las Vegas",
-      "fonte": "Riftbound (riftbound.leagueoflegends.com/playriftbound.com) - \"Vegas' Top Decks\"; Shonen TCG; Riftbound.gg",
+      "titolo": "A Turtle (team ASC) vince il Riftbound North American Regional Championship a Las Vegas con un mazzo Kennen",
+      "fonte": "riftbound.leagueoflegends.com (articolo \"Vegas' Top Decks\"); playriftbound.com; Mobalytics; Breakflip",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "brief": "Al Regional Championship del Nord America, svoltosi l'11-13 dicembre 2026 a Las Vegas durante il Convergence Fest, il giocatore A Turtle ha vinto il torneo (373 partecipanti, record 12-1-2) pilotando Kennen, Heart of the Tempest, battendo Collin K per 2-1 in finale. Kennen ha registrato il più alto tasso di presenza nei Top 8 tra tutte le Leggende dell'evento.",
-      "rilevanza": "Conferma Kennen come Leggenda dominante nel meta Standard attuale (ha vinto anche il Regional Championship europeo di novembre) ed è un riferimento utile per chi costruisce mazzi competitivi."
+      "brief": "Al Convergence Fest di Las Vegas (11-13 dicembre, evento che ha unito TFT Vegas Open e il Regional Championship di Riftbound), il giocatore A Turtle (team ASC) ha vinto il NA Regional Championship con un mazzo Kennen, Heart of the Tempest, battendo in finale Collin K (100 Thieves) su Sett per 2-1. Il torneo ha riunito circa 373 giocatori; A Turtle ha chiuso con un record di 12-1-2.",
+      "rilevanza": "È il risultato competitivo più importante e recente del gioco: definisce quali legend/archetipi (Kennen in particolare) stanno dominando lo scenario Standard post-ban e assegna 8 degli slot per il World Showcase."
     },
     {
-      "titolo": "Riftbound: Legacy, il sesto set, apre la stagione spoiler al Convergence Fest",
-      "fonte": "Riftbound.gg (sneak peek spoiler); playriftbound.com; Riftbound Zone; Bleeding Cool; NerdSnack",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Al Convergence Fest (11-13 dicembre 2026) Riot ha avviato la stagione di spoiler per Riftbound: Legacy, il sesto set, pensato esplicitamente per il draft. Sono state confermate 8 Leggende campione (tra cui Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere, Vladimir) con altre in arrivo; il set uscirà il 29 gennaio 2027 con eventi Pre-Rift nei negozi dal 22 al 28 gennaio. Riftbound Zone riporta che le nuove rivelazioni riprenderanno dal 4 gennaio 2027 dopo una pausa natalizia.",
-      "rilevanza": "È la prima vera finestra di anteprima su carte e meccaniche del prossimo set, informazione essenziale per chi vuole pianificare preorder, pre-release e draft di Legacy."
-    },
-    {
-      "titolo": "Lanciato il bundle del primo anniversario \"Gift of the Rift\"",
-      "fonte": "TCG Rumors; TCG Sealed Alerts; playriftbound.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il 4 dicembre 2026 Riot ha lanciato il Gift of the Rift Bundle per il primo anniversario di Riftbound: una scatola che raccoglie booster dei cinque set usciti nel 2026 (Origins, Spiritforged, Unleashed, Vendetta, Radiance), con MSRP riportato tra 109 e 110 dollari a seconda della fonte. La versione inglese include una promo alt-art esclusiva di Akali, mentre quella cinese ha al suo posto una promo di Kennen.",
-      "rilevanza": "Prodotto da collezione utile per recuperare carte e promo dei set passati senza comprare ogni espansione singolarmente; interessa più i collezionisti che i giocatori competitivi."
-    },
-    {
-      "titolo": "Il Regional di Las Vegas assegna gli ultimi inviti al primo World Championship di Riftbound",
-      "fonte": "playriftbound.com - \"Riftbound World Showcase\"; Shonen TCG; Strafe",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Con la conclusione del Regional Championship nordamericano a Las Vegas (13 dicembre 2026), gli otto giocatori del Top 8 si sono qualificati per il Riftbound World Showcase, la finale che incoronerà il primo Campione del Mondo del gioco, in programma il 22-23 gennaio 2027 a Shanghai con un montepremi da 100.000 dollari. I partecipanti giocheranno con tre mazzi Constructed che non possono condividere Domini.",
-      "rilevanza": "Segna la chiusura della prima stagione competitiva di Riftbound e indica quali archetipi e Leggende arriveranno sul palco mondiale, dato centrale per chi segue la scena agonistica del gioco."
-    },
-    {
-      "titolo": "La ban list \"Radiance\" resta il riferimento per il meta Standard attuale",
-      "fonte": "playriftbound.com - \"Radiance Ban List Updates\"; Riftbound.gg",
+      "titolo": "Primo ban wave ufficiale di Riftbound: Riven e altre 7 carte più 2 battlefield banditi in Standard e 2v2",
+      "fonte": "playriftbound.com (\"Announcing Riftbound's First Bans\"; \"Radiance Ban List Updates\"); GamesRadar; StarCityGames; dotesports.com",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "brief": "Nota: fatto antecedente alla finestra dei 10 giorni richiesta, incluso perché è l'aggiornamento di bilanciamento più recente e tuttora in vigore durante gli eventi di dicembre. Il 23 novembre 2026 Riot ha bandito otto carte e due battlefield da Standard e 2v2 Constructed, tra cui Riven, Broken Blade, Zhonya's Hourglass e Rhasa the Sunderer, introducendo inoltre liste di bando separate per i diversi circuiti competitivi.",
-      "rilevanza": "Definisce le carte attualmente illegali nei tornei sanzionati, informazione indispensabile per chi costruisce un mazzo Standard o 2v2 in vista dei prossimi eventi, incluso il World Showcase."
+      "brief": "Riot ha annunciato il 13 novembre e reso effettivo dal 23 novembre 2026 il primo ban wave ufficiale della storia di Riftbound: banditi 8 carte e 2 battlefield in Standard e Constructed 2v2, guidati da Riven, Broken Blade (champion da 4 costo giudicato troppo affidabile già al turno 2). Riot ha dichiarato che i mazzi Riven costituivano il 43% dei deck registrati all'European Regional Championship, occupando 3 dei 4 posti in finale.",
+      "rilevanza": "Primo intervento di bilanciamento competitivo mai fatto su Riftbound: ha ridisegnato il meta Standard pre-Convergence Fest ed è il precedente diretto che spiega perché carte come Riven sono improvvisamente sparite dai mazzi torneo."
+    },
+    {
+      "titolo": "Report meta post-Las Vegas: Vex, Gloomist in cima alla tier list di dicembre nel formato Radiance",
+      "fonte": "riftbound.gg (\"Riftbound Meta Report - December 17, 2026\"); riftdecks.com (\"Riftbound Meta Tier List December 2026\")",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-17",
+      "brief": "Il report meta di riftbound.gg del 17 dicembre, basato sui risultati del Regional Championship di Las Vegas, analizza come l'evento abbia influenzato il metagame Radiance post-ban. In parallelo, la tier list di dicembre 2026 di riftdecks.com colloca Vex, Gloomist come legend più giocata/performante, con circa 378 decklist registrate e una meta share del 6,8%.",
+      "rilevanza": "È il segnale più aggiornato disponibile sul meta competitivo attuale: utile per chi vuole costruire un mazzo competitivo o capire quali carte stanno salendo di valore sul mercato del collezionismo."
+    },
+    {
+      "titolo": "Al via la preview season del nuovo set Riftbound: Legacy (prima espansione draft-focused, uscita 29 gennaio 2027)",
+      "fonte": "playriftbound.com (\"Legacy Preview Season\"); riftbound.gg (\"Riftbound Legacy sneak peek\"); Shonen TCG",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-13",
+      "brief": "Durante il Convergence Fest (11-13 dicembre) Riot ha avviato ufficialmente la preview season del settimo set, Riftbound: Legacy, il primo pensato specificamente per il draft, con uscita fissata al 29 gennaio 2027. Riot ha confermato 4 Champion Deck di lancio (Tryndamere, Ashe, Lux, Garen) e aggiorna quotidianamente la card gallery; al 13 dicembre risultavano rivelate circa 10 carte su un set totale di 239.",
+      "rilevanza": "Prima vera novità di prodotto dopo Radiance: collezionisti e giocatori devono iniziare a seguire gli spoiler quotidiani per valutare pre-order, sealed e nuovi archetipi legati al draft, formato mai supportato prima in Riftbound."
+    },
+    {
+      "titolo": "Lancio del bundle \"Gift of the Rift\" con promo alternate-art esclusiva di Akali",
+      "fonte": "icv2.com; gamespress.com (comunicati stampa ufficiali Riot)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Il 4 dicembre 2026 Riot ha lanciato \"Gift of the Rift\", un bundle natalizio contenente booster dei cinque set finora usciti (Origins, Spiritforged, Unleashed, Vendetta, Radiance) più una carta promozionale alternate-art esclusiva di Akali.",
+      "rilevanza": "Rilevante per i collezionisti: prodotto a tempo limitato con carta promo esclusiva, potenzialmente da monitorare per valore secondario sul mercato dei collezionisti nelle settimane successive al periodo natalizio."
+    },
+    {
+      "titolo": "Roadmap Organized Play 2027: nascono Nexus Cup, Challenge Series, Riftbound Regionals e Continentals",
+      "fonte": "StarCityGames; theouterhaven.net; pressreleases.triplepointpr.com (comunicato ufficiale Riot, agosto 2026)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-08-04",
+      "brief": "Nel secondo \"State of the Game\" Riot ha delineato la struttura competitiva 2027: le attuali Regional Qualifiers diventano Riftbound Regionals, gli Summoner Skirmish locali vengono ritirati, e debuttano Nexus Cup, Riftbound Challenge Series e Riftbound Continentals. Confermati anche i prossimi set: Legacy (29 gennaio 2027) e The Reckoning (30 aprile 2027).",
+      "rilevanza": "Notizia più datata ma è l'ultima roadmap organica e ufficiale sulla struttura competitiva 2027 tuttora in vigore: spiega il contesto dietro eventi come il Regional Championship di Las Vegas e anticipa come cambierà l'accesso ai tornei nel 2027."
     }
   ]
 }
