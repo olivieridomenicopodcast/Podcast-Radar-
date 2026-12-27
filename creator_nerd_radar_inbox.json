@@ -1,53 +1,45 @@
 {
-  "generato_il": "2026-12-26",
+  "generato_il": "2026-12-27",
   "notizie": [
     {
-      "titolo": "Rai lancia V/BE, nuovo brand dedicato a fumetti, anime e cultura pop con content creator italiani come Sio e Pera Toons",
-      "fonte": "Fumettologica; AnimeClick.it",
+      "titolo": "Sempre più creator videoludici italiani rivendicano indipendenza da publisher e codici review",
+      "fonte": "AnimeClick Gaming",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-20",
-      "brief": "Rai Kids ha annunciato V/BE, un brand multipiattaforma pensato per i ragazzi 10-14 anni, con anime e una programmazione costruita anche sui social insieme a creator/fumettisti italiani come Pera Toons (Alessandro Perugini) e SIO, oltre a Arianna Craviotto, Giulia Sara Salmeni e Giulia Izzo. Le fonti divergono sulla data esatta di debutto (gennaio o febbraio 2027).",
-      "rilevanza": "Segna l'ingresso ufficiale di noti webcomic artist/content creator italiani della scena nerd in un progetto TV generalista Rai, un ponte tra cultura pop online e media tradizionali molto discusso nella community dei fumetti italiani."
+      "brief": "AnimeClick riporta che un numero crescente di creator italiani di videogiochi (tra cui Sabaku no Maiku, dopo l'apripista Falconero circa un anno fa) sta scegliendo pubblicamente di rinunciare a partnership dirette con gli editori e ai codici review, per tutelare credibilità e autonomia critica, puntando invece su pubblicità generica, Patreon e donazioni. La data esatta dell'articolo non è indicata in pagina: stimata a dicembre 2026 in base al contesto, da verificare.",
+      "rilevanza": "Segnala un cambiamento di postura etica nella scena italiana dei content creator videoludici, un tema di dibattito ricorrente su trasparenza e conflitti d'interesse nella critica videoludica indipendente."
     },
     {
-      "titolo": "Dario Moccia raccoglie oltre 373.000 euro su Twitch per Telethon con la 'Maratona Ricostituente'",
-      "fonte": "Quotidiano.net",
+      "titolo": "Rai V/be: canale DTT al posto di Rai Gulp dal 1° gennaio, ma il lancio multipiattaforma slitta a febbraio",
+      "fonte": "AnimeClick; Il Sole 24 Ore; Affaritaliani (palinsesti Rai inverno-primavera 2027)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-22",
-      "brief": "Lo streamer pisano Dario Moccia, tra i content creator più noti d'Italia, ha chiuso la sua raccolta fondi live su Twitch in concomitanza con la maratona TV Telethon (14-22 dicembre 2026), superando i 350.000 euro di donazioni con un assegno finale di 373.000 euro.",
-      "rilevanza": "Esempio concreto di come i grandi streamer italiani mobilitino la propria community per cause benefiche, un tema ricorrente di orgoglio e discussione nella scena Twitch/YouTube italiana."
-    },
-    {
-      "titolo": "GTA VI vince il Game of the Year ai The Game Awards 2026 e viene incoronato anche da IGN",
-      "fonte": "Multiplayer.it; SpazioGames; Tom's Hardware; SmartWorld",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Nella notte tra il 10 e l'11 dicembre, Grand Theft Auto VI ha vinto il Game of the Year ai The Game Awards 2026 (8 premi su 9 nomination, il titolo con più premi nella storia dell'evento). Il 21 dicembre anche IGN lo ha nominato gioco dell'anno 2026.",
-      "rilevanza": "È l'argomento dominante nei canali YouTube/Twitch e nei podcast gaming italiani da metà dicembre, con reazioni, video di analisi e dibattiti sulla legittimità del premio che continuano ancora a fine mese."
-    },
-    {
-      "titolo": "SpazioGames apre il sondaggio dei lettori per il GOTY (Game of the Year) 2026",
-      "fonte": "SpazioGames.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-21",
-      "brief": "La redazione di SpazioGames ha pubblicato la propria classifica dei migliori videogiochi del 2026 e aperto un sondaggio per far votare ai lettori il GOTY di community, format tipico di fine anno per i siti italiani di settore.",
-      "rilevanza": "Rappresenta il tradizionale rito di fine anno della community videoludica italiana, che alimenta discussioni e classifiche condivise anche dai content creator sui propri canali."
-    },
-    {
-      "titolo": "Goblins.net segnala su Kickstarter il gioco da tavolo italiano 'Spiders' Nests' ambientato nella Liberazione d'Italia",
-      "fonte": "Goblins.net (rubrica 'Kalcio d'inizio!')",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-03",
-      "brief": "La rubrica 'Kalcio d'inizio!' di inizio dicembre 2026 su Goblins.net, portale italiano dedicato ai giochi da tavolo, ha segnalato la campagna Kickstarter di 'Spiders' Nests', gioco di Luca Veluttini e Mirco Zanoni (Aleph Game Studio) ambientato durante la Liberazione d'Italia, con scadenza di raccolta fondi il 17 dicembre.",
-      "rilevanza": "Esempio di come la stampa/community italiana di giochi da tavolo segua e promuova progetti di autori ed editori indipendenti nazionali, sostenendo il crowdfunding ludico tricolore."
-    },
-    {
-      "titolo": "Annunciato 'Naruto: Shadow Rising', nuovo manga di Kishimoto: forte eco tra i canali manga italiani",
-      "fonte": "Fumettologica.it",
-      "affidabilita": "Primaria",
       "data_fatto": "2026-12-19",
-      "brief": "Masashi Kishimoto disegnerà una nuova serie, 'Naruto: Shadow Rising', in uscita nel 2027 su Weekly Shonen Jump, la stessa rivista dell'opera originale (1999-2014). L'annuncio è stato ripreso rapidamente anche dalle testate italiane di settore.",
-      "rilevanza": "Notizia di portata globale ma con enorme risonanza tra i content creator italiani di manga/anime (YouTube, TikTok, Twitch), che nei giorni successivi hanno pubblicato reazioni, analisi e speculazioni."
+      "brief": "Le fonti sui palinsesti Rai inverno-primavera 2027 chiariscono (parzialmente) la data del nuovo brand V/be con Sio e Pera Toons già segnalato: il canale sul numero 42 del DTT sostituirà Rai Gulp dal 1° gennaio 2027, mentre il progetto multipiattaforma (web, poi canale lineare) partirebbe invece a febbraio secondo altre fonti. Le testate non concordano ancora del tutto sulle date, ma il quadro è più definito rispetto a dieci giorni fa.",
+      "rilevanza": "Aggiornamento diretto sulla precedente notizia V/be: per i creator italiani coinvolti (Sio, Pera Toons e altri) cambia la finestra temporale in cui i loro contenuti debutteranno su un canale Rai dedicato ai ragazzi."
+    },
+    {
+      "titolo": "Il Vecchio Nerd e CulturaPopITA confermano la programmazione invernale tra YouTube e Twitch",
+      "fonte": "ilvecchionerd.it; pagine Twitch ufficiali dei canali",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-26",
+      "brief": "Canali della scena nerd italiana come Il Vecchio Nerd (monografie, recensioni, inchieste) e CulturaPopITA (rubrica 'Quei due sul fumetto' su Twitch) mantengono un calendario di uscite regolare nel periodo natalizio, con nuovi appuntamenti fissati nei giorni immediatamente successivi al 27 dicembre. Non si tratta di una notizia editoriale in senso stretto ma di un segnale di attività continuativa della community.",
+      "rilevanza": "Utile per chi monitora la costanza di pubblicazione dei creator nerd italiani più piccoli/di nicchia anche nel periodo di minore attenzione mediatica a cavallo delle feste."
+    },
+    {
+      "titolo": "La faida dei creator 'paninari' italiani (CiccioGamer89, Franchino Er Criminale) continua a essere citata nella community",
+      "fonte": "Il Post ('Il processo di Norimburger'); Kolsquare",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-06-19",
+      "brief": "La disputa tra content creator italiani legata alle recensioni dei locali food di CiccioGamer89 (la vicenda del 'panino peloso' con Franchino Er Criminale e GiuliaCrossbow) continua a essere citata da altri creator come riferimento ricorrente quando nascono nuove polemiche simili tra food-creator. Il fatto originario risale a mesi fa, non alle ultime 48 ore: incluso perché resta un caso di studio vivo nella community italiana su recensioni, marchette e credibilità.",
+      "rilevanza": "Esempio concreto di come una controversia tra creator italiani diventi un punto di riferimento permanente nel dibattito su trasparenza e sponsorizzazioni nella cultura pop/nerd online."
+    },
+    {
+      "titolo": "Tomodachi Press, la casa editrice fondata dai content creator Dario Moccia, Davide Masella e Luca Molinaro, resta attiva tra fumetti, carte e giochi da tavolo",
+      "fonte": "Artribune; La Nazione (Lucca Comics)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2025-11-01",
+      "brief": "Tomodachi Press, fondata da tre content creator italiani (Moccia, streamer e fumettista; Masella, organizzatore di eventi e twitcher; Molinaro, fumettista/youtuber e fondatore di Mangayo) per pubblicare fumetti, carte collezionabili e giochi da tavolo, ha partecipato come editore a Lucca Comics & Games. Notizia non delle ultime 48 ore, inclusa come contesto perché rappresenta uno dei casi più strutturati di creator italiani diventati editori a tutti gli effetti nel settore nerd.",
+      "rilevanza": "Mostra un percorso concreto di diversificazione: da content creator a editore, un modello che altri creator italiani della scena nerd potrebbero seguire."
     }
   ]
 }

@@ -1,53 +1,45 @@
 {
-  "generato_il": "2026-12-26",
+  "generato_il": "2026-12-27",
   "notizie": [
     {
-      "titolo": "A Turtle (team ASC) vince il Riftbound North American Regional Championship a Las Vegas con un mazzo Kennen",
-      "fonte": "riftbound.leagueoflegends.com (articolo \"Vegas' Top Decks\"); playriftbound.com; Mobalytics; Breakflip",
+      "titolo": "Legacy Preview Season: tabella di marcia ufficiale, prossima tappa il 4 gennaio con dev drop e overview",
+      "fonte": "riftbound.gg (\"Legacy Preview Season\" / \"Legacy sneak peek: all card spoilers from Convergence Fest\"); playriftbound.com",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "brief": "Al Convergence Fest di Las Vegas (11-13 dicembre, evento che ha unito TFT Vegas Open e il Regional Championship di Riftbound), il giocatore A Turtle (team ASC) ha vinto il NA Regional Championship con un mazzo Kennen, Heart of the Tempest, battendo in finale Collin K (100 Thieves) su Sett per 2-1. Il torneo ha riunito circa 373 giocatori; A Turtle ha chiuso con un record di 12-1-2.",
-      "rilevanza": "È il risultato competitivo più importante e recente del gioco: definisce quali legend/archetipi (Kennen in particolare) stanno dominando lo scenario Standard post-ban e assegna 8 degli slot per il World Showcase."
+      "brief": "Dopo l'avvio della preview season a Convergence Fest (11-13 dicembre), il calendario ufficiale degli spoiler di Riftbound: Legacy indica come prossima tappa il 4 gennaio 2027 (articolo di overview e dev drop di Riot), seguito il 5 gennaio dalle reveal dei content creator. Confermati finora 8 Legend su 12 totali del set (Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere, Vladimir); i Pre-Rift kit per i negozi sono previsti dal 22 al 28 gennaio, con uscita globale il 29 gennaio 2027.",
+      "rilevanza": "Per chi segue gli spoiler quotidiani e vuole pianificare pre-order/sealed, questa è la scaletta esatta dei prossimi annunci: sapere quando arrivano le reveal ufficiali vs quelle dei creator aiuta a capire quali fonti seguire per informazioni di prima mano."
     },
     {
-      "titolo": "Primo ban wave ufficiale di Riftbound: Riven e altre 7 carte più 2 battlefield banditi in Standard e 2v2",
-      "fonte": "playriftbound.com (\"Announcing Riftbound's First Bans\"; \"Radiance Ban List Updates\"); GamesRadar; StarCityGames; dotesports.com",
+      "titolo": "\"Products and Sets into 2027\": Riot conferma l'intero calendario prodotti fino al quarto trimestre 2027",
+      "fonte": "playriftbound.com (\"Products and Sets into 2027\"); StarCityGames; TheOuterHaven; icv2.com",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-23",
-      "brief": "Riot ha annunciato il 13 novembre e reso effettivo dal 23 novembre 2026 il primo ban wave ufficiale della storia di Riftbound: banditi 8 carte e 2 battlefield in Standard e Constructed 2v2, guidati da Riven, Broken Blade (champion da 4 costo giudicato troppo affidabile già al turno 2). Riot ha dichiarato che i mazzi Riven costituivano il 43% dei deck registrati all'European Regional Championship, occupando 3 dei 4 posti in finale.",
-      "rilevanza": "Primo intervento di bilanciamento competitivo mai fatto su Riftbound: ha ridisegnato il meta Standard pre-Convergence Fest ed è il precedente diretto che spiega perché carte come Riven sono improvvisamente sparite dai mazzi torneo."
-    },
-    {
-      "titolo": "Report meta post-Las Vegas: Vex, Gloomist in cima alla tier list di dicembre nel formato Radiance",
-      "fonte": "riftbound.gg (\"Riftbound Meta Report - December 17, 2026\"); riftdecks.com (\"Riftbound Meta Tier List December 2026\")",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-17",
-      "brief": "Il report meta di riftbound.gg del 17 dicembre, basato sui risultati del Regional Championship di Las Vegas, analizza come l'evento abbia influenzato il metagame Radiance post-ban. In parallelo, la tier list di dicembre 2026 di riftdecks.com colloca Vex, Gloomist come legend più giocata/performante, con circa 378 decklist registrate e una meta share del 6,8%.",
-      "rilevanza": "È il segnale più aggiornato disponibile sul meta competitivo attuale: utile per chi vuole costruire un mazzo competitivo o capire quali carte stanno salendo di valore sul mercato del collezionismo."
+      "brief": "Riot ha pubblicato il roadmap prodotti 2027: dopo Legacy (29 gennaio, booster con 6 carte comuni invece di 7), arriva Proving Grounds: Second Edition il 19 febbraio 2027 (nuova versione del set introduttivo con Champion aggiornati), poi The Reckoning il 30 aprile 2027. Per la seconda metà dell'anno sono previsti un set ambientato a Bandle City nel terzo trimestre e un nono set nel quarto trimestre 2027.",
+      "rilevanza": "Per i collezionisti è la prima volta che Riot mette nero su bianco l'intero anno di uscite: utile per pianificare budget d'acquisto ed evitare di farsi sorprendere dai pre-order, specie per chi investe anche su prodotti sealed."
     },
     {
-      "titolo": "Al via la preview season del nuovo set Riftbound: Legacy (prima espansione draft-focused, uscita 29 gennaio 2027)",
-      "fonte": "playriftbound.com (\"Legacy Preview Season\"); riftbound.gg (\"Riftbound Legacy sneak peek\"); Shonen TCG",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Durante il Convergence Fest (11-13 dicembre) Riot ha avviato ufficialmente la preview season del settimo set, Riftbound: Legacy, il primo pensato specificamente per il draft, con uscita fissata al 29 gennaio 2027. Riot ha confermato 4 Champion Deck di lancio (Tryndamere, Ashe, Lux, Garen) e aggiorna quotidianamente la card gallery; al 13 dicembre risultavano rivelate circa 10 carte su un set totale di 239.",
-      "rilevanza": "Prima vera novità di prodotto dopo Radiance: collezionisti e giocatori devono iniziare a seguire gli spoiler quotidiani per valutare pre-order, sealed e nuovi archetipi legati al draft, formato mai supportato prima in Riftbound."
-    },
-    {
-      "titolo": "Lancio del bundle \"Gift of the Rift\" con promo alternate-art esclusiva di Akali",
-      "fonte": "icv2.com; gamespress.com (comunicati stampa ufficiali Riot)",
+      "titolo": "Riot abbandona la ban list unica: dal 2027 bilanciamenti differenziati per ogni circuito competitivo",
+      "fonte": "riftbound.gg (\"Card Bans: Riftbound Game Director's Update\"); playriftbound.com (\"Radiance Ban List Updates\")",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il 4 dicembre 2026 Riot ha lanciato \"Gift of the Rift\", un bundle natalizio contenente booster dei cinque set finora usciti (Origins, Spiritforged, Unleashed, Vendetta, Radiance) più una carta promozionale alternate-art esclusiva di Akali.",
-      "rilevanza": "Rilevante per i collezionisti: prodotto a tempo limitato con carta promo esclusiva, potenzialmente da monitorare per valore secondario sul mercato dei collezionisti nelle settimane successive al periodo natalizio."
+      "data_fatto": "2026-11-23",
+      "brief": "Dopo il primo ban wave di novembre (Riven e altre carte/battlefield), il game director ha annunciato che Riot non manterrà più un'unica ban list globale ma liste separate a seconda del circuito competitivo (Standard, 2v2, eventi locali), già introdotto in parte con una ban list dedicata al 2v2 lo scorso luglio.",
+      "rilevanza": "Cambia le regole del gioco per chi partecipa a tornei diversi con lo stesso mazzo: una carta bandita in un circuito potrebbe restare legale in un altro, quindi prima di un torneo conviene sempre controllare la ban list specifica dell'evento."
     },
     {
-      "titolo": "Roadmap Organized Play 2027: nascono Nexus Cup, Challenge Series, Riftbound Regionals e Continentals",
-      "fonte": "StarCityGames; theouterhaven.net; pressreleases.triplepointpr.com (comunicato ufficiale Riot, agosto 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-08-04",
-      "brief": "Nel secondo \"State of the Game\" Riot ha delineato la struttura competitiva 2027: le attuali Regional Qualifiers diventano Riftbound Regionals, gli Summoner Skirmish locali vengono ritirati, e debuttano Nexus Cup, Riftbound Challenge Series e Riftbound Continentals. Confermati anche i prossimi set: Legacy (29 gennaio 2027) e The Reckoning (30 aprile 2027).",
-      "rilevanza": "Notizia più datata ma è l'ultima roadmap organica e ufficiale sulla struttura competitiva 2027 tuttora in vigore: spiega il contesto dietro eventi come il Regional Championship di Las Vegas e anticipa come cambierà l'accesso ai tornei nel 2027."
+      "titolo": "Numeri in evoluzione su Riftbound: Legacy: le fonti divergono tra 239 e 346 carte totali",
+      "fonte": "Shonen TCG; CardGamer (\"Riftbound: Legacy Card List (So Far)\")",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-14",
+      "brief": "Mentre a metà dicembre le fonti davano il set Legacy a 239 carte totali (di cui 10 rivelate), aggiornamenti più recenti parlano di 346 carte incluse 93 di tipo Showcase, con la numerazione degli \"overnumber\" che parte da 240. Le fonti non sono ancora concordi sul numero definitivo, probabile segno che il conteggio ufficiale è ancora in aggiornamento mano a mano che escono nuovi spoiler.",
+      "rilevanza": "Per chi colleziona è importante sapere che le stime sulla dimensione del set cambiano quasi ogni settimana: meglio aspettare il conteggio ufficiale finale di Riot prima di pianificare l'acquisto di box o booster box complete."
+    },
+    {
+      "titolo": "Community in fermento su quali carte del dominio Chaos saranno le prossime a finire in ban list",
+      "fonte": "riftmana.com (\"Potential Card Bans & Predictions\"); riftbound.gg",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-10",
+      "brief": "Dopo il primo ban wave su Riven, diversi analisti e community indipendenti (non fonti ufficiali Riot) indicano carte del dominio Chaos come Called Shot e Fight or Flight come le prossime candidate a un intervento di bilanciamento, sulla base della loro altissima presenza nei mazzi competitivi post-Radiance. Si tratta di previsioni, non di annunci ufficiali.",
+      "rilevanza": "Utile per chi costruisce mazzi competitivi: investire ora su carte considerate a rischio ban (specie se costose sul mercato secondario) comporta un rischio concreto di vederle inutilizzabili nei prossimi mesi."
     }
   ]
 }

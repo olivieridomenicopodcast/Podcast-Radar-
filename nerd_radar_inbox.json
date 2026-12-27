@@ -1,61 +1,53 @@
 {
-  "generato_il": "2026-12-26",
+  "generato_il": "2026-12-27",
   "notizie": [
     {
-      "titolo": "Electronic Arts si fonde con Savvy Games Group per creare Savvy Entertainment",
-      "fonte": "PCGamer; GameDeveloper; Dot Esports; Shacknews",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-16",
-      "brief": "Il Public Investment Fund dell'Arabia Saudita ha annunciato il 16 dicembre 2026 la fusione di Electronic Arts con Savvy Games Group in una nuova entità chiamata Savvy Entertainment, guidata dall'attuale CEO di EA Andrew Wilson. EA manterrà una struttura operativa e un'identità separata dalle altre aziende del gruppo (che includono ESL FACEIT Group e i publisher di Monopoly Go! e Pokémon Go). L'operazione segue il leveraged buyout da 55 miliardi di dollari che aveva portato EA fuori borsa e resta soggetta alle approvazioni regolatorie.",
-      "tipo": "Notizia industria videogiochi (fusione aziendale)"
-    },
-    {
-      "titolo": "Nintendo annuncia un Direct dedicato a Metroid Ravenous per il 7 gennaio 2027",
-      "fonte": "Nintendo Everything; Shacknews; Siliconera; Beebom",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-15",
-      "brief": "Nintendo ha annunciato un Nintendo Direct di circa 15 minuti interamente dedicato a Metroid Ravenous, in programma per il 7 gennaio 2027 (ore 6:00 PT / 15:00 in Italia). Il titolo, sviluppato da MercurySteam (già autore di Metroid Dread), uscirà in esclusiva per Nintendo Switch 2 il 28 gennaio 2027 ed è il primo grande lancio Nintendo del 2027.",
-      "tipo": "Annuncio evento/videogioco (Nintendo Direct)"
-    },
-    {
-      "titolo": "Capcom fissa la data di uscita di Mega Man: Dual Override al 23 aprile 2027",
-      "fonte": "Gematsu; Game Informer; Shacknews; GodIsAGeek",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-16",
-      "brief": "Durante lo stream \"Mega Man Anniversary Special\" del 16 dicembre 2026, Capcom ha confermato che Mega Man: Dual Override, il nuovo capitolo mainline della serie, uscirà il 23 aprile 2027 su PS5, Xbox Series, Switch 2, Switch, PS4, Xbox One e PC. Lo stream ha mostrato nuovi Robot Master e confermato Proto Man come personaggio giocabile; prezzo indicato 39,99 dollari (standard) e 49,99 (Deluxe).",
-      "tipo": "Annuncio videogioco (data di uscita)"
-    },
-    {
-      "titolo": "Lucca Comics & Games annuncia le date dell'edizione 2027",
-      "fonte": "SenalNews; TicketOne",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-01",
-      "brief": "Alla chiusura della 60esima edizione (\"Diamond Edition\"), che ha registrato circa 800.000 visitatori, gli organizzatori di Lucca Comics & Games hanno annunciato che la manifestazione tornerà dal 28 ottobre al 1 novembre 2027. Notizia non recentissima, inclusa perché riguarda la prossima edizione della più importante fiera italiana di fumetto, giochi e cultura pop.",
-      "tipo": "Fiera/evento"
-    },
-    {
-      "titolo": "Circolano le presunte date di Spiel Essen 2027: 21-24 ottobre",
-      "fonte": "Showsbee; NRW Tourism; sito ufficiale spiel-essen.de (non ancora confermato)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-20",
-      "brief": "Diversi portali fieristici indicano come date della prossima edizione di Spiel Essen (la maggiore fiera europea del gioco da tavolo) il 21-24 ottobre 2027, in linea con il consueto slot autunnale. Il sito ufficiale della fiera non conferma ancora ufficialmente queste date e parla solo di apertura delle iscrizioni espositori 'a fine gennaio': dato da prendere con cautela fino a conferma ufficiale.",
-      "tipo": "Fiera/evento"
-    },
-    {
-      "titolo": "Gamescom 2027 si terrà a Colonia dal 23 al 29 agosto",
-      "fonte": "Insider Gaming; Instant Gaming; U.S. Department of Commerce (trade.gov)",
+      "titolo": "Crafty Games svela il nuovo gioco da tavolo arturiano \"Knights of the Round Table\"",
+      "fonte": "Bleeding Cool",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-08-25",
-      "brief": "Le date di gamescom 2027 (23-29 agosto, a Colonia) sono state rese note tramite la segnaletica promozionale esposta durante l'edizione 2026 e confermate da fonti di settore, inclusa una scheda del Dipartimento del Commercio statunitense. Annuncio non recente, incluso come riferimento sul calendario delle maggiori fiere internazionali di settore.",
-      "tipo": "Fiera/evento"
+      "data_fatto": "2026-12-22",
+      "brief": "Crafty Games ha rivelato Knights of the Round Table, un nuovo titolo tabletop ambientato nel mito arturiano, mostrato per la prima volta al PAX Unplugged e con uscita prevista nel 2027. Dettagli su meccaniche e numero di giocatori ancora parziali al momento dell'annuncio.",
+      "tipo": "Annuncio gioco da tavolo"
     },
     {
-      "titolo": "Carcassonne Labyrinth: il crossover tra Carcassonne e Labyrinth arriva nei negozi",
+      "titolo": "Ravensburger reinventa Scotland Yard con \"Scotland Yard Duel\", versione per 2 giocatori",
       "fonte": "ICv2",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Ravensburger e Hans im Glück porteranno in retail, a dicembre 2026, 'Carcassonne Labyrinth', un gioco che unisce il piazzamento di tessere tipico di Carcassonne con la meccanica del labirinto mobile di Labyrinth. La fonte non riporta una data di lancio puntuale per i singoli mercati, incluso quello italiano.",
+      "data_fatto": "2026-12-22",
+      "brief": "Ravensburger porta in retail Scotland Yard Duel, una riedizione del classico investigativo pensata specificamente per il duello a due giocatori, mantenendo l'inseguimento nascosto di Mister X ma su un formato più rapido e compatto.",
       "tipo": "Annuncio gioco da tavolo"
+    },
+    {
+      "titolo": "Mindclash Games annuncia il co-op \"Against the Storm\" per una campagna Gamefound a maggio 2027",
+      "fonte": "God is a Geek",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-22",
+      "brief": "Mindclash Games (Trickerion, Anachrony) ha rivelato Against the Storm, un gioco da tavolo cooperativo per 1-4 giocatori tratto dal videogioco roguelite/city-builder omonimo, con lancio della campagna di crowdfunding su Gamefound previsto per maggio 2027.",
+      "tipo": "Annuncio gioco da tavolo"
+    },
+    {
+      "titolo": "WeirdCo annuncia \"Edgerunners: Burn Bright\", nuova espansione del Cyberpunk TCG ambientata nell'anime",
+      "fonte": "God is a Geek",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-22",
+      "brief": "WeirdCo ha annunciato Edgerunners: Burn Bright, espansione del gioco di carte collezionabili Cyberpunk che porta nel gioco personaggi e cyberware dell'anime Cyberpunk: Edgerunners, insieme a una nuova rarità \"chase\", con uscita prevista in primavera 2027.",
+      "tipo": "Annuncio gioco da tavolo/TCG"
+    },
+    {
+      "titolo": "Marvel: Crisis Protocol aggiunge il villain pack Blackheart, Jack O'Lantern & Orb",
+      "fonte": "The Nerd Union",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-18",
+      "brief": "Atomic Mass Games ha pubblicato un nuovo villain pack per il miniature game Marvel: Crisis Protocol, con le miniature di Blackheart, Jack O'Lantern e Orb, ampliando il roster delle fazioni 'cattive' disponibili per i tornei e le campagne.",
+      "tipo": "Annuncio gioco da tavolo (miniature)"
+    },
+    {
+      "titolo": "Game Informer pubblica la classifica dei migliori giochi da tavolo del 2026",
+      "fonte": "Game Informer",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-22",
+      "brief": "La redazione di Game Informer ha pubblicato la propria classifica dei migliori giochi da tavolo usciti nel 2026, un riferimento utile per capire quali titoli e meccaniche la critica di settore ha premiato nell'ultimo anno, al netto della soggettività di qualsiasi classifica redazionale.",
+      "tipo": "Contenuto editoriale/classifica di fine anno"
     }
   ]
 }

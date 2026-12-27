@@ -1,47 +1,47 @@
 {
-  "generato_il": "2026-12-26",
+  "generato_il": "2026-12-27",
   "notizie": [
     {
-      "titolo": "Allerta NOAA per tempesta geomagnetica minore G1 a ridosso del Natale",
-      "fonte": "NOAA SWPC (messaggio WATA20-1147); defconlevel.com (mirror del bollettino NOAA)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-24",
-      "brief": "Il 24 dicembre alle 17:35 UTC NOAA ha emesso un watch per tempesta geomagnetica di categoria G1 (minore) prevista per il 25 dicembre, con ritorno a condizioni di quiete (sotto G1) il 26 e 27 dicembre. Il dato è stato trovato tramite un mirror di terze parti del messaggio ufficiale NOAA, non verificato direttamente sulla pagina swpc.noaa.gov, quindi classificato come Secondaria nonostante la fonte primaria citata sia ufficiale."
-    },
-    {
-      "titolo": "RAC Canada Winter Contest in programma per il 27 dicembre 2026",
+      "titolo": "RAC Canada Winter Contest in corso oggi, 27 dicembre 2026",
       "fonte": "Radio Amateurs of Canada (rac.ca, regolamento ufficiale 2026)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-27",
-      "brief": "Il RAC Canada Winter Contest si svolgerà domenica 27 dicembre 2026 dalle 00:00 alle 23:59:59 UTC, gestito dal contest manager Vlad Milutinovic VE3JM. È un contest imminente, con premio speciale (targa Sam Ferris VE5SF) per il miglior operatore singolo straniero."
+      "brief": "Il RAC Canada Winter Contest si svolge oggi, domenica 27 dicembre 2026, dalle 00:00 alle 23:59:59 UTC, gestito dal contest manager Vlad Milutinovic VE3JM. Previsto un premio speciale (targa Sam Ferris VE5SF) per il miglior operatore singolo straniero: chi è attivo oggi in HF può ancora partecipare nelle ultime ore utili."
     },
     {
-      "titolo": "ARRL Solar Update n. 52: attività solare bassa, propagazione HF stabile ma modesta",
-      "fonte": "ARRL (The ARRL Solar Update #52, a cura di OK1HH)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-11",
-      "brief": "L'ultimo bollettino ARRL indicizzato (n. 52, datato 11 dicembre 2026) riporta attività solare bassa, con indice planetario A medio previsto di 7,4 e indice K medio di 2,6 per la settimana 11-17 dicembre. Non risultano indicizzate edizioni più recenti; incluso come il dato ufficiale di propagazione più aggiornato reperibile, pur non rientrando nelle ultime 48 ore."
+      "titolo": "NOAA valuta una seconda occasione di aurora dopo che la tempesta del solstizio ha mancato le previsioni",
+      "fonte": "newspaceeconomy.ca (23 dicembre 2026); Space.com; mirror terze parti del bollettino NOAA SWPC WATA20-1147",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-23",
+      "brief": "Un articolo del 23 dicembre riporta che la tempesta geomagnetica attesa per il solstizio non si è materializzata come previsto, e che NOAA SWPC indica una possibile seconda finestra di attività legata a un buco coronale, dopo il watch G1 (minore) emesso per il 25 dicembre con ritorno a condizioni di quiete (sotto G1) già dal 26-27 dicembre. Per chi fa DX in HF, condizioni geomagnetiche quiete in questi giorni significano propagazione più stabile ma senza il bonus delle aperture polari legate alle aurore."
     },
     {
-      "titolo": "GB2RS (RSGB): ripristino del servizio NoVs di spettro e chiusura natalizia della sede",
-      "fonte": "RSGB (GB2RS News, bollettino del 20 dicembre 2026; rsgb.org)",
+      "titolo": "World Wide Award 2027: da gennaio escono le bande 30, 17 e 12 metri dall'edizione WWA",
+      "fonte": "hamaward.cloud (regolamento ufficiale WWA)",
       "affidabilita": "Primaria",
+      "data_fatto": "2026-12-01",
+      "brief": "A partire dall'edizione di gennaio 2027 (1-31 gennaio), il diploma World Wide Award (WWA) non conteggerà più i collegamenti sulle bande WARC 30, 17 e 12 metri, modifica che riguarda anche le varianti WWA Sprint, YL WWA e Youth WWA. Chi punta a questo diploma deve ricalibrare la propria strategia di banda già dal primo giorno del nuovo anno."
+    },
+    {
+      "titolo": "Calendario contest di gennaio 2027: RTTY Roundup, NAQP CW/SSB e ARRL January VHF in arrivo",
+      "fonte": "The DX Zone (calendario contest gennaio 2027)",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-20",
-      "brief": "Il bollettino GB2RS del 20 dicembre 2026 annuncia il pieno ripristino del servizio di notifiche di variazione (NoVs) per lo spettro sul sito RSGB. Comunica inoltre la chiusura della sede RSGB dalle 14:00 del 24 dicembre fino alle 8:30 del 4 gennaio 2027, con scadenza per i contributi al bollettino del 27 dicembre fissata alle 10:00 del 22 dicembre."
+      "brief": "Il calendario di DXZone per gennaio 2027 conferma tra gli appuntamenti principali l'ARRL RTTY Roundup, le due North America QSO Party (CW e SSB) e l'ARRL January VHF Contest. Date esatte non ancora disponibili nello snippet consultato: da verificare sul regolamento ufficiale ARRL prima di pianificare l'operatività."
     },
     {
-      "titolo": "Hamlib vince il 'Amateur Radio Software Award 2026'",
-      "fonte": "ICQ Podcast / Amateur Radio Newsline (arnewsline.org); SourceForge mailing list Hamlib-developer",
+      "titolo": "Si chiude la DX-pedition VK9XY a Christmas Island con giovani operatori Youth on the Air",
+      "fonte": "Pacific Islands DX Group (PIDXG); Wireless Institute of Australia (wia.org.au)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-05-01",
-      "brief": "La libreria open source Hamlib, molto usata per il controllo remoto di ricetrasmettitori (CAT) tramite software come logger e app SDR, è stata nominata vincitrice del premio 2026 per il miglior software radioamatoriale. L'ultima versione stabile rilevata è la 4.7.2 (21 giugno 2026); è in corso lo sviluppo della versione 5.0, che introdurrà cambiamenti API/ABI non retrocompatibili. Notizia datata, inclusa come segnale di rilievo sul fronte software/SDR in assenza di aggiornamenti più recenti."
+      "data_fatto": "2026-12-04",
+      "brief": "La spedizione VK9XY a Christmas Island, organizzata da PIDXG in collaborazione con Youth on the Air (YOTA), si è conclusa il 4 dicembre dopo circa tre settimane di attività, con 30-40 giovani operatori da tutto il mondo che hanno fatto esperienza diretta di DX-pedition anche tramite la rete di stazioni remote NexGenRiB2. Nessun report finale con conteggio QSO risulta ancora pubblicato."
     },
     {
-      "titolo": "JVCKenwood festeggia 80 anni: annunciato un secondo modello commemorativo di ricetrasmettitore amatoriale",
-      "fonte": "Phileweb.com; Response.jp (comunicato JVCKenwood del 21 dicembre 2026)",
+      "titolo": "Icom al lavoro su un nuovo ricetrasmettitore amatoriale, nome provvisorio X-026",
+      "fonte": "Wimo.com (rivenditore, riprende comunicazioni Icom da Dayton Hamvention e Friedrichshafen 2026)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-21",
-      "brief": "Il 21 dicembre 2026 JVCKenwood ha celebrato 80 anni dalla fondazione (ex Kasuga Musen Denki Shokai, origine del marchio Kenwood) con il lancio di prodotti commemorativi. È stato annunciato un secondo modello commemorativo dedicato al mondo radioamatoriale, con prenotazioni previste per la primavera 2027; dettagli su nome del modello, specifiche e prezzo non ancora resi noti."
+      "data_fatto": "2026-12-15",
+      "brief": "Icom sta sviluppando un nuovo ricetrasmettitore, per ora identificato con la sigla provvisoria X-026, mostrato in forma dimostrativa a Dayton Hamvention e alla fiera di Friedrichshafen nel 2026; la versione funzionante sarebbe attesa al Tokyo Ham Fair. Copertura di frequenza, modi operativi e potenza non sono ancora stati resi noti ufficialmente: da trattare come anticipazione, non come annuncio di prodotto."
     }
   ]
 }
