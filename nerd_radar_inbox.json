@@ -1,61 +1,61 @@
 {
-  "generato_il": "2026-12-26",
+  "generato_il": "2026-12-28",
   "notizie": [
     {
-      "titolo": "Electronic Arts si fonde con Savvy Games Group per creare Savvy Entertainment",
-      "fonte": "PCGamer; GameDeveloper; Dot Esports; Shacknews",
+      "titolo": "Granblue Fantasy Fes 2026: decima edizione al Tokyo Big Sight con collab Sanrio",
+      "fonte": "Gematsu (pagina tag Granblue Fantasy Fes 2026); Famitsu; Cygames (news ufficiali)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-26",
+      "brief": "Cygames ha organizzato la decima edizione del Granblue Fantasy Fes il 26 e 27 dicembre 2026 al Tokyo Big Sight, evento annuale di riferimento per gli annunci legati al franchise gacha/JRPG. Tra le novità presentate una collaborazione a tema Sanrio (Hello Kitty, Pompompurin e altri personaggi abbinati ai protagonisti del gioco).",
+      "tipo": "Fiera/evento (Giappone)"
+    },
+    {
+      "titolo": "Squadron 42: Cloud Imperium annuncia l'uscita per il 30 giugno 2027",
+      "fonte": "Instant Gaming News; Multiplayer.it; wccftech; GamingOnLinux",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-16",
-      "brief": "Il Public Investment Fund dell'Arabia Saudita ha annunciato il 16 dicembre 2026 la fusione di Electronic Arts con Savvy Games Group in una nuova entità chiamata Savvy Entertainment, guidata dall'attuale CEO di EA Andrew Wilson. EA manterrà una struttura operativa e un'identità separata dalle altre aziende del gruppo (che includono ESL FACEIT Group e i publisher di Monopoly Go! e Pokémon Go). L'operazione segue il leveraged buyout da 55 miliardi di dollari che aveva portato EA fuori borsa e resta soggetta alle approvazioni regolatorie.",
-      "tipo": "Notizia industria videogiochi (fusione aziendale)"
+      "brief": "Cloud Imperium Games ha fissato al 30 giugno 2027 la data di uscita su PC (Steam e piattaforma RSI) di Squadron 42, la campagna single player ambientata nell'universo di Star Citizen, a circa 15 anni dall'avvio della campagna Kickstarter originale. Confermato il supporto VR già dal day one.",
+      "tipo": "Annuncio videogioco"
     },
     {
-      "titolo": "Nintendo annuncia un Direct dedicato a Metroid Ravenous per il 7 gennaio 2027",
-      "fonte": "Nintendo Everything; Shacknews; Siliconera; Beebom",
+      "titolo": "Age of Tyrants: il wargame sci-fi rilanciato da Seb Games dopo anni di limbo",
+      "fonte": "Wargamer.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-14",
+      "brief": "Lo studio indipendente Seb Games ha annunciato il rilancio di Age of Tyrants, wargame sci-fi in scala 6mm ambientato nell'universo Draconis Alba (già scenario di VOID e Urban War). Aperti i preordini per una scatola per due giocatori e per starter set di fazione, con spedizione prevista per gennaio 2027.",
+      "tipo": "Annuncio gioco da tavolo/wargame"
+    },
+    {
+      "titolo": "Chaosium cancella il gioco da tavolo su Cthulhu di un designer condannato per reati sessuali",
+      "fonte": "Wargamer.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-11",
+      "brief": "Chaosium ha annunciato la cancellazione totale di un gioco da tavolo ambientato nei Miti di Cthulhu, dopo che è emerso che il designer coinvolto ha una condanna per reati a sfondo sessuale. L'azienda ha promesso il rimborso completo a tutti i sostenitori della campagna di crowdfunding.",
+      "tipo": "Notizia/annuncio gioco da tavolo"
+    },
+    {
+      "titolo": "Lucca Comics & Games: confermate le date dell'edizione 2027",
+      "fonte": "senalnews.com; Multiplayer.it",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-15",
-      "brief": "Nintendo ha annunciato un Nintendo Direct di circa 15 minuti interamente dedicato a Metroid Ravenous, in programma per il 7 gennaio 2027 (ore 6:00 PT / 15:00 in Italia). Il titolo, sviluppato da MercurySteam (già autore di Metroid Dread), uscirà in esclusiva per Nintendo Switch 2 il 28 gennaio 2027 ed è il primo grande lancio Nintendo del 2027.",
-      "tipo": "Annuncio evento/videogioco (Nintendo Direct)"
+      "data_fatto": "2026-11-02",
+      "brief": "Alla chiusura dell'edizione 'Diamond' 2026 (60° anniversario, circa 800.000 visitatori), gli organizzatori di Lucca Comics & Games hanno annunciato che la prossima edizione si terrà dal 28 ottobre al 1° novembre 2027. Data riportata precedentemente alla finestra delle 48-72 ore ma confermata da fonte ufficiale, utile come riferimento sulla fiera italiana di settore.",
+      "tipo": "Fiera/evento (Italia)"
     },
     {
-      "titolo": "Capcom fissa la data di uscita di Mega Man: Dual Override al 23 aprile 2027",
-      "fonte": "Gematsu; Game Informer; Shacknews; GodIsAGeek",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-16",
-      "brief": "Durante lo stream \"Mega Man Anniversary Special\" del 16 dicembre 2026, Capcom ha confermato che Mega Man: Dual Override, il nuovo capitolo mainline della serie, uscirà il 23 aprile 2027 su PS5, Xbox Series, Switch 2, Switch, PS4, Xbox One e PC. Lo stream ha mostrato nuovi Robot Master e confermato Proto Man come personaggio giocabile; prezzo indicato 39,99 dollari (standard) e 49,99 (Deluxe).",
-      "tipo": "Annuncio videogioco (data di uscita)"
+      "titolo": "SPIEL Essen 2027: confermate le date della principale fiera mondiale dei giochi da tavolo",
+      "fonte": "travel2fair.com; showsbee.com; cantonfair.net",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-01",
+      "brief": "SPIEL Essen, la più grande fiera al mondo dedicata ai giochi da tavolo, si terrà dal 21 al 24 ottobre 2027 presso Messe Essen in Germania. Le registrazioni per gli espositori dovrebbero aprire a fine gennaio 2027; alcune fonti segnalavano in precedenza la data come 'da confermare', quindi si consiglia verifica sul sito ufficiale dell'organizzatore.",
+      "tipo": "Fiera/evento (internazionale)"
     },
     {
-      "titolo": "Lucca Comics & Games annuncia le date dell'edizione 2027",
-      "fonte": "SenalNews; TicketOne",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-01",
-      "brief": "Alla chiusura della 60esima edizione (\"Diamond Edition\"), che ha registrato circa 800.000 visitatori, gli organizzatori di Lucca Comics & Games hanno annunciato che la manifestazione tornerà dal 28 ottobre al 1 novembre 2027. Notizia non recentissima, inclusa perché riguarda la prossima edizione della più importante fiera italiana di fumetto, giochi e cultura pop.",
-      "tipo": "Fiera/evento"
-    },
-    {
-      "titolo": "Circolano le presunte date di Spiel Essen 2027: 21-24 ottobre",
-      "fonte": "Showsbee; NRW Tourism; sito ufficiale spiel-essen.de (non ancora confermato)",
-      "affidabilita": "Segnale debole",
+      "titolo": "CES 2027 alle porte: le anteprime gaming in vista della fiera di Las Vegas",
+      "fonte": "impulsegamer.com; itwire.com; microcenter.com",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-20",
-      "brief": "Diversi portali fieristici indicano come date della prossima edizione di Spiel Essen (la maggiore fiera europea del gioco da tavolo) il 21-24 ottobre 2027, in linea con il consueto slot autunnale. Il sito ufficiale della fiera non conferma ancora ufficialmente queste date e parla solo di apertura delle iscrizioni espositori 'a fine gennaio': dato da prendere con cautela fino a conferma ufficiale.",
-      "tipo": "Fiera/evento"
-    },
-    {
-      "titolo": "Gamescom 2027 si terrà a Colonia dal 23 al 29 agosto",
-      "fonte": "Insider Gaming; Instant Gaming; U.S. Department of Commerce (trade.gov)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-08-25",
-      "brief": "Le date di gamescom 2027 (23-29 agosto, a Colonia) sono state rese note tramite la segnaletica promozionale esposta durante l'edizione 2026 e confermate da fonti di settore, inclusa una scheda del Dipartimento del Commercio statunitense. Annuncio non recente, incluso come riferimento sul calendario delle maggiori fiere internazionali di settore.",
-      "tipo": "Fiera/evento"
-    },
-    {
-      "titolo": "Carcassonne Labyrinth: il crossover tra Carcassonne e Labyrinth arriva nei negozi",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Ravensburger e Hans im Glück porteranno in retail, a dicembre 2026, 'Carcassonne Labyrinth', un gioco che unisce il piazzamento di tessere tipico di Carcassonne con la meccanica del labirinto mobile di Labyrinth. La fonte non riporta una data di lancio puntuale per i singoli mercati, incluso quello italiano.",
-      "tipo": "Annuncio gioco da tavolo"
+      "brief": "Il CES 2027 si terrà a Las Vegas dal 6 al 9 gennaio 2027 (media days 4-5 gennaio). Tra le anteprime gaming circolate: il nuovo lineup di periferiche GameSir, l'evento virtuale 'Explore the ROG Lab' di ASUS (5 gennaio) e il DLSS 5 di NVIDIA, già insignito del CES Innovation Award 2027. Segnalata inoltre l'assenza di Sony dalla fiera per la prima volta in 60 anni.",
+      "tipo": "Fiera/evento (internazionale, imminente)"
     }
   ]
 }

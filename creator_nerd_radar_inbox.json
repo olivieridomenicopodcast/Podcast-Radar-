@@ -1,53 +1,53 @@
 {
-  "generato_il": "2026-12-26",
+  "generato_il": "2026-12-28",
   "notizie": [
     {
-      "titolo": "Rai lancia V/BE, nuovo brand dedicato a fumetti, anime e cultura pop con content creator italiani come Sio e Pera Toons",
-      "fonte": "Fumettologica; AnimeClick.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-20",
-      "brief": "Rai Kids ha annunciato V/BE, un brand multipiattaforma pensato per i ragazzi 10-14 anni, con anime e una programmazione costruita anche sui social insieme a creator/fumettisti italiani come Pera Toons (Alessandro Perugini) e SIO, oltre a Arianna Craviotto, Giulia Sara Salmeni e Giulia Izzo. Le fonti divergono sulla data esatta di debutto (gennaio o febbraio 2027).",
-      "rilevanza": "Segna l'ingresso ufficiale di noti webcomic artist/content creator italiani della scena nerd in un progetto TV generalista Rai, un ponte tra cultura pop online e media tradizionali molto discusso nella community dei fumetti italiani."
-    },
-    {
-      "titolo": "Dario Moccia raccoglie oltre 373.000 euro su Twitch per Telethon con la 'Maratona Ricostituente'",
-      "fonte": "Quotidiano.net",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-22",
-      "brief": "Lo streamer pisano Dario Moccia, tra i content creator più noti d'Italia, ha chiuso la sua raccolta fondi live su Twitch in concomitanza con la maratona TV Telethon (14-22 dicembre 2026), superando i 350.000 euro di donazioni con un assegno finale di 373.000 euro.",
-      "rilevanza": "Esempio concreto di come i grandi streamer italiani mobilitino la propria community per cause benefiche, un tema ricorrente di orgoglio e discussione nella scena Twitch/YouTube italiana."
-    },
-    {
-      "titolo": "GTA VI vince il Game of the Year ai The Game Awards 2026 e viene incoronato anche da IGN",
-      "fonte": "Multiplayer.it; SpazioGames; Tom's Hardware; SmartWorld",
+      "titolo": "Zerocalcare torna a Più Libri Più Liberi e interviene sul caso del \"patentino antifascista\"",
+      "fonte": "L'Espresso; Fanpage.it; Avvenire; Il Fatto Quotidiano",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Nella notte tra il 10 e l'11 dicembre, Grand Theft Auto VI ha vinto il Game of the Year ai The Game Awards 2026 (8 premi su 9 nomination, il titolo con più premi nella storia dell'evento). Il 21 dicembre anche IGN lo ha nominato gioco dell'anno 2026.",
-      "rilevanza": "È l'argomento dominante nei canali YouTube/Twitch e nei podcast gaming italiani da metà dicembre, con reazioni, video di analisi e dibattiti sulla legittimità del premio che continuano ancora a fine mese."
+      "data_fatto": "2026-12-08",
+      "brief": "Nel giorno di chiusura della fiera romana Più Libri Più Liberi, il fumettista e autore Netflix Zerocalcare è tornato a parlare davanti a un auditorium pieno alla Nuvola dell'Eur, dopo il forfait dato nel 2025. Ha aperto il suo intervento sul tema del cosiddetto \"patentino antifascista\", la dichiarazione richiesta agli espositori che ha acceso una polemica politica nei mesi precedenti, chiedendo chiarezza all'Associazione Italiana Editori.",
+      "rilevanza": "Zerocalcare è uno dei fumettisti/content creator italiani più seguiti e le sue prese di posizione pubbliche influenzano direttamente il dibattito nella community dei lettori di fumetti e nel mondo dell'editoria italiana."
     },
     {
-      "titolo": "SpazioGames apre il sondaggio dei lettori per il GOTY (Game of the Year) 2026",
-      "fonte": "SpazioGames.it",
+      "titolo": "The Game Awards 2026: Grand Theft Auto VI vince Gioco dell'Anno, boom di co-stream dei creator",
+      "fonte": "Multiplayer.it; Instant Gaming; Hypebeast Italia; Cut.pro",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-21",
-      "brief": "La redazione di SpazioGames ha pubblicato la propria classifica dei migliori videogiochi del 2026 e aperto un sondaggio per far votare ai lettori il GOTY di community, format tipico di fine anno per i siti italiani di settore.",
-      "rilevanza": "Rappresenta il tradizionale rito di fine anno della community videoludica italiana, che alimenta discussioni e classifiche condivise anche dai content creator sui propri canali."
+      "data_fatto": "2026-12-10",
+      "brief": "La cerimonia condotta da Geoff Keighley ha superato i 205 milioni di spettatori complessivi (circa +20% sul 2025), con circa 30mila canali che hanno ritrasmesso l'evento in co-stream. Grand Theft Auto VI è stato incoronato Gioco dell'Anno; nella categoria Content Creator dell'Anno Cellbit ha perso contro IShowSpeed.",
+      "rilevanza": "È l'evento annuale di riferimento per la community gaming/nerd anche in Italia: testate italiane e creator hanno commentato ampiamente vincitori, numeri e polemiche sull'edizione, alimentando discussione nella community."
     },
     {
-      "titolo": "Goblins.net segnala su Kickstarter il gioco da tavolo italiano 'Spiders' Nests' ambientato nella Liberazione d'Italia",
-      "fonte": "Goblins.net (rubrica 'Kalcio d'inizio!')",
+      "titolo": "GTA VI polverizza il record di spettatori simultanei su Twitch al debutto",
+      "fonte": "Streams Charts; wccftech; techprincess.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-18",
+      "brief": "Al lancio di Grand Theft Auto VI, Twitch ha toccato un picco di circa 3,3 milioni di spettatori simultanei per il gioco (dato Streams Charts), superando il precedente record di League of Legends (3,11 milioni). Considerando anche YouTube e Kick, il picco multipiattaforma è arrivato fino a 7,91 milioni di spettatori e 125,47 milioni di ore viste nelle prime 24 ore.",
+      "rilevanza": "Il lancio ha generato un'ondata enorme di dirette e contenuti anche da parte di streamer e YouTuber italiani, diventando per giorni il tema più discusso nella community gaming nazionale."
+    },
+    {
+      "titolo": "Forbes Italia premia 32 content creator italiani alla quarta edizione dei Top Creators Awards",
+      "fonte": "Forbes Italia",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-10-15",
+      "brief": "Al Principe di Savoia di Milano si è svolta la quarta edizione dei Top Creators Awards organizzata da Forbes Italia, che ha premiato 32 protagonisti della creator economy italiana con riconoscimenti assegnati dalla redazione in base a qualità dei contenuti, capacità di racconto e rapporto di fiducia con il pubblico, oltre ai numeri.",
+      "rilevanza": "L'evento è un termometro annuale di chi guida la scena dei content creator in Italia, inclusi volti legati a gaming e cultura pop, e orienta percezione e opportunità commerciali del settore."
+    },
+    {
+      "titolo": "Primi ospiti annunciati per COMICON Napoli 2027, tra manga, fumetti e videogiochi",
+      "fonte": "Napolike.it; AnimeClick.it",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-03",
-      "brief": "La rubrica 'Kalcio d'inizio!' di inizio dicembre 2026 su Goblins.net, portale italiano dedicato ai giochi da tavolo, ha segnalato la campagna Kickstarter di 'Spiders' Nests', gioco di Luca Veluttini e Mirco Zanoni (Aleph Game Studio) ambientato durante la Liberazione d'Italia, con scadenza di raccolta fondi il 17 dicembre.",
-      "rilevanza": "Esempio di come la stampa/community italiana di giochi da tavolo segua e promuova progetti di autori ed editori indipendenti nazionali, sostenendo il crowdfunding ludico tricolore."
+      "brief": "Napolike ha pubblicato i primi sette ospiti internazionali confermati per COMICON Napoli 2027 (29 aprile - 2 maggio 2027), tra cui il mangaka Junji Itō (ospite per tutta la durata, in collaborazione con J-POP Manga) e Kamome Shirahama, autrice di Atelier of Witch Hat (con Planet Manga).",
+      "rilevanza": "COMICON Napoli è uno degli eventi nerd/fumetto più seguiti dai content creator italiani di settore, che ogni anno producono contenuti dedicati ad anteprime, ospiti e novità editoriali annunciate in questa fase."
     },
     {
-      "titolo": "Annunciato 'Naruto: Shadow Rising', nuovo manga di Kishimoto: forte eco tra i canali manga italiani",
-      "fonte": "Fumettologica.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-19",
-      "brief": "Masashi Kishimoto disegnerà una nuova serie, 'Naruto: Shadow Rising', in uscita nel 2027 su Weekly Shonen Jump, la stessa rivista dell'opera originale (1999-2014). L'annuncio è stato ripreso rapidamente anche dalle testate italiane di settore.",
-      "rilevanza": "Notizia di portata globale ma con enorme risonanza tra i content creator italiani di manga/anime (YouTube, TikTok, Twitch), che nei giorni successivi hanno pubblicato reazioni, analisi e speculazioni."
+      "titolo": "Lo streamer Dario Moccia continua a sviluppare Tomodachi Press tra fumetti, carte collezionabili e giochi da tavolo",
+      "fonte": "La Nazione; Artribune",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2025-11-01",
+      "brief": "Lo youtuber/streamer Dario Moccia ha fondato insieme a Davide Masella e Luca Molinaro la casa editrice indipendente Tomodachi Press (carte collezionabili, fumetti, giochi da tavolo), debuttata a Lucca Comics & Games con la Masterpiece Card Series dedicata a Gipi; il progetto ha poi continuato a espandersi nel corso del 2026 con nuove uscite e presenze in fiera.",
+      "rilevanza": "È un caso emblematico di content creator italiano che si trasforma in editore/imprenditore nel settore fumetti e giochi da tavolo, segno della crescente influenza dei creator sull'industria nerd italiana. Nota: il fatto fondativo risale a novembre 2025; non è stato possibile verificare un aggiornamento puntuale datato nelle ultime 48-72 ore."
     }
   ]
 }

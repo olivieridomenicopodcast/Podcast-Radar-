@@ -1,47 +1,47 @@
 {
-  "generato_il": "2026-12-26",
+  "generato_il": "2026-12-28",
   "notizie": [
     {
-      "titolo": "Allerta NOAA per tempesta geomagnetica minore G1 a ridosso del Natale",
-      "fonte": "NOAA SWPC (messaggio WATA20-1147); defconlevel.com (mirror del bollettino NOAA)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-24",
-      "brief": "Il 24 dicembre alle 17:35 UTC NOAA ha emesso un watch per tempesta geomagnetica di categoria G1 (minore) prevista per il 25 dicembre, con ritorno a condizioni di quiete (sotto G1) il 26 e 27 dicembre. Il dato è stato trovato tramite un mirror di terze parti del messaggio ufficiale NOAA, non verificato direttamente sulla pagina swpc.noaa.gov, quindi classificato come Secondaria nonostante la fonte primaria citata sia ufficiale."
-    },
-    {
-      "titolo": "RAC Canada Winter Contest in programma per il 27 dicembre 2026",
-      "fonte": "Radio Amateurs of Canada (rac.ca, regolamento ufficiale 2026)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-27",
-      "brief": "Il RAC Canada Winter Contest si svolgerà domenica 27 dicembre 2026 dalle 00:00 alle 23:59:59 UTC, gestito dal contest manager Vlad Milutinovic VE3JM. È un contest imminente, con premio speciale (targa Sam Ferris VE5SF) per il miglior operatore singolo straniero."
-    },
-    {
-      "titolo": "ARRL Solar Update n. 52: attività solare bassa, propagazione HF stabile ma modesta",
-      "fonte": "ARRL (The ARRL Solar Update #52, a cura di OK1HH)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-11",
-      "brief": "L'ultimo bollettino ARRL indicizzato (n. 52, datato 11 dicembre 2026) riporta attività solare bassa, con indice planetario A medio previsto di 7,4 e indice K medio di 2,6 per la settimana 11-17 dicembre. Non risultano indicizzate edizioni più recenti; incluso come il dato ufficiale di propagazione più aggiornato reperibile, pur non rientrando nelle ultime 48 ore."
-    },
-    {
-      "titolo": "GB2RS (RSGB): ripristino del servizio NoVs di spettro e chiusura natalizia della sede",
-      "fonte": "RSGB (GB2RS News, bollettino del 20 dicembre 2026; rsgb.org)",
+      "titolo": "Bollettino GB2RS del 20 dicembre 2026: ripristino servizio NoVs e chiusura natalizia RSGB",
+      "fonte": "RSGB GB2RS News (rsgb.org)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-20",
-      "brief": "Il bollettino GB2RS del 20 dicembre 2026 annuncia il pieno ripristino del servizio di notifiche di variazione (NoVs) per lo spettro sul sito RSGB. Comunica inoltre la chiusura della sede RSGB dalle 14:00 del 24 dicembre fino alle 8:30 del 4 gennaio 2027, con scadenza per i contributi al bollettino del 27 dicembre fissata alle 10:00 del 22 dicembre."
+      "brief": "Il bollettino GB2RS di domenica 20 dicembre 2026 annuncia il pieno ripristino del servizio NoVs per lo spettro sul sito RSGB. La sede centrale chiuderà alle 14:00 di giovedì 24 dicembre per le festività e riaprirà alle 8:30 di lunedì 4 gennaio 2027. Il bollettino ringrazia anche i lettori volontari che hanno letto le notizie durante l'anno."
     },
     {
-      "titolo": "Hamlib vince il 'Amateur Radio Software Award 2026'",
-      "fonte": "ICQ Podcast / Amateur Radio Newsline (arnewsline.org); SourceForge mailing list Hamlib-developer",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-05-01",
-      "brief": "La libreria open source Hamlib, molto usata per il controllo remoto di ricetrasmettitori (CAT) tramite software come logger e app SDR, è stata nominata vincitrice del premio 2026 per il miglior software radioamatoriale. L'ultima versione stabile rilevata è la 4.7.2 (21 giugno 2026); è in corso lo sviluppo della versione 5.0, che introdurrà cambiamenti API/ABI non retrocompatibili. Notizia datata, inclusa come segnale di rilievo sul fronte software/SDR in assenza di aggiornamenti più recenti."
+      "titolo": "ARRL Solar Update n. 52: attività solare bassa, previsione stabile per metà dicembre",
+      "fonte": "ARRL Solar Update #52 (arrl.org), dati NOAA Space Weather Prediction Center",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-11",
+      "brief": "L'edizione 52 dell'ARRL Solar Update riporta attività solare bassa nella settimana e previsioni di stabilità per i giorni seguenti, citando NOAA SWPC. Per il periodo 11-17 dicembre l'indice planetario A previsto ha una media di 7,4 e l'indice K planetario previsto una media di 2,6: condizioni HF modeste ma senza disturbi rilevanti."
     },
     {
-      "titolo": "JVCKenwood festeggia 80 anni: annunciato un secondo modello commemorativo di ricetrasmettitore amatoriale",
-      "fonte": "Phileweb.com; Response.jp (comunicato JVCKenwood del 21 dicembre 2026)",
+      "titolo": "NOAA prevede una tempesta geomagnetica minore (G1) tra il 23 e il 24 dicembre",
+      "fonte": "NOAA Space Weather Prediction Center; copertura secondaria (newspaceeconomy.ca)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-21",
-      "brief": "Il 21 dicembre 2026 JVCKenwood ha celebrato 80 anni dalla fondazione (ex Kasuga Musen Denki Shokai, origine del marchio Kenwood) con il lancio di prodotti commemorativi. È stato annunciato un secondo modello commemorativo dedicato al mondo radioamatoriale, con prenotazioni previste per la primavera 2027; dettagli su nome del modello, specifiche e prezzo non ancora resi noti."
+      "data_fatto": "2026-12-23",
+      "brief": "Dopo un'eruzione solare del 21 dicembre che non aveva raggiunto il livello di tempesta, NOAA ha previsto una tempesta geomagnetica minore di categoria G1 (la più bassa delle cinque), con il picco di attività atteso tra le 03:00 e le 06:00 UTC del 24 dicembre 2026. Possibili effetti limitati su propagazione HF alle alte latitudini e comparsa di aurore."
+    },
+    {
+      "titolo": "ARRL RTTY Roundup 2027 confermato per il 2-3 gennaio",
+      "fonte": "ARRL Contest Calendar (arrl.org/contest-calendar)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2027-01-02",
+      "brief": "Il calendario contest ufficiale ARRL conferma l'ARRL RTTY Roundup 2027 nel primo weekend pieno di gennaio, sabato 2 e domenica 3 gennaio 2027, con periodo operativo dalle 1800 UTC del sabato alle 2359 UTC della domenica. È il contest che tradizionalmente apre la stagione gare dell'anno."
+    },
+    {
+      "titolo": "Kenwood TM-D750: nuovo mobile dual-band D-STAR/APRS, variante USA certificata FCC",
+      "fonte": "Dempa Digital; ascii.jp; forum RadioReference",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-08-24",
+      "brief": "JVCKENWOOD ha presentato a Ham Fair 2026 la gamma mobile dual-band 144/430 MHz TM-D750S/TM-D750, proposta come modello di punta con connessione diretta al D-STAR e tecnologia APRS capace di gestire fino a 100 stazioni in tempo reale. La variante statunitense TM-D750A aveva già ottenuto la certificazione FCC all'inizio del 2026."
+    },
+    {
+      "titolo": "DX-pedition recenti concluse: Z68BG dal Kosovo e PJ7UK da Sint Maarten",
+      "fonte": "425 DX News (bollettino ARI); DXZone",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-10",
+      "brief": "Tra le DX-pedition più recenti segnalate dai bollettini specializzati, Gabriele HB9TSW ha operato come Z68BG dalla base aerea di Slatina (Kosovo) dal 20 novembre al 10 dicembre 2026, mentre Chris N0UK ha operato come PJ7UK da Sint Maarten (NA-105) dal 28 novembre al 7 dicembre 2026. Non risultano nuove grandi DX-pedition annunciate per la fine di dicembre 2026 nelle fonti consultate."
     }
   ]
 }
