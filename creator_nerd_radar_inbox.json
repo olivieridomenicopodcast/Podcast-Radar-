@@ -1,53 +1,45 @@
 {
-  "generato_il": "2026-12-28",
+  "generato_il": "2026-12-29",
   "notizie": [
     {
-      "titolo": "Zerocalcare torna a Più Libri Più Liberi e interviene sul caso del \"patentino antifascista\"",
-      "fonte": "L'Espresso; Fanpage.it; Avvenire; Il Fatto Quotidiano",
+      "titolo": "Beast Games di MrBeast al Colosseo scatena la polemica con il Comune di Roma",
+      "fonte": "Fortune; Tubefilter; CNN/KRDO; IBTimes UK; CTV News",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
-      "brief": "Nel giorno di chiusura della fiera romana Più Libri Più Liberi, il fumettista e autore Netflix Zerocalcare è tornato a parlare davanti a un auditorium pieno alla Nuvola dell'Eur, dopo il forfait dato nel 2025. Ha aperto il suo intervento sul tema del cosiddetto \"patentino antifascista\", la dichiarazione richiesta agli espositori che ha acceso una polemica politica nei mesi precedenti, chiedendo chiarezza all'Associazione Italiana Editori.",
-      "rilevanza": "Zerocalcare è uno dei fumettisti/content creator italiani più seguiti e le sue prese di posizione pubbliche influenzano direttamente il dibattito nella community dei lettori di fumetti e nel mondo dell'editoria italiana."
+      "data_fatto": "2026-12-09",
+      "brief": "Dopo il teaser pubblicato il 9 dicembre, le riprese di Beast Games (serie di MrBeast) all'interno del Colosseo hanno scatenato le proteste del Comune di Roma, che lamenta di essere stato escluso dal processo di autorizzazione (non la mancanza di permesso in sé). Il Ministero della Cultura, che gestisce il monumento, ha difeso le riprese: oltre 2 milioni di euro incassati per finanziare un nuovo museo, girato sotto supervisione senza disagi ai visitatori. La polemica è proseguita fino a fine dicembre (ultimi articoli il 23/12).",
+      "rilevanza": "È uno dei casi più discussi nella community italiana di content creator e appassionati nerd di quest'ultimo mese: mette a confronto il modello produttivo dei mega-creator internazionali con le istituzioni culturali italiane, tema ricorrente nei commenti di creator e giornalisti di settore italiani."
     },
     {
-      "titolo": "The Game Awards 2026: Grand Theft Auto VI vince Gioco dell'Anno, boom di co-stream dei creator",
-      "fonte": "Multiplayer.it; Instant Gaming; Hypebeast Italia; Cut.pro",
+      "titolo": "Parma Comics & Games 2026: seconda edizione dell'evento nerd di dicembre",
+      "fonte": "voloscontato.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "La cerimonia condotta da Geoff Keighley ha superato i 205 milioni di spettatori complessivi (circa +20% sul 2025), con circa 30mila canali che hanno ritrasmesso l'evento in co-stream. Grand Theft Auto VI è stato incoronato Gioco dell'Anno; nella categoria Content Creator dell'Anno Cellbit ha perso contro IShowSpeed.",
-      "rilevanza": "È l'evento annuale di riferimento per la community gaming/nerd anche in Italia: testate italiane e creator hanno commentato ampiamente vincitori, numeri e polemiche sull'edizione, alimentando discussione nella community."
+      "data_fatto": "2026-12-05",
+      "brief": "Si è svolta il 5 e 6 dicembre 2026 alle Fiere di Parma la seconda edizione di Parma Comics & Games, evento dedicato a fumetti, videogiochi e cultura pop, con biglietto a 16€ (13€ ridotto). Fonte singola trovata, non è stato possibile verificare con una seconda fonte indipendente l'elenco degli ospiti creator presenti.",
+      "rilevanza": "Segnala la moltiplicazione di fiere nerd regionali in Italia, spesso animate da content creator locali che ne fanno copertura su TikTok e Instagram, anche se in questo caso la presenza di creator specifici non è confermata da fonti multiple."
     },
     {
-      "titolo": "GTA VI polverizza il record di spettatori simultanei su Twitch al debutto",
-      "fonte": "Streams Charts; wccftech; techprincess.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-18",
-      "brief": "Al lancio di Grand Theft Auto VI, Twitch ha toccato un picco di circa 3,3 milioni di spettatori simultanei per il gioco (dato Streams Charts), superando il precedente record di League of Legends (3,11 milioni). Considerando anche YouTube e Kick, il picco multipiattaforma è arrivato fino a 7,91 milioni di spettatori e 125,47 milioni di ore viste nelle prime 24 ore.",
-      "rilevanza": "Il lancio ha generato un'ondata enorme di dirette e contenuti anche da parte di streamer e YouTuber italiani, diventando per giorni il tema più discusso nella community gaming nazionale."
+      "titolo": "Nippon Shock Edizioni sospende l'uscita italiana di Tsugumomo e Ancient Warrior Haniwatt",
+      "fonte": "AnimeClick.it",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "non determinata con precisione (comunicato social recente, probabile dicembre 2026)",
+      "brief": "Il piccolo editore indipendente italiano Nippon Shock ha comunicato sui propri social lo stop dell'uscita italiana di Tsugumomo (fermo al volume 4) e di Ancient Warrior Haniwatt (fermo al volume 3), per problemi nella trattativa con l'editore giapponese Futabasha. Una sola fonte trovata (ripresa diretta del comunicato), data esatta non verificabile dalla ricerca.",
+      "rilevanza": "Racconta le difficoltà quotidiane dei piccoli editori manga italiani, spesso seguiti e discussi da content creator e community di settore (AnimeClick, canali YouTube di recensori manga) come termometro della salute del mercato indipendente."
     },
     {
-      "titolo": "Forbes Italia premia 32 content creator italiani alla quarta edizione dei Top Creators Awards",
-      "fonte": "Forbes Italia",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-10-15",
-      "brief": "Al Principe di Savoia di Milano si è svolta la quarta edizione dei Top Creators Awards organizzata da Forbes Italia, che ha premiato 32 protagonisti della creator economy italiana con riconoscimenti assegnati dalla redazione in base a qualità dei contenuti, capacità di racconto e rapporto di fiducia con il pubblico, oltre ai numeri.",
-      "rilevanza": "L'evento è un termometro annuale di chi guida la scena dei content creator in Italia, inclusi volti legati a gaming e cultura pop, e orienta percezione e opportunità commerciali del settore."
-    },
-    {
-      "titolo": "Primi ospiti annunciati per COMICON Napoli 2027, tra manga, fumetti e videogiochi",
-      "fonte": "Napolike.it; AnimeClick.it",
+      "titolo": "AnimeClick pubblica la classifica settimanale delle serie animate più amate dai fan italiani",
+      "fonte": "AnimeClick.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-03",
-      "brief": "Napolike ha pubblicato i primi sette ospiti internazionali confermati per COMICON Napoli 2027 (29 aprile - 2 maggio 2027), tra cui il mangaka Junji Itō (ospite per tutta la durata, in collaborazione con J-POP Manga) e Kamome Shirahama, autrice di Atelier of Witch Hat (con Planet Manga).",
-      "rilevanza": "COMICON Napoli è uno degli eventi nerd/fumetto più seguiti dai content creator italiani di settore, che ogni anno producono contenuti dedicati ad anteprime, ospiti e novità editoriali annunciate in questa fase."
+      "data_fatto": "2026-12-06",
+      "brief": "La rubrica ricorrente 'Ci stanno piacendo o no?' di AnimeClick ha pubblicato la classifica basata sui pollici degli utenti per la settimana dal 30 novembre al 6 dicembre 2026, con titoli come Magic Knight Rayearth (2026) e Black Clover tra i più discussi dalla community.",
+      "rilevanza": "È uno dei principali termometri di community-engagement sull'anime in Italia, spesso ripreso da content creator e canali YouTube/TikTok che commentano le serie più popolari del momento."
     },
     {
-      "titolo": "Lo streamer Dario Moccia continua a sviluppare Tomodachi Press tra fumetti, carte collezionabili e giochi da tavolo",
-      "fonte": "La Nazione; Artribune",
+      "titolo": "Content creator ed ex-content creator tra gli autori di giochi da tavolo a Lucca Comics & Games 2026",
+      "fonte": "redcapes.it; a6fanzine.it; luccacomicsandgames.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2025-11-01",
-      "brief": "Lo youtuber/streamer Dario Moccia ha fondato insieme a Davide Masella e Luca Molinaro la casa editrice indipendente Tomodachi Press (carte collezionabili, fumetti, giochi da tavolo), debuttata a Lucca Comics & Games con la Masterpiece Card Series dedicata a Gipi; il progetto ha poi continuato a espandersi nel corso del 2026 con nuove uscite e presenze in fiera.",
-      "rilevanza": "È un caso emblematico di content creator italiano che si trasforma in editore/imprenditore nel settore fumetti e giochi da tavolo, segno della crescente influenza dei creator sull'industria nerd italiana. Nota: il fatto fondativo risale a novembre 2025; non è stato possibile verificare un aggiornamento puntuale datato nelle ultime 48-72 ore."
+      "data_fatto": "2026-10-30",
+      "brief": "Nell'edizione 2026 (60° anniversario) di Lucca Comics & Games, diversi content creator italiani hanno presentato giochi da tavolo propri: Cydonia con Pocket Mythology, il duo Casa Abis (Gabriele Abis e Stella Falchi, oltre 2,5 milioni di follower complessivi) presente in fiera, e Giochi Uniti con The Social Contract realizzato insieme alla content factory Factanza. Notizia di fine ottobre, ancora citata nelle retrospettive di fine anno sulla scena creator italiana.",
+      "rilevanza": "Mostra il trend crescente di content creator italiani che diventano autori/editori di giochi, tema che continua a essere discusso nella community nerd anche a distanza di settimane dall'evento."
     }
   ]
 }

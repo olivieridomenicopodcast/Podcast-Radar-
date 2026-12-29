@@ -1,61 +1,61 @@
 {
-  "generato_il": "2026-12-28",
+  "generato_il": "2026-12-29",
   "notizie": [
     {
-      "titolo": "Granblue Fantasy Fes 2026: decima edizione al Tokyo Big Sight con collab Sanrio",
-      "fonte": "Gematsu (pagina tag Granblue Fantasy Fes 2026); Famitsu; Cygames (news ufficiali)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-26",
-      "brief": "Cygames ha organizzato la decima edizione del Granblue Fantasy Fes il 26 e 27 dicembre 2026 al Tokyo Big Sight, evento annuale di riferimento per gli annunci legati al franchise gacha/JRPG. Tra le novità presentate una collaborazione a tema Sanrio (Hello Kitty, Pompompurin e altri personaggi abbinati ai protagonisti del gioco).",
-      "tipo": "Fiera/evento (Giappone)"
-    },
-    {
-      "titolo": "Squadron 42: Cloud Imperium annuncia l'uscita per il 30 giugno 2027",
-      "fonte": "Instant Gaming News; Multiplayer.it; wccftech; GamingOnLinux",
+      "titolo": "BioShock torna: annunciati Memento Mori (nuovo capitolo) e il remake del primo BioShock",
+      "fonte": "2K Games (annuncio ufficiale ai The Game Awards 2026); GameInformer; Dexerto; Techprincess; Multiplayer.it",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-16",
-      "brief": "Cloud Imperium Games ha fissato al 30 giugno 2027 la data di uscita su PC (Steam e piattaforma RSI) di Squadron 42, la campagna single player ambientata nell'universo di Star Citizen, a circa 15 anni dall'avvio della campagna Kickstarter originale. Confermato il supporto VR già dal day one.",
-      "tipo": "Annuncio videogioco"
+      "data_fatto": "2026-12-10",
+      "tipo": "Annuncio videogioco",
+      "brief": "Ai The Game Awards 2026, 2K ha svelato BioShock: Memento Mori, primo nuovo capitolo della serie dal 2013 (BioShock Infinite), insieme a un remake del BioShock originale. Il secondo progetto annunciato in precedenza, Codename: Rain, è stato invece rinviato al 2027. Confermato da più testate indipendenti oltre alla fonte ufficiale."
     },
     {
-      "titolo": "Age of Tyrants: il wargame sci-fi rilanciato da Seb Games dopo anni di limbo",
-      "fonte": "Wargamer.com",
+      "titolo": "Armored Core: Prisoner's Vigil, nuovo capitolo standalone della serie FromSoftware",
+      "fonte": "FromSoftware/Bandai Namco (reveal ai The Game Awards 2026); GameInformer; Androidheadlines; Multiplayer.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-10",
+      "tipo": "Annuncio videogioco",
+      "brief": "Tra i reveal più commentati dei The Game Awards 2026, Armored Core: Prisoner's Vigil è un nuovo episodio standalone della saga mecha di FromSoftware, non un'espansione. Copertura confermata da più fonti indipendenti italiane e internazionali."
+    },
+    {
+      "titolo": "It Takes Another Two: Hazelight annuncia il seguito del co-op campione d'incassi",
+      "fonte": "Hazelight Studios (reveal ai The Game Awards 2026); Dexerto; GameInformer",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-10",
+      "tipo": "Annuncio videogioco",
+      "brief": "Hazelight ha svelato il seguito di It Takes Two (2021), confermando il focus sul co-op asimmetrico che ha reso celebre lo studio. Nessuna data di uscita precisa ancora comunicata. Utile per chi fa contenuti su giochi co-op da coppia/famiglia."
+    },
+    {
+      "titolo": "Against the Storm diventa un gioco da tavolo cooperativo, in arrivo su Gamefound",
+      "fonte": "Mindclash Games (pagina ufficiale progetto); aggregatori di settore board game",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-14",
-      "brief": "Lo studio indipendente Seb Games ha annunciato il rilancio di Age of Tyrants, wargame sci-fi in scala 6mm ambientato nell'universo Draconis Alba (già scenario di VOID e Urban War). Aperti i preordini per una scatola per due giocatori e per starter set di fazione, con spedizione prevista per gennaio 2027.",
-      "tipo": "Annuncio gioco da tavolo/wargame"
+      "data_fatto": "2027-05-01",
+      "tipo": "Annuncio gioco da tavolo",
+      "brief": "Mindclash Games sta portando la trasposizione da tavolo del videogioco city-builder Against the Storm su Gamefound, con campagna prevista a maggio 2027: cooperativo 1-4 giocatori, sette specie giocabili, modalità campagna e illustrazioni di Justin Gerard. Data di pubblicazione della notizia non verificabile con precisione dalla fonte trovata (fonte singola, affidabilità da confermare su BoardGameGeek/Gamefound)."
     },
     {
-      "titolo": "Chaosium cancella il gioco da tavolo su Cthulhu di un designer condannato per reati sessuali",
-      "fonte": "Wargamer.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Chaosium ha annunciato la cancellazione totale di un gioco da tavolo ambientato nei Miti di Cthulhu, dopo che è emerso che il designer coinvolto ha una condanna per reati a sfondo sessuale. L'azienda ha promesso il rimborso completo a tutti i sostenitori della campagna di crowdfunding.",
-      "tipo": "Notizia/annuncio gioco da tavolo"
+      "titolo": "Edgerunners: Burn Bright, nuovo gioco di carte a tema Cyberpunk in arrivo nel 2027",
+      "fonte": "WeirdCo (pagina progetto); aggregatori di settore board game",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2027-03-01",
+      "tipo": "Annuncio gioco da tavolo",
+      "brief": "WeirdCo ha in programma per la primavera 2027 un gioco di carte ambientato nell'universo Cyberpunk, Edgerunners: Burn Bright. Informazione trovata su una sola fonte aggregatrice senza data di pubblicazione certa: da considerare segnale debole finché non arriva conferma da una seconda fonte indipendente."
     },
     {
-      "titolo": "Lucca Comics & Games: confermate le date dell'edizione 2027",
-      "fonte": "senalnews.com; Multiplayer.it",
+      "titolo": "Lucca Comics & Games conferma le date dell'edizione 2027 dopo il record della Diamond Edition",
+      "fonte": "Organizzazione Lucca Comics & Games (annuncio ufficiale di chiusura edizione); Senalnews",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-02",
-      "brief": "Alla chiusura dell'edizione 'Diamond' 2026 (60° anniversario, circa 800.000 visitatori), gli organizzatori di Lucca Comics & Games hanno annunciato che la prossima edizione si terrà dal 28 ottobre al 1° novembre 2027. Data riportata precedentemente alla finestra delle 48-72 ore ma confermata da fonte ufficiale, utile come riferimento sulla fiera italiana di settore.",
-      "tipo": "Fiera/evento (Italia)"
+      "tipo": "Fiera italiana",
+      "brief": "Chiusa la 60ma edizione 'Diamond Edition' con circa 800.000 visitatori, gli organizzatori hanno annunciato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1° novembre 2027. Notizia utile per chi pianifica contenuti/eventi sul principale appuntamento fieristico italiano per nerd e giochi da tavolo."
     },
     {
-      "titolo": "SPIEL Essen 2027: confermate le date della principale fiera mondiale dei giochi da tavolo",
-      "fonte": "travel2fair.com; showsbee.com; cantonfair.net",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
-      "brief": "SPIEL Essen, la più grande fiera al mondo dedicata ai giochi da tavolo, si terrà dal 21 al 24 ottobre 2027 presso Messe Essen in Germania. Le registrazioni per gli espositori dovrebbero aprire a fine gennaio 2027; alcune fonti segnalavano in precedenza la data come 'da confermare', quindi si consiglia verifica sul sito ufficiale dell'organizzatore.",
-      "tipo": "Fiera/evento (internazionale)"
-    },
-    {
-      "titolo": "CES 2027 alle porte: le anteprime gaming in vista della fiera di Las Vegas",
-      "fonte": "impulsegamer.com; itwire.com; microcenter.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-20",
-      "brief": "Il CES 2027 si terrà a Las Vegas dal 6 al 9 gennaio 2027 (media days 4-5 gennaio). Tra le anteprime gaming circolate: il nuovo lineup di periferiche GameSir, l'evento virtuale 'Explore the ROG Lab' di ASUS (5 gennaio) e il DLSS 5 di NVIDIA, già insignito del CES Innovation Award 2027. Segnalata inoltre l'assenza di Sony dalla fiera per la prima volta in 60 anni.",
-      "tipo": "Fiera/evento (internazionale, imminente)"
+      "titolo": "gamescom 2027 avrà luogo a Colonia dal 23 al 29 agosto",
+      "fonte": "Koelnmesse (materiale promozionale durante gamescom 2026); Trade.gov; Gameswelt",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-08-01",
+      "tipo": "Fiera internazionale",
+      "brief": "Le date della prossima edizione di gamescom, la più grande fiera business/consumer del settore videoludico in Europa, sono state rese note durante l'edizione 2026 a Colonia: si terrà dal 23 al 29 agosto 2027. Utile per chi pianifica in anticipo contenuti o trasferte legate a fiere videoludiche europee."
     }
   ]
 }

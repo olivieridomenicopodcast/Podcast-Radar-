@@ -1,137 +1,137 @@
 {
-  "generato_il": "2026-12-28",
+  "generato_il": "2026-12-29",
   "notizie": [
     {
-      "titolo": "Spotify lancia Wrapped for Creators 2026: il riepilogo annuale per i podcaster",
-      "fonte": "Spotify (pagina di supporto ufficiale); Tubefilter; Net Influencer",
-      "affidabilita": "Primaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-12-02",
-      "mercato": "Internazionale",
-      "brief": "Spotify ha pubblicato il 2 dicembre 2026 Wrapped for Creators, il riepilogo di fine anno per chi ha un podcast su Spotify for Creators, con premi in 9 categorie (Growth Spurt, Most Popular, Breakout Show, ecc.) e una novità 'Video Reveal' che estrae un momento clou dai contenuti video del creator. Richiede requisiti minimi (almeno 3 ascolti da 60s+ e 3 ascoltatori unici). Fonte ufficiale confermata da più testate di settore.",
-      "angoli_contenuto": [
-        "Come leggere il proprio Wrapped per capire se il podcast sta davvero crescendo o solo sembra crescere",
-        "Le metriche che Spotify premia (fedeltà, ascolto completo) vs quelle che inseguono i principianti (download totali)",
-        "Usare i dati di Wrapped per pianificare il podcast del 2027"
-      ],
-      "hook_tiktok": [
-        "Hai appena aperto il tuo Wrapped da creator su Spotify e ti senti o un fenomeno o un fallito: respira, i numeri dicono altro.",
-        "Hai ricevuto la card 'Breakout Show' e la stai già salvando per il media kit: aspetta, ti spiego cosa guarda davvero chi ti deve pagare.",
-        "Ti sei fissato sui download totali del tuo podcast per tutto l'anno e Spotify stesso ti dice che non è quello il numero che conta."
-      ]
-    },
-    {
-      "titolo": "Apple Podcasts punta sul video: nuovo formato HLS per gli episodi",
-      "fonte": "Apple Newsroom (comunicato ufficiale)",
-      "affidabilita": "Primaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-02-01",
-      "mercato": "Internazionale",
-      "brief": "Nel 2026 (giorno preciso non determinato dalla ricerca, mese confermato) Apple ha annunciato una nuova esperienza video per Apple Podcasts basata su HLS, con hosting partner al lancio (Acast, ART19, Omny Studio di Triton, SiriusXM) e possibilità per i creator di inserire annunci video dinamici mantenendo il controllo creativo. Apple non fa pagare hosting o creator per la distribuzione. Notizia non recentissima ma ancora centrale perché il rollout prosegue nel corso del 2026.",
-      "angoli_contenuto": [
-        "Serve davvero il video per il tuo podcast o basta l'audio con una copertina statica",
-        "Come scegliere un host che supporti già il video HLS su Apple Podcasts",
-        "Monetizzazione video: cosa cambia per chi fa ads dinamici"
-      ],
-      "hook_tiktok": [
-        "Stai ancora pensando che su Apple Podcasts conti solo l'audio: ti aggiorno io, perché ormai lì si guarda, non solo si ascolta.",
-        "Hai comprato una webcam pensando bastasse per il podcast video e invece il problema non è mai stata la telecamera.",
-        "Ti chiedi se buttare soldi in un setup video per il podcast: prima guarda chi distribuisce già quel formato, poi decidi."
-      ]
-    },
-    {
-      "titolo": "Più piattaforme di hosting podcast aderiscono al 'Codice di migrazione' per proteggere chi cambia host",
-      "fonte": "Podnews; Tubefilter; ppc.land; The Podosphere (newsletter Signal)",
+      "titolo": "NielsenIQ/Audible: 18,5 milioni di ascoltatori di podcast in Italia nel 2026",
+      "fonte": "NielsenIQ per Audible; Techprincess",
       "affidabilita": "Secondaria",
       "voto_in_target": 7,
-      "data_fatto": "2026-11-30",
-      "mercato": "Internazionale",
-      "brief": "Diverse piattaforme di hosting (tra cui Spreaker, RSS.com, Transistor, RedCircle, PodSovereign, Blubrry) hanno aderito nel corso di novembre 2026 al Podcast Migration Code of Practice, un codice proposto da Podnews che impone di rispettare i blocchi di migrazione, avvisare il creator di tentativi di import e verificare l'autorizzazione prima di attivare monetizzazione o distribuzione. Confermato da più fonti indipendenti, ma l'adesione è recente e parziale, e non esiste ancora un sistema di verifica del rispetto effettivo.",
-      "angoli_contenuto": [
-        "Perché cambiare host al podcast può diventare un incubo (e come proteggersi prima di firmare)",
-        "Checklist: cosa chiedere al tuo hosting provider prima di iscriverti",
-        "Il problema della 'proprietà' del feed RSS che quasi nessun principiante conosce"
-      ],
-      "hook_tiktok": [
-        "Stai per cambiare host al tuo podcast pensando sia come cambiare operatore telefonico: non lo è, e puoi perdere tutto.",
-        "Hai il podcast su una piattaforma gratuita e pensi 'tanto se voglio me ne vado quando voglio': controlla prima chi ha davvero le chiavi del tuo feed.",
-        "Ti hanno promesso una migrazione del podcast senza problemi: ecco perché dovresti farti qualche domanda in più prima di dire sì."
-      ]
-    },
-    {
-      "titolo": "In Italia i podcast arrivano a 18,5 milioni di ascoltatori nel 2026, crescita contenuta ma reale",
-      "fonte": "NielsenIQ per Audible (dato ripreso da ItaliaOggi; Libreriamo)",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-12-01",
+      "data_fatto": "2026-12-15",
       "mercato": "Italia",
-      "brief": "Secondo la rilevazione NielsenIQ per Audible relativa al 2026 (data esatta di pubblicazione non chiara dalla ricerca), gli ascoltatori di podcast in Italia sono circa 18,5 milioni, +3% rispetto al 2025 (circa 500mila in più), con una media di 5 ascolti al mese e sessioni da 26,9 minuti; i social hanno superato il passaparola come principale canale di scoperta. Il dato arriva da un'unica fonte di ricerca ripresa da più testate italiane: crescita reale ma non un boom.",
+      "brief": "Il monitoraggio NielsenIQ per Audible stima 18,5 milioni di italiani che hanno ascoltato almeno un podcast nell'ultimo anno, con una media di 5 ascolti al mese e sessioni da 26,9 minuti. Tema, genere e voce del narratore restano i driver principali della scelta, mentre i social diventano il primo canale di scoperta. Attenzione: altre fonti di settore (AGI, ItaliaOggi) riportano cifre diverse (15,5-18 milioni) per periodi simili, quindi il numero esatto va preso come indicativo di un trend di crescita, non come dato definitivo.",
       "angoli_contenuto": [
-        "Il mercato italiano del podcast cresce piano: cosa significa per chi vuole iniziare ora",
-        "Perché i social hanno superato il passaparola come canale di scoperta (e come sfruttarlo)",
-        "26,9 minuti di ascolto medio: quanto deve durare davvero il tuo episodio"
+        "Perché i dati di ascolto podcast in Italia non si allineano mai tra una fonte e l'altra (e cosa significa per chi li usa in un media kit)",
+        "I social come primo canale di scoperta: cosa cambia nella promozione di un podcast nuovo",
+        "26,9 minuti di ascolto medio: quanto deve durare davvero un episodio per tenere l'attenzione fino alla fine"
       ],
       "hook_tiktok": [
-        "Pensi che il podcasting in Italia sia già saturo e che tu sia arrivato tardi: i numeri dicono che il pubblico sta ancora crescendo, piano ma crescendo.",
-        "Ti ostini a promuovere il podcast solo passando parola agli amici: in Italia ormai chi scopre nuovi podcast lo fa sui social, non più così.",
-        "Fai episodi da due ore pensando che 'più contenuto è meglio': la durata media di ascolto reale in Italia è molto più corta di quanto credi."
+        "Hai letto che in Italia ci sono 18 milioni di ascoltatori di podcast e ti sei convinto che basti pubblicare per trovare pubblico: no, aspetta.",
+        "Ti stai chiedendo quanto deve durare il tuo episodio e la risposta dei dati è più corta di quello che pensi: 27 minuti, non 90.",
+        "Continui a promuovere il podcast solo sulle piattaforme audio mentre i dati dicono che la gente lo scopre altrove: te lo dico chiaro, sono i social."
       ]
     },
     {
-      "titolo": "Spreaker rende gratuito per tutti il suo editor da browser e lancia la pubblicazione con un clic da mobile",
-      "fonte": "Blog ufficiale Spreaker (news.spreaker.com); TechPrincess; YesPress",
+      "titolo": "Spotify espande il Partner Program per i video podcast in nuovi mercati",
+      "fonte": "Spotify for Creators (comunicato ufficiale); TheWrap",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
+      "data_fatto": "2026-12-10",
+      "mercato": "Internazionale",
+      "brief": "Spotify ha ampliato il suo Partner Program per i podcast a nuovi mercati, pagando i creator per il coinvolgimento video su Premium e per gli annunci mostrati su Spotify Free e altre piattaforme, in un momento in cui il consumo di video podcast è quasi raddoppiato secondo dati citati da TheWrap. Il programma conferma la spinta di Spotify verso il formato video come leva di monetizzazione principale per i creator.",
+      "angoli_contenuto": [
+        "Il video non è più un optional su Spotify: come capire se conviene investirci ora o aspettare",
+        "Monetizzazione: cosa serve davvero per entrare in un programma come questo (numeri minimi, requisiti)",
+        "Setup minimo per registrare il video podcast senza comprare tutto il negozio di elettronica"
+      ],
+      "hook_tiktok": [
+        "Hai sempre detto che il tuo podcast resta solo audio e va benissimo così: ok, ma Spotify sta pagando chi fa anche video, quindi parliamone.",
+        "Ti stai chiedendo se ti serve una telecamera da duemila euro per il video podcast: no, ti serve prima capire cosa paga davvero la piattaforma.",
+        "Hai paura che il video ti costringa a truccarti e fare la performance da influencer: tranquillo, non è quello che chiedono i dati."
+      ]
+    },
+    {
+      "titolo": "Descript introduce testo animato e nuove funzioni IA nell'aggiornamento di dicembre",
+      "fonte": "Descript (changelog ufficiale)",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-12-07",
+      "mercato": "Internazionale",
+      "brief": "Descript ha rilasciato il roundup di dicembre con il testo animato personalizzabile tramite 'Change preset' per le clip video dei podcast, oltre a miglioramenti accumulati durante novembre su editing e funzioni IA. La feature consuma crediti IA (le unità di utilizzo del piano Descript), quindi non è gratuita all'infinito anche sui piani a pagamento.",
+      "angoli_contenuto": [
+        "Testo animato automatico: comodo per le clip social, ma attenzione a non abusarne fino a sembrare un template visto ovunque",
+        "Quanto costano davvero in crediti le funzioni IA di Descript e come non restare a secco a metà episodio",
+        "Editing podcast a testo: perché ha senso ancora nel 2026 per chi monta da solo"
+      ],
+      "hook_tiktok": [
+        "Hai scoperto il testo animato automatico su Descript e ti sembra magia: aspetta prima di buttarci dentro tutti i crediti IA del mese.",
+        "Ti penti sempre di aver scelto il piano base di Descript quando finiscono i crediti IA proprio a metà montaggio: ecco perché succede.",
+        "Continui a montare il podcast tagliando l'audio a orecchio invece che a testo: ti faccio vedere perché ti stai complicando la vita da solo."
+      ]
+    },
+    {
+      "titolo": "YouTube testa nuovi strumenti per i podcaster: caricamento RSS e insight generati con IA",
+      "fonte": "Podnews",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-12-05",
+      "mercato": "Internazionale",
+      "brief": "Podnews riporta che YouTube sta testando nuove funzioni dedicate ai podcaster dentro YouTube Studio, tra cui un caricamento più semplice via feed RSS e insight sul pubblico generati con l'intelligenza artificiale, per facilitare chi pubblica lo stesso show su più piattaforme. Al momento è un test, non un rilascio globale confermato.",
+      "angoli_contenuto": [
+        "Perché YouTube vuole diventare il secondo hosting 'ufficioso' del tuo podcast, non solo una vetrina video",
+        "RSS su YouTube: come funziona davvero la distribuzione multipiattaforma senza doppio lavoro",
+        "Cosa guardare negli insight IA prima di fidarti ciecamente dei consigli automatici sul contenuto"
+      ],
+      "hook_tiktok": [
+        "Hai sempre pensato a YouTube solo come 'il posto dove carico il video del podcast': ti sta per cambiare idea con una novità in test.",
+        "Ti tocca ancora caricare a mano l'episodio su ogni piattaforma una per una: YouTube sta testando un modo per smettere di farlo.",
+        "Ti fidi ciecamente dei consigli IA sul tuo pubblico appena li vedi su schermo: fermati un attimo, non sono vangelo."
+      ]
+    },
+    {
+      "titolo": "Spreaker Create for Web: registrare e montare un podcast gratis dal browser",
+      "fonte": "News.Spreaker.com (comunicato ufficiale)",
+      "affidabilita": "Primaria",
+      "voto_in_target": 8,
       "data_fatto": "2026-06-24",
       "mercato": "Italia",
-      "brief": "Spreaker, una delle piattaforme di hosting più usate dai podcaster italiani, ha reso gratuito per tutti gli utenti (da giugno 2026) 'Spreaker Create for Web', strumento da browser per registrare, montare rapidamente, aggiungere musica ed esportare episodi senza software esterni; in ottobre 2026 ha aggiunto anche la pubblicazione con un clic dall'app mobile. Confermato da fonte ufficiale e ripreso da testate tech italiane; alcune date minori differiscono leggermente tra le fonti secondarie.",
+      "brief": "Spreaker (piattaforma nata in Italia, oggi parte di iHeartMedia) ha lanciato pubblicamente Spreaker Create for Web, strumento gratuito per registrare, fare editing rapido, aggiungere musica di sottofondo ed esportare episodi direttamente dal browser, senza installare software. Notizia non recentissima ma ancora molto rilevante per chi inizia, perché abbassa drasticamente la barriera d'ingresso tecnica.",
       "angoli_contenuto": [
-        "Si può fare un episodio intero senza scaricare software di editing? Proviamo lo strumento gratuito di Spreaker",
-        "Quando un editor 'semplice' da browser basta davvero e quando no",
-        "Pubblicare dal telefono in un clic: comodo per la costanza, rischioso per la qualità?"
+        "Si può davvero fare un podcast decente senza installare nulla? Test pratico con Spreaker Create",
+        "Quando ha senso restare su uno strumento gratuito da browser e quando invece serve passare a un editor vero",
+        "Backup dei file: il rischio nascosto di registrare solo online senza salvare in locale"
       ],
       "hook_tiktok": [
-        "Non pubblichi il tuo podcast da settimane perché 'devo ancora capire che software di editing usare': forse il problema sei tu, non il software.",
-        "Hai rimandato il primo episodio perché non hai un programma di montaggio: ora basta un browser, quindi la scusa è scaduta.",
-        "Pubblichi raramente perché editare ti prende ore: con la pubblicazione in un clic dal telefono la costanza non ha più alibi, la qualità invece attenta."
+        "Hai rimandato il tuo primo episodio per mesi convinto di dover installare chissà quale software: con Spreaker Create basta il browser, fine delle scuse.",
+        "Ti penti sempre di non avere mai una copia locale dell'episodio registrato online: ora ti spiego perché è un problema vero, non paranoia.",
+        "Hai paura che 'gratis dal browser' voglia dire audio scadente: dipende più da come usi il microfono che dallo strumento, te lo giuro."
       ]
     },
     {
-      "titolo": "Video podcast in crescita ma l'audio resta dominante: nel 2026 vince il formato ibrido orizzontale+verticale",
-      "fonte": "Deloitte (TMT Predictions); Nielsen (Podcast Listen and Reach Report); eMarketer",
+      "titolo": "Il consumo di video podcast quasi raddoppia negli USA, dato Edison Research citato da TechRepublic",
+      "fonte": "Edison Research (citato da TechRepublic); Apple Newsroom",
       "affidabilita": "Secondaria",
-      "voto_in_target": 8,
-      "data_fatto": "2026-12-01",
-      "mercato": "Internazionale",
-      "brief": "Più analisi indipendenti pubblicate nel corso del 2026 (non un singolo evento databile con precisione) convergono: il video podcast cresce (27% dei consumatori USA guarda 'vodcast' settimanalmente secondo Deloitte, trainati da Gen Z e millennial, con YouTube piattaforma principale), ma l'audio resta dominante, circa il 90% del consumo mensile di podcast secondo Nielsen. Il verticale è usato soprattutto per le clip promozionali, l'orizzontale per l'episodio integrale: nessuna fonte indica che il verticale stia sostituendo l'orizzontale per i contenuti lunghi.",
-      "angoli_contenuto": [
-        "Devi per forza fare video per il tuo podcast? I dati dicono: dipende dal pubblico",
-        "Audio al 90%, video in crescita: come dividere gli sforzi senza disperdersi",
-        "Verticale per le clip, orizzontale per l'episodio: la regola pratica che in pochi seguono"
-      ],
-      "hook_tiktok": [
-        "Hai paura che il podcast solo audio sia già morto nel 2026: rilassati, è ancora il 90% di quello che la gente ascolta davvero.",
-        "Stai pensando di buttare via l'audio e fare tutto verticale come i reel: fermo, perché non è quello che fanno i podcast che funzionano.",
-        "Ti stressi a girare in verticale e orizzontale per ogni singola puntata: ecco quando ha senso farlo e quando è solo fatica sprecata."
-      ]
-    },
-    {
-      "titolo": "YouTube dichiara oltre un miliardo di spettatori mensili per i podcast e facilita il riuso in Shorts senza penalità",
-      "fonte": "eMarketer; Social Samosa; TechCrunch",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-12-01",
+      "voto_in_target": 6,
+      "data_fatto": "2026-02-17",
       "mercato": "USA",
-      "brief": "YouTube ha dichiarato (dato aziendale, quindi di parte, ripreso però da più testate di settore nel corso del 2026) che i podcast superano il miliardo di spettatori mensili sulla piattaforma; secondo eMarketer, YouTube ha anche reso più semplice trasformare episodi in Shorts senza che questo penalizzi le performance del canale. Il numero esatto va trattato con cautela perché non verificato da fonte terza indipendente.",
+      "brief": "Secondo dati Edison Research ripresi in copertura sul rollout video di Apple Podcasts (supporto HLS e ads dinamici), quasi 4 americani su 10 sopra i 12 anni guardano ormai podcast in video ogni mese. Il dato è di inizio 2026 ma il trend resta la cornice con cui leggere ogni mossa recente di Spotify, YouTube e Apple sul video.",
       "angoli_contenuto": [
-        "Perché oggi pubblicare il podcast anche su YouTube non è più opzionale",
-        "Come tagliare clip da pubblicare come Shorts senza che l'algoritmo ti penalizzi",
-        "YouTube come secondo 'player' del podcast: cosa cambia nella strategia di pubblicazione"
+        "4 americani su 10 guardano podcast video: l'Italia è lontana da questo numero, ma la direzione è la stessa",
+        "Perché conviene pensare al video come 'federazione di clip social' prima ancora che come formato principale",
+        "Audio-first vs video-first: come decidere in base al tuo argomento, non per moda"
       ],
       "hook_tiktok": [
-        "Pubblichi il podcast solo su Spotify e Apple e pensi di aver coperto tutto: ti mancano più spettatori di quanti immagini, e sono tutti su YouTube.",
-        "Hai paura che tagliare il podcast in piccoli Shorts 'rovini' il canale: YouTube dice il contrario, quindi puoi smettere di avere quella paura.",
-        "Continui a trattare YouTube come 'il posto dei video', non dei podcast: nel 2026 è anche il posto dove la gente ti ascolta davvero."
+        "Continui a pensare che il video nei podcast sia una moda passeggera americana: il dato dice che è già mainstream, da un po'.",
+        "Ti stai confrontando con creator USA che fanno video podcast da studio televisivo: no, non ti serve quel budget per iniziare.",
+        "Hai paura di sembrare ridicolo davanti a una telecamera mentre parli: il pubblico perdona l'imbarazzo, non perdona l'audio pessimo."
+      ]
+    },
+    {
+      "titolo": "Mercato podcast in Italia: numeri discordanti e allarme di Assipod sui dati di ascolto",
+      "fonte": "Il Foglio; AGI; ItaliaOggi",
+      "affidabilita": "Segnale debole",
+      "voto_in_target": 7,
+      "data_fatto": "2026-05-14",
+      "mercato": "Italia",
+      "brief": "Un'inchiesta de Il Foglio segnala un ridimensionamento percepito del mercato italiano del podcasting, con il presidente di Assipod che indica nella mancanza di dati di ascolto standardizzati un nodo irrisolto del settore. Le cifre ufficiali restano frammentate tra più istituti (NielsenIQ, Doxa, AGI riporta 15,5 milioni), senza una fonte unica riconosciuta come l'AGCOM per altri media: è quindi un segnale debole ma ricorrente, utile per inquadrare perché in Italia è difficile vendere un podcast agli sponsor con dati solidi.",
+      "angoli_contenuto": [
+        "Perché in Italia è più difficile monetizzare un podcast rispetto agli USA: non è solo questione di pubblico, è questione di dati",
+        "Come costruire comunque un media kit credibile senza aspettare un istituto di misurazione unico",
+        "Cosa chiede davvero uno sponsor italiano quando valuta un podcast per una partnership"
+      ],
+      "hook_tiktok": [
+        "Hai provato a proporre il tuo podcast a uno sponsor italiano e ti hanno chiesto dati che manco tu riesci a trovare: non sei tu il problema.",
+        "Ti chiedi perché in Italia sembra più difficile vivere di podcast che in America: una parte della risposta è che qui mancano dati seri condivisi.",
+        "Continui a inseguire il numero di download come prova regina per uno sponsor: con questi dati frammentati, serve altro, e te lo spiego."
       ]
     }
   ]

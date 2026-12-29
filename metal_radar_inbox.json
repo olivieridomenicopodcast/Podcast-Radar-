@@ -1,47 +1,54 @@
 {
-  "generato_il": "2026-12-28",
+  "generato_il": "2026-12-29",
   "notizie": [
     {
-      "titolo": "Petals of Carrion annunciano l'album di debutto",
-      "fonte": "Stereogum",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-21",
-      "brief": "La band metalcore/straight-edge di Philadelphia Petals of Carrion ha annunciato il suo primo album in studio, intitolato \"If Only Once More, Make It Last Forever\", in uscita il 12 febbraio su etichetta DAZE. Contestualmente è uscito il singolo apripista \"If Only Once More\"."
-    },
-    {
-      "titolo": "Primal Fear annuncia il sedicesimo album in studio",
-      "fonte": "Blabbermouth.net",
+      "titolo": "Primal Fear annuncia il 16° album 'Shadowriders' con il singolo 'Vengeance Now'",
+      "fonte": "Blabbermouth; Nuclear Blast (comunicato ufficiale)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-18",
-      "brief": "I power/heavy metal tedeschi Primal Fear hanno annunciato il nuovo album \"Shadowriders\", pubblicando il singolo e video \"Vengeance Now\". Non è ancora stata indicata una data di uscita precisa nelle fonti consultate."
+      "brief": "I power/heavy metal tedeschi Primal Fear hanno annunciato il loro sedicesimo album in studio, 'Shadowriders', in uscita il 16 aprile 2027 via Reigning Phoenix Music, pubblicando il primo singolo con video 'Vengeance Now'. L'album arriva nell'anno del trentennale della band."
     },
     {
-      "titolo": "Cannibal Corpse annuncia tour europeo 2027 con tappa in Italia",
-      "fonte": "Blabbermouth.net; mentelocale.it",
+      "titolo": "As I Lay Dying pubblica il singolo 'Relentless' in vista dell'album omonimo",
+      "fonte": "Blabbermouth",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-11",
-      "brief": "I death metal statunitensi Cannibal Corpse hanno annunciato un tour europeo per settembre/ottobre 2027 con Deicide e Kataklysm. La stampa italiana conferma una tappa italiana del tour, parte del circuito europeo."
+      "data_fatto": "2026-12-15",
+      "brief": "La band metalcore As I Lay Dying ha pubblicato 'Relentless', terzo estratto dal nuovo album omonimo in uscita il 5 febbraio 2027 via Napalm Records, dopo i precedenti singoli 'Polarized' e 'Retribution'. È il primo disco con la formazione rinnovata dopo l'uscita di alcuni membri storici."
     },
     {
-      "titolo": "Anthrax annuncia tour europeo 2027 con Kerry King e Sacred Reich, due date italiane",
-      "fonte": "Blabbermouth.net; Loudwire",
+      "titolo": "Manowar tornano in Italia nel 2027 per due concerti evento",
+      "fonte": "Manowar.com (comunicato ufficiale); Blabbermouth; Metaladdicts",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-11-25",
-      "brief": "Gli Anthrax hanno annunciato un tour europeo di 19 date tra marzo e aprile 2027, con la band di Kerry King e i Sacred Reich come supporto su tutte le tappe. Le fonti indicano due date italiane, a Milano (Alcatraz) e Padova. Il tour parte da Dublino il 14 marzo e chiude a Londra (Wembley Arena) il 10 aprile 2027."
+      "data_fatto": "2026-12-22",
+      "brief": "I Manowar hanno confermato il ritorno in Italia con due date nell'ambito del 'Kings Of Metal Fighting The World Tour 2027': il 26 marzo eseguiranno l'intero album 'Kings Of Metal', il 27 marzo l'intero 'Fighting The World'. Città e venue non ancora precisati nelle fonti trovate: da verificare su canali ufficiali prima di darlo per certo in un contenuto."
     },
     {
-      "titolo": "Overkill annuncia tour europeo autunno 2027 con Forbidden e Kryn, e nuovo album in lavorazione",
-      "fonte": "Blabbermouth.net; ms-aktuell.de",
+      "titolo": "Rhapsody of Fire annunciano il '30 Years Celebration Tour 2027'",
+      "fonte": "Metal Hammer Italia",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-11",
-      "brief": "Gli Overkill hanno annunciato un tour europeo per ottobre/novembre 2027 con Forbidden (presenti su tutte le date) e Kryn. Le fonti sono discordanti su città e date esatte (es. apertura a Madrid secondo Blabbermouth, a Bochum secondo la stampa tedesca); confermato invece che la band sta lavorando a un nuovo album in studio previsto per il prossimo anno."
+      "data_fatto": "2026-12-23",
+      "brief": "Le icone italiane del symphonic power metal Rhapsody of Fire hanno annunciato un tour celebrativo per i 30 anni di carriera nel 2027, con la band in veste di headliner anche al festival francese Motocultor Across. Al momento una sola fonte di settore conferma i dettagli completi delle date."
     },
     {
-      "titolo": "Old Man's Child firma con Napalm Records e annuncia tour 2027 con Septicflesh",
-      "fonte": "Blabbermouth.net",
+      "titolo": "Anthrax annuncia il tour europeo 2027 con due tappe italiane",
+      "fonte": "Blabbermouth",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-19",
+      "brief": "Gli Anthrax hanno annunciato un tour europeo da marzo ad aprile 2027 con Kerry King e Sacred Reich come supporto, che tocca anche l'Italia con due date: Milano (Alcatraz) il 25 marzo e Padova il 27 marzo 2027. Il tour parte il 14 marzo a Dublino e si chiude il 10 aprile a Londra."
+    },
+    {
+      "titolo": "Megadeth porta a Milano il tour 'Breakout: Hibernation Of The Nations'",
+      "fonte": "Pollstar; Loudersound",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-08-03",
+      "brief": "Megadeth hanno annunciato il loro tour europeo 2027 'Breakout: Hibernation Of The Nations', con Black Label Society e Testament come support su tutte le date, incluso un appuntamento il 6 aprile 2027 al Milano Unipol Forum. Annuncio di qualche mese fa ma ancora rilevante perché le prevendite sono in corso in questo periodo."
+    },
+    {
+      "titolo": "Dimmu Borgir annuncia il nuovo album 'Grand Serpent Rising'",
+      "fonte": "Blabbermouth; Nuclear Blast",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-08",
-      "brief": "La band black metal norvegese Old Man's Child ha annunciato la firma con l'etichetta Napalm Records insieme a un tour europeo previsto tra ottobre e novembre 2027, in co-headline con i Septicflesh."
+      "data_fatto": "2026-12-16",
+      "brief": "I black metal sinfonici norvegesi Dimmu Borgir hanno annunciato il nuovo album 'Grand Serpent Rising', pubblicando il singolo e video 'Ulvgjeld & Blodsodel'. Non è ancora emersa una data di uscita precisa dalle fonti consultate: da monitorare nei prossimi giorni."
     }
   ]
 }

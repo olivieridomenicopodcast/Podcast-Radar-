@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-28",
+  "generato_il": "2026-12-29",
   "citta": "Pesaro",
-  "fonte": "Dati raccolti tramite ricerca web il 28/12/2026; l'accesso diretto a 3bmeteo.com, ilmeteo.it, meteo.it e allertameteo.regione.marche.it non era disponibile da questa sessione. Fonti incrociate: meteoam.it (Aeronautica Militare), meteoeradar.it, 3bmeteo.com (tendenza mensile), meteo.it (articoli di tendenza 'alta pressione fino al 29, indebolimento dal 30 con ritorno perturbazioni atlantiche'), AccuWeather, meteogiornale.it. NOTA SU INCERTEZZA: le fonti divergono in modo significativo, soprattutto per il 28/12 (minime indicate tra 2°C e 6°C, massime tra 6°C e 13°C: AccuWeather indica un dato più freddo e piovoso, isolato rispetto alle altre fonti che concordano su tempo stabile e soleggiato). Non è stato possibile recuperare il bollettino ufficiale aggiornato della Protezione Civile Marche per le date richieste: l'unica allerta nazionale recente individuata riguarda vento forte/mareggiate per il 26/12/2026 sul Centro-Sud, senza conferma esplicita che includesse le Marche. I valori riportati sono quindi stime best-effort basate su più fonti incrociate, non un bollettino ufficiale puntuale: si raccomanda verifica diretta su 3bmeteo.com, ilmeteo.it o allertameteo.regione.marche.it.",
+  "fonte": "Dati raccolti tramite ricerca web il 29/12/2026; l'accesso diretto a 3bmeteo.com, ilmeteo.it e allertameteo.regione.marche.it mostrava solo pagine cache non aggiornate alla data richiesta. Fonti incrociate su tendenza nazionale/regionale: meteo.it (notizie 'meteo fino a martedì alta pressione, svolta verso Capodanno' e 'meteo 29 dicembre, con qualche pioggia insisterà fino a Capodanno'), centrometeoitaliano.it (peggioramento tra San Silvestro e Capodanno, neve sulle Alpi), ilmeteo.net (previsione puntuale Pesaro: 31/12 pioggia debole 60% e vento forte da sud 32-50 km/h, 1/1 nuvole sparse), iLMeteo.it (28/12 Pesaro poco nuvoloso, nessuna pioggia). NOTA SU INCERTEZZA: nessuna fonte fornisce un bollettino puntuale e aggiornato per Pesaro oltre le 24-48 ore; i valori di temperatura per il 30 e 31/12 sono stime best-effort coerenti con la tendenza di peggioramento descritta dalle fonti, non dati certificati. Nessun bollettino di allerta della Protezione Civile Marche trovato per queste date (l'ultima allerta marchigiana reperita risale al 12/11/2026); si raccomanda verifica diretta su allertameteo.regione.marche.it, 3bmeteo.com o ilmeteo.it.",
   "previsioni": [
-    {
-      "data": "2026-12-28",
-      "temp_min_c": 5,
-      "temp_max_c": 12,
-      "condizioni": "Cielo sereno o poco nuvoloso, favorito da un campo di alta pressione in rinforzo; possibili foschie o nebbie locali nelle ore più fredde (notte/primo mattino). Una fonte minoritaria (AccuWeather) indica invece tempo più freddo e ventoso con pioggia a tratti: dato in contrasto con le altre fonti, da considerare con cautela.",
-      "vento": "Da debole a moderato, a tratti con raffiche (una fonte indica raffiche fino a 35 km/h, prevalentemente da sud-ovest/nord-est a seconda della fonte)",
-      "allerta": "Nessuna allerta attiva trovata"
-    },
     {
       "data": "2026-12-29",
       "temp_min_c": 6,
       "temp_max_c": 12,
-      "condizioni": "Tempo ancora relativamente stabile ma con anticiclone in lento indebolimento; possibile aumento della nuvolosità, specie in serata",
-      "vento": "Debole e variabile, con tendenza a un rinforzo dai quadranti settentrionali verso fine giornata",
-      "allerta": "Nessuna allerta attiva trovata; le tendenze segnalano un possibile peggioramento in arrivo dal giorno successivo"
+      "condizioni": "Alta pressione ancora dominante: cielo sereno o poco nuvoloso su gran parte della giornata, con possibili nebbie o nubi basse nelle ore più fredde lungo la costa adriatica",
+      "vento": "Debole e variabile",
+      "allerta": "Nessuna allerta attiva trovata per le Marche"
     },
     {
       "data": "2026-12-30",
-      "temp_min_c": 7,
+      "temp_min_c": 8,
       "temp_max_c": 13,
-      "condizioni": "Aumento della copertura nuvolosa con possibili piogge deboli o sparse, legate al rientro di perturbazioni atlantiche dopo l'indebolimento dell'alta pressione; mare Adriatico da mosso a molto mosso",
-      "vento": "Da moderato a forte, possibili raffiche e mareggiate lungo la costa",
-      "allerta": "Nessuna allerta attiva trovata al momento della ricerca, ma data la tendenza al peggioramento si consiglia di verificare eventuali nuovi avvisi su allertameteo.regione.marche.it"
+      "condizioni": "Aumento della nuvolosità in giornata con cielo che diventa da poco nuvoloso a molto nuvoloso in vista del peggioramento atteso tra San Silvestro e Capodanno; possibili primi annuvolamenti compatti in serata",
+      "vento": "In rinforzo dai quadranti meridionali verso fine giornata",
+      "allerta": "Nessuna allerta attiva trovata; le fonti segnalano un peggioramento in arrivo per il 31/12"
+    },
+    {
+      "data": "2026-12-31",
+      "temp_min_c": 9,
+      "temp_max_c": 14,
+      "condizioni": "Pioggia debole possibile (una fonte puntuale su Pesaro indica probabilità intorno al 60%), coerente con l'arrivo dell'ultima perturbazione atlantica del 2026 attesa tra il 30 e il 31/12 sull'Italia",
+      "vento": "Forte dai quadranti meridionali (una fonte indica raffiche indicativamente tra 32 e 50 km/h)",
+      "allerta": "Nessuna allerta ufficiale Marche trovata al momento della ricerca, ma dato il vento forte e la pioggia attesi si consiglia di verificare eventuali nuovi avvisi su allertameteo.regione.marche.it"
     }
   ]
 }

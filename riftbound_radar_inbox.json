@@ -1,61 +1,40 @@
 {
-  "generato_il": "2026-12-28",
+  "generato_il": "2026-12-29",
   "notizie": [
     {
-      "titolo": "Ban list di Radiance: Riven e altre 7 carte bandite, prime liste separate per circuito competitivo",
-      "fonte": "playriftbound.com (Radiance Ban List Updates); riftbound.gg; Polkastarter; CardGamer",
+      "titolo": "Riot annuncia che le carte 'a costo Power' saranno rinforzate nel secondo anno di Riftbound",
+      "fonte": "IGN; Everything Edinburgh; Technosports",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-20",
+      "rilevanza": "Il designer Damo da Rosa ha dichiarato a IGN che le unità che costano risorsa Power sono state rese leggermente più deboli del previsto nel primo anno, e che il team intende rinforzarle nel 2027. È una dichiarazione di direzione di design, non ancora una patch con modifiche carta per carta, ma anticipa i prossimi bilanciamenti e vale la pena seguirla per chi costruisce mazzi in vista del 2027."
+    },
+    {
+      "titolo": "Riven e Kennen (Legends) banditi nella Radiance ban list",
+      "fonte": "PlayRiftbound.com (comunicato ufficiale)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "brief": "Riot ha aggiunto 8 carte (tra cui Riven Broken Blade, Zhonya's Hourglass, Nocturne Horrifying, Rhasa the Sunderer, Brynhir Thundersong) e 2 campi di battaglia alla ban list Standard e 2v2, effettiva dal 23 novembre 2026. Per la prima volta Riot introduce liste di ban differenziate per circuito competitivo, non più un'unica lista globale.",
-      "rilevanza": "Chi gioca competitivo deve aggiornare subito i propri mazzi Standard/2v2 prima dei prossimi qualifier; i collezionisti vedono alcune carte perdere valore competitivo (pur restando collezionabili)."
+      "rilevanza": "Il ban ufficiale di Riven e di una versione di Kennen, molto giocate nel meta pre-Radiance, resta la cornice con cui si legge il meta attuale di fine dicembre: chi continua a vedere liste con quei Legends nei database di vecchi tornei deve ricordare che oggi sono fuori gioco in constructed."
     },
     {
-      "titolo": "ASC A Turtle vince il NA Regional Championship a Las Vegas durante il Convergence Fest",
-      "fonte": "riftbound.gg; Polkastarter (recap Riot 17 dicembre); StarCityGames",
+      "titolo": "Svelato Riftbound: Legacy, sesto set e primo pensato per il draft",
+      "fonte": "StarCityGames; TheOuterHaven; CardGamer; riftbound.gg",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-15",
+      "rilevanza": "Riot ha confermato Legacy come sesto set, in uscita il 29 gennaio 2027, con anteprime iniziate a metà dicembre al Convergence Fest. È il primo set pensato esplicitamente per il draft, con una slot booster dedicata a Legends & Battlefields al posto di una comune: cambia la struttura stessa dei booster, non solo il pool di carte. Alcune fonti divergono sul numero esatto di carte e sulla lista Legends, quindi i dettagli completi vanno ancora confermati nelle prossime settimane."
+    },
+    {
+      "titolo": "Kennen vince il North American Regional Championship di Las Vegas",
+      "fonte": "Polkastarter (basato su recap ufficiale Riot); Riftdecks",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-13",
-      "brief": "Al Convergence Fest di Las Vegas (11-13 dicembre, quasi 400 partecipanti), ASC A Turtle ha battuto Collin K (100 Thieves) 2-1 nella finale del Riftbound North American Regional Championship. Le fonti concordano sul vincitore ma divergono leggermente sui dettagli esatti del mazzo campione (legend/champion Kennen vs. codice carta citato da riftbound.gg).",
-      "rilevanza": "Indica gli archetipi dominanti nel meta Radiance post-torneo di punta, utile per chi si prepara ai prossimi qualifier regionali e per chi vuole seguire il meta competitivo di riferimento."
+      "rilevanza": "Il giocatore 'Turtle' ha vinto il Regional Championship nordamericano a Las Vegas con un mazzo Kennen, Heart of the Tempest (Kennen, Keeper of Balance come champion, 12 Chaos Rune), battendo in finale il giocatore di 100 Thieves Collin K per 2-1. Il torneo qualificava verso il primo Riftbound World Championship: segnale forte su quale archetipo arriva nel meta competitivo di inizio 2027."
     },
     {
-      "titolo": "Riftbound Meta Report del 17 dicembre: il metagame di Radiance dopo Las Vegas",
-      "fonte": "riftbound.gg (Riftbound Meta Report - Best Decks for Radiance, 17 dicembre 2026)",
+      "titolo": "Il set Vendetta introduce nuovi abbinamenti di rune, la community discute nuove strategie",
+      "fonte": "InvenGlobal; Sheep Esports",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-17",
-      "brief": "Riftbound.gg ha pubblicato un aggiornamento del tier list per il set Radiance subito dopo i risultati di Las Vegas, con Riven e Vex tra le carte/legend più presenti nei top cut recenti. Il report non era completamente consultabile nei dettagli di ranking durante la ricerca.",
-      "rilevanza": "Fornisce ai giocatori competitivi indicazioni aggiornate su quali mazzi/carte stanno performando meglio dopo il torneo di riferimento del periodo festivo."
-    },
-    {
-      "titolo": "Riftbound: Legacy, primo set pensato per il draft, in arrivo il 29 gennaio 2027",
-      "fonte": "playriftbound.com (Products and Sets into 2027); riftbound.gg; StarCityGames; Bleeding Cool; TheOuterHaven",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "brief": "Riot ha confermato che il sesto set, Riftbound: Legacy, uscirà il 29 gennaio 2027 ed è il primo pensato esplicitamente per il draft. Sono previsti quattro Champion Deck (Tryndamere, Ashe, Lux, Garen), booster, display e un Vault Bundle; eventi Pre-Rift nei negozi dal 22 al 28 gennaio. Le fonti divergono sul conteggio esatto delle carte (circa 239-300+).",
-      "rilevanza": "Collezionisti e giocatori devono pianificare budget e preorder per il nuovo set e il nuovo formato draft, che cambia anche il contenuto dei booster pack (slot dedicato a Legend/Battlefield)."
-    },
-    {
-      "titolo": "Riforma dell'Organized Play 2027: nasce la Nexus Cup, arriva il ranked ladder",
-      "fonte": "playriftbound.com (August 2026 State of Play; State of the Game Update); riftbound.gg; StarCityGames",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-08-04",
-      "brief": "A partire dal 2027 Riot sostituisce i Summoner Skirmish con la Nexus Cup (torneo mensile nei negozi locali, senza qualificazione ai Regional) e la Riftbound Challenge Series come nuovo percorso verso il competitivo. È inoltre annunciato un ranked ladder con titolo 'Grandmaster' per i migliori giocatori dell'anno.",
-      "rilevanza": "Chi gioca a livello locale/negozio deve conoscere i nuovi formati per capire come qualificarsi ai Regional 2027; i giocatori ranked avranno per la prima volta un percorso di progressione dedicato."
-    },
-    {
-      "titolo": "Gift of the Rift Bundle: il primo prodotto 'anniversario' di Riftbound con promo Akali alt-art",
-      "fonte": "Riot (via riftboundguide.com; Polkastarter); rivenditori (NobleKnight, StarCityGames, Nerdsnack)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "brief": "Il 4 dicembre 2026 è uscito il Gift of the Rift Bundle (109$ MSRP, prezzi di rivendita molto più alti in alcuni negozi), con 16 booster pack dai primi 5 set (Origins, Spiritforged, Unleashed, Vendetta, Radiance), 100 bustine protettive, box di stoccaggio, 36 rune foil e una carta promo Akali alt-art esclusiva per la versione inglese (la versione cinese include invece un promo Kennen).",
-      "rilevanza": "Prodotto da collezione a tempo limitato di interesse diretto per i collezionisti; utile anche per chi vuole recuperare booster di set più vecchi in un unico bundle."
-    },
-    {
-      "titolo": "PlayRiftbound.com diventa la nuova piattaforma ufficiale di Organized Play, al posto di carde.io",
-      "fonte": "playriftbound.com (Introducing the New PlayRiftbound.com, localizzato anche in IT/DE/JA/KO)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-09-14",
-      "brief": "Dal 14 settembre 2026 Riot ha spostato la gestione dell'Organized Play dalla piattaforma esterna carde.io a playriftbound.com, consentendo il login diretto con Riot ID senza bisogno di collegare manualmente l'account. Riot non ha ancora annunciato una roadmap dettagliata per ulteriori sviluppi del sito.",
-      "rilevanza": "Cambia il modo in cui i giocatori organizzati si iscrivono a eventi/tornei e gestiscono i propri risultati, semplificando l'accesso tramite l'account Riot già esistente."
+      "data_fatto": "2026-07-31",
+      "rilevanza": "Vendetta (quarto set, primo con nove Legends) ha introdotto nuovi abbinamenti di rune che secondo i commentatori di settore permettono accoppiate campione-strategia prima impossibili. Non è una notizia delle ultime 48 ore, ma resta la base del meta che la community sta ancora esplorando in vista di Legacy, quindi utile come contesto per chi segue i mazzi competitivi oggi."
     }
   ]
 }

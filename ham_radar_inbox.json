@@ -1,47 +1,47 @@
 {
-  "generato_il": "2026-12-28",
+  "generato_il": "2026-12-29",
   "notizie": [
     {
-      "titolo": "Bollettino GB2RS del 20 dicembre 2026: ripristino servizio NoVs e chiusura natalizia RSGB",
-      "fonte": "RSGB GB2RS News (rsgb.org)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-20",
-      "brief": "Il bollettino GB2RS di domenica 20 dicembre 2026 annuncia il pieno ripristino del servizio NoVs per lo spettro sul sito RSGB. La sede centrale chiuderà alle 14:00 di giovedì 24 dicembre per le festività e riaprirà alle 8:30 di lunedì 4 gennaio 2027. Il bollettino ringrazia anche i lettori volontari che hanno letto le notizie durante l'anno."
-    },
-    {
-      "titolo": "ARRL Solar Update n. 52: attività solare bassa, previsione stabile per metà dicembre",
-      "fonte": "ARRL Solar Update #52 (arrl.org), dati NOAA Space Weather Prediction Center",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-11",
-      "brief": "L'edizione 52 dell'ARRL Solar Update riporta attività solare bassa nella settimana e previsioni di stabilità per i giorni seguenti, citando NOAA SWPC. Per il periodo 11-17 dicembre l'indice planetario A previsto ha una media di 7,4 e l'indice K planetario previsto una media di 2,6: condizioni HF modeste ma senza disturbi rilevanti."
-    },
-    {
-      "titolo": "NOAA prevede una tempesta geomagnetica minore (G1) tra il 23 e il 24 dicembre",
-      "fonte": "NOAA Space Weather Prediction Center; copertura secondaria (newspaceeconomy.ca)",
+      "titolo": "DX-pedition alle Seychelles: S79/OL1T attiva dal 28 dicembre all'8 gennaio",
+      "fonte": "Bollettini DX (NCDXF/425 DX News, DXZone); QRZ.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-23",
-      "brief": "Dopo un'eruzione solare del 21 dicembre che non aveva raggiunto il livello di tempesta, NOAA ha previsto una tempesta geomagnetica minore di categoria G1 (la più bassa delle cinque), con il picco di attività atteso tra le 03:00 e le 06:00 UTC del 24 dicembre 2026. Possibili effetti limitati su propagazione HF alle alte latitudini e comparsa di aurore."
+      "data_fatto": "2026-12-28",
+      "brief": "Rudi OLK2ZA e David OK6DJ sono QRV come S79/OL1T dalle Seychelles dal 28 dicembre 2026 all'8 gennaio 2027, con operazioni annunciate su più bande HF. I bollettini segnalano 'more to follow' per i dettagli su modi e frequenze: utile per chi vuole provare un collegamento DX durante le feste."
     },
     {
-      "titolo": "ARRL RTTY Roundup 2027 confermato per il 2-3 gennaio",
-      "fonte": "ARRL Contest Calendar (arrl.org/contest-calendar)",
+      "titolo": "Flusso solare in calo a fine dicembre: bande alte più deboli, basse favorite",
+      "fonte": "ARRL Solar Update #52; dati aggregati W5MMW/NOAA SWPC",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-22",
+      "brief": "Dopo un flusso solare medio di 118,6 nella settimana dell'11-17 dicembre, i dati aggregati al 22 dicembre indicano un calo a circa 84 (numero di macchie solari 17). Risultato pratico: 80-40m buoni giorno e notte, 17-15m buoni di giorno ma deboli di notte, 12-10m solo discreti di giorno. Chi fa DX in queste settimane farà meglio a concentrarsi sulle bande basse in serata."
+    },
+    {
+      "titolo": "IARU Region 1: pubblicato il VHF Handbook v11.01 con le raccomandazioni di Vienna",
+      "fonte": "IARU Region 1 (iaru-r1.org)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-01",
+      "brief": "A seguito della Conferenza Generale di Regione 1 tenutasi a Vienna dal 19 al 23 settembre 2026, IARU-R1 ha pubblicato la versione 11.01 del VHF Handbook, che recepisce le nuove raccomandazioni approvate per le bande 2m, 70cm e 23cm. Riferimento utile per chi opera o pianifica ripetitori e beacon su queste bande in Europa."
+    },
+    {
+      "titolo": "ARRL RTTY Roundup 2027 confermato per il weekend 2-3 gennaio",
+      "fonte": "ARRL Contest Calendar (arrl.org)",
       "affidabilita": "Primaria",
       "data_fatto": "2027-01-02",
-      "brief": "Il calendario contest ufficiale ARRL conferma l'ARRL RTTY Roundup 2027 nel primo weekend pieno di gennaio, sabato 2 e domenica 3 gennaio 2027, con periodo operativo dalle 1800 UTC del sabato alle 2359 UTC della domenica. È il contest che tradizionalmente apre la stagione gare dell'anno."
+      "brief": "Il calendario contest ufficiale ARRL conferma l'RTTY Roundup 2027 per sabato 2 e domenica 3 gennaio, dalle 1800 UTC del sabato alle 2359 UTC della domenica. È tradizionalmente il primo grande contest digitale dell'anno, insieme a Straight Key Night (1° gennaio) e Kids Day (2 gennaio)."
     },
     {
-      "titolo": "Kenwood TM-D750: nuovo mobile dual-band D-STAR/APRS, variante USA certificata FCC",
-      "fonte": "Dempa Digital; ascii.jp; forum RadioReference",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-08-24",
-      "brief": "JVCKENWOOD ha presentato a Ham Fair 2026 la gamma mobile dual-band 144/430 MHz TM-D750S/TM-D750, proposta come modello di punta con connessione diretta al D-STAR e tecnologia APRS capace di gestire fino a 100 stazioni in tempo reale. La variante statunitense TM-D750A aveva già ottenuto la certificazione FCC all'inizio del 2026."
+      "titolo": "Ofcom aggiorna la consultazione sulla WRC-27: radioamatori coinvolti nelle posizioni UK",
+      "fonte": "Ofcom (ofcom.org.uk)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-09",
+      "brief": "Ofcom ha aggiornato il 9 dicembre 2026 la call for input sulle posizioni britanniche in vista della World Radiocommunication Conference 2027 (Shanghai, ottobre-novembre 2027), che tratterà anche questioni di spettro rilevanti per il servizio radioamatoriale. Segnale da monitorare per chi segue le evoluzioni normative sulle bande HF/VHF a livello internazionale."
     },
     {
-      "titolo": "DX-pedition recenti concluse: Z68BG dal Kosovo e PJ7UK da Sint Maarten",
-      "fonte": "425 DX News (bollettino ARI); DXZone",
+      "titolo": "IARU Intruder Watch: newsletter di novembre segnala interferenze persistenti sulle bande esclusive",
+      "fonte": "IARU Intruder Watch Service (IWS)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-10",
-      "brief": "Tra le DX-pedition più recenti segnalate dai bollettini specializzati, Gabriele HB9TSW ha operato come Z68BG dalla base aerea di Slatina (Kosovo) dal 20 novembre al 10 dicembre 2026, mentre Chris N0UK ha operato come PJ7UK da Sint Maarten (NA-105) dal 28 novembre al 7 dicembre 2026. Non risultano nuove grandi DX-pedition annunciate per la fine di dicembre 2026 nelle fonti consultate."
+      "data_fatto": "2026-11-28",
+      "brief": "La newsletter di novembre 2026 del servizio IARU che monitora le intrusioni di segnali non autorizzati nelle bande riservate ai radioamatori è stata pubblicata a fine mese. Segnale debole preso da fonte singola, ma utile da tenere d'occhio per chi opera in bande sensibili alle interferenze da altri servizi."
     }
   ]
 }

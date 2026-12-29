@@ -1,167 +1,68 @@
 {
-  "generato_il": "2026-12-28",
+  "generato_il": "2026-12-29",
   "notizie": [
     {
-      "titolo": "Asmodee acquisisce Cocktail Games (Bomb Busters, Trio, Top Ten)",
-      "fonte": "ICv2; Dealroom; Ludum; gusandco.net",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "paese": "Internazionale",
+      "titolo": "Hachette Livre acquisisce una quota di maggioranza in Game Park",
+      "fonte": "Dealroom.co",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-08",
+      "paese": "Francia",
       "categoria": "Annuncio editore",
-      "brief": "Asmodee ha acquisito lo studio francese Cocktail Games (6 dipendenti, circa 10 milioni di euro di fatturato), partner storico da oltre 25 anni, dopo la morte del fondatore Matthieu d'Epenoux. Per un designer è un altro segnale di consolidamento: i piccoli editori indipendenti di party game vengono assorbiti dai grandi gruppi, riducendo il numero di interlocutori ma aumentando la distribuzione dei titoli acquisiti."
+      "brief": "Hachette Livre ha acquisito una quota di maggioranza in Game Park, piattaforma online con sede a Nantes dedicata ai giochi da tavolo, per collegare il gioco fisico a un'esperienza digitale complementare. Valore dell'operazione non reso noto. Per i designer è un altro segnale di come i grandi gruppi editoriali investano sempre più in piattaforme digitali, non solo in studi di design fisici."
     },
     {
-      "titolo": "Wizards of the Coast acquisisce Hero Forge per le miniature D&D",
-      "fonte": "ICv2; GamesRadar; Nerdist; Dealroom",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-03",
-      "paese": "USA",
+      "titolo": "CMON cerca fino a 17,5 milioni di dollari da investitori esterni dopo un aumento di capitale andato parzialmente deserto",
+      "fonte": "GodIsAGeek; Dealroom; BoardGameWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-09-10",
+      "paese": "Hong Kong / Internazionale",
+      "categoria": "Persone/industria",
+      "brief": "CMON (Zombicide, Cthulhu: Death May Die) ha lanciato un rights issue (tre nuove azioni per ogni azione esistente, fino a 150,5 milioni di HKD) dopo che buona parte dei vecchi soci non vi ha aderito; la relazione semestrale parla di un 'declino strutturale prolungato' del core business. Situazione ancora citata come attuale a fine anno: segnale importante per chi propone progetti a publisher crowdfunding-heavy, perché anche nomi storici del settore possono trovarsi in crisi di liquidità."
+    },
+    {
+      "titolo": "Asmodee avrebbe individuato oltre 20 possibili target per rilanciare la strategia di acquisizioni di piccoli editori",
+      "fonte": "BoardGameWire (newsletter)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-11-15",
+      "paese": "Francia / Internazionale",
       "categoria": "Annuncio editore",
-      "brief": "Hasbro/Wizards of the Coast acquisirà Hero Forge, la piattaforma di personalizzazione miniature stampabili in 3D o a domicilio, per collegare i personaggi di D&D Beyond a miniature fisiche. Chiusura prevista nel Q1 2027. Per i designer di giochi con componente miniature è un segnale di quanto la stampa 3D on-demand stia diventando centrale nelle strategie dei grandi publisher."
+      "brief": "Secondo BoardGameWire, Asmodee starebbe valutando oltre 20 editori come possibili acquisizioni per rafforzare in particolare il segmento party/social game. Fonte singola, data precisa non confermata altrove: da trattare come indizio di tendenza più che fatto certo, ma utile per chi valuta se e a chi cedere un piccolo studio indipendente."
     },
     {
-      "titolo": "Chaosium cancella Call of Cthulhu: Old Ones Origins dopo la condanna del designer",
-      "fonte": "ICv2; EN World; Wargamer; CoopBoardGames",
+      "titolo": "Lucca Comics & Games chiude l'edizione 2026 'Diamond' con 800.000 visitatori e annuncia le date 2027",
+      "fonte": "SenalNews",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "paese": "USA",
-      "categoria": "Persone/industria",
-      "brief": "Chaosium ha interrotto il progetto crowdfunded (770.000 $ raccolti su Gamefound) dopo aver scoperto che il designer, Samuel Bailey, era stato condannato per reati sessuali su minori; rimborso del 100% ai backer entro marzo 2027. Caso rilevante per i designer: mostra come gli editori oggi reagiscano rapidamente a problemi reputazionali legati agli autori, anche a costo di cancellare un progetto già finanziato."
-    },
-    {
-      "titolo": "Steamforged Games sotto accusa dai backer per silenzio sui crowdfunding non consegnati",
-      "fonte": "Wargamer; BoardGameWire; Archyde",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-05",
-      "paese": "UK",
-      "categoria": "Persone/industria",
-      "brief": "L'editore britannico ha tagliato personale e sospeso nuove campagne di crowdfunding per concentrarsi su Warmachine, mentre nove progetti da tavolo finanziati risultano in ritardo; l'investitore Foresight ha svalutato la propria quota di quasi il 74%. Avviso utile per chi pensa al crowdfunding come canale di pubblicazione: la fiducia dei backer verso editori in difficoltà finanziaria si sta erodendo rapidamente."
-    },
-    {
-      "titolo": "Fantasy Flight Games annuncia il nuovo Core Set di Marvel Champions: The Card Game",
-      "fonte": "BoardGameWire; ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-09",
-      "paese": "USA",
-      "categoria": "Catalogo/novità",
-      "brief": "Fantasy Flight ha annunciato un nuovo Core Set per il suo LCG supereroistico, in uscita nei negozi in primavera 2027. Conferma che le linee a licenza Marvel restano prioritarie per Asmodee/FFG rispetto a progetti originali interni, un dato di contesto utile per chi propone giochi non a licenza a questo publisher."
-    },
-    {
-      "titolo": "Hachette Boardgames lancia più titoli per la stagione natalizia 2026",
-      "fonte": "Bleeding Cool",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-15",
-      "paese": "USA",
-      "categoria": "Catalogo/novità",
-      "brief": "L'editore ha messo sul mercato per Natale titoli come Tag Team: Arthur's Legacy, Golfie! e Kronologic: Babylon 2500, puntando su deckbuilding e party/puzzle game di fascia family. Indica l'interesse di Hachette per meccaniche leggere e accessibili, utile riferimento per chi propone prototipi in questa fascia."
-    },
-    {
-      "titolo": "Allplay porterà al retail Zoo Vadis di Reiner Knizia tramite Asmodee",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-15",
-      "paese": "USA",
-      "categoria": "Catalogo/novità",
-      "brief": "Allplay distribuirà in negozio, grazie alla rete Asmodee, il gioco di Knizia precedentemente disponibile solo in crowdfunding/diretta. Esempio concreto di come un piccolo publisher indipendente possa usare accordi di distribuzione con i grandi gruppi per arrivare al retail senza cederne la proprietà editoriale."
-    },
-    {
-      "titolo": "Spielwarenmesse 2027 confermata dal 2 al 6 febbraio a Norimberga",
-      "fonte": "Spielwarenmesse.de; Toybook; dailypioneer.com",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "paese": "Germania",
+      "data_fatto": "2026-11-02",
+      "paese": "Italia",
       "categoria": "Fiera/evento",
-      "brief": "La fiera del giocattolo, con forte componente tabletop, si terrà a Norimberga con oltre 2.000 espositori attesi da 68 Paesi; introdotto un nuovo gruppo prodotto dedicato ai servizi di manifattura (stampa 3D/produzione conto terzi). Appuntamento chiave per i designer che cercano publisher europei: molte line-up 2027 verranno presentate lì."
+      "brief": "La 60ª edizione di Lucca Comics & Games ('Diamond Edition') ha chiuso con 800.000 visitatori in cinque giorni; gli organizzatori hanno confermato le date della prossima edizione, dal 28 ottobre al 1° novembre 2027. Appuntamento chiave da segnare per i designer italiani che puntano a mostrare prototipi o incontrare editori alla più grande fiera generalista del Paese."
     },
     {
-      "titolo": "Asmodee aveva già acquisito ATM Gaming per circa 180 milioni di euro",
-      "fonte": "Baker McKenzie; Pocketgamer.biz; Law360",
+      "titolo": "Play Festival del Gioco lancia 'Play Trade', nuovo evento B2B per l'industria del gioco",
+      "fonte": "play-festival.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-04-01",
-      "paese": "Internazionale",
-      "categoria": "Annuncio editore",
-      "brief": "Operazione precedente (primavera 2026, richiamata nelle cronache di dicembre come parte della stessa strategia di espansione nei social/party game) che inquadra il contesto delle acquisizioni Asmodee: il gruppo sta consolidando il segmento party/social game, oggi definito dall'azienda il più dinamico del mercato tabletop."
-    },
-    {
-      "titolo": "Awaken Realms acquisisce Thundergryph Games, editore di Darwin's Journey",
-      "fonte": "BoardGameWire",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-24",
-      "paese": "Internazionale",
-      "categoria": "Annuncio editore",
-      "brief": "Prima acquisizione della storia di Awaken Realms, che punta a rafforzare il proprio catalogo euro-strategico dopo il successo di Darwin's Journey. Segnale che anche i publisher nati dal crowdfunding heavy (Kickstarter) stanno passando a una logica di crescita per M&A, simile ai grandi gruppi."
-    },
-    {
-      "titolo": "Lucca Comics & Games 2026: Rebirth di Reiner Knizia è il Gioco dell'Anno, Paolo Mori Designer of the Year",
-      "fonte": "gusandco.net; SpazioGames",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-29",
+      "data_fatto": "2026-11-20",
       "paese": "Italia",
-      "categoria": "IdeaG/contest designer",
-      "brief": "Alla kermesse di Lucca (70 titoli in gara da 29 editori) il premio è andato, secondo la fonte, a un gioco scelto più per i temi di attualità che per la meccanica; il designer italiano Paolo Mori ha vinto il riconoscimento personale. Utile indicatore di cosa premiano oggi editori e pubblico italiano in fiera."
+      "categoria": "Fiera/evento",
+      "brief": "Gli organizzatori di Play (ora a BolognaFiere) hanno annunciato Play Trade, nuovo evento B2B legato alla Bologna Children's Book Fair e pensato per mettere in contatto editori, distributori e altri operatori di filiera. Potenziale nuova vetrina B2B per designer e piccoli editori italiani: da monitorare se sarà aperta anche a presentazioni di prototipi o riservata ai soli buyer."
     },
     {
-      "titolo": "Premio Archimede 2027: bando aperto per autori di giochi da tavolo inediti",
-      "fonte": "studiogiochi.com (bando ufficiale IT/EN)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-01-01",
-      "paese": "Italia",
-      "categoria": "IdeaG/contest designer",
-      "brief": "Il concorso internazionale per prototipi inediti, intitolato ad Alex Randolph, ha il bando 2027 online: scadenza invio materiali 28 febbraio 2027, giuria composta da editori di primo piano, cerimonia finale prevista a Venezia a settembre 2027. Il premio Scienza in Gioco include un ingresso omaggio a IdeaG Parma: contest imprescindibile per chi cerca una vetrina verso editori internazionali."
-    },
-    {
-      "titolo": "DV Games festeggia 25 anni e presenta il nuovo logo di brand",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-01",
-      "paese": "Italia",
-      "categoria": "Annuncio editore",
-      "brief": "L'editore italiano (nato come daVinci Editrice, poi fuso con Ghenos Games nel 2021) ha rinnovato identità e logo in occasione del 25° anniversario, con il CEO Roberto Corbelli che discute le prospettive future. Rilevante per i designer italiani: è uno dei pochi grandi editori nostrani con distribuzione internazionale consolidata."
-    },
-    {
-      "titolo": "Need Games! presenta il piano 2026 con Alien, Lancer, Shadowdark e la collana Need Bites!",
+      "titolo": "Fabula Ultima di Need Games supera 1 milione di euro su Kickstarter con l'edizione celebrativa e il Bestiario",
       "fonte": "SpazioGames",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-01-01",
+      "data_fatto": "2026-09-28",
       "paese": "Italia",
       "categoria": "Catalogo/novità",
-      "brief": "L'editore bolognese conferma il focus sui giochi di ruolo in italiano e introduce una nuova collana dedicata a titoli compatti e autosufficienti (Need Bites!). Indicazione di nicchia utile per autori di giochi di ruolo leggeri/portatili che cercano un editore italiano specializzato."
+      "brief": "Il gioco di ruolo da tavolo italiano Fabula Ultima, pubblicato da Need Games!, ha superato 1 milione di euro di raccolta su Kickstarter con la campagna per l'edizione celebrativa e il primo volume del Bestiario. Prova concreta di quanto un GdR 'Made in Italy' con una community fedele possa competere, in termini di raccolta fondi, con produzioni internazionali."
     },
     {
-      "titolo": "Panini e Need Games! annunciano il gioco di ruolo ufficiale de L'Attacco dei Giganti",
-      "fonte": "SpazioGames; AnimeClick",
+      "titolo": "CMON continua a vendere IP storiche per fare cassa: dopo Zombicide e Cthulhu ad Asmodee, anche Blood Rage passa a Tabletop Tycoon",
+      "fonte": "Wargamer; BoardGameWire",
       "affidabilita": "Secondaria",
-      "data_fatto": "2025-08-01",
-      "paese": "Italia",
-      "categoria": "Catalogo/novità",
-      "brief": "Collaborazione tra Panini e Need Games per un GdR basato sul manga di Hajime Isayama, confermando l'interesse crescente degli editori italiani per licenze manga/anime nel gioco di ruolo da tavolo. Trend da tenere d'occhio per chi propone ambientazioni originali in concorrenza con prodotti su licenza."
-    },
-    {
-      "titolo": "Play Festival del Gioco si trasferisce stabilmente da Modena a BolognaFiere",
-      "fonte": "play-festival.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-01-16",
-      "paese": "Italia",
-      "categoria": "Fiera/evento",
-      "brief": "La storica fiera modenese ha confermato il trasloco a BolognaFiere (edizione 2026 dal 22 al 24 maggio) per mancanza di spazio a Modena. Per i designer italiani che frequentano le fiere per intercettare editori è un cambio di sede logistico da segnare in agenda per le prossime edizioni."
-    },
-    {
-      "titolo": "GateOnGames firma un accordo di distribuzione branded con Atlantyca per i libri di Agatha Mystery",
-      "fonte": "SenalNews",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2025-01-01",
-      "paese": "Italia",
+      "data_fatto": "2026-10-01",
+      "paese": "Internazionale",
       "categoria": "Annuncio editore",
-      "brief": "L'editore italiano GateOnGames, guidato da Mario Cortese, ha ampliato la propria attività di gioco a licenza con un accordo per distribuire prodotti legati al brand Agatha Mystery di Atlantyca. Esempio di come i piccoli editori italiani crescano puntando su licenze editoriali/IP italiane già affermate nel mondo ragazzi."
-    },
-    {
-      "titolo": "Mario Cortese racconta 10 anni di GateOnGames in un podcast",
-      "fonte": "podcastrepublic.net (episodio podcast)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-03-08",
-      "paese": "Italia",
-      "categoria": "Persone/industria",
-      "brief": "Un episodio podcast dedicato al decennale di GateOnGames vede Mario Cortese ripercorrere la storia dell'editore. Fonte singola e non ulteriormente verificata: utile comunque come spunto per chi vuole conoscere meglio il profilo e la storia di questa realtà editoriale italiana prima di proporre un progetto."
+      "brief": "Nel quadro della propria crisi di liquidità, CMON ha progressivamente ceduto diverse IP storiche: Zombicide e Cthulhu: Death May Die ad Asmodee, Blood Rage a Tabletop Tycoon. Caso di scuola per i designer che lavorano con publisher in difficoltà finanziaria su cosa può succedere ai diritti di un gioco quando l'editore originale non riesce più a sostenerne la produzione."
     }
   ]
 }
