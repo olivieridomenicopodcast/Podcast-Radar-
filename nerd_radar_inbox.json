@@ -1,61 +1,61 @@
 {
-  "generato_il": "2026-12-29",
+  "generato_il": "2026-12-30",
   "notizie": [
     {
-      "titolo": "BioShock torna: annunciati Memento Mori (nuovo capitolo) e il remake del primo BioShock",
-      "fonte": "2K Games (annuncio ufficiale ai The Game Awards 2026); GameInformer; Dexerto; Techprincess; Multiplayer.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "tipo": "Annuncio videogioco",
-      "brief": "Ai The Game Awards 2026, 2K ha svelato BioShock: Memento Mori, primo nuovo capitolo della serie dal 2013 (BioShock Infinite), insieme a un remake del BioShock originale. Il secondo progetto annunciato in precedenza, Codename: Rain, è stato invece rinviato al 2027. Confermato da più testate indipendenti oltre alla fonte ufficiale."
-    },
-    {
-      "titolo": "Armored Core: Prisoner's Vigil, nuovo capitolo standalone della serie FromSoftware",
-      "fonte": "FromSoftware/Bandai Namco (reveal ai The Game Awards 2026); GameInformer; Androidheadlines; Multiplayer.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "tipo": "Annuncio videogioco",
-      "brief": "Tra i reveal più commentati dei The Game Awards 2026, Armored Core: Prisoner's Vigil è un nuovo episodio standalone della saga mecha di FromSoftware, non un'espansione. Copertura confermata da più fonti indipendenti italiane e internazionali."
-    },
-    {
-      "titolo": "It Takes Another Two: Hazelight annuncia il seguito del co-op campione d'incassi",
-      "fonte": "Hazelight Studios (reveal ai The Game Awards 2026); Dexerto; GameInformer",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "tipo": "Annuncio videogioco",
-      "brief": "Hazelight ha svelato il seguito di It Takes Two (2021), confermando il focus sul co-op asimmetrico che ha reso celebre lo studio. Nessuna data di uscita precisa ancora comunicata. Utile per chi fa contenuti su giochi co-op da coppia/famiglia."
-    },
-    {
-      "titolo": "Against the Storm diventa un gioco da tavolo cooperativo, in arrivo su Gamefound",
-      "fonte": "Mindclash Games (pagina ufficiale progetto); aggregatori di settore board game",
+      "titolo": "Ravensburger annuncia Scotland Yard Duel",
+      "fonte": "ICv2, Co-op Board Games",
       "affidabilita": "Secondaria",
-      "data_fatto": "2027-05-01",
+      "data_fatto": "2026-12-22",
       "tipo": "Annuncio gioco da tavolo",
-      "brief": "Mindclash Games sta portando la trasposizione da tavolo del videogioco city-builder Against the Storm su Gamefound, con campagna prevista a maggio 2027: cooperativo 1-4 giocatori, sette specie giocabili, modalità campagna e illustrazioni di Justin Gerard. Data di pubblicazione della notizia non verificabile con precisione dalla fonte trovata (fonte singola, affidabilità da confermare su BoardGameGeek/Gamefound)."
+      "brief": "Ravensburger reinventa il classico Scotland Yard in una versione per due giocatori, Scotland Yard Duel, in arrivo in retail USA nel 2027 a un prezzo indicativo di 19,99 dollari. Il mese preciso di uscita non è ancora stato comunicato."
     },
     {
-      "titolo": "Edgerunners: Burn Bright, nuovo gioco di carte a tema Cyberpunk in arrivo nel 2027",
-      "fonte": "WeirdCo (pagina progetto); aggregatori di settore board game",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2027-03-01",
-      "tipo": "Annuncio gioco da tavolo",
-      "brief": "WeirdCo ha in programma per la primavera 2027 un gioco di carte ambientato nell'universo Cyberpunk, Edgerunners: Burn Bright. Informazione trovata su una sola fonte aggregatrice senza data di pubblicazione certa: da considerare segnale debole finché non arriva conferma da una seconda fonte indipendente."
+      "titolo": "Taipei Game Show 2027: svelata la prima ondata di espositori",
+      "fonte": "ctee.com.tw, n.yam.com, TechBang",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-22",
+      "tipo": "Fiera di settore",
+      "brief": "L'organizzatore taiwanese ha diffuso la prima lista di espositori per il Taipei Game Show 2027 (21-24 gennaio 2027, Nangang Exhibition Center): tra i nomi Nintendo, Capcom, Bandai Namco Taiwan, Ubisoft, Riot Games e Logitech G."
     },
     {
-      "titolo": "Lucca Comics & Games conferma le date dell'edizione 2027 dopo il record della Diamond Edition",
-      "fonte": "Organizzazione Lucca Comics & Games (annuncio ufficiale di chiusura edizione); Senalnews",
+      "titolo": "Nintendo Direct dedicato al film di The Legend of Zelda",
+      "fonte": "Shacknews, Multiplayer.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-22",
+      "tipo": "Annuncio videogioco",
+      "brief": "Nintendo ha trasmesso il 22 dicembre un Direct interamente dedicato al film live-action di The Legend of Zelda, in uscita nelle sale il 30 aprile 2027. L'evento, breve, è stato distribuito sui canali video ufficiali Nintendo."
+    },
+    {
+      "titolo": "Metroid Ravenous avrà un Direct dedicato il 7 gennaio 2027",
+      "fonte": "InvenGlobal, KeenGamer, GGRecon, NintendoWire",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-15",
+      "tipo": "Annuncio videogioco",
+      "brief": "Nintendo ha annunciato un Direct di circa 15 minuti interamente dedicato a Metroid Ravenous (Switch 2), in programma per il 7 gennaio 2027. Il gioco, rivelato a settembre 2026, è atteso al lancio il 28 gennaio 2027."
+    },
+    {
+      "titolo": "Assassin's Creed: Animus arriva in negozio",
+      "fonte": "Mantic Games (comunicato ufficiale), ICv2",
       "affidabilita": "Primaria",
+      "data_fatto": "2026-12-11",
+      "tipo": "Annuncio gioco da tavolo",
+      "brief": "Mantic Games, in collaborazione con Ubisoft, ha portato in retail l'11 dicembre 2026 il gioco da tavolo Assassin's Creed: Animus, già finanziato su Kickstarter e spedito ai backer nei mesi precedenti."
+    },
+    {
+      "titolo": "Lucca Comics & Games: confermate le date dell'edizione 2027",
+      "fonte": "SenalNews, Tabletop Gaming",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-11-02",
-      "tipo": "Fiera italiana",
-      "brief": "Chiusa la 60ma edizione 'Diamond Edition' con circa 800.000 visitatori, gli organizzatori hanno annunciato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1° novembre 2027. Notizia utile per chi pianifica contenuti/eventi sul principale appuntamento fieristico italiano per nerd e giochi da tavolo."
+      "tipo": "Fiera di settore",
+      "brief": "Alla chiusura della 60esima edizione 'Diamond' (che ha registrato circa 800.000 visitatori), gli organizzatori hanno annunciato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1 novembre 2027, stesse date di calendario della passata edizione."
     },
     {
-      "titolo": "gamescom 2027 avrà luogo a Colonia dal 23 al 29 agosto",
-      "fonte": "Koelnmesse (materiale promozionale durante gamescom 2026); Trade.gov; Gameswelt",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-08-01",
-      "tipo": "Fiera internazionale",
-      "brief": "Le date della prossima edizione di gamescom, la più grande fiera business/consumer del settore videoludico in Europa, sono state rese note durante l'edizione 2026 a Colonia: si terrà dal 23 al 29 agosto 2027. Utile per chi pianifica in anticipo contenuti o trasferte legate a fiere videoludiche europee."
+      "titolo": "KessCo porta in retail il gioco da tavolo di Frieren",
+      "fonte": "ICv2",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-01",
+      "tipo": "Annuncio gioco da tavolo",
+      "brief": "KessCo, su licenza Crunchyroll, distribuirà in retail Frieren: Replica Ruins, gioco da tavolo per 2-4 giocatori ispirato all'arco narrativo dell'esame di maga di prima classe. La notizia arriva da una sola fonte di settore (ICv2) e il giorno esatto di dicembre non è confermato."
     }
   ]
 }

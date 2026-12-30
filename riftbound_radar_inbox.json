@@ -1,40 +1,54 @@
 {
-  "generato_il": "2026-12-29",
+  "generato_il": "2026-12-30",
   "notizie": [
     {
-      "titolo": "Riot annuncia che le carte 'a costo Power' saranno rinforzate nel secondo anno di Riftbound",
-      "fonte": "IGN; Everything Edinburgh; Technosports",
+      "titolo": "Rivelato il sesto set Riftbound: Legacy",
+      "fonte": "Account X ufficiale @playriftbound; riftbound.zone; riftseeker.lol; riftwatch.gg; riftbound.gg",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-20",
-      "rilevanza": "Il designer Damo da Rosa ha dichiarato a IGN che le unità che costano risorsa Power sono state rese leggermente più deboli del previsto nel primo anno, e che il team intende rinforzarle nel 2027. È una dichiarazione di direzione di design, non ancora una patch con modifiche carta per carta, ma anticipa i prossimi bilanciamenti e vale la pena seguirla per chi costruisce mazzi in vista del 2027."
+      "data_fatto": "2026-12-13",
+      "rilevanza": "Durante il Convergence Fest di Las Vegas, Riot ha mostrato le prime 9 carte del sesto set 'Legacy' (uscita confermata per il 29 gennaio 2027, Pre-Rift dal 22 al 28 gennaio). Tra le novità: i Leggendari Singed e Lux, una nuova struttura dei booster (6 comuni invece di 7, con uno slot dedicato a Leggendario/Campo di Battaglia) e almeno 8 Leggendari su 12 già annunciati (Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere, Vladimir). Fonti secondarie concordano sui dettagli principali ma divergono sulle date esatte del Convergence Fest (11-13 o 13-15 dicembre)."
     },
     {
-      "titolo": "Riven e Kennen (Legends) banditi nella Radiance ban list",
-      "fonte": "PlayRiftbound.com (comunicato ufficiale)",
+      "titolo": "L'ondata di ban del 23 novembre continua a pesare sul meta di dicembre",
+      "fonte": "Comunicato ufficiale Riot (riftbound.leagueoflegends.com/playriftbound.com, annuncio del 13 novembre); nacionale.com; senseos.gg; riftwatch.gg",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "rilevanza": "Il ban ufficiale di Riven e di una versione di Kennen, molto giocate nel meta pre-Radiance, resta la cornice con cui si legge il meta attuale di fine dicembre: chi continua a vedere liste con quei Legends nei database di vecchi tornei deve ricordare che oggi sono fuori gioco in constructed."
+      "rilevanza": "Riot ha bandito in Standard e 2v2 carte come Riven, Broken Blade, Zhonya's Hourglass, Nocturne, Rhasa the Sunderer e i campi di battaglia Emperor's Dais e Star Spring; Riven (unica carta di Radiance colpita) compariva nel 43% dei mazzi al Campionato Regionale Europeo secondo SenseOS. I tornei di fine dicembre (es. Showdown Mexico City) si giocano ancora su questa ban list, rendendola il riferimento competitivo attuale per chi costruisce mazzi."
     },
     {
-      "titolo": "Svelato Riftbound: Legacy, sesto set e primo pensato per il draft",
-      "fonte": "StarCityGames; TheOuterHaven; CardGamer; riftbound.gg",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-15",
-      "rilevanza": "Riot ha confermato Legacy come sesto set, in uscita il 29 gennaio 2027, con anteprime iniziate a metà dicembre al Convergence Fest. È il primo set pensato esplicitamente per il draft, con una slot booster dedicata a Legends & Battlefields al posto di una comune: cambia la struttura stessa dei booster, non solo il pool di carte. Alcune fonti divergono sul numero esatto di carte e sulla lista Legends, quindi i dettagli completi vanno ancora confermati nelle prossime settimane."
-    },
-    {
-      "titolo": "Kennen vince il North American Regional Championship di Las Vegas",
-      "fonte": "Polkastarter (basato su recap ufficiale Riot); Riftdecks",
+      "titolo": "Risultati Showdown Series di Mexico City: vittoria con Nasus",
+      "fonte": "riftwatch.gg; riftdecks.com; account X @riftdecks",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-13",
-      "rilevanza": "Il giocatore 'Turtle' ha vinto il Regional Championship nordamericano a Las Vegas con un mazzo Kennen, Heart of the Tempest (Kennen, Keeper of Balance come champion, 12 Chaos Rune), battendo in finale il giocatore di 100 Thieves Collin K per 2-1. Il torneo qualificava verso il primo Riftbound World Championship: segnale forte su quale archetipo arriva nel meta competitivo di inizio 2027."
+      "data_fatto": "2026-12-20",
+      "rilevanza": "Il torneo Showdown di Mexico City (19-20 dicembre, circa 518-519 giocatori) è stato vinto dal giocatore messicano 'Mudkip' con un mazzo Nasus, Curator of the Sands, in finale contro un avversario panamense su Irelia. I Top 8 mostravano sette Leggendari diversi, segno di un meta post-ban abbastanza variegato. Le fonti concordano sul vincitore e sul mazzo ma divergono su dettagli minori (numero esatto di giocatori e record del finalista)."
     },
     {
-      "titolo": "Il set Vendetta introduce nuovi abbinamenti di rune, la community discute nuove strategie",
-      "fonte": "InvenGlobal; Sheep Esports",
+      "titolo": "Gift of the Rift Bundle: il prodotto per il primo anniversario",
+      "fonte": "riftbound.zone; starcitygames.com; riftboundguide.com; tcgrumors.com; nerdsnack.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-07-31",
-      "rilevanza": "Vendetta (quarto set, primo con nove Legends) ha introdotto nuovi abbinamenti di rune che secondo i commentatori di settore permettono accoppiate campione-strategia prima impossibili. Non è una notizia delle ultime 48 ore, ma resta la base del meta che la community sta ancora esplorando in vista di Legacy, quindi utile come contesto per chi segue i mazzi competitivi oggi."
+      "data_fatto": "2026-12-04",
+      "rilevanza": "Per il primo anniversario del gioco, un box da circa 110 dollari con 16 booster distribuiti tra i cinque set usciti nel 2026 (Origins, Spiritforged, Unleashed, Vendetta, Radiance), una promo alt-art di Akali, 36 rune foil e una scatola di storage da 2000 carte è arrivato in retail. Interessante per i collezionisti come prodotto celebrativo a larga distribuzione, ma non è stato trovato un comunicato ufficiale Riot che lo confermi direttamente: i dettagli vengono da rivenditori e siti di settore, con alcune discrepanze sul prezzo europeo."
+    },
+    {
+      "titolo": "Meta report del 28 dicembre: Sett, Rek'Sai e Fiora in cima al tier list ma senza vittorie",
+      "fonte": "riftbound.gg",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-28",
+      "rilevanza": "Secondo l'ultimo meta report di riftbound.gg, tre dei quattro Leggendari più valutati nel tier list post-ban (tra cui Sett, Rek'Sai e Fiora) non hanno vinto nessun torneo importante nel periodo considerato, un'apparente discrepanza tra 'potenza percepita' e risultati concreti che alimenta discussioni nella community sul reale stato del meta. Si tratta però di una singola fonte non ufficiale, quindi va presa come indicazione di tendenza più che come dato consolidato."
+    },
+    {
+      "titolo": "Aprono le vendite per lo Showdown di Malmö e annunciato un torneo Legacy a Cracovia",
+      "fonte": "riftbound.news",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-30",
+      "rilevanza": "Secondo riftbound.news, oggi (30 dicembre) sono aperte le vendite dei biglietti per un secondo Showdown a Malmö, mentre è stato calendarizzato un torneo Legacy a Cracovia per il 20 febbraio 2027. Utile per chi pianifica la partecipazione a eventi competitivi europei, ma essendo riportato da una sola fonte non ufficiale andrebbe verificato sul sito eventi di Riot/PlayRiftbound prima di acquistare biglietti."
+    },
+    {
+      "titolo": "Community in discussione sui simulatori non ufficiali di Riftbound",
+      "fonte": "riftbound.news",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-29",
+      "rilevanza": "Durante le feste sarebbero comparsi diversi simulatori digitali non ufficiali di Riftbound, scatenando discussioni nella community su se e quando Riot potrebbe intervenire per farli chiudere (questione di proprietà intellettuale, non confermata da Riot). È un'opinione/dibattito di community, non un fatto annunciato da Riot, e andrebbe trattato come tale finché non arriva una presa di posizione ufficiale."
     }
   ]
 }

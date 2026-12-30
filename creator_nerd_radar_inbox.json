@@ -1,45 +1,61 @@
 {
-  "generato_il": "2026-12-29",
+  "generato_il": "2026-12-30",
   "notizie": [
     {
-      "titolo": "Beast Games di MrBeast al Colosseo scatena la polemica con il Comune di Roma",
-      "fonte": "Fortune; Tubefilter; CNN/KRDO; IBTimes UK; CTV News",
+      "titolo": "Lucca Comics & Games 2026 chiude con 800.000 visitatori, annunciate le date 2027",
+      "fonte": "SenalNews, TabletopGaming.co.uk, Bleeding Cool",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-02",
+      "brief": "La 60ma edizione 'Diamond Edition' di Lucca Comics & Games si è chiusa con circa 800.000 visitatori. Gli organizzatori hanno annunciato che l'edizione 2027 si terrà dal 28 ottobre al 1 novembre.",
+      "rilevanza": "Lucca è il principale punto d'incontro annuale per creator italiani di fumetti, manga, giochi e cultura pop, e le date 2027 orientano già la programmazione dei contenuti dei creator per il prossimo autunno."
+    },
+    {
+      "titolo": "Forbes Italia assegna i Top Creators Awards 2026 a Milano",
+      "fonte": "Forbes Italia",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-09",
-      "brief": "Dopo il teaser pubblicato il 9 dicembre, le riprese di Beast Games (serie di MrBeast) all'interno del Colosseo hanno scatenato le proteste del Comune di Roma, che lamenta di essere stato escluso dal processo di autorizzazione (non la mancanza di permesso in sé). Il Ministero della Cultura, che gestisce il monumento, ha difeso le riprese: oltre 2 milioni di euro incassati per finanziare un nuovo museo, girato sotto supervisione senza disagi ai visitatori. La polemica è proseguita fino a fine dicembre (ultimi articoli il 23/12).",
-      "rilevanza": "È uno dei casi più discussi nella community italiana di content creator e appassionati nerd di quest'ultimo mese: mette a confronto il modello produttivo dei mega-creator internazionali con le istituzioni culturali italiane, tema ricorrente nei commenti di creator e giornalisti di settore italiani."
+      "data_fatto": "2026-10-15",
+      "brief": "Forbes Italia ha tenuto a Milano la quarta edizione dei Top Creators Awards, assegnando 32 riconoscimenti a creator italiani con motivazioni editoriali oltre i semplici numeri. Conduzione affidata al caporedattore Daniel Settembre con l'attrice e content creator Giulia Bellu.",
+      "rilevanza": "È uno dei pochi eventi italiani che certifica e mette in luce pubblicamente i creator nerd/gaming italiani più rilevanti dell'anno, alimentando il dibattito su chi conta davvero nella creator economy italiana."
     },
     {
-      "titolo": "Parma Comics & Games 2026: seconda edizione dell'evento nerd di dicembre",
-      "fonte": "voloscontato.it",
+      "titolo": "Zerocalcare torna su Netflix con 'Due Spicci', terza serie animata",
+      "fonte": "Netflix (about.netflix.com), Sky TG24, Multiplayer.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-05-27",
+      "brief": "'Due Spicci', la nuova serie animata creata, scritta e diretta da Zerocalcare per Netflix (con Valerio Mastandrea voce dell'Armadillo), è uscita il 27 maggio 2026. È la terza serie del fumettista per la piattaforma, dopo 'Strappare lungo i bordi' e 'Questo mondo non mi renderà cattivo'.",
+      "rilevanza": "Zerocalcare è il content creator/fumettista italiano con la maggiore cassa di risonanza internazionale; ogni sua uscita è un evento catalizzatore per la community fumetti/animazione italiana."
+    },
+    {
+      "titolo": "Kurolily: intervista su AI e community nel gaming italiano",
+      "fonte": "Forbes Italia",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-05",
-      "brief": "Si è svolta il 5 e 6 dicembre 2026 alle Fiere di Parma la seconda edizione di Parma Comics & Games, evento dedicato a fumetti, videogiochi e cultura pop, con biglietto a 16€ (13€ ridotto). Fonte singola trovata, non è stato possibile verificare con una seconda fonte indipendente l'elenco degli ospiti creator presenti.",
-      "rilevanza": "Segnala la moltiplicazione di fiere nerd regionali in Italia, spesso animate da content creator locali che ne fanno copertura su TikTok e Instagram, anche se in questo caso la presenza di creator specifici non è confermata da fonti multiple."
+      "data_fatto": "2026-06-23",
+      "brief": "Forbes Italia ha intervistato Kurolily (Sara Stefanizzi), prima donna italiana a diventare Twitch Partner, sul tema del 'nuovo rinascimento del gaming' tra intelligenza artificiale e costruzione di community.",
+      "rilevanza": "Tocca un dibattito sentito nella community italiana: il ruolo delle creator donne nel gaming e l'impatto dell'AI sui contenuti e sulle dinamiche di community."
     },
     {
-      "titolo": "Nippon Shock Edizioni sospende l'uscita italiana di Tsugumomo e Ancient Warrior Haniwatt",
-      "fonte": "AnimeClick.it",
+      "titolo": "Gigaciao porta il podcast 'Casa Gigaciao Live' sul palco di Romics",
+      "fonte": "Romics.it (comunicato ufficiale), Tom's Hardware",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-04-11",
+      "brief": "Sio, Dado e Fraffrog, fondatori della casa editrice/studio creativo Gigaciao insieme a Giacomo Bevilacqua, hanno portato dal vivo il loro podcast sul palco di Romics a Roma, con uno show di comicità e improvvisazione.",
+      "rilevanza": "Mostra come alcuni dei principali fumettisti-content creator italiani (ex YouTuber Scottecs e colleghi) abbiano costruito un'impresa editoriale/podcast che fa da ponte tra fumetto, YouTube e eventi live."
+    },
+    {
+      "titolo": "Pow3r resta lo streamer italiano più seguito su Twitch",
+      "fonte": "Streamscharts, TwitchMetrics",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-01",
+      "brief": "Secondo i dati aggregati di Streamscharts e TwitchMetrics relativi al 2026, Pow3r (Giorgio Calandrelli), ex pro player ed ex atleta Adidas, risulta lo streamer in lingua italiana con più follower su Twitch, circa 2 milioni.",
+      "rilevanza": "Conferma la leadership consolidata di Pow3r nella scena streaming italiana, un riferimento per chi segue classifiche e dinamiche di crescita dei canali Twitch italiani."
+    },
+    {
+      "titolo": "FavijTV mantiene un ritmo di pubblicazione intenso a dicembre 2026",
+      "fonte": "VidIQ (aggregatore statistiche YouTube)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "non determinata con precisione (comunicato social recente, probabile dicembre 2026)",
-      "brief": "Il piccolo editore indipendente italiano Nippon Shock ha comunicato sui propri social lo stop dell'uscita italiana di Tsugumomo (fermo al volume 4) e di Ancient Warrior Haniwatt (fermo al volume 3), per problemi nella trattativa con l'editore giapponese Futabasha. Una sola fonte trovata (ripresa diretta del comunicato), data esatta non verificabile dalla ricerca.",
-      "rilevanza": "Racconta le difficoltà quotidiane dei piccoli editori manga italiani, spesso seguiti e discussi da content creator e community di settore (AnimeClick, canali YouTube di recensori manga) come termometro della salute del mercato indipendente."
-    },
-    {
-      "titolo": "AnimeClick pubblica la classifica settimanale delle serie animate più amate dai fan italiani",
-      "fonte": "AnimeClick.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-06",
-      "brief": "La rubrica ricorrente 'Ci stanno piacendo o no?' di AnimeClick ha pubblicato la classifica basata sui pollici degli utenti per la settimana dal 30 novembre al 6 dicembre 2026, con titoli come Magic Knight Rayearth (2026) e Black Clover tra i più discussi dalla community.",
-      "rilevanza": "È uno dei principali termometri di community-engagement sull'anime in Italia, spesso ripreso da content creator e canali YouTube/TikTok che commentano le serie più popolari del momento."
-    },
-    {
-      "titolo": "Content creator ed ex-content creator tra gli autori di giochi da tavolo a Lucca Comics & Games 2026",
-      "fonte": "redcapes.it; a6fanzine.it; luccacomicsandgames.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-30",
-      "brief": "Nell'edizione 2026 (60° anniversario) di Lucca Comics & Games, diversi content creator italiani hanno presentato giochi da tavolo propri: Cydonia con Pocket Mythology, il duo Casa Abis (Gabriele Abis e Stella Falchi, oltre 2,5 milioni di follower complessivi) presente in fiera, e Giochi Uniti con The Social Contract realizzato insieme alla content factory Factanza. Notizia di fine ottobre, ancora citata nelle retrospettive di fine anno sulla scena creator italiana.",
-      "rilevanza": "Mostra il trend crescente di content creator italiani che diventano autori/editori di giochi, tema che continua a essere discusso nella community nerd anche a distanza di settimane dall'evento."
+      "data_fatto": "2026-12-23",
+      "brief": "Dati dell'aggregatore VidIQ indicano che il canale FavijTV ha pubblicato più video nel mese di dicembre 2026, incluso uno show satirico con oltre 100 minuti di durata datato 23 dicembre. Il dato proviene da una sola fonte non ufficiale e non è confermato da altre testate.",
+      "rilevanza": "FavijTV resta tra i canali gaming/intrattenimento italiani più longevi e seguiti; la continuità di pubblicazione è un segnale (debole) della sua tenuta nel panorama YouTube italiano, ma va verificato direttamente sul canale."
     }
   ]
 }

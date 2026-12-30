@@ -1,47 +1,54 @@
 {
-  "generato_il": "2026-12-29",
+  "generato_il": "2026-12-30",
   "notizie": [
     {
-      "titolo": "DX-pedition alle Seychelles: S79/OL1T attiva dal 28 dicembre all'8 gennaio",
-      "fonte": "Bollettini DX (NCDXF/425 DX News, DXZone); QRZ.com",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-28",
-      "brief": "Rudi OLK2ZA e David OK6DJ sono QRV come S79/OL1T dalle Seychelles dal 28 dicembre 2026 all'8 gennaio 2027, con operazioni annunciate su più bande HF. I bollettini segnalano 'more to follow' per i dettagli su modi e frequenze: utile per chi vuole provare un collegamento DX durante le feste."
-    },
-    {
-      "titolo": "Flusso solare in calo a fine dicembre: bande alte più deboli, basse favorite",
-      "fonte": "ARRL Solar Update #52; dati aggregati W5MMW/NOAA SWPC",
+      "titolo": "La FCC aumenta le tasse per le domande di licenza radioamatoriale",
+      "fonte": "FCC (Ordine FCC 26-85, MD Docket No. 20-270) e ARRL",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-22",
-      "brief": "Dopo un flusso solare medio di 118,6 nella settimana dell'11-17 dicembre, i dati aggregati al 22 dicembre indicano un calo a circa 84 (numero di macchie solari 17). Risultato pratico: 80-40m buoni giorno e notte, 17-15m buoni di giorno ma deboli di notte, 12-10m solo discreti di giorno. Chi fa DX in queste settimane farà meglio a concentrarsi sulle bande basse in serata."
+      "data_fatto": "2026-12-03",
+      "brief": "La FCC ha adottato il 2 dicembre e pubblicato il 3 dicembre 2026 l'ordine biennale di adeguamento all'inflazione delle tasse sulle domande, basato sulla crescita del CPI da aprile 2021 ad aprile 2026. La tassa amatoriale attuale (35 dollari, fissata nel 2020) viene rivista; l'importo esatto del nuovo valore non è confermato nelle fonti consultate e va verificato sul testo dell'ordine. ARRL ha ripreso la notizia confermando l'adeguamento."
     },
     {
-      "titolo": "IARU Region 1: pubblicato il VHF Handbook v11.01 con le raccomandazioni di Vienna",
-      "fonte": "IARU Region 1 (iaru-r1.org)",
+      "titolo": "Campo geomagnetico quieto a fine dicembre, possibile breve tempesta minore G1",
+      "fonte": "ARRL Solar Update (bollettini 51-52) e Australian Bureau of Meteorology (Space Weather Services)",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-01",
-      "brief": "A seguito della Conferenza Generale di Regione 1 tenutasi a Vienna dal 19 al 23 settembre 2026, IARU-R1 ha pubblicato la versione 11.01 del VHF Handbook, che recepisce le nuove raccomandazioni approvate per le bande 2m, 70cm e 23cm. Riferimento utile per chi opera o pianifica ripetitori e beacon su queste bande in Europa."
+      "data_fatto": "2026-12-23",
+      "brief": "Gli aggiornamenti ARRL indicano per dicembre 2026 un campo geomagnetico perlopiù quieto o instabile, con possibilità di periodi attivi e una tempesta minore G1 indicata come probabile intorno al 25 dicembre. Il centro australiano BoM, al 23 dicembre, riportava condizioni di tempesta geomagnetica quiete e propagazione HF normale, con eventuali degradazioni solo alle alte latitudini."
     },
     {
-      "titolo": "ARRL RTTY Roundup 2027 confermato per il weekend 2-3 gennaio",
-      "fonte": "ARRL Contest Calendar (arrl.org)",
+      "titolo": "DXpedition a Willis Island (VK9W/VK9WX): attività annunciata per dicembre, dati non coerenti tra le fonti",
+      "fonte": "DXZone e Wireless Institute of Australia (WIA)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-09-05",
+      "brief": "La WIA ha confermato il 5 settembre 2026 il ritorno dell'operatore Sands su Willis Island (nominativo VK9WX). DXZone elenca inoltre una DXpedition VK9W per l'intero dicembre 2026, ma la pagina segnala le date come stimate e aggiornate a luglio. Le fonti non coincidono su nominativi e periodo esatto: la notizia va considerata non ufficiale finché non arriva conferma diretta dal team (es. M0OXO)."
+    },
+    {
+      "titolo": "ARRL: evento speciale \"All States On Board\" per l'America250 Worked All States",
+      "fonte": "ARRL Letter (edizione del 10 dicembre 2026) e pagina ufficiale ARRL America250",
       "affidabilita": "Primaria",
-      "data_fatto": "2027-01-02",
-      "brief": "Il calendario contest ufficiale ARRL conferma l'RTTY Roundup 2027 per sabato 2 e domenica 3 gennaio, dalle 1800 UTC del sabato alle 2359 UTC della domenica. È tradizionalmente il primo grande contest digitale dell'anno, insieme a Straight Key Night (1° gennaio) e Kids Day (2 gennaio)."
+      "data_fatto": "2026-12-10",
+      "brief": "ARRL ha annunciato l'attività \"All States On Board\", in corso dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026, con stazioni W1AW/portable attive in tutti i 50 stati USA per il programma America250 Worked All States, basato sulle conferme Logbook of The World (LoTW)."
     },
     {
-      "titolo": "Ofcom aggiorna la consultazione sulla WRC-27: radioamatori coinvolti nelle posizioni UK",
-      "fonte": "Ofcom (ofcom.org.uk)",
+      "titolo": "Straight Key Night ARRL, in programma il 1° gennaio 2027",
+      "fonte": "Calendario contest ARRL",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-09",
-      "brief": "Ofcom ha aggiornato il 9 dicembre 2026 la call for input sulle posizioni britanniche in vista della World Radiocommunication Conference 2027 (Shanghai, ottobre-novembre 2027), che tratterà anche questioni di spettro rilevanti per il servizio radioamatoriale. Segnale da monitorare per chi segue le evoluzioni normative sulle bande HF/VHF a livello internazionale."
+      "data_fatto": "2027-01-01",
+      "brief": "Il consueto evento non competitivo Straight Key Night dell'ARRL si terrà per 24 ore a partire dal 1° gennaio 2027, seguito a breve distanza da Kids Day (3 gennaio) e dal RTTY Roundup (3-4 gennaio). Sono gli appuntamenti più imminenti nel calendario contest ufficiale ARRL rispetto alla data odierna."
     },
     {
-      "titolo": "IARU Intruder Watch: newsletter di novembre segnala interferenze persistenti sulle bande esclusive",
-      "fonte": "IARU Intruder Watch Service (IWS)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-28",
-      "brief": "La newsletter di novembre 2026 del servizio IARU che monitora le intrusioni di segnali non autorizzati nelle bande riservate ai radioamatori è stata pubblicata a fine mese. Segnale debole preso da fonte singola, ma utile da tenere d'occhio per chi opera in bande sensibili alle interferenze da altri servizi."
+      "titolo": "Hamlib 4.7.2: nuovo rilascio con supporto a un modello Kenwood aggiuntivo",
+      "fonte": "Lista di distribuzione ufficiale Hamlib-developer (SourceForge), port FreeBSD, ICQ Podcast",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-06-21",
+      "brief": "La libreria open source Hamlib, usata da molti software radioamatoriali per il controllo remoto delle radio, è arrivata alla versione 4.7.2 (21 giugno 2026), con aggiunta di un nuovo modello Kenwood, una correzione per i motori Skywatcher e fix di compilazione per C23. Lo sviluppo della futura versione 5.0, che romperà la compatibilità ABI, resta senza data certa. Hamlib ha inoltre ricevuto il premio 2026 Amateur Radio Software Award, riportato da ICQ Podcast."
+    },
+    {
+      "titolo": "Kenwood prepara un TS-990 in edizione speciale per l'80° anniversario del marchio",
+      "fonte": "Phileweb (sito tecnologico giapponese)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-21",
+      "brief": "Secondo un solo articolo in lingua giapponese del 21 dicembre 2026, JVCKENWOOD starebbe preparando una seconda edizione commemorativa per l'80° anniversario del marchio Kenwood: un ricetrasmettitore HF TS-990 con il logo storico TRIO, già mostrato come esposizione di riferimento allo Ham Fair 2026. Le prenotazioni sarebbero previste per la primavera 2027, con vendita in estate 2027 ed eventuale sorteggio in caso di richieste superiori alla produzione limitata. Nessuna fonte in inglese o comunicato ufficiale internazionale conferma ancora la notizia."
     }
   ]
 }

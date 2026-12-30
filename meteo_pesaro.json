@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-29",
+  "generato_il": "2026-12-30",
   "citta": "Pesaro",
-  "fonte": "Dati raccolti tramite ricerca web il 29/12/2026; l'accesso diretto a 3bmeteo.com, ilmeteo.it e allertameteo.regione.marche.it mostrava solo pagine cache non aggiornate alla data richiesta. Fonti incrociate su tendenza nazionale/regionale: meteo.it (notizie 'meteo fino a martedì alta pressione, svolta verso Capodanno' e 'meteo 29 dicembre, con qualche pioggia insisterà fino a Capodanno'), centrometeoitaliano.it (peggioramento tra San Silvestro e Capodanno, neve sulle Alpi), ilmeteo.net (previsione puntuale Pesaro: 31/12 pioggia debole 60% e vento forte da sud 32-50 km/h, 1/1 nuvole sparse), iLMeteo.it (28/12 Pesaro poco nuvoloso, nessuna pioggia). NOTA SU INCERTEZZA: nessuna fonte fornisce un bollettino puntuale e aggiornato per Pesaro oltre le 24-48 ore; i valori di temperatura per il 30 e 31/12 sono stime best-effort coerenti con la tendenza di peggioramento descritta dalle fonti, non dati certificati. Nessun bollettino di allerta della Protezione Civile Marche trovato per queste date (l'ultima allerta marchigiana reperita risale al 12/11/2026); si raccomanda verifica diretta su allertameteo.regione.marche.it, 3bmeteo.com o ilmeteo.it.",
+  "fonte": "WebSearch incrociato su più aggregatori (sicilianews24.it del 30/12/2026, corriereadriatico.it del 29/12/2026, meteo.it, meteoitalia24.com, ilmeteo.net, 3bmeteo.com, allertameteo.regione.marche.it); l'accesso diretto a questi siti via WebFetch è risultato bloccato nell'ambiente. Le fonti divergono sui valori numerici (scarti anche di 5-7°C tra una fonte e l'altra per lo stesso giorno); i valori riportati sono una stima di tendenza basata sulla fonte più recente e più citata (sicilianews24/Aeronautica Militare per il 30/12, corriereadriatico per il 31/12 e tendenza nazionale per l'1/1). Nessun bollettino di allerta colorato specifico è stato reperito per queste date: solo indicazioni generiche di rinforzo del vento. Grado di certezza: medio-basso per le temperature, medio per la tendenza (peggioramento con piogge deboli sparse e vento in rinforzo da sud-ovest tra la sera del 30/12 e il 31/12, variabilità residua l'1/1).",
   "previsioni": [
     {
-      "data": "2026-12-29",
-      "temp_min_c": 6,
-      "temp_max_c": 12,
-      "condizioni": "Alta pressione ancora dominante: cielo sereno o poco nuvoloso su gran parte della giornata, con possibili nebbie o nubi basse nelle ore più fredde lungo la costa adriatica",
-      "vento": "Debole e variabile",
-      "allerta": "Nessuna allerta attiva trovata per le Marche"
-    },
-    {
       "data": "2026-12-30",
-      "temp_min_c": 8,
-      "temp_max_c": 13,
-      "condizioni": "Aumento della nuvolosità in giornata con cielo che diventa da poco nuvoloso a molto nuvoloso in vista del peggioramento atteso tra San Silvestro e Capodanno; possibili primi annuvolamenti compatti in serata",
-      "vento": "In rinforzo dai quadranti meridionali verso fine giornata",
-      "allerta": "Nessuna allerta attiva trovata; le fonti segnalano un peggioramento in arrivo per il 31/12"
+      "temp_min_c": 3,
+      "temp_max_c": 9,
+      "condizioni": "Cielo da poco nuvoloso a nuvoloso, tendenza a peggioramento con possibili piogge deboli sparse in serata",
+      "vento": "Debole/moderato, in rinforzo dalla sera da sud-sud/est lungo la costa, raffiche più forti sui rilievi",
+      "allerta": "Nessuna allerta attiva trovata"
     },
     {
       "data": "2026-12-31",
       "temp_min_c": 9,
-      "temp_max_c": 14,
-      "condizioni": "Pioggia debole possibile (una fonte puntuale su Pesaro indica probabilità intorno al 60%), coerente con l'arrivo dell'ultima perturbazione atlantica del 2026 attesa tra il 30 e il 31/12 sull'Italia",
-      "vento": "Forte dai quadranti meridionali (una fonte indica raffiche indicativamente tra 32 e 50 km/h)",
-      "allerta": "Nessuna allerta ufficiale Marche trovata al momento della ricerca, ma dato il vento forte e la pioggia attesi si consiglia di verificare eventuali nuovi avvisi su allertameteo.regione.marche.it"
+      "temp_max_c": 15,
+      "condizioni": "Deboli piogge sparse, foschia possibile, clima insolitamente mite per il periodo",
+      "vento": "Rinforzo dei venti da sud-ovest, più intenso sui settori montani; mare mosso/molto mosso sulla costa",
+      "allerta": "Nessuna allerta attiva trovata"
+    },
+    {
+      "data": "2027-01-01",
+      "temp_min_c": 8,
+      "temp_max_c": 13,
+      "condizioni": "Variabile con possibili rovesci o piogge sparse, peggioramento atteso in serata su centro-nord con tendenza a graduale calo termico nei giorni successivi",
+      "vento": "Moderato, variabile con possibili rinforzi da sud-ovest",
+      "allerta": "Nessuna allerta attiva trovata"
     }
   ]
 }
