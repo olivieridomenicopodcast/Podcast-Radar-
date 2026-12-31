@@ -1,137 +1,137 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2026-12-31",
   "notizie": [
     {
-      "titolo": "Spotify Wrapped per creator: arrivano quiz fan e dati di fedeltà",
-      "fonte": "Spotify Newsroom/Creators.spotify.com; Podnews",
+      "titolo": "Acast acquisisce Libsyn per 103 milioni di dollari",
+      "fonte": "Podnews (comunicato Acast); Barrett Media; Dealroom; ppc.land",
+      "affidabilita": "Primaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-12-01",
+      "mercato": "Internazionale",
+      "brief": "Acast ha annunciato l'acquisizione di Libsyn (Liberated Syndication) per circa 103 milioni di dollari, diventando così la più grande società di solo podcasting negli USA. Acast dichiara che per gli utenti Libsyn non ci saranno cambiamenti immediati: la migrazione tecnica sui sistemi Acast avverrà in circa 18 mesi e il marchio Libsyn sarà progressivamente dismesso. Un'unica fonte indica l'operazione ancora in attesa di chiusura formale.",
+      "angoli_contenuto": [
+        "Cosa significa per chi ha il podcast ospitato su Libsyn: tempistiche di migrazione e cosa controllare prima",
+        "Perché conviene sempre poter esportare il proprio feed RSS, qualunque hosting si usi",
+        "Il trend di consolidamento tra le piattaforme di hosting: meno player, più rischio di 'blocco' per i creator"
+      ],
+      "hook_tiktok": [
+        "Hai il tuo podcast su Libsyn? Siediti un attimo, c'è una notizia per te.",
+        "Pensavi che la piattaforma dove carichi gli episodi fosse per sempre? Eh, no.",
+        "Due colossi dell'hosting podcast si sono appena fusi e tu forse non lo sai nemmeno."
+      ]
+    },
+    {
+      "titolo": "Spotify taglia circa 400 posti di lavoro, tra cui reparti legati a pubblicità e podcast",
+      "fonte": "Spotify Newsroom (memo dei co-CEO); Music Business Worldwide; Podnews; stockanalysis.com",
+      "affidabilita": "Primaria",
+      "voto_in_target": 5,
+      "data_fatto": "2026-12-09",
+      "mercato": "Internazionale",
+      "brief": "I co-CEO di Spotify hanno annunciato il taglio di circa 400 posti di lavoro (5% dello staff globale), con reparti coinvolti tra cui pubblicità, piattaforma e personalizzazione; l'azienda prevede altri 250 tagli nel 2027. Spotify sostiene che la mossa avviene 'da una posizione di forza' e stima costi di 40-45 milioni di euro nel quarto trimestre, soprattutto per buonuscite con una media di sette mesi di stipendio.",
+      "angoli_contenuto": [
+        "Perché non conviene dipendere da una sola piattaforma per distribuire il podcast: diversificare hosting e canali",
+        "Cosa potrebbe rallentare (supporto, nuove feature) quando una grande piattaforma taglia personale",
+        "Leggere con occhio critico le comunicazioni aziendali: 'tagliamo perché siamo forti' non è sempre tutta la storia"
+      ],
+      "hook_tiktok": [
+        "Pubblichi il tuo podcast solo su Spotify? Senti qua prima di continuare.",
+        "Pensi che una piattaforma enorme come Spotify non abbia mai problemi interni?",
+        "Ti sei mai chiesto chi risponde davvero quando scrivi al supporto di una grande app?"
+      ]
+    },
+    {
+      "titolo": "Spotify lancia il \"Wrapped for Creators 2026\" per i podcaster",
+      "fonte": "Spotify Support (pagina ufficiale); Tubefilter; netinfluencer.com",
       "affidabilita": "Primaria",
       "voto_in_target": 7,
       "data_fatto": "2026-12-02",
       "mercato": "Internazionale",
-      "brief": "Il 2 dicembre 2026 Spotify ha pubblicato il suo \"Wrapped for Creators\" 2026, il riepilogo annuale per chi fa podcast sulla piattaforma. Le novità di quest'anno sono un quiz per i fan e dati sulla fedeltà degli ascoltatori, più la possibilità per più creator di lasciare un messaggio personale ai propri top fan.",
+      "brief": "Spotify ha reso disponibile il riepilogo annuale 'Wrapped for Creators 2026' per chi ha un podcast distribuito su Spotify (con almeno 3 streaming di 60+ secondi e 3 ascoltatori unici). Il riepilogo introduce 9 categorie (es. Growth Spurt, Faithful Fans, Most Binged) e per la prima volta mette in evidenza la fedeltà del pubblico, cioè chi ascolta entro 24 ore dall'uscita o fa binge di più episodi. È accessibile da Spotify for Creators ma disponibile solo per un periodo limitato.",
       "angoli_contenuto": [
-        "Come leggere il proprio Wrapped per capire se il podcast sta davvero crescendo o sono solo vanity metrics",
-        "Usare il dato sulla fedeltà dei fan per decidere i contenuti del 2027",
-        "Il messaggio personale ai top fan come leva di community-building sottovalutata"
+        "Come leggere i dati di loyalty (ascolto entro 24h, binge) per capire se il tuo pubblico è davvero fedele",
+        "Usare questi numeri per decidere la cadenza di pubblicazione dell'anno prossimo",
+        "Perché conviene salvare screenshot dei propri dati: l'esperienza sparisce dopo poco tempo"
       ],
       "hook_tiktok": [
-        "Hai aperto il tuo Spotify Wrapped da creator e ti sei sentito un genio? Fermati un attimo prima di esaltarti troppo.",
-        "Se il tuo podcast ha tre ascoltatori ma sono fedelissimi, Spotify ora te lo dice chiaro: meglio tre fan veri che trecento fantasmi.",
-        "Stai per mandare un messaggio ai tuoi top fan e non sai cosa scrivere? Rilassati, nessuno si aspetta Shakespeare, bastano due righe vere."
+        "Hai un podcast su Spotify? C'è un regalo nei tuoi dati, prima che sparisca.",
+        "Non sai quanti dei tuoi ascoltatori tornano davvero ogni settimana? Ora puoi scoprirlo.",
+        "Se non hai ancora aperto il tuo riepilogo da creator, corri: ha la data di scadenza."
       ]
     },
     {
-      "titolo": "Wrapped Italia 2026: BSMT di Gazzoli sale, Fedez con Pulp Podcast tra i big",
-      "fonte": "Smartworld.it; Affaritaliani",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 6,
-      "data_fatto": "2026-12-02",
-      "mercato": "Italia",
-      "brief": "Dallo Spotify Wrapped italiano 2026 emerge che \"Passa dal BSMT\" di Gianluca Gazzoli sale al secondo posto nella classifica podcast, mentre Pulp Podcast di Fedez e Mr. Marra resta tra i titoli più ascoltati e La Zanzara di Radio 24 (Cruciani-Parenzo) viene indicata come il titolo più stabile in vetta nel 2026. Le posizioni esatte variano leggermente tra le fonti consultate, quindi vanno prese come indicazione di tendenza più che come classifica ufficiale precisa.",
-      "angoli_contenuto": [
-        "Cosa hanno in comune i podcast italiani che scalano le classifiche (formato, costanza, personaggio)",
-        "La Zanzara come case study di longevità: perché un format semplice dura da anni",
-        "Cosa può imparare chi parte da zero da chi, come Gazzoli, è salito in classifica cambiando format"
-      ],
-      "hook_tiktok": [
-        "Pensi che per sfondare con un podcast in Italia serva essere già famoso? Guarda chi è salito in classifica quest'anno e ricrediti.",
-        "Hai mollato il tuo podcast dopo 5 puntate perché non cresceva? La Zanzara va avanti da una vita con due persone e un microfono, mica per magia.",
-        "Pensi che il tuo argomento sia troppo di nicchia per sfondare in Italia? Prima guarda cosa sta davvero scalando le classifiche quest'anno."
-      ]
-    },
-    {
-      "titolo": "Spotify taglia 400 posti di lavoro, altri 250 a rischio nel 2027",
-      "fonte": "Euronews; Open; QuiFinanza; StartupItalia",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 4,
-      "data_fatto": "2026-12-09",
-      "mercato": "Internazionale",
-      "brief": "Il 9 dicembre 2026 Spotify ha annunciato il taglio di circa 400 posti di lavoro (5% dell'organico globale), con la chiusura dell'ufficio nei Paesi Bassi e una riduzione dell'ingegneria in Germania. L'azienda ipotizza altri 250 tagli nel 2027, per un totale potenziale di circa 650. La motivazione ufficiale cita la trasformazione del settore musicale/audio, inclusa la diffusione di musica generata dall'IA.",
-      "angoli_contenuto": [
-        "Perché non conviene dipendere da una sola piattaforma per distribuire il proprio podcast",
-        "Diversificare la distribuzione (RSS proprio, YouTube, altre app) come assicurazione contro i cambi di strategia delle piattaforme",
-        "Cosa aspettarsi per i tool creator su Spotify dopo una riorganizzazione così ampia"
-      ],
-      "hook_tiktok": [
-        "Pubblichi solo su Spotify e pensi di essere al sicuro? Hanno appena licenziato 400 persone, tu quante alternative hai?",
-        "Hai messo tutte le uova nel paniere di una sola piattaforma per il tuo podcast? Spoiler: il paniere ogni tanto balla.",
-        "Se ti preoccupi solo di quante puntate pubblicare e mai di dove stanno i tuoi file, questa notizia ti riguarda più di quanto pensi."
-      ]
-    },
-    {
-      "titolo": "In Italia 18,5 milioni di ascoltatori di podcast nel 2026, nuovo record",
-      "fonte": "ItaliaOggi; NielsenIQ per Audible; NSSG Club",
-      "affidabilita": "Secondaria",
-      "voto_in_target": 7,
-      "data_fatto": "2026-10-02",
-      "mercato": "Italia",
-      "brief": "Secondo il monitoraggio NielsenIQ per Audible presentato in occasione del Festival del Podcasting 2026 (inizio ottobre), in Italia 18,5 milioni di persone hanno ascoltato almeno un podcast nell'ultimo anno, in crescita sui 18 milioni del 2025 e sui 10,3 milioni del 2018. L'ascolto medio è di circa 5 volte al mese per sessioni di 27 minuti; altre rilevazioni (es. AGI con dati Obe/BVA Doxa) riportano numeri diversi per metodologia di campionamento differente, quindi il dato va letto come indicazione di tendenza.",
-      "angoli_contenuto": [
-        "Il mercato italiano del podcast non è saturo: perché è ancora un buon momento per partire",
-        "Capire le fasce d'età che ascoltano di più (24-35 anni) per calibrare argomenti e tono",
-        "Le ragioni di ascolto (informarsi, approfondire, intrattenimento) come bussola per scegliere il formato"
-      ],
-      "hook_tiktok": [
-        "Pensi che in Italia i podcast li ascolti solo una nicchia di smanettoni? Sono 18 milioni e mezzo di persone, forse la nicchia sei tu che non hai ancora iniziato.",
-        "Hai rimandato il tuo podcast perché tanto il mercato è saturo? I numeri dicono il contrario, è ancora in crescita.",
-        "Se pensi che gli ascoltatori italiani vogliano solo true crime, guarda cosa cercano davvero: informarsi e approfondire vincono ancora."
-      ]
-    },
-    {
-      "titolo": "Audacity 4.0.2: aggiornamento che corregge crash e progetti corrotti",
-      "fonte": "PCWorld; Ubuntu Handbook; Phoronix; audacityteam.org",
+      "titolo": "Transistor apre l'hosting video a tutti i piani, incluso quello base",
+      "fonte": "Signal by The Podosphere (newsletter); Transistor.fm (pagine di supporto e changelog)",
       "affidabilita": "Secondaria",
       "voto_in_target": 8,
-      "data_fatto": "2026-11-02",
-      "mercato": "Internazionale",
-      "brief": "Il 2 novembre 2026 Muse Group ha rilasciato Audacity 4.0.2, aggiornamento che risolve diversi crash e problemi di corruzione dei progetti introdotti con il grande redesign di Audacity 4 (uscito a settembre 2026 con interfaccia Qt6 e nuovo formato progetto .aup4). Il team ha dichiarato che nuove funzionalità e strumenti mancanti arriveranno con la versione 4.1.",
-      "angoli_contenuto": [
-        "Perché conviene aggiornare (o aspettare) se si lavora con Audacity su episodi importanti",
-        "Il cambio di formato progetto (.aup3 -> .aup4): cosa sapere prima di convertire vecchi episodi",
-        "Audacity resta gratis: quando ha senso e quando invece conviene passare a un tool a pagamento"
-      ],
-      "hook_tiktok": [
-        "Usi Audacity gratis per editare il tuo podcast e ti si è corrotto un progetto? Non sei scemo, è un bug che hanno appena corretto.",
-        "Hai aggiornato Audacity all'ultima versione senza fare un backup prima? Rifallo, ma stavolta con il backup, fidati.",
-        "Pensi che il software gratuito sia sempre la scelta sicura per editare? A volte sì, a volte ti pianta il progetto a metà, come in questo caso."
-      ]
-    },
-    {
-      "titolo": "Transistor apre l'hosting video a tutti i piani, anche il più economico",
-      "fonte": "Signal by The Podosphere (che cita Podnews); Transistor.fm",
-      "affidabilita": "Segnale debole",
-      "voto_in_target": 6,
       "data_fatto": "2026-12-08",
       "mercato": "Internazionale",
-      "brief": "Secondo la newsletter di settore Signal by The Podosphere dell'8 dicembre 2026, che cita Podnews, la piattaforma di hosting Transistor ha esteso l'hosting video a tutti i piani, incluso quello base Starter, prima riservato ai piani Professional. La notizia arriva da una sola newsletter di settore e in parte confligge con quanto riportato da un comparatore di novembre 2026, quindi i dettagli su limiti e tier vanno verificati direttamente su transistor.fm/pricing.",
+      "brief": "La piattaforma di hosting Transistor ha esteso il supporto ai podcast video a tutti i piani, incluso quello Starter, mantenendo lo stesso prezzo mensile e aumentando anche i limiti di download, iscritti e storage. In precedenza il video era riservato ai piani Professional ($49/mese) in su. Il video non è ancora disponibile per i podcast privati o non in elenco.",
       "angoli_contenuto": [
-        "Il video sta diventando lo standard anche per chi fa hosting \"solo audio\": che impatto ha sulla scelta della piattaforma",
-        "Come valutare un hosting provider nel 2026-2027: non solo RSS, ma anche distribuzione video",
-        "Occhio ai limiti di storage/piano quando un servizio apre una funzione a tutti i livelli: leggere sempre le condizioni"
+        "Perché anche gli hosting nati 'solo audio' stanno spingendo tutti verso il video",
+        "Come iniziare con un podcast video senza stravolgere il setup: basta una webcam decente per partire",
+        "Confronto pratico: cosa cambia scegliere un hosting che include il video gratis rispetto a uno che lo fa pagare extra"
       ],
       "hook_tiktok": [
-        "Hai scelto il piano più economico di hosting pensando tanto io faccio solo audio? Ormai anche quello include il video, il mondo è cambiato sotto i tuoi piedi.",
-        "Pensi ancora che il video podcast sia roba da grandi produzioni? Anche i piani base degli hosting ora te lo regalano quasi gratis.",
-        "Se stai scegliendo dove ospitare il tuo podcast e guardi solo il prezzo, controlla anche cosa include per il video: ti risparmi un trasloco tra sei mesi."
+        "Hai scelto un hosting audio apposta per evitare la telecamera? Indovina un po'.",
+        "Stai ancora rimandando il salto al video podcast? Le piattaforme non te lo lasceranno fare a lungo.",
+        "Pensavi bastasse il solo audio per fare un podcast quest'anno? Ripensaci."
       ]
     },
     {
-      "titolo": "Descript aggiunge testo animato generato dall'IA per i video podcast",
-      "fonte": "Remio.ai (release roundup Descript, dicembre 2026)",
-      "affidabilita": "Segnale debole",
-      "voto_in_target": 5,
-      "data_fatto": "2026-12-07",
-      "mercato": "Internazionale",
-      "brief": "Nel release roundup di dicembre 2026, Descript avrebbe introdotto una funzione che trasforma frasi selezionate dello script in testo animato sovraimpresso, utile per le clip social dei video podcast. L'informazione arriva principalmente da un sito aggregatore (remio.ai) e non è stata rintracciata su un changelog ufficiale Descript consultato direttamente, quindi i dettagli su limiti di parole e costo in crediti IA restano da verificare.",
+      "titolo": "Spreaker nei guai con PayPal: pagamenti ai podcaster bloccati e in ritardo",
+      "fonte": "Comunicato ufficiale Spreaker (via Podnews); Podnews (report del 3 dicembre); recensioni Trustpilot",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 7,
+      "data_fatto": "2026-12-05",
+      "mercato": "Italia",
+      "brief": "Spreaker, piattaforma di hosting e monetizzazione podcast nata a Roma, ha confermato che PayPal ha bloccato per errore il suo account, impedendo il trasferimento di fondi fino al 30 novembre; i pagamenti ai creator sono stati effettuati il 5 dicembre, ma alcuni sono falliti per controlli di sicurezza di PayPal. Diverse recensioni indipendenti su Trustpilot segnalano ritardi nei pagamenti, ma non tutte le fonti collegano esplicitamente questi casi al blocco PayPal: il quadro completo arriva solo dal comunicato di Spreaker stesso.",
       "angoli_contenuto": [
-        "Testo animato automatico: quanto tempo fa risparmiare davvero a chi monta clip social dal podcast",
-        "IA sì, ma occhio ai refusi: perché va sempre corretto lo script prima di animarlo",
-        "Quando ha senso investire in un tool come Descript invece di restare su editing manuale"
+        "Cosa fare se la piattaforma che usi per monetizzare il podcast ha un problema di pagamento: avere sempre un piano B",
+        "Perché conviene leggere i termini di servizio su come e quando si viene pagati prima di affidarsi a una piattaforma",
+        "Il caso Spreaker come promemoria per chi in Italia usa un solo servizio per hosting e incassi"
       ],
       "hook_tiktok": [
-        "Passi ore a mettere sottotitoli animati alle clip del tuo podcast per i social? C'è un tool che ora dice di generarli da solo, coi suoi limiti.",
-        "Hai mai pubblicato una clip con un sottotitolo pieno di refusi generato dall'IA? Prima correggi il testo, poi lo animi, non il contrario.",
-        "Pensi che serva un editor video professionista per fare quelle clip animate che vedi ovunque? Ormai basta un software con l'IA, bene o male."
+        "Usi Spreaker per monetizzare il tuo podcast? Vai a controllare il saldo, dai.",
+        "Aspetti ancora un pagamento dalla tua piattaforma di hosting? Non sei l'unico.",
+        "Pensavi che i soldi del tuo podcast fossero al sicuro su PayPal? Mh, forse no."
+      ]
+    },
+    {
+      "titolo": "Festival del Podcasting a Milano: i dati NielsenIQ/Audible sull'ascolto in Italia",
+      "fonte": "ItaliaOggi; 9Colonne; Podnews (comunicato Festival del Podcasting); Sky TG24; Il Sole 24 Ore",
+      "affidabilita": "Secondaria",
+      "voto_in_target": 6,
+      "data_fatto": "2026-10-02",
+      "mercato": "Italia",
+      "brief": "Il Festival del Podcasting, svoltosi a Milano (Cascina Triulza, MIND) il 2-3 ottobre 2026 per il decimo anno, ha presentato dati NielsenIQ per Audible secondo cui gli ascoltatori di podcast in Italia sarebbero 18,5 milioni (+3% sul 2025), con una media di 5 ascolti al mese da 26,9 minuti ciascuno. Le cifre non sono univoche tra le fonti: l'Osservatorio OBE/AGI per lo stesso periodo parla invece di circa 15,5 milioni di ascoltatori. L'edizione ha introdotto anche il primo Premio Audioboost dedicato ai branded podcast.",
+      "angoli_contenuto": [
+        "I numeri reali del podcasting in Italia: un mercato ancora in crescita, utile per chi ha paura di 'partire tardi'",
+        "Cosa dice la durata media di ascolto (27 minuti) sulla lunghezza ideale di un episodio per il pubblico italiano",
+        "Il nuovo Premio Audioboost: un'occasione di collaborazione con i brand per chi fa podcast in Italia"
+      ],
+      "hook_tiktok": [
+        "Pensi che in Italia nessuno ascolti podcast? Ti sbagli di grosso, tieniti forte.",
+        "Hai paura che il tuo pubblico italiano sia troppo piccolo per valerne la pena?",
+        "Ti chiedi quanto deve durare un episodio per non far scappare la gente? C'è un numero."
+      ]
+    },
+    {
+      "titolo": "Maono lancia il PD500W, microfono ibrido per podcaster dopo il Kickstarter",
+      "fonte": "TechPowerUp",
+      "affidabilita": "Segnale debole",
+      "voto_in_target": 5,
+      "data_fatto": "2026-11-09",
+      "mercato": "Internazionale",
+      "brief": "Il produttore Maono ha messo in vendita al dettaglio il PD500W, un microfono dinamico ibrido pensato per podcast, streaming e video, dopo una campagna Kickstarter di 60 giorni conclusa con successo. La notizia è riportata da una sola fonte indipendente, quindi va considerata un segnale debole finché non arrivano recensioni indipendenti più ampie o conferme da altre testate di settore.",
+      "angoli_contenuto": [
+        "Alternative economiche ai soliti microfoni consigliati (Rode, Shure): cosa guardare in un microfono USB/XLR ibrido",
+        "Il crowdfunding come nuovo canale di lancio per hardware audio entry-level, con pro e contro",
+        "Perché prima di comprare un microfono nuovo da una campagna di raccolta fondi conviene aspettare recensioni indipendenti"
+      ],
+      "hook_tiktok": [
+        "Stai per comprare il tuo primo microfono e hai già quindici schede aperte nel browser?",
+        "Cerchi un microfono economico che faccia sia USB che XLR? Occhio a questo.",
+        "Hai finanziato un microfono su Kickstarter e ora ti chiedi se è il momento di tirarlo fuori dalla scatola?"
       ]
     }
   ]

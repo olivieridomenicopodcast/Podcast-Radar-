@@ -1,61 +1,53 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2026-12-31",
   "notizie": [
     {
-      "titolo": "Lucca Comics & Games 2026 chiude con 800.000 visitatori, annunciate le date 2027",
-      "fonte": "SenalNews, TabletopGaming.co.uk, Bleeding Cool",
+      "titolo": "Milan Games Week & Cartoomics 2026 chiude i battenti a Fiera Milano",
+      "fonte": "Sky TG24, TechPrincess, Multiplayer.it, Affaritaliani",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-02",
-      "brief": "La 60ma edizione 'Diamond Edition' di Lucca Comics & Games si è chiusa con circa 800.000 visitatori. Gli organizzatori hanno annunciato che l'edizione 2027 si terrà dal 28 ottobre al 1 novembre.",
-      "rilevanza": "Lucca è il principale punto d'incontro annuale per creator italiani di fumetti, manga, giochi e cultura pop, e le date 2027 orientano già la programmazione dei contenuti dei creator per il prossimo autunno."
+      "data_fatto": "2026-11-29",
+      "brief": "La fiera dedicata a videogiochi e fumetti si è svolta dal 27 al 29 novembre 2026 a Fiera Milano (Rho), occupando quattro padiglioni. Tra gli ospiti il cast della serie live-action di One Piece, il cast di Stranger Things, Samantha Cristoforetti e Matthew Modine, con concerti di Fabio Rovazzi e Baby K. Alcuni stage a tema RPG e cultura pop sono stati condotti da content creator italiani come Il Cigno NerD.",
+      "rilevanza": "È uno degli eventi di riferimento annuali per la community nerd/gaming italiana, punto d'incontro tra publisher, editori e content creator locali."
     },
     {
-      "titolo": "Forbes Italia assegna i Top Creators Awards 2026 a Milano",
+      "titolo": "Annunciata la prima Italian Esports Week (IEW27) a Roma",
+      "fonte": "win.gg, InvenGlobal",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "ITESPA (Italian Esports Association), insieme a World Esports Consortium, Esports World Federation ed Esports Academy Network, ha annunciato la prima edizione della Italian Esports Week, conferenza dal titolo 'Esports, institutions and the local community' in programma il 22 gennaio 2027 a Palazzo Valentini (Roma). L'agenda prevede temi come un quadro regolatorio esports 2027 e il Mediterranean Esports Championship 2027.",
+      "rilevanza": "Segnala un tentativo di istituzionalizzare gli esports italiani con il coinvolgimento di enti pubblici, un tema che riguarda da vicino streamer e team competitivi seguiti dalla community."
+    },
+    {
+      "titolo": "YouTube Recap 2026 disponibile in Italia con nuove funzioni",
+      "fonte": "Blog ufficiale YouTube/Google, Smartworld, Punto Informatico",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-01",
+      "brief": "Dal 1° dicembre 2026 YouTube Recap 2026 è disponibile globalmente, Italia inclusa. La versione di quest'anno introduce un quiz con carte 'gratta e vinci', una timeline che risale fino a sei anni indietro, nuove sezioni su podcast più visti e generi di film preferiti, e una funzione che indica se l'utente è tra i fan più fedeli di un creator.",
+      "rilevanza": "Il Recap è lo strumento con cui ogni anno emergono i creator italiani (gaming, fumetti, nerd) più visti, alimentando discussioni e classifiche nella community nei giorni di fine anno."
+    },
+    {
+      "titolo": "Forbes Italia premia 32 content creator italiani ai Top Creators Awards 2026",
       "fonte": "Forbes Italia",
       "affidabilita": "Primaria",
       "data_fatto": "2026-10-15",
-      "brief": "Forbes Italia ha tenuto a Milano la quarta edizione dei Top Creators Awards, assegnando 32 riconoscimenti a creator italiani con motivazioni editoriali oltre i semplici numeri. Conduzione affidata al caporedattore Daniel Settembre con l'attrice e content creator Giulia Bellu.",
-      "rilevanza": "È uno dei pochi eventi italiani che certifica e mette in luce pubblicamente i creator nerd/gaming italiani più rilevanti dell'anno, alimentando il dibattito su chi conta davvero nella creator economy italiana."
+      "brief": "Il 15 ottobre 2026 si è tenuta a Milano, presso l'hotel Principe di Savoia, la quarta edizione dei Forbes Italia Top Creators Awards, con 32 riconoscimenti assegnati a protagonisti della creator economy italiana, sponsorizzata da Terrazza Martini, Toblerone e Xerjoff. La lista completa dei 32 nomi non è stata reperita da fonti terze indipendenti, solo dall'articolo ufficiale di Forbes Italia.",
+      "rilevanza": "È uno dei pochi riconoscimenti italiani trasversali alla creator economy; anche se non specifico per il settore nerd/gaming, fotografa lo stato del settore in cui operano molti creator di videogiochi e cultura pop."
     },
     {
-      "titolo": "Zerocalcare torna su Netflix con 'Due Spicci', terza serie animata",
-      "fonte": "Netflix (about.netflix.com), Sky TG24, Multiplayer.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-05-27",
-      "brief": "'Due Spicci', la nuova serie animata creata, scritta e diretta da Zerocalcare per Netflix (con Valerio Mastandrea voce dell'Armadillo), è uscita il 27 maggio 2026. È la terza serie del fumettista per la piattaforma, dopo 'Strappare lungo i bordi' e 'Questo mondo non mi renderà cattivo'.",
-      "rilevanza": "Zerocalcare è il content creator/fumettista italiano con la maggiore cassa di risonanza internazionale; ogni sua uscita è un evento catalizzatore per la community fumetti/animazione italiana."
-    },
-    {
-      "titolo": "Kurolily: intervista su AI e community nel gaming italiano",
-      "fonte": "Forbes Italia",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-23",
-      "brief": "Forbes Italia ha intervistato Kurolily (Sara Stefanizzi), prima donna italiana a diventare Twitch Partner, sul tema del 'nuovo rinascimento del gaming' tra intelligenza artificiale e costruzione di community.",
-      "rilevanza": "Tocca un dibattito sentito nella community italiana: il ruolo delle creator donne nel gaming e l'impatto dell'AI sui contenuti e sulle dinamiche di community."
-    },
-    {
-      "titolo": "Gigaciao porta il podcast 'Casa Gigaciao Live' sul palco di Romics",
-      "fonte": "Romics.it (comunicato ufficiale), Tom's Hardware",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-04-11",
-      "brief": "Sio, Dado e Fraffrog, fondatori della casa editrice/studio creativo Gigaciao insieme a Giacomo Bevilacqua, hanno portato dal vivo il loro podcast sul palco di Romics a Roma, con uno show di comicità e improvvisazione.",
-      "rilevanza": "Mostra come alcuni dei principali fumettisti-content creator italiani (ex YouTuber Scottecs e colleghi) abbiano costruito un'impresa editoriale/podcast che fa da ponte tra fumetto, YouTube e eventi live."
-    },
-    {
-      "titolo": "Pow3r resta lo streamer italiano più seguito su Twitch",
-      "fonte": "Streamscharts, TwitchMetrics",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-01",
-      "brief": "Secondo i dati aggregati di Streamscharts e TwitchMetrics relativi al 2026, Pow3r (Giorgio Calandrelli), ex pro player ed ex atleta Adidas, risulta lo streamer in lingua italiana con più follower su Twitch, circa 2 milioni.",
-      "rilevanza": "Conferma la leadership consolidata di Pow3r nella scena streaming italiana, un riferimento per chi segue classifiche e dinamiche di crescita dei canali Twitch italiani."
-    },
-    {
-      "titolo": "FavijTV mantiene un ritmo di pubblicazione intenso a dicembre 2026",
-      "fonte": "VidIQ (aggregatore statistiche YouTube)",
+      "titolo": "Lucca Comics & Games 2026 celebra i 60 anni con ospiti internazionali",
+      "fonte": "Multiplayer.it",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-23",
-      "brief": "Dati dell'aggregatore VidIQ indicano che il canale FavijTV ha pubblicato più video nel mese di dicembre 2026, incluso uno show satirico con oltre 100 minuti di durata datato 23 dicembre. Il dato proviene da una sola fonte non ufficiale e non è confermato da altre testate.",
-      "rilevanza": "FavijTV resta tra i canali gaming/intrattenimento italiani più longevi e seguiti; la continuità di pubblicazione è un segnale (debole) della sua tenuta nel panorama YouTube italiano, ma va verificato direttamente sul canale."
+      "data_fatto": "2026-10-28",
+      "brief": "L'edizione dei 60 anni di Lucca Comics & Games, dal 28 ottobre al 1° novembre 2026 e dedicata al tema 'Legacy', ha visto tra gli ospiti annunciati Go Nagai, Frank Miller, Tillie Walden, Tōru Fujisawa, Yoshinori Kitase (per Final Fantasy VII) e Hideki Kamiya. Il fatto è riportato da una sola fonte reperita in questa ricerca, pur trattandosi di una testata nota.",
+      "rilevanza": "Lucca è il principale appuntamento italiano per fumetti, manga e videogiochi; gli annunci di ospiti influenzano direttamente i contenuti di decine di content creator italiani che coprono l'evento."
+    },
+    {
+      "titolo": "Nerd Show Bologna 2027 annunciato per il 23-24 gennaio",
+      "fonte": "Rostercon.com (unica fonte verificata)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2027-01-23",
+      "brief": "Una scheda evento di Rostercon.com indica le date del 23-24 gennaio 2027 per l'edizione invernale di Nerd Show a BolognaFiere, dedicata a manga, fumetti e graphic novel. Non è stata trovata una seconda fonte indipendente né una conferma sul sito ufficiale che riporti le stesse date per il 2027 (l'edizione 2026 si era invece tenuta il 24-25 gennaio 2026).",
+      "rilevanza": "Nerd Show è un appuntamento fisso per gli appassionati di fumetti e manga del nord Italia, spesso coperto da content creator e doppiatori italiani; la data va però considerata da confermare."
     }
   ]
 }

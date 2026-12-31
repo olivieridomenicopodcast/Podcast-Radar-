@@ -1,61 +1,61 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2026-12-31",
   "notizie": [
     {
-      "titolo": "Ravensburger annuncia Scotland Yard Duel",
-      "fonte": "ICv2, Co-op Board Games",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-22",
-      "tipo": "Annuncio gioco da tavolo",
-      "brief": "Ravensburger reinventa il classico Scotland Yard in una versione per due giocatori, Scotland Yard Duel, in arrivo in retail USA nel 2027 a un prezzo indicativo di 19,99 dollari. Il mese preciso di uscita non è ancora stato comunicato."
-    },
-    {
-      "titolo": "Taipei Game Show 2027: svelata la prima ondata di espositori",
-      "fonte": "ctee.com.tw, n.yam.com, TechBang",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-22",
-      "tipo": "Fiera di settore",
-      "brief": "L'organizzatore taiwanese ha diffuso la prima lista di espositori per il Taipei Game Show 2027 (21-24 gennaio 2027, Nangang Exhibition Center): tra i nomi Nintendo, Capcom, Bandai Namco Taiwan, Ubisoft, Riot Games e Logitech G."
-    },
-    {
-      "titolo": "Nintendo Direct dedicato al film di The Legend of Zelda",
-      "fonte": "Shacknews, Multiplayer.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-22",
-      "tipo": "Annuncio videogioco",
-      "brief": "Nintendo ha trasmesso il 22 dicembre un Direct interamente dedicato al film live-action di The Legend of Zelda, in uscita nelle sale il 30 aprile 2027. L'evento, breve, è stato distribuito sui canali video ufficiali Nintendo."
-    },
-    {
-      "titolo": "Metroid Ravenous avrà un Direct dedicato il 7 gennaio 2027",
-      "fonte": "InvenGlobal, KeenGamer, GGRecon, NintendoWire",
-      "affidabilita": "Secondaria",
+      "titolo": "Nintendo annuncia un Direct dedicato a Metroid Ravenous per il 7 gennaio 2027",
+      "fonte": "Nintendo of America (annuncio ufficiale); Video Games Chronicle, Dexerto, Siliconera, GamesBeat, Nintendo Everything",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-15",
       "tipo": "Annuncio videogioco",
-      "brief": "Nintendo ha annunciato un Direct di circa 15 minuti interamente dedicato a Metroid Ravenous (Switch 2), in programma per il 7 gennaio 2027. Il gioco, rivelato a settembre 2026, è atteso al lancio il 28 gennaio 2027."
+      "brief": "Nintendo ha confermato un Nintendo Direct interamente dedicato a Metroid Ravenous, in programma il 7 gennaio 2027 (circa 15 minuti di durata). Il gioco, sviluppato da MercurySteam (già autore di Metroid Dread) ed esclusiva Switch 2, è atteso in uscita il 28 gennaio 2027."
     },
     {
-      "titolo": "Assassin's Creed: Animus arriva in negozio",
-      "fonte": "Mantic Games (comunicato ufficiale), ICv2",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-11",
-      "tipo": "Annuncio gioco da tavolo",
-      "brief": "Mantic Games, in collaborazione con Ubisoft, ha portato in retail l'11 dicembre 2026 il gioco da tavolo Assassin's Creed: Animus, già finanziato su Kickstarter e spedito ai backer nei mesi precedenti."
-    },
-    {
-      "titolo": "Lucca Comics & Games: confermate le date dell'edizione 2027",
-      "fonte": "SenalNews, Tabletop Gaming",
+      "titolo": "Il regista di Devil May Cry e Dragon's Dogma conferma i progressi del nuovo gioco di LightSpeed Japan Studio",
+      "fonte": "Famitsu (sondaggio di fine anno); GamesRadar, Video Games Chronicle, Multiplayer.it, Everyeye.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-02",
-      "tipo": "Fiera di settore",
-      "brief": "Alla chiusura della 60esima edizione 'Diamond' (che ha registrato circa 800.000 visitatori), gli organizzatori hanno annunciato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1 novembre 2027, stesse date di calendario della passata edizione."
+      "data_fatto": "2026-12-25",
+      "tipo": "Annuncio videogioco (anticipazione)",
+      "brief": "Nel sondaggio di fine anno di Famitsu rivolto a 182 sviluppatori, Hideaki Itsuno ha dichiarato che il nuovo gioco d'azione AAA del suo LightSpeed Japan Studio (fondato dopo l'addio a Capcom) procede bene e che spera di annunciarlo ufficialmente nel corso del 2027. Nessun titolo o data di uscita sono stati resi noti."
     },
     {
-      "titolo": "KessCo porta in retail il gioco da tavolo di Frieren",
-      "fonte": "ICv2",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-01",
-      "tipo": "Annuncio gioco da tavolo",
-      "brief": "KessCo, su licenza Crunchyroll, distribuirà in retail Frieren: Replica Ruins, gioco da tavolo per 2-4 giocatori ispirato all'arco narrativo dell'esame di maga di prima classe. La notizia arriva da una sola fonte di settore (ICv2) e il giorno esatto di dicembre non è confermato."
+      "titolo": "Spike Chunsoft minaccia azioni legali dopo la fuga di materiale di Danganronpa 2x2",
+      "fonte": "Dichiarazione ufficiale Spike Chunsoft (via X); Kotaku, PC Gamer, Inven Global",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-26",
+      "tipo": "Notizia industria videogiochi",
+      "brief": "L'editore ha dichiarato che perseguirà con notifiche DMCA la diffusione di filmati di gameplay non autorizzati di Danganronpa 2x2, trapelati circa tre settimane prima dell'uscita (prevista per il 13 gennaio 2027), e che nei casi più gravi chiederà per vie legali l'identificazione di chi ha caricato i contenuti. Non è ancora chiaro come il materiale sia uscito."
+    },
+    {
+      "titolo": "Taipei Game Show 2027 svela la prima lineup: tornano Nintendo, Capcom e Ubisoft",
+      "fonte": "Organizzatori Taipei Game Show / Taipei Computer Association; CTEE, China Times, Mirror Media, NOWnews",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-22",
+      "tipo": "Fiera di settore",
+      "brief": "Gli organizzatori hanno reso pubblica la prima ondata di espositori del Taipei Game Show 2027, in programma dal 21 al 24 gennaio 2027 al Taipei Nangang Exhibition Center. Confermata la presenza di Nintendo, Capcom, Bandai Namco Taiwan e del ritorno di Ubisoft, oltre a un'area indie di dimensioni record."
+    },
+    {
+      "titolo": "Chaosium cancella il gioco da tavolo su Cthulhu dopo la condanna del designer, rimborso totale ai backer",
+      "fonte": "Comunicato ufficiale Chaosium; ICv2, Wargamer, EN World",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-09",
+      "tipo": "Annuncio gioco da tavolo (cancellazione)",
+      "brief": "Chaosium ha annullato definitivamente la campagna di crowdfunding di 'Call of Cthulhu: Old Ones Origins', che aveva raccolto quasi 770.000 dollari da 2.979 sostenitori su Gamefound, dopo che il designer principale, Samuel William Bailey, è stato condannato per abusi sessuali su minori. L'editore ha promesso il rimborso del 100% delle quote versate e, in caso di eventuale rilancio del progetto, l'esclusione totale del designer condannato."
+    },
+    {
+      "titolo": "La FTC invia un terzo round di rimborsi Fortnite per oltre 48 milioni di dollari",
+      "fonte": "Federal Trade Commission (comunicazione ufficiale); PC Gamer, ghacks, TweakTown",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-25",
+      "tipo": "Notizia industria videogiochi",
+      "brief": "La FTC statunitense ha distribuito un terzo round di rimborsi legati alla causa contro Epic Games per pratiche di fatturazione scorrette su Fortnite: 669.977 pagamenti per un totale di oltre 48 milioni di dollari, destinati esclusivamente a giocatori negli Stati Uniti. Con questo round il totale rimborsato sale a oltre 231 milioni di dollari sui 245 milioni concordati da Epic."
+    },
+    {
+      "titolo": "Milan Games Week & Cartoomics: annunciate le date dell'edizione 2027",
+      "fonte": "Il Sole 24 Ore; listing fieristici (Canton Fair)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-29",
+      "tipo": "Fiera di settore",
+      "brief": "Al termine dell'edizione 2026 (27-29 novembre, oltre 130.000 visitatori a Fiera Milano), gli organizzatori hanno confermato che la prossima edizione di Milan Games Week & Cartoomics si terrà dal 26 al 28 novembre 2027, sempre presso Fiera Milano (Rho)."
     }
   ]
 }

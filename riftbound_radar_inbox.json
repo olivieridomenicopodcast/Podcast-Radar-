@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2026-12-31",
   "notizie": [
     {
-      "titolo": "Rivelato il sesto set Riftbound: Legacy",
-      "fonte": "Account X ufficiale @playriftbound; riftbound.zone; riftseeker.lol; riftwatch.gg; riftbound.gg",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "rilevanza": "Durante il Convergence Fest di Las Vegas, Riot ha mostrato le prime 9 carte del sesto set 'Legacy' (uscita confermata per il 29 gennaio 2027, Pre-Rift dal 22 al 28 gennaio). Tra le novità: i Leggendari Singed e Lux, una nuova struttura dei booster (6 comuni invece di 7, con uno slot dedicato a Leggendario/Campo di Battaglia) e almeno 8 Leggendari su 12 già annunciati (Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere, Vladimir). Fonti secondarie concordano sui dettagli principali ma divergono sulle date esatte del Convergence Fest (11-13 o 13-15 dicembre)."
+      "titolo": "Meta report di fine dicembre: Sett, Rek'Sai e Fiora dominano le rating dei tier list ma non vincono i tornei",
+      "fonte": "Riftbound.gg (Riftbound Meta Report - Top Decks for Radiance, 28 dicembre 2026)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-28",
+      "rilevanza": "Il sito di settore Riftbound.gg riporta che Sett, Rek'Sai e Fiora figurano tra le leggende con il rating più alto nei tier list dell'espansione Radiance, ma nessuna delle tre ha effettivamente vinto i tornei recenti, segno di uno scarto tra 'potenziale teorico' e risultati reali. Rilevante per chi costruisce mazzi competitivi perché suggerisce cautela nel fidarsi ciecamente dei tier list. Fonte singola non ufficiale (fan site), quindi da trattare come segnale di settore e non come dato ufficiale Riot."
     },
     {
-      "titolo": "L'ondata di ban del 23 novembre continua a pesare sul meta di dicembre",
-      "fonte": "Comunicato ufficiale Riot (riftbound.leagueoflegends.com/playriftbound.com, annuncio del 13 novembre); nacionale.com; senseos.gg; riftwatch.gg",
+      "titolo": "Riot pubblica il primo wave di ban combinato Standard/2v2 per l'espansione Radiance",
+      "fonte": "Comunicato ufficiale Riot (playriftbound.com); confermato da ICv2 e CardGamer",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "rilevanza": "Riot ha bandito in Standard e 2v2 carte come Riven, Broken Blade, Zhonya's Hourglass, Nocturne, Rhasa the Sunderer e i campi di battaglia Emperor's Dais e Star Spring; Riven (unica carta di Radiance colpita) compariva nel 43% dei mazzi al Campionato Regionale Europeo secondo SenseOS. I tornei di fine dicembre (es. Showdown Mexico City) si giocano ancora su questa ban list, rendendola il riferimento competitivo attuale per chi costruisce mazzi."
+      "rilevanza": "Riot ha bandito 8 carte e 2 campi di battaglia (tra cui Riven, Broken Blade e Zhonya's Hourglass) dal formato Standard e 2v2 Constructed, con effetto dal 23 novembre 2026, e ha annunciato il passaggio da una lista di ban globale a liste separate per circuito competitivo. Resta l'aggiornamento di balance attualmente in vigore per chi gioca competitivo, pur precedendo di oltre un mese la finestra delle 48 ore."
     },
     {
-      "titolo": "Risultati Showdown Series di Mexico City: vittoria con Nasus",
-      "fonte": "riftwatch.gg; riftdecks.com; account X @riftdecks",
+      "titolo": "Iniziata la spoiler season di Riftbound: Legacy (Set 6), in uscita il 29 gennaio 2027",
+      "fonte": "Riftbound.gg, Shonen TCG, CardGamer (concordi)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-20",
-      "rilevanza": "Il torneo Showdown di Mexico City (19-20 dicembre, circa 518-519 giocatori) è stato vinto dal giocatore messicano 'Mudkip' con un mazzo Nasus, Curator of the Sands, in finale contro un avversario panamense su Irelia. I Top 8 mostravano sette Leggendari diversi, segno di un meta post-ban abbastanza variegato. Le fonti concordano sul vincitore e sul mazzo ma divergono su dettagli minori (numero esatto di giocatori e record del finalista)."
+      "data_fatto": "2026-12-13",
+      "rilevanza": "Durante il Convergence Fest sono state rivelate le prime carte di Legacy, il sesto set e il primo pensato per il draft: tra le leggende confermate Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere e Vladimir. Rilevante per i collezionisti perché Legacy introduce anche una modifica strutturale (uno slot Common sostituito da uno slot dedicato a Leggenda/Campo di battaglia). Più fonti indipendenti concordano sui dettagli principali, ma la data di uscita e il conteggio esatto delle carte rivelate possono variare leggermente tra siti."
     },
     {
-      "titolo": "Gift of the Rift Bundle: il prodotto per il primo anniversario",
-      "fonte": "riftbound.zone; starcitygames.com; riftboundguide.com; tcgrumors.com; nerdsnack.com",
+      "titolo": "Il Campionato Regionale Nord Americano si tiene a Las Vegas durante il Convergence Fest",
+      "fonte": "ICv2, Mobalytics (concordi); dettagli meta da everythingedinburgh.com",
       "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-13",
+      "rilevanza": "Quasi 400 giocatori hanno partecipato al Campionato Regionale NA nel weekend dell'11-13 dicembre 2026, con Nasus riportato come mazzo più giocato (circa 13% del campo) senza un deck chiaramente dominante. Rilevante per il meta competitivo perché mostra un formato Radiance ancora aperto, senza un archetipo tiranno. Le fonti concordano sui numeri generali ma alcuni dettagli minori sul breakdown dei mazzi variano tra i siti."
+    },
+    {
+      "titolo": "Riot annuncia in anticipo le prime date dei tornei Premier Play 2027",
+      "fonte": "Comunicato ufficiale Riot (playriftbound.com, 'Riftbound Premier Play: Early 2027 Events'); confermato da StarCityGames",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-23",
+      "rilevanza": "Riot ha reso note alcune date di tornei Premier Play dell'inizio 2027 legati al lancio di Legacy, tra cui i Regional di Filadelfia (12-14 febbraio) e Madrid (5-7 febbraio) e un Continental a Dallas, anticipando che l'overview completo del programma non è ancora pronto. Rilevante per i giocatori competitivi che devono pianificare la stagione 2027; la data esatta dell'annuncio è incerta nelle fonti secondarie consultate, quindi va considerata indicativa."
+    },
+    {
+      "titolo": "Lanciato il 'Gift of the Rift Bundle', il primo box celebrativo del primo anno di Riftbound",
+      "fonte": "Pagina prodotto ufficiale Riftbound.gg/riftbound.leagueoflegends.com",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "rilevanza": "Per il primo anniversario del gioco, un box da circa 110 dollari con 16 booster distribuiti tra i cinque set usciti nel 2026 (Origins, Spiritforged, Unleashed, Vendetta, Radiance), una promo alt-art di Akali, 36 rune foil e una scatola di storage da 2000 carte è arrivato in retail. Interessante per i collezionisti come prodotto celebrativo a larga distribuzione, ma non è stato trovato un comunicato ufficiale Riot che lo confermi direttamente: i dettagli vengono da rivenditori e siti di settore, con alcune discrepanze sul prezzo europeo."
+      "rilevanza": "Il bundle, con MSRP di 110 USD, raccoglie booster dei cinque set 2026 (Origins, Spiritforged, Unleashed, Vendetta, Radiance) più una carta promo esclusiva di Akali in alternate art. Rilevante per i collezionisti come prodotto celebrativo di fine anno, anche se precede la finestra delle 48 ore."
     },
     {
-      "titolo": "Meta report del 28 dicembre: Sett, Rek'Sai e Fiora in cima al tier list ma senza vittorie",
-      "fonte": "riftbound.gg",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-28",
-      "rilevanza": "Secondo l'ultimo meta report di riftbound.gg, tre dei quattro Leggendari più valutati nel tier list post-ban (tra cui Sett, Rek'Sai e Fiora) non hanno vinto nessun torneo importante nel periodo considerato, un'apparente discrepanza tra 'potenza percepita' e risultati concreti che alimenta discussioni nella community sul reale stato del meta. Si tratta però di una singola fonte non ufficiale, quindi va presa come indicazione di tendenza più che come dato consolidato."
-    },
-    {
-      "titolo": "Aprono le vendite per lo Showdown di Malmö e annunciato un torneo Legacy a Cracovia",
-      "fonte": "riftbound.news",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-30",
-      "rilevanza": "Secondo riftbound.news, oggi (30 dicembre) sono aperte le vendite dei biglietti per un secondo Showdown a Malmö, mentre è stato calendarizzato un torneo Legacy a Cracovia per il 20 febbraio 2027. Utile per chi pianifica la partecipazione a eventi competitivi europei, ma essendo riportato da una sola fonte non ufficiale andrebbe verificato sul sito eventi di Riot/PlayRiftbound prima di acquistare biglietti."
-    },
-    {
-      "titolo": "Community in discussione sui simulatori non ufficiali di Riftbound",
-      "fonte": "riftbound.news",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-29",
-      "rilevanza": "Durante le feste sarebbero comparsi diversi simulatori digitali non ufficiali di Riftbound, scatenando discussioni nella community su se e quando Riot potrebbe intervenire per farli chiudere (questione di proprietà intellettuale, non confermata da Riot). È un'opinione/dibattito di community, non un fatto annunciato da Riot, e andrebbe trattato come tale finché non arriva una presa di posizione ufficiale."
+      "titolo": "Legacy sarà il primo set Riftbound orientato al draft, con una nuova struttura degli slot carta",
+      "fonte": "Riftbound.gg (roadmap 2027), The Outer Haven, StarCityGames (concordi su schema generale)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-13",
+      "rilevanza": "A partire da Legacy, uno slot Common verrà sostituito da uno slot dedicato a una Leggenda o a un Campo di battaglia, e Riot lo presenta come primo set pensato esplicitamente per il draft. Rilevante per chi costruisce collezioni e per i giocatori di limited, perché cambia le probabilità di apertura dei booster; i dettagli esatti del meccanismo non sono ancora confermati in modo identico in tutte le fonti, quindi andranno verificati alla release ufficiale del 29 gennaio 2027."
     }
   ]
 }

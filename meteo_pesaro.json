@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2026-12-31",
   "citta": "Pesaro",
-  "fonte": "WebSearch incrociato su più aggregatori (sicilianews24.it del 30/12/2026, corriereadriatico.it del 29/12/2026, meteo.it, meteoitalia24.com, ilmeteo.net, 3bmeteo.com, allertameteo.regione.marche.it); l'accesso diretto a questi siti via WebFetch è risultato bloccato nell'ambiente. Le fonti divergono sui valori numerici (scarti anche di 5-7°C tra una fonte e l'altra per lo stesso giorno); i valori riportati sono una stima di tendenza basata sulla fonte più recente e più citata (sicilianews24/Aeronautica Militare per il 30/12, corriereadriatico per il 31/12 e tendenza nazionale per l'1/1). Nessun bollettino di allerta colorato specifico è stato reperito per queste date: solo indicazioni generiche di rinforzo del vento. Grado di certezza: medio-basso per le temperature, medio per la tendenza (peggioramento con piogge deboli sparse e vento in rinforzo da sud-ovest tra la sera del 30/12 e il 31/12, variabilità residua l'1/1).",
+  "fonte": "Dati aggregati da 3BMeteo, iLMeteo.it, Meteo.it, MeteoPlanet, Aeronautica Militare (meteoam.it), Ilmeteo24ore, InfoOggi e articoli di cronaca meteo marchigiana (Corriere Adriatico, CentroPagina, Meteogiornale) relativi al Capodanno 2026/2027. Le fonti divergono sensibilmente sui valori numerici (es. 1 gennaio: minime indicate tra 3°C e 10°C, massime tra 8°C e 15°C a seconda del sito); è stata presa una stima di tendenza mediando le fonti più recenti e più citate. Buon accordo invece su condizioni generali: 31/12 mite e ventoso con deboli piogge sparse e allerta vento; 1/1 miglioramento con vento ancora sostenuto; 2/1 tempo instabile con nuova perturbazione in arrivo. Accesso diretto ai siti meteo non disponibile in questa sessione cloud (restrizioni DNS), dati ricavati dai riassunti di ricerca.",
   "previsioni": [
     {
-      "data": "2026-12-30",
-      "temp_min_c": 3,
-      "temp_max_c": 9,
-      "condizioni": "Cielo da poco nuvoloso a nuvoloso, tendenza a peggioramento con possibili piogge deboli sparse in serata",
-      "vento": "Debole/moderato, in rinforzo dalla sera da sud-sud/est lungo la costa, raffiche più forti sui rilievi",
-      "allerta": "Nessuna allerta attiva trovata"
-    },
-    {
       "data": "2026-12-31",
-      "temp_min_c": 9,
+      "temp_min_c": 10,
       "temp_max_c": 15,
-      "condizioni": "Deboli piogge sparse, foschia possibile, clima insolitamente mite per il periodo",
-      "vento": "Rinforzo dei venti da sud-ovest, più intenso sui settori montani; mare mosso/molto mosso sulla costa",
-      "allerta": "Nessuna allerta attiva trovata"
+      "condizioni": "Variabile e mite, con foschia al mattino e deboli piogge sparse possibili in serata",
+      "vento": "Sud-occidentale (libeccio/garbino) in rinforzo, raffiche di burrasca forte (76-87 km/h) su alta collina e fino a tempesta (circa 100-102 km/h) sui crinali appenninici interni",
+      "allerta": "Allerta gialla vento emessa dalla Protezione Civile Regione Marche per il 31/12 sulle zone interne e montane, con rischio caduta rami/alberi e possibili disagi alla viabilità"
     },
     {
       "data": "2027-01-01",
+      "temp_min_c": 6,
+      "temp_max_c": 12,
+      "condizioni": "Miglioramento con schiarite e sole prevalente, cielo in prevalenza sereno/poco nuvoloso",
+      "vento": "Sud-occidentale ancora moderato/forte nelle prime ore, in attenuazione nel corso della giornata",
+      "allerta": "Possibile coda dell'allerta vento nelle prime ore della notte/mattina; nessuna nuova allerta significativa segnalata per il resto della giornata"
+    },
+    {
+      "data": "2027-01-02",
       "temp_min_c": 8,
       "temp_max_c": 13,
-      "condizioni": "Variabile con possibili rovesci o piogge sparse, peggioramento atteso in serata su centro-nord con tendenza a graduale calo termico nei giorni successivi",
-      "vento": "Moderato, variabile con possibili rinforzi da sud-ovest",
-      "allerta": "Nessuna allerta attiva trovata"
+      "condizioni": "Da nuvoloso a coperto, con pioggia debole possibile e schiarite alternate; transito di una nuova perturbazione in giornata",
+      "vento": "Moderato da ovest-nordovest, in rinforzo nelle ore serali con raffiche fino a 30-33 km/h",
+      "allerta": "Nessuna allerta attiva trovata al momento della ricerca; si consiglia di monitorare gli aggiornamenti per la nuova perturbazione in arrivo"
     }
   ]
 }
