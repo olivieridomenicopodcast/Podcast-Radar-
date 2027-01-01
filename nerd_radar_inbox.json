@@ -1,61 +1,61 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-01",
   "notizie": [
     {
-      "titolo": "Ravensburger annuncia Scotland Yard Duel",
-      "fonte": "ICv2, Co-op Board Games",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-22",
-      "tipo": "Annuncio gioco da tavolo",
-      "brief": "Ravensburger reinventa il classico Scotland Yard in una versione per due giocatori, Scotland Yard Duel, in arrivo in retail USA nel 2027 a un prezzo indicativo di 19,99 dollari. Il mese preciso di uscita non è ancora stato comunicato."
+      "titolo": "The Game Awards 2026: ondata di annunci (BioShock Memento Mori, Armored Core, Monster Hunter Wilds: Ascendance)",
+      "fonte": "gameinformer.com; dexerto.com; keengamer.com; techprincess.it",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-10",
+      "tipo": "Annuncio videogioco",
+      "brief": "Durante la cerimonia The Game Awards 2026, 2K ha svelato BioShock Memento Mori (primo nuovo capitolo dal 2013, data di uscita non comunicata), FromSoftware/Bandai Namco hanno rivelato Armored Core: Prisoner's Vigil e Capcom ha annunciato l'espansione Monster Hunter Wilds: Ascendance per il 2027 con una open beta dal 10 al 14 dicembre. Sono stati oltre 60 i reveal totali della serata, fatto riportato concordemente da più testate di settore."
     },
     {
-      "titolo": "Taipei Game Show 2027: svelata la prima ondata di espositori",
-      "fonte": "ctee.com.tw, n.yam.com, TechBang",
-      "affidabilita": "Secondaria",
+      "titolo": "Taipei Game Show 2027: svelata la prima lineup di espositori",
+      "fonte": "invenglobal.com; ctee.com.tw; gamespress.com",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-22",
       "tipo": "Fiera di settore",
-      "brief": "L'organizzatore taiwanese ha diffuso la prima lista di espositori per il Taipei Game Show 2027 (21-24 gennaio 2027, Nangang Exhibition Center): tra i nomi Nintendo, Capcom, Bandai Namco Taiwan, Ubisoft, Riot Games e Logitech G."
+      "brief": "Gli organizzatori (Taipei Computer Association) hanno reso nota la prima lista di espositori e titoli per Taipei Game Show 2027, in programma dal 21 al 24 gennaio 2027 alla Nangang Exhibition Center, con 227 aziende da 27 regioni. La zona B2B si terrà il 21-22 gennaio, mentre l'Asia Pacific Game Summit affiancherà l'evento nelle stesse giornate."
     },
     {
-      "titolo": "Nintendo Direct dedicato al film di The Legend of Zelda",
-      "fonte": "Shacknews, Multiplayer.it",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-22",
-      "tipo": "Annuncio videogioco",
-      "brief": "Nintendo ha trasmesso il 22 dicembre un Direct interamente dedicato al film live-action di The Legend of Zelda, in uscita nelle sale il 30 aprile 2027. L'evento, breve, è stato distribuito sui canali video ufficiali Nintendo."
-    },
-    {
-      "titolo": "Metroid Ravenous avrà un Direct dedicato il 7 gennaio 2027",
-      "fonte": "InvenGlobal, KeenGamer, GGRecon, NintendoWire",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-15",
-      "tipo": "Annuncio videogioco",
-      "brief": "Nintendo ha annunciato un Direct di circa 15 minuti interamente dedicato a Metroid Ravenous (Switch 2), in programma per il 7 gennaio 2027. Il gioco, rivelato a settembre 2026, è atteso al lancio il 28 gennaio 2027."
-    },
-    {
-      "titolo": "Assassin's Creed: Animus arriva in negozio",
-      "fonte": "Mantic Games (comunicato ufficiale), ICv2",
+      "titolo": "Lucca Comics & Games annuncia le date dell'edizione 2027",
+      "fonte": "senalnews.com; gamespress.com",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-11",
-      "tipo": "Annuncio gioco da tavolo",
-      "brief": "Mantic Games, in collaborazione con Ubisoft, ha portato in retail l'11 dicembre 2026 il gioco da tavolo Assassin's Creed: Animus, già finanziato su Kickstarter e spedito ai backer nei mesi precedenti."
-    },
-    {
-      "titolo": "Lucca Comics & Games: confermate le date dell'edizione 2027",
-      "fonte": "SenalNews, Tabletop Gaming",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-11-02",
       "tipo": "Fiera di settore",
-      "brief": "Alla chiusura della 60esima edizione 'Diamond' (che ha registrato circa 800.000 visitatori), gli organizzatori hanno annunciato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1 novembre 2027, stesse date di calendario della passata edizione."
+      "brief": "Alla chiusura della 60esima edizione 'Diamond Edition' (800.000 visitatori), gli organizzatori hanno confermato che Lucca Comics & Games 2027 si terrà dal 28 ottobre al 1° novembre 2027. Nella stessa occasione è stato firmato un accordo tra Ministero della Cultura, Regione Toscana e Comune di Lucca per la futura Fondazione del Museo Internazionale del Fumetto, da realizzare nell'ex Manifattura Tabacchi."
     },
     {
-      "titolo": "KessCo porta in retail il gioco da tavolo di Frieren",
-      "fonte": "ICv2",
+      "titolo": "SPIEL Essen 2027: confermate le date della fiera tedesca dei giochi da tavolo",
+      "fonte": "cantonfair.net; showsbee.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-24",
+      "tipo": "Fiera di settore",
+      "brief": "Diverse fonti di settore indicano SPIEL Essen 2027, la principale fiera internazionale del gioco da tavolo organizzata da Friedhelm Merz Verlag, in programma dal 21 al 24 ottobre 2027 a Messe Essen. Una fonte più datata riportava ancora le date come 'da definire', quindi la certezza non è totale finché l'organizzatore non pubblica conferma ufficiale aggiornata."
+    },
+    {
+      "titolo": "gamescom 2027: annunciate le date dell'edizione di Colonia",
+      "fonte": "trade.gov; games.gg; gamesmarket.global",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-08-23",
+      "tipo": "Fiera di settore",
+      "brief": "Durante gamescom 2026 è stato comunicato che l'edizione 2027 si terrà dal 23 al 29 agosto a Colonia. Una fonte aggiunge che lo show di apertura con i reveal di giochi, gamescom Opening Night Live, si sposterà alla Lanxess Arena il 24 agosto 2027; il dettaglio sulla nuova sede non è confermato da tutte le fonti consultate."
+    },
+    {
+      "titolo": "Assassin's Creed: Animus, il gioco da tavolo di Mantic Games arriva in negozio",
+      "fonte": "icv2.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-11",
+      "tipo": "Annuncio gioco da tavolo",
+      "brief": "Mantic Games ha portato al lancio retail il gioco da tavolo con licenza ufficiale Assassin's Creed - Animus l'11 dicembre 2026, secondo la testata di settore ICv2 (specializzata in news su fumetti, giochi e collezionismo)."
+    },
+    {
+      "titolo": "Frieren: Replica Ruins, nuovo gioco da tavolo su licenza Crunchyroll in arrivo da KessCo",
+      "fonte": "icv2.com",
       "affidabilita": "Segnale debole",
       "data_fatto": "2026-12-01",
       "tipo": "Annuncio gioco da tavolo",
-      "brief": "KessCo, su licenza Crunchyroll, distribuirà in retail Frieren: Replica Ruins, gioco da tavolo per 2-4 giocatori ispirato all'arco narrativo dell'esame di maga di prima classe. La notizia arriva da una sola fonte di settore (ICv2) e il giorno esatto di dicembre non è confermato."
+      "brief": "La testata ICv2 riporta che KessCo sta per distribuire in retail il gioco da tavolo 'Frieren: Replica Ruins', basato sulla licenza Crunchyroll dell'anime Frieren. La notizia proviene da una sola fonte di settore e la data esatta di lancio resta vaga ('soon'), quindi va considerata un segnale debole in attesa di conferme ufficiali."
     }
   ]
 }

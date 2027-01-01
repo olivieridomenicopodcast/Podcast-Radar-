@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-01",
   "notizie": [
     {
-      "titolo": "Rivelato il sesto set Riftbound: Legacy",
-      "fonte": "Account X ufficiale @playriftbound; riftbound.zone; riftseeker.lol; riftwatch.gg; riftbound.gg",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-13",
-      "rilevanza": "Durante il Convergence Fest di Las Vegas, Riot ha mostrato le prime 9 carte del sesto set 'Legacy' (uscita confermata per il 29 gennaio 2027, Pre-Rift dal 22 al 28 gennaio). Tra le novità: i Leggendari Singed e Lux, una nuova struttura dei booster (6 comuni invece di 7, con uno slot dedicato a Leggendario/Campo di Battaglia) e almeno 8 Leggendari su 12 già annunciati (Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere, Vladimir). Fonti secondarie concordano sui dettagli principali ma divergono sulle date esatte del Convergence Fest (11-13 o 13-15 dicembre)."
-    },
-    {
-      "titolo": "L'ondata di ban del 23 novembre continua a pesare sul meta di dicembre",
-      "fonte": "Comunicato ufficiale Riot (riftbound.leagueoflegends.com/playriftbound.com, annuncio del 13 novembre); nacionale.com; senseos.gg; riftwatch.gg",
+      "titolo": "Nuovo ban list per Standard e 2v2 (set Radiance)",
+      "fonte": "playriftbound.com; riftbound.gg",
       "affidabilita": "Primaria",
       "data_fatto": "2026-11-23",
-      "rilevanza": "Riot ha bandito in Standard e 2v2 carte come Riven, Broken Blade, Zhonya's Hourglass, Nocturne, Rhasa the Sunderer e i campi di battaglia Emperor's Dais e Star Spring; Riven (unica carta di Radiance colpita) compariva nel 43% dei mazzi al Campionato Regionale Europeo secondo SenseOS. I tornei di fine dicembre (es. Showdown Mexico City) si giocano ancora su questa ban list, rendendola il riferimento competitivo attuale per chi costruisce mazzi."
+      "rilevanza": "Riot ha aggiunto altre carte (tra cui Riven - Broken Blade, Zhonya's Hourglass, Nocturne - Horrifying, Rhasa the Sunderer) e due battlefield alle liste di bannate per Standard Constructed e 2v2, portando il totale a 22 carte bandite in Standard. È il terzo aggiornamento del ban list dopo quelli di marzo e luglio 2026, segno che Riot interviene con regolarità sul power level di Radiance. Fatto confermato dalla pagina ufficiale annunci; l'elenco completo delle carte coinvolte varia leggermente tra fonti terze, quindi va verificato sul Rules Hub ufficiale."
     },
     {
-      "titolo": "Risultati Showdown Series di Mexico City: vittoria con Nasus",
-      "fonte": "riftwatch.gg; riftdecks.com; account X @riftdecks",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-20",
-      "rilevanza": "Il torneo Showdown di Mexico City (19-20 dicembre, circa 518-519 giocatori) è stato vinto dal giocatore messicano 'Mudkip' con un mazzo Nasus, Curator of the Sands, in finale contro un avversario panamense su Irelia. I Top 8 mostravano sette Leggendari diversi, segno di un meta post-ban abbastanza variegato. Le fonti concordano sul vincitore e sul mazzo ma divergono su dettagli minori (numero esatto di giocatori e record del finalista)."
-    },
-    {
-      "titolo": "Gift of the Rift Bundle: il prodotto per il primo anniversario",
-      "fonte": "riftbound.zone; starcitygames.com; riftboundguide.com; tcgrumors.com; nerdsnack.com",
-      "affidabilita": "Secondaria",
+      "titolo": "Lancio del Gift of the Rift Bundle, prodotto per il primo anniversario",
+      "fonte": "playriftbound.com; riftboundguide.com; Polkastarter",
+      "affidabilita": "Primaria",
       "data_fatto": "2026-12-04",
-      "rilevanza": "Per il primo anniversario del gioco, un box da circa 110 dollari con 16 booster distribuiti tra i cinque set usciti nel 2026 (Origins, Spiritforged, Unleashed, Vendetta, Radiance), una promo alt-art di Akali, 36 rune foil e una scatola di storage da 2000 carte è arrivato in retail. Interessante per i collezionisti come prodotto celebrativo a larga distribuzione, ma non è stato trovato un comunicato ufficiale Riot che lo confermi direttamente: i dettagli vengono da rivenditori e siti di settore, con alcune discrepanze sul prezzo europeo."
+      "rilevanza": "Riot ha messo in vendita al prezzo consigliato di 109$ un bundle celebrativo con 16 booster dai primi cinque set (Origins, Spiritforged, Unleashed, Vendetta, Radiance), 36 rune foil, una scatola da 2000 carte e una promo esclusiva alt-art di Akali (in Cina sostituita da una promo di Kennen). È rilevante per i collezionisti per il valore della promo esclusiva, ma fonti terze riportano prezzi retail discordanti (da 109$ a oltre 280$ su TCGplayer), quindi il prezzo va verificato caso per caso."
     },
     {
-      "titolo": "Meta report del 28 dicembre: Sett, Rek'Sai e Fiora in cima al tier list ma senza vittorie",
-      "fonte": "riftbound.gg",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-28",
-      "rilevanza": "Secondo l'ultimo meta report di riftbound.gg, tre dei quattro Leggendari più valutati nel tier list post-ban (tra cui Sett, Rek'Sai e Fiora) non hanno vinto nessun torneo importante nel periodo considerato, un'apparente discrepanza tra 'potenza percepita' e risultati concreti che alimenta discussioni nella community sul reale stato del meta. Si tratta però di una singola fonte non ufficiale, quindi va presa come indicazione di tendenza più che come dato consolidato."
+      "titolo": "ASC A Turtle vince il North American Regional Championship a Convergence Fest (Las Vegas)",
+      "fonte": "riftbound.gg; Polkastarter (basato su recap Riot)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-13",
+      "rilevanza": "Nella finale del Regional NA disputato durante Convergence Fest, il giocatore 'ASC A Turtle' ha battuto 'Collin K' di 100 Thieves 2-1 con un mazzo Kennen, Heart of the Tempest (Chaos). L'evento ha qualificato 8 giocatori al World Showcase di Shanghai, aggiungendosi agli 8 già qualificati a Stoccarda. È un fatto (risultato di torneo) rilevante per capire quali archetipi restano competitivi dopo i ban di novembre; il recap ufficiale completo di Riot non è stato reperibile direttamente, solo fonti che lo ricitano."
     },
     {
-      "titolo": "Aprono le vendite per lo Showdown di Malmö e annunciato un torneo Legacy a Cracovia",
-      "fonte": "riftbound.news",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-30",
-      "rilevanza": "Secondo riftbound.news, oggi (30 dicembre) sono aperte le vendite dei biglietti per un secondo Showdown a Malmö, mentre è stato calendarizzato un torneo Legacy a Cracovia per il 20 febbraio 2027. Utile per chi pianifica la partecipazione a eventi competitivi europei, ma essendo riportato da una sola fonte non ufficiale andrebbe verificato sul sito eventi di Riot/PlayRiftbound prima di acquistare biglietti."
+      "titolo": "Annuncio e anteprima di Riftbound: Legacy, primo set pensato per il Draft",
+      "fonte": "playriftbound.com; Starcitygames; TheOuterHaven; ICv2",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-11",
+      "rilevanza": "Durante Convergence Fest Riot ha mostrato in anteprima il sesto set, Legacy, in uscita mondiale il 29 gennaio 2027 (eventi Pre-Rift nei negozi dal 22 al 28 gennaio). È il primo set di Riftbound progettato fin dall'inizio attorno al formato Draft, con booster che sostituiscono uno slot Common con uno slot Legends & Battlefields; sono previsti Champion Deck per Tryndamere, Ashe, Lux e Garen. Fatto confermato da comunicato ufficiale; il conteggio esatto delle carte (239 vs 346) varia tra fonti terze non ufficiali."
     },
     {
-      "titolo": "Community in discussione sui simulatori non ufficiali di Riftbound",
-      "fonte": "riftbound.news",
+      "titolo": "Riftbound World Showcase a Shanghai: primo Campione del Mondo il 22-23 gennaio 2027",
+      "fonte": "playriftbound.com (EN/FR/KO); riftbound.gg; Shonen TCG",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-01",
+      "rilevanza": "Riot ha annunciato l'evento di chiusura della prima stagione competitiva: 24 giocatori invitati (top 8 di ogni Regional 2026), montepremi di 100.000$, 9 round di Swiss più top 4, e uso anticipato delle carte del nuovo set Legacy (reso disponibile ai partecipanti due settimane prima). È il primo vero 'Worlds' del gioco, quindi un momento chiave per legittimare Riftbound come TCG competitivo; nota: la pagina in cinese riporta date diverse (23-24 gennaio) rispetto a EN/FR/KO (22-23), discrepanza non ancora chiarita da Riot."
+    },
+    {
+      "titolo": "Roadmap Organized Play 2027: Continentals sostituiscono i Regional, nuovo Challenge Series",
+      "fonte": "playriftbound.com (State of the Game agosto 2026); Starcitygames; TheOuterHaven",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-08-04",
+      "rilevanza": "Riot ha ridisegnato la scena competitiva 2027: i Regional Championship diventano 'Riftbound Continentals' (eventi di tre giorni in quattro città, tra cui Dallas, Melbourne, Londra e Toronto nel 2027), il Summoner Skirmish viene sostituito dal 'Challenge Series' come porta d'accesso al competitivo, e nasce il 'Nexus Cup' come circuito casual mensile nei negozi. Pur essendo un annuncio di agosto 2026, è la cornice con cui si leggono gli eventi di dicembre-gennaio (incluso il Regional di Las Vegas) ed è quindi tuttora la notizia strutturale più rilevante per chi segue il competitivo."
+    },
+    {
+      "titolo": "Discussione di community sul meta post-ban: Kennen 'Heart of the Tempest' retrocesso a Tier 2",
+      "fonte": "riftbound.gg; Riftdecks; r/RiftboundTCG (citato da fonti terze)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-29",
-      "rilevanza": "Durante le feste sarebbero comparsi diversi simulatori digitali non ufficiali di Riftbound, scatenando discussioni nella community su se e quando Riot potrebbe intervenire per farli chiudere (questione di proprietà intellettuale, non confermata da Riot). È un'opinione/dibattito di community, non un fatto annunciato da Riot, e andrebbe trattato come tale finché non arriva una presa di posizione ufficiale."
+      "data_fatto": "2026-11-27",
+      "rilevanza": "Dopo i ban di settembre (Ekko, Stacked Deck) e novembre, diverse guide di community classificano il mazzo Kennen/Chaos come ancora giocabile ma non più dominante, con piazzamenti Top 16 a Manila e Bologna ma nessun Top 8 al Regional Qualifier di Los Angeles. È un'opinione di analisti non ufficiali basata su dati di torneo reali, utile per capire il sentiment dei giocatori competitivi ma non una dichiarazione ufficiale di Riot; non sono stati reperiti dati di tier list aggiornati a dicembre 2026."
     }
   ]
 }

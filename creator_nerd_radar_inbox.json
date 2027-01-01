@@ -1,61 +1,61 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-01",
   "notizie": [
     {
-      "titolo": "Lucca Comics & Games 2026 chiude con 800.000 visitatori, annunciate le date 2027",
-      "fonte": "SenalNews, TabletopGaming.co.uk, Bleeding Cool",
+      "titolo": "COMICON Napoli 2027: annunciati i primi ospiti, tra cui Kamome Shirahama",
+      "fonte": "napolike.it; animeclick.it",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-02",
-      "brief": "La 60ma edizione 'Diamond Edition' di Lucca Comics & Games si è chiusa con circa 800.000 visitatori. Gli organizzatori hanno annunciato che l'edizione 2027 si terrà dal 28 ottobre al 1 novembre.",
-      "rilevanza": "Lucca è il principale punto d'incontro annuale per creator italiani di fumetti, manga, giochi e cultura pop, e le date 2027 orientano già la programmazione dei contenuti dei creator per il prossimo autunno."
+      "data_fatto": "2026-12-29",
+      "brief": "COMICON Napoli 2027 si terrà dal 29 aprile al 2 maggio alla Mostra d'Oltremare. È stata annunciata la Magistra dell'edizione (Silvia Ziche) e il primo ospite internazionale, la mangaka Kamome Shirahama (Atelier of Witch Hat), alla sua prima volta in Italia grazie a Panini Comics-Planet Manga. La data esatta dell'annuncio non è riportata in modo esplicito dalle fonti consultate, ma l'articolo risulta tra le pubblicazioni più recenti indicizzate, compatibile con fine dicembre 2026.",
+      "rilevanza": "Il Comicon è il principale evento fumetto/manga/pop culture per la community nerd italiana: gli annunci sugli ospiti muovono da subito l'interesse di creator, editori e fandom in vista della prossima edizione."
     },
     {
-      "titolo": "Forbes Italia assegna i Top Creators Awards 2026 a Milano",
-      "fonte": "Forbes Italia",
+      "titolo": "Twitch cambia CEO: Dan Clancy lascia, arriva Stephen Gillett",
+      "fonte": "Tubefilter; PocketGamer.biz; Variety",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-10-15",
-      "brief": "Forbes Italia ha tenuto a Milano la quarta edizione dei Top Creators Awards, assegnando 32 riconoscimenti a creator italiani con motivazioni editoriali oltre i semplici numeri. Conduzione affidata al caporedattore Daniel Settembre con l'attrice e content creator Giulia Bellu.",
-      "rilevanza": "È uno dei pochi eventi italiani che certifica e mette in luce pubblicamente i creator nerd/gaming italiani più rilevanti dell'anno, alimentando il dibattito su chi conta davvero nella creator economy italiana."
+      "data_fatto": "2026-12-03",
+      "brief": "Fatto: Twitch ha annunciato il 3 dicembre 2026 Stephen Gillett (ex Verily/Google) come nuovo CEO, un giorno dopo le dimissioni di Dan Clancy; il passaggio di consegne è previsto per gennaio 2027. Gillett lascerà anche la presidenza del board di Discord.",
+      "rilevanza": "Twitch è la piattaforma di riferimento per gran parte degli streamer italiani nerd/gaming: un cambio al vertice genera incertezza e dibattito nella community su policy future (monetizzazione, moderazione, IA)."
     },
     {
-      "titolo": "Zerocalcare torna su Netflix con 'Due Spicci', terza serie animata",
-      "fonte": "Netflix (about.netflix.com), Sky TG24, Multiplayer.it",
+      "titolo": "Il nuovo CEO di Twitch: \"Non voglio IA slop sulla piattaforma\"",
+      "fonte": "Tubefilter; multiplayer.it; Dexerto",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "brief": "Fatto: nel suo primo messaggio pubblico, Gillett ha dichiarato di non voler contenuti IA di bassa qualità (\"AI slop\") su Twitch, pur sostenendo l'uso dell'IA per scoperta pubblico e pagamenti più rapidi; multiplayer.it ha ripreso la notizia in italiano segnalando anche una class action contro Twitch/Amazon per l'uso degli stream per addestrare IA. Opinione: non ha indicato una policy concreta sui contenuti generati da IA.",
+      "rilevanza": "Il tema IA vs contenuti autentici è molto sentito nella community gaming italiana (streamer, YouTuber, spettatori), che segue con attenzione le mosse della piattaforma su cui lavora."
+    },
+    {
+      "titolo": "Twitch Recap 2026: 17 miliardi di ore guardate, GTA VI protagonista dell'anno",
+      "fonte": "Tubefilter; cut.pro; GamesBeat; AbsoluteGeeks",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-08",
+      "brief": "Fatto: Twitch ha pubblicato l'8 dicembre 2026 il recap annuale, con 17 miliardi di ore di visione complessive nel 2026 (circa 12 miliardi solo nella categoria gaming secondo altre fonti) e il lancio di GTA VI indicato come il momento che ha definito l'anno sulla piattaforma.",
+      "rilevanza": "Molti content creator e streamer italiani hanno costruito contenuti attorno all'uscita di GTA VI; il recap è anche uno spunto ricorrente di discussione/confronto tra creator italiani sui social."
+    },
+    {
+      "titolo": "GTA VI frantuma i record di spettatori su Twitch al lancio",
+      "fonte": "ANSA (lavocedinewyork.com); instant-gaming.com; smartworld.it",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-05-27",
-      "brief": "'Due Spicci', la nuova serie animata creata, scritta e diretta da Zerocalcare per Netflix (con Valerio Mastandrea voce dell'Armadillo), è uscita il 27 maggio 2026. È la terza serie del fumettista per la piattaforma, dopo 'Strappare lungo i bordi' e 'Questo mondo non mi renderà cattivo'.",
-      "rilevanza": "Zerocalcare è il content creator/fumettista italiano con la maggiore cassa di risonanza internazionale; ogni sua uscita è un evento catalizzatore per la community fumetti/animazione italiana."
+      "data_fatto": "2026-11-19",
+      "brief": "Fatto: al lancio di GTA VI (19 novembre 2026) Twitch ha superato 3,3 milioni di spettatori simultanei, circa il doppio del precedente record detenuto da Valorant (1,7 milioni, 2020); secondo StreamsCharts il picco complessivo multipiattaforma ha toccato quasi 8 milioni di spettatori simultanei nelle prime ore.",
+      "rilevanza": "L'evento ha generato un'ondata di dirette e video di reazione da parte di streamer e YouTuber italiani, alimentando per settimane i contenuti gaming più visti in Italia."
     },
     {
-      "titolo": "Kurolily: intervista su AI e community nel gaming italiano",
-      "fonte": "Forbes Italia",
+      "titolo": "Davie504 continua a crescere: oltre 14 milioni di iscritti su YouTube",
+      "fonte": "vidIQ; Social Blade",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-11-05",
+      "brief": "Fatto: secondo i dati di vidIQ aggiornati al 5 novembre 2026, il canale del bassista italiano Davie504 ha raggiunto circa 14 milioni di iscritti (+100.000 nel solo mese di ottobre) e oltre 3,8 miliardi di visualizzazioni totali. Le cifre tra i diversi tracker (vidIQ, Social Blade) non coincidono perfettamente, quindi vanno prese come stima.",
+      "rilevanza": "Davie504 è tra i content creator italiani con il maggior seguito internazionale; la sua crescita costante è un indicatore della forza dei creator italiani fuori dai confini nazionali, anche in ambiti \"nerd\" musicali/pop."
+    },
+    {
+      "titolo": "Kurolily (Sara Stefanizzi): intervista su gaming, IA e community per Forbes Italia",
+      "fonte": "Forbes Italia; StartupItalia; Fuorisalone",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-06-23",
-      "brief": "Forbes Italia ha intervistato Kurolily (Sara Stefanizzi), prima donna italiana a diventare Twitch Partner, sul tema del 'nuovo rinascimento del gaming' tra intelligenza artificiale e costruzione di community.",
-      "rilevanza": "Tocca un dibattito sentito nella community italiana: il ruolo delle creator donne nel gaming e l'impatto dell'AI sui contenuti e sulle dinamiche di community."
-    },
-    {
-      "titolo": "Gigaciao porta il podcast 'Casa Gigaciao Live' sul palco di Romics",
-      "fonte": "Romics.it (comunicato ufficiale), Tom's Hardware",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-04-11",
-      "brief": "Sio, Dado e Fraffrog, fondatori della casa editrice/studio creativo Gigaciao insieme a Giacomo Bevilacqua, hanno portato dal vivo il loro podcast sul palco di Romics a Roma, con uno show di comicità e improvvisazione.",
-      "rilevanza": "Mostra come alcuni dei principali fumettisti-content creator italiani (ex YouTuber Scottecs e colleghi) abbiano costruito un'impresa editoriale/podcast che fa da ponte tra fumetto, YouTube e eventi live."
-    },
-    {
-      "titolo": "Pow3r resta lo streamer italiano più seguito su Twitch",
-      "fonte": "Streamscharts, TwitchMetrics",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-01",
-      "brief": "Secondo i dati aggregati di Streamscharts e TwitchMetrics relativi al 2026, Pow3r (Giorgio Calandrelli), ex pro player ed ex atleta Adidas, risulta lo streamer in lingua italiana con più follower su Twitch, circa 2 milioni.",
-      "rilevanza": "Conferma la leadership consolidata di Pow3r nella scena streaming italiana, un riferimento per chi segue classifiche e dinamiche di crescita dei canali Twitch italiani."
-    },
-    {
-      "titolo": "FavijTV mantiene un ritmo di pubblicazione intenso a dicembre 2026",
-      "fonte": "VidIQ (aggregatore statistiche YouTube)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-23",
-      "brief": "Dati dell'aggregatore VidIQ indicano che il canale FavijTV ha pubblicato più video nel mese di dicembre 2026, incluso uno show satirico con oltre 100 minuti di durata datato 23 dicembre. Il dato proviene da una sola fonte non ufficiale e non è confermato da altre testate.",
-      "rilevanza": "FavijTV resta tra i canali gaming/intrattenimento italiani più longevi e seguiti; la continuità di pubblicazione è un segnale (debole) della sua tenuta nel panorama YouTube italiano, ma va verificato direttamente sul canale."
+      "brief": "Fatto: Forbes Italia ha pubblicato un'intervista alla content creator/streamer italiana Kurolily (Sara Stefanizzi, circa 150mila iscritti Twitch e 80mila YouTube) nell'ambito del progetto Final Frontiers, dedicata al rapporto tra IA, gaming e community. Non è una notizia delle ultime 72 ore: è inclusa perché è la fonte più solida e verificabile reperita su una creator italiana gaming rilevante; per notizie più recenti su di lei servirebbe una verifica diretta dei suoi canali.",
+      "rilevanza": "Kurolily è una delle voci italiane più seguite nel dibattito su IA e gaming; il pezzo resta un riferimento per capire come i creator italiani raccontano questi temi alla loro community."
     }
   ]
 }

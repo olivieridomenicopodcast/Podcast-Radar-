@@ -1,158 +1,176 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-01",
   "notizie": [
     {
-      "titolo": "Hachette Livre rileva la maggioranza della piattaforma Game Park",
-      "fonte": "ICv2, Dealroom, Livres Hebdo, Idéal Investisseur, Coop Board Games",
+      "titolo": "Asmodee acquisisce Cocktail Games (Bomb Busters, Sushi Go!)",
+      "fonte": "icv2.com; dealroom.co; ludum.fr; gusandco.net; fusacq.com",
       "affidabilita": "Primaria",
-      "data_fatto": "2026-12-08",
-      "paese": "Francia",
-      "categoria": "Acquisizione",
-      "brief": "Hachette Livre (gruppo Lagardère) entra nel gioco online rilevando la quota di maggioranza di Game Park, piattaforma francese con oltre 30.000 utenti registrati, che confluirà in Hachette Boardgames. Per i designer è un segnale che i grandi editori-libro guardano sempre più al digitale come estensione del catalogo cartaceo."
-    },
-    {
-      "titolo": "Asmodee acquisisce Cocktail Games (Bomb Busters, Trio, Top Ten)",
-      "fonte": "ICv2, Dealroom, Ludum.fr, Gus&Co, Law360",
-      "affidabilita": "Secondaria",
       "data_fatto": "2026-12-01",
       "paese": "Francia",
       "categoria": "Acquisizione",
-      "brief": "Asmodee compra lo studio francese (circa 10 milioni di euro di fatturato, 6 dipendenti) con cui già collaborava da oltre 25 anni in distribuzione. Conferma la strategia di Asmodee di consolidare i party/social game: chi propone giochi leggeri di questo taglio ha un acquirente finale sempre più concentrato."
+      "brief": "Asmodee ha comprato lo studio francese Cocktail Games (6 dipendenti, circa 10 M€ di fatturato 2025-26), editore di Bomb Busters (Spiel des Jahres 2025) e Sushi Go!. Prezzo non rivelato; Asmodee distribuiva già i suoi giochi dal 2001 (~40% delle vendite). Per un designer è il segnale di un mercato party-game sempre più concentrato nelle mani dei grandi gruppi."
     },
     {
-      "titolo": "Chaosium cancella il Kickstarter di Call of Cthulhu: Old Ones Origins",
-      "fonte": "ICv2, Wargamer, EN World, Coop Board Games",
+      "titolo": "Wizards of the Coast acquisisce Hero Forge per le miniature D&D",
+      "fonte": "icv2.com; enworld.org; wargamer.com; gamesradar.com",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-03",
+      "paese": "USA",
+      "categoria": "Acquisizione",
+      "brief": "WotC compra gli asset di Sky Castle Studios (Hero Forge) per vendere miniature D&D personalizzate direct-to-consumer o come file stampabili in 3D, integrandole in D&D Beyond. Chiusura prevista Q1 2027. Fatto confermato da più fonti; mostra la tendenza dei grandi publisher a internalizzare la produzione di miniature invece di darla in licenza."
+    },
+    {
+      "titolo": "Mattel svela Uno: The Legend of Zelda con carta Triforce",
+      "fonte": "icv2.com; ludum.fr; criticalhits.com.br",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-04",
+      "paese": "USA",
+      "categoria": "Catalogo/novità editoriali",
+      "brief": "Nuova edizione di Uno a tema Zelda con carta speciale Triforce, in uscita nei negozi hobby il 20 gennaio 2027. È un prodotto licenza, non un gioco d'autore, ma indica quanto pesino ancora le IP forti nel retail mainstream dei giochi di carte."
+    },
+    {
+      "titolo": "Chaosium cancella il gioco da tavolo Call of Cthulhu: Old Ones Origins dopo la condanna del designer",
+      "fonte": "icv2.com; wargamer.com; enworld.org; coopboardgames.com",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-09",
+      "paese": "USA",
+      "categoria": "Persone",
+      "brief": "Dopo la condanna penale del designer per reati sessuali su minori, Chaosium ha cancellato il progetto (quasi 770.000$ raccolti su Gamefound da 2.979 backer) e promette rimborso totale, con erogazioni scaglionate fino a marzo 2027. Fatto rilevante per chi valuta rischi reputazionali nelle collaborazioni con autori esterni e nel crowdfunding."
+    },
+    {
+      "titolo": "Fantasy Flight Games annuncia il nuovo Core Set di Marvel Champions: The Card Game",
+      "fonte": "icv2.com",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-09",
       "paese": "USA",
-      "categoria": "Annuncio editore",
-      "brief": "Dopo la condanna per abusi su minori del designer principale Samuel Bailey, Chaosium cancella la campagna (quasi 770.000 $ raccolti) e promette rimborso al 100% ai backer. Lezione per chi collabora con editori su crowdfunding: le clausole di moralità/reputazione nei contratti stanno diventando centrali."
+      "categoria": "Catalogo/novità editoriali",
+      "brief": "Nuovo set base per il living card game Marvel Champions, al retail dalla primavera 2027. Notizia di catalogo, utile per monitorare il ciclo di vita dei LCG su licenza Marvel, un segmento che in Italia viene distribuito da Asmodee."
     },
     {
-      "titolo": "Scontro interno a Shut Up & Sit Down dopo l'addio di Tom Brewster",
-      "fonte": "Wargamer, BoardGameWire",
+      "titolo": "Asmodee porta in negozio Grabble (CMYK), party game con banane e maiali",
+      "fonte": "icv2.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-03",
-      "paese": "Regno Unito",
-      "categoria": "Persone/industria",
-      "brief": "L'ex editor Tom Brewster lancia un nuovo canale solista (Trusty Store); il co-fondatore rimasto, Matt Lees, risponde definendo le sue dichiarazioni 'ingiuste'. Per chi lavora con creator/recensori è un caso di studio su come si rompono le partnership editoriali nei media di settore."
-    },
-    {
-      "titolo": "Allplay porta Zoo Vadis di Reiner Knizia nel retail globale via Asmodee",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-31",
-      "paese": "Internazionale",
-      "categoria": "Annuncio editore",
-      "brief": "Il titolo di Knizia, già distribuito da Allplay, passa alla rete retail mondiale di Asmodee. Mostra come autori affermati continuino a spostare i propri titoli verso editori con distribuzione più ampia dopo il primo lancio di nicchia."
-    },
-    {
-      "titolo": "Dice Throne arriva in francese: Asmodee France e UK subentrano a Lucky Duck Games",
-      "fonte": "License Global, Gus&Co/Ludum.fr",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-10",
-      "paese": "Francia / Regno Unito",
-      "categoria": "Localizzazione",
-      "brief": "Asmodee France pubblicherà Dice Throne in francese dal secondo semestre 2027 (Francia, Belgio, Svizzera, Canada), mentre Asmodee UK ne rilancia la distribuzione inglese nel retail dal Q1 2027. Lucky Duck Games esce dopo 5 anni di collaborazione: segnale di quanto i diritti di localizzazione circolino rapidamente tra distributori Asmodee regionali."
-    },
-    {
-      "titolo": "La TTGDA pubblica il primo benchmark sui contratti editoriali",
-      "fonte": "TTGDA (comunicato e report), BoardGameWire",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-08-11",
+      "data_fatto": "2026-12-10",
       "paese": "USA",
-      "categoria": "Persone/industria",
-      "brief": "La Tabletop Game Designers Association ha analizzato oltre 50 contratti standard con una rubrica a 110 criteri: nessun contratto garantisce all'autore l'approvazione finale su arte/grafica, solo il 38% il diritto di revisione dei file di produzione. Materiale utile per chi deve negoziare un contratto con un editore prima di firmare."
+      "categoria": "Catalogo/novità editoriali",
+      "brief": "Grabble, gioco family/party da 15 minuti di CMYK, uscirà negli USA l'8 gennaio 2027 via Asmodee. Data di annuncio stimata a metà dicembre 2026 su base ICv2 (giorno esatto non confermato). Ennesimo segnale dell'espansione di Asmodee nel segmento party game a basso costo."
     },
     {
-      "titolo": "Atalia, distributore-editore francese, in liquidazione giudiziale",
-      "fonte": "BoardGameWire, Gus&Co",
+      "titolo": "Next Move Games (Plan B/Asmodee) annuncia Fantasy Tiles di Bruno Cathala e Théo Rivière",
+      "fonte": "icv2.com; coopboardgames.com; gusandco.net",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-07-08",
+      "data_fatto": "2026-12-12",
       "paese": "Francia",
-      "categoria": "Acquisizione",
-      "brief": "Il tribunale di Nanterre ha aperto la liquidazione dopo che Atalia ha perso i diritti di distribuzione dei propri titoli di punta, passati a concorrenti con più risorse. Promemoria per gli autori: verificare la solidità finanziaria del distributore, non solo dell'editore, prima di firmare accordi di lungo periodo."
+      "categoria": "Catalogo/novità editoriali",
+      "brief": "Gioco di piazzamento tessere firmato da due autori francesi molto noti, già in beta aperta su Board Game Arena da ottobre 2026, in uscita al retail il 29 gennaio 2027 con distribuzione Asmodee. Data di reveal pubblico stimata (giorno esatto non confermato). Interessante per chi segue le collaborazioni tra autori affermati e le linee 'leggere' dei grandi gruppi."
     },
     {
-      "titolo": "Awaken Realms acquisisce Thundergryph Games, editore di Darwin's Journey",
-      "fonte": "BoardGameWire (esclusiva)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-24",
-      "paese": "Polonia / Spagna",
-      "categoria": "Acquisizione",
-      "brief": "Prima acquisizione di un altro editore da parte di Awaken Realms, che porta in casa Darwin's Journey, Tang Garden ed Etherstone. L'azienda parla di 'ecosistema editoriale allargato' rispettando l'identità dei singoli marchi: un modello da osservare per chi lavora con studi satellite di grandi gruppi crowdfunding-first."
+      "titolo": "License Global pubblica la classifica delle tendenze 2026 nei giochi da tavolo su licenza",
+      "fonte": "licenseglobal.com",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-12-17",
+      "paese": "USA",
+      "categoria": "Catalogo/novità editoriali",
+      "brief": "Rassegna di fine anno (Fourth Wing di Goliath, collezione Hasbro Dr. Seuss, gioco MrBeast, ecc.) che è più opinione/trend-piece che notizia di fatto. Utile come termometro di mercato sulle IP più sfruttate, ma da trattare come panoramica editoriale, non come annuncio ufficiale di un singolo editore."
     },
     {
-      "titolo": "SPIEL Essen 2027 confermata dal 21 al 24 ottobre",
-      "fonte": "Canton Fair, Showsbee, UK Games Expo (nota su prenotazioni spazi a Essen)",
+      "titolo": "Tom Brewster lascia Shut Up & Sit Down e lancia il canale Trusty Store",
+      "fonte": "wargamer.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-01",
+      "data_fatto": "2026-12-02",
+      "paese": "Regno Unito",
+      "categoria": "Persone",
+      "brief": "L'ex editor di SU&SD (uscito a gennaio, via dal canale a settembre 2026) lancia un nuovo canale YouTube/Patreon in solitaria, citando tensioni sulle sponsorizzazioni nel settore. Il collega Matt Lees ha definito le sue dichiarazioni 'dannose e scorrette'. Fatto confermato da una sola fonte (Wargamer); le accuse reciproche restano opinione delle parti, non fatto verificato indipendentemente."
+    },
+    {
+      "titolo": "Confermate le date di Spielwarenmesse 2027 a Norimberga (2-6 febbraio)",
+      "fonte": "spielwarenmesse.de; toybook.com; tradefairdates.com",
+      "affidabilita": "Primaria",
+      "data_fatto": "2027-02-02",
       "paese": "Germania",
-      "categoria": "Fiera/evento",
-      "brief": "Date confermate per la fiera di riferimento mondiale del settore; le registrazioni per gli espositori dovrebbero aprire a fine gennaio 2027, seguendo lo schema delle edizioni precedenti. Da segnare in agenda per chi pianifica appuntamenti con editori esteri."
+      "categoria": "Evento/Fiera",
+      "brief": "76ª edizione della fiera internazionale del giocattolo, fiera B2B (no biglietteria in loco, solo online), con nuova 14ª categoria merceologica dedicata ai servizi di produzione giocattoli. È uno degli appuntamenti chiave dove anche editori italiani di giochi da tavolo presentano novità a buyer e distributori esteri."
     },
     {
-      "titolo": "Lucca Comics & Games 2026: 60ª edizione, Rebirth di Knizia Gioco dell'Anno, Paolo Mori Autore dell'Anno",
-      "fonte": "Gus&Co, SpazioGames (finalisti)",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-29",
+      "titolo": "IdeaG, l'incontro nazionale degli autori di giochi da tavolo, verso Parma a gennaio",
+      "fonte": "spieleautorenzunft.de; studiogiochi.com",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2022-04-29",
       "paese": "Italia",
-      "categoria": "Fiera/evento",
-      "brief": "Edizione dei 60 anni (28 ottobre-1 novembre, tema 'Legacy'), 70 titoli in gara da 29 editori per il Gioco dell'Anno. Rebirth (già Kennerspiel des Jahres 2026) vince il premio italiano; Paolo Mori è nominato autore dell'anno. Il nome del vincitore è riportato da una sola fonte di settore reperita (Gus&Co), con i finalisti confermati anche da SpazioGames. Il premio resta il principale indicatore di visibilità per un gioco edito in Italia nell'anno."
+      "categoria": "Evento/Fiera",
+      "brief": "IdeaG (nato nel 2005 a Piossasco per iniziativa di Walter Obert) è il più grande raduno italiano di autori, oggi con sede vicino a Parma, tradizionalmente a metà gennaio, con presenza di editori. Non è stata trovata conferma ufficiale delle date 2027: l'ultima edizione con date verificabili nei risultati è quella del 29 aprile-1 maggio 2022. Da verificare sul sito ufficiale per l'edizione imminente, dato che il periodo 'IdeaG Parma' ricorre anche nel bando Archimede 2027 come premio collaterale."
     },
     {
-      "titolo": "Mattel porta giochi da tavolo a Lucca Comics & Games 2026",
-      "fonte": "SpazioGames",
+      "titolo": "Premio Archimede 2027 (studiogiochi): bando aperto, ingresso omaggio a IdeaG Parma in palio",
+      "fonte": "studiogiochi.com (bando PDF)",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-29",
+      "data_fatto": "2026-01-15",
       "paese": "Italia",
-      "categoria": "Annuncio editore",
-      "brief": "Tra le novità in fiera, Mattel presenta titoli come Wiped Out, Odd Logic e Liar's UNO, accanto al 'Games Café'. Conferma come i grandi licensor giocattolo usino sempre più Lucca come vetrina italiana per il gioco da tavolo, non solo per fumetto e cosplay."
+      "categoria": "Annuncio ricerca giochi",
+      "brief": "Concorso per prototipi di giochi da tavolo inediti (no limiti di età o residenza), organizzato da studiogiochi/Walter Obert. Spedizione prototipi entro il 28 febbraio 2027, cerimonia finale a metà settembre 2027 a Venezia; il premio SAZ Italia Trophy include un ingresso gratuito a IdeaG Parma. Data di pubblicazione del bando stimata a gennaio 2026 in base al percorso del file (giorno esatto non confermato). Segnale concreto per autori italiani che cercano una porta d'accesso a editori e agenti."
     },
     {
-      "titolo": "GateOnGames festeggia 10 anni, Mario Cortese racconta i retroscena",
-      "fonte": "Podcast aggregato (podcastrepublic.net), Meeple.it (catalogo Castle Combo)",
+      "titolo": "GateOnGames festeggia 10 anni, intervista a Mario Cortese",
+      "fonte": "podcastrepublic.net (episodio podcast)",
       "affidabilita": "Segnale debole",
       "data_fatto": "2026-03-08",
       "paese": "Italia",
-      "categoria": "Persone/industria",
-      "brief": "Nell'episodio '10 anni con GateOnGames', Mario Cortese ripercorre un decennio di attività dell'editore (noto per Castle Combo di Grégory Grard). Fonte singola non ufficiale: utile come traccia per chi vuole seguire la linea editoriale e i criteri di selezione progetti di GateOnGames, ma da verificare con i canali diretti dell'editore."
+      "categoria": "Persone",
+      "brief": "Un episodio podcast dal titolo '10 anni con GateOnGames: tutti i segreti e i retroscena insieme a Mario Cortese' conferma il legame tra Cortese e il piccolo editore italiano GateOnGames (tra i titoli, l'espansione 'Castle Combo – Fuori dalle Segrete!'). Fonte singola e datata marzo 2026, quindi trattata come segnale debole; utile comunque per confermare il profilo della persona/editore che segue."
     },
     {
-      "titolo": "Play Festival del Gioco 2026: 17ª edizione a BolognaFiere, nasce Play Trade B2B",
-      "fonte": "play-festival.it (sito ufficiale)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-05-22",
+      "titolo": "Studio Supernova pubblica One Piece Nakama: Tutti a Bordo",
+      "fonte": "foro3d.com (traduzione da fonte spagnola)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-27",
       "paese": "Italia",
-      "categoria": "Fiera/evento",
-      "brief": "L'edizione si è tenuta dal 22 al 24 maggio a BolognaFiere; l'organizzazione ha introdotto un nuovo premio che verrà assegnato dal 2027 e ha lanciato 'Play Trade', evento B2B abbinato al Bologna Children's Book Fair. Per gli operatori italiani è il principale appuntamento fieristico B2C, ora affiancato da uno spazio più strutturato per incontri commerciali. Nessuna data 2027 per Play risulta ancora annunciata nelle fonti consultate."
+      "categoria": "Localizzazione",
+      "brief": "L'editore italiano Studio Supernova, noto per licenze anime/manga, pubblica l'edizione italiana del gioco da tavolo One Piece Nakama. Notizia riportata da una sola fonte (tradotta dallo spagnolo), quindi da confermare con canali ufficiali Studio Supernova; resta comunque un esempio recente di localizzazione su licenza nel mercato italiano."
     },
     {
-      "titolo": "IdeaG, l'incontro nazionale degli autori di giochi da tavolo a Parma",
-      "fonte": "SAZ Italia / spieleautorenzunft.de, Studiogiochi.com",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2023-04-01",
+      "titolo": "Lucca Comics & Games 2026: Rebirth di Reiner Knizia è Gioco dell'Anno, Paolo Mori Designer of the Year",
+      "fonte": "gusandco.net; spaziogames.it; boardgamewire.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-10-29",
       "paese": "Italia",
-      "categoria": "Fiera/evento",
-      "brief": "IdeaG è nato nel 2005 a Piossasco e dal 2018 è organizzato da SAZ Italia a Parma; l'ultima edizione con data confermata nelle fonti reperite è la 18ª (1-2 aprile 2023). Nessuna data certa per un'edizione 2027 è emersa dalla ricerca: chi vuole partecipare come autore dovrebbe verificare direttamente sul sito di SAZ Italia prima di pianificare la trasferta."
+      "categoria": "Catalogo/novità editoriali",
+      "brief": "Alla 60ª edizione di Lucca Comics & Games (28 ott-1 nov), Rebirth (Knizia, Frosted Games) ha vinto il Gioco dell'Anno 2026 battendo Art Society, Bomb Busters, Echoes of Time e Thunder Road Vendetta; Paolo Mori (collegato a Toy Battle, vincitore dell'As d'Or 2026) è stato nominato Board Game Designer of the Year il 24 settembre 2026. Notizia di ottobre, più vecchia della finestra richiesta, ma è il riferimento più recente e solido sui premi italiani di settore; inclusa per completezza con data reale dichiarata."
     },
     {
-      "titolo": "'Lupus: Chi Mente?' su Prime Video rilancia il brand Lupus in Tabula",
-      "fonte": "EveryEye",
+      "titolo": "Need Games presenta il piano 2026: Alien in italiano, Lancer, Shadowdark e nuove collane RPG",
+      "fonte": "spaziogames.it",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-11-01",
+      "paese": "Italia",
+      "categoria": "Catalogo/novità editoriali",
+      "brief": "Need Games annuncia la localizzazione italiana di Alien RPG (con Free League) e nuove linee come 'Need Bites!' per giochi di ruolo compatti. Data di presentazione stimata (mese preciso non confermato dalle fonti, indicata come periodo autunno 2026). Da notare la sovrapposizione con Wyrd Edizioni, che in passato risultava editore italiano di Alien RPG: punto da chiarire con le fonti ufficiali."
+    },
+    {
+      "titolo": "Ares Games porterà in inglese LEDA di Sorry We Are French",
+      "fonte": "icv2.com; coopboardgames.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-15",
+      "paese": "Italia",
+      "categoria": "Localizzazione",
+      "brief": "L'editore italiano Ares Games (Roma) pubblicherà l'edizione inglese di LEDA, duello per due giocatori del publisher francese Sorry We Are French, al retail nel Q2 2027. Data di annuncio stimata a dicembre 2026 in base alla numerazione degli articoli ICv2 (giorno esatto non confermato). Segnale di come gli editori italiani stiano sempre più operando come publisher internazionali di titoli esteri, non solo come localizzatori in entrata."
+    },
+    {
+      "titolo": "Ares Games annuncia sei volumi di giochi di ruolo 'Made in Italy' per il mercato inglese",
+      "fonte": "tabletopgamingnews.com; aresgames.eu",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-10",
       "paese": "Italia",
-      "categoria": "Annuncio editore",
-      "brief": "La serie TV ispirata al gioco di DV Games (edizione 'Luna Piena') debutta su Amazon Prime Video. Esempio concreto di come un IP da tavolo italiano possa generare un'estensione audiovisiva, un asset sempre più richiesto dagli editori in fase di pitch a licensor e piattaforme."
+      "categoria": "Localizzazione",
+      "brief": "Ares Games porterà in inglese sei titoli di ruolo italiani: Green Oaks, Five Days e Last Resort (MS Edizioni/Fumble GDR) e Cthulhu Bay, Forsaken Scriptures, Flail Kült (Nigredo Press, al debutto internazionale). Data di annuncio stimata (giorno esatto non confermato dalle fonti). Esempio concreto di export del gioco di ruolo 'Made in Italy' verso il mercato americano, utile per chi segue le rotte di internazionalizzazione degli editori indie italiani."
     },
     {
-      "titolo": "DV Games svela nuovo logo per i 25 anni di attività",
-      "fonte": "ICv2",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-09-16",
+      "titolo": "Asmodee Italia: fatturato 2025 a 28,6 milioni di euro, +26%",
+      "fonte": "money.it (contesto aziendale, fonte primaria non verificata direttamente)",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2025-12-31",
       "paese": "Italia",
-      "categoria": "Persone/industria",
-      "brief": "L'editore italiano (ex daVinci Editrice, oggi DV Games dopo l'acquisizione di Ghenos nel 2021) rinnova l'identità visiva per il 25° anniversario. Il CEO Roberto Corbelli lo presenta come punto di ripartenza strategica: segnale utile per chi segue i piani di espansione internazionale di uno dei principali editori italiani."
+      "categoria": "Catalogo/novità editoriali",
+      "brief": "Dato di fatturato citato in un articolo di contesto sulla storia di Asmodee, riferito all'esercizio 2025 (non 2026/27): la filiale italiana crescerebbe del 26% a 28,6 milioni di euro. Non è stata trovata conferma diretta in un comunicato stampa recente, quindi va trattato come indicatore di contesto sulla salute del mercato italiano più che come notizia fresca."
     }
   ]
 }

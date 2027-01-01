@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-01",
   "citta": "Pesaro",
-  "fonte": "WebSearch incrociato su più aggregatori (sicilianews24.it del 30/12/2026, corriereadriatico.it del 29/12/2026, meteo.it, meteoitalia24.com, ilmeteo.net, 3bmeteo.com, allertameteo.regione.marche.it); l'accesso diretto a questi siti via WebFetch è risultato bloccato nell'ambiente. Le fonti divergono sui valori numerici (scarti anche di 5-7°C tra una fonte e l'altra per lo stesso giorno); i valori riportati sono una stima di tendenza basata sulla fonte più recente e più citata (sicilianews24/Aeronautica Militare per il 30/12, corriereadriatico per il 31/12 e tendenza nazionale per l'1/1). Nessun bollettino di allerta colorato specifico è stato reperito per queste date: solo indicazioni generiche di rinforzo del vento. Grado di certezza: medio-basso per le temperature, medio per la tendenza (peggioramento con piogge deboli sparse e vento in rinforzo da sud-ovest tra la sera del 30/12 e il 31/12, variabilità residua l'1/1).",
+  "fonte": "Fonti consultate tramite ricerca web (WebFetch bloccato sui domini meteo in questo ambiente, quindi i dati derivano da snippet/riassunti di ricerca, non da lettura diretta delle pagine): meteo.it (articolo 'meteo primo weekend di gennaio 2027 con freddo e piogge', pagine pesaro-oggi/domani/3-giorni-41044), ilmeteo.it (meteo/pesaro, confronta-meteo/Pesaro), ilmeteo.net ('Oltre 200 mm: il 2027 inizia con forti piogge da Nord a Sud', 'Allerta meteo gialla in tre regioni per San Silvestro'), geopop.it ('Meteo Capodanno 2027, dove arrivano piogge e neve'), greenme.it ('Meteo Capodanno 2027: doppia perturbazione'), ilsussidiario.net (previsioni Capodanno 2027 pioggia e neve), meteoplanet.it, meteo.regione.marche.it e allertameteo.regione.marche.it (bollettini/archivio, nessun documento specifico per le date 1-3 gennaio 2027 reperito). NOTE DI INCERTEZZA: le fonti divergono sensibilmente sui valori numerici. Per il 2 gennaio, ilmeteo.it indica min 10°C/max 14°C con 47% probabilità di pioggia (scenario mite), mentre meteoplanet.it indica 6.6-10.6°C (scenario più freddo) e meteo.it/ilmeteo.net parlano genericamente di 'aria fredda', bora sull'alto Adriatico e libeccio/scirocco sul medio Adriatico (dove ricade Pesaro), senza dare numeri precisi per la città. Ho adottato una stima di tendenza mediata tra le fonti più citate, con incertezza alta sui valori esatti (soprattutto per il 2-3 gennaio). Nessun bollettino di allerta della Protezione Civile Marche specifico per Pesaro e per queste tre date è stato reperito nei risultati di ricerca: le allerte indicate sotto sono ipotesi prudenziali basate sul quadro di maltempo descritto dalle fonti nazionali, NON allerte ufficiali confermate. Si raccomanda verifica diretta e aggiornata su allertameteo.regione.marche.it.",
   "previsioni": [
     {
-      "data": "2026-12-30",
-      "temp_min_c": 3,
-      "temp_max_c": 9,
-      "condizioni": "Cielo da poco nuvoloso a nuvoloso, tendenza a peggioramento con possibili piogge deboli sparse in serata",
-      "vento": "Debole/moderato, in rinforzo dalla sera da sud-sud/est lungo la costa, raffiche più forti sui rilievi",
-      "allerta": "Nessuna allerta attiva trovata"
-    },
-    {
-      "data": "2026-12-31",
-      "temp_min_c": 9,
-      "temp_max_c": 15,
-      "condizioni": "Deboli piogge sparse, foschia possibile, clima insolitamente mite per il periodo",
-      "vento": "Rinforzo dei venti da sud-ovest, più intenso sui settori montani; mare mosso/molto mosso sulla costa",
-      "allerta": "Nessuna allerta attiva trovata"
-    },
-    {
       "data": "2027-01-01",
+      "temp_min_c": 6,
+      "temp_max_c": 12,
+      "condizioni": "Variabile: schiarite al mattino, aumento della nuvolosità nel pomeriggio/sera in vista di una nuova perturbazione",
+      "vento": "Vento di garbino (caldo/secco da SO) in rinforzo nel pomeriggio-sera, 20-40 km/h con raffiche più forti",
+      "allerta": "Nessuna allerta ufficiale Marche confermata dalle fonti consultate per questa data; verificare il bollettino regionale del giorno"
+    },
+    {
+      "data": "2027-01-02",
       "temp_min_c": 8,
-      "temp_max_c": 13,
-      "condizioni": "Variabile con possibili rovesci o piogge sparse, peggioramento atteso in serata su centro-nord con tendenza a graduale calo termico nei giorni successivi",
-      "vento": "Moderato, variabile con possibili rinforzi da sud-ovest",
-      "allerta": "Nessuna allerta attiva trovata"
+      "temp_max_c": 12,
+      "condizioni": "Instabile con piogge/rovesci, specie su costa e medio Adriatico; possibili schiarite alternate",
+      "vento": "Libeccio/scirocco in rinforzo su mare e costa, localmente forte; Bora sull'alto Adriatico con ingresso aria più fredda al Centro-Nord",
+      "allerta": "Possibile allerta gialla per vento forte/mareggiate non confermata univocamente dalle fonti per il Pesarese; dato incerto, necessaria verifica sul bollettino ufficiale"
+    },
+    {
+      "data": "2027-01-03",
+      "temp_min_c": 5,
+      "temp_max_c": 10,
+      "condizioni": "Ancora instabile con piogge residue sul medio-basso Adriatico (area di Pesaro inclusa), tendenza a miglioramento in serata; freddo in intensificazione",
+      "vento": "Bora/Grecale ancora sostenuti sulla costa, in graduale attenuazione",
+      "allerta": "Nessuna allerta specifica confermata dalle fonti consultate; monitorare aggiornamenti regione Marche"
     }
   ]
 }

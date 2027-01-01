@@ -1,54 +1,54 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-01",
   "notizie": [
     {
-      "titolo": "La FCC aumenta le tasse per le domande di licenza radioamatoriale",
-      "fonte": "FCC (Ordine FCC 26-85, MD Docket No. 20-270) e ARRL",
+      "titolo": "Meteo spaziale fine dicembre 2026: flare deboli, possibile G1 da buco coronale",
+      "fonte": "earthsky.org; spaceweatherlive.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-27",
+      "brief": "A fine dicembre 2026 l'attività solare è rimasta bassa: nell'ultimo bollettino censito (13 flare, 3 di classe C e 10 di classe B, il più forte un C2.3 il 27/12) non risultano eventi X o M rilevanti. Un flusso di vento solare veloce da un ampio buco coronale ha fatto prevedere una tempesta geomagnetica minore (G1) intorno al 23-24 dicembre, poi rivelatasi più debole del previsto secondo un report basato su dati NOAA. Impatto pratico: condizioni HF sostanzialmente stabili, senza blackout significativi riportati."
+    },
+    {
+      "titolo": "DXpedition 3Y0L a Peter I Island: contratto nave firmato, operatori in fase di selezione",
+      "fonte": "arnewsline.org; onallbands.com; forum dxnews.com",
+      "affidabilita": "Segnale debole",
+      "data_fatto": "2026-07-16",
+      "brief": "Il team 3Y0L (19 operatori previsti) ha annunciato la ricerca di attivatori per la spedizione 2027 a Peter I Island, settima entità DX più ricercata al mondo; la notizia più recente e datata reperita risale a luglio 2026 (arnewsline), quindi più vecchia della finestra dicembre 2026/gennaio 2027 richiesta. Secondo fonti del team, è stato firmato un contratto nave con ICETUG e l'attivazione è pianificata per febbraio 2027 con permesso dal Norwegian Polar Institute; questi dettagli più recenti non hanno una data di pubblicazione certa, quindi vanno trattati con cautela."
+    },
+    {
+      "titolo": "Calendario contest gennaio 2027: RTTY Roundup, NAQP, ARRL VHF, CQ160, UBA DX",
+      "fonte": "dxzone.com (calendario eventi)",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2027-01-01",
+      "brief": "Il calendario DXZone per gennaio 2027 elenca, tra gli altri, ARRL RTTY Roundup, North America QSO Party (CW e SSB), ARRL January VHF Contest, CQ 160-Meter Contest (CW), UBA DX Contest (SSB) e la serie IARU/IAC da 50 MHz in su; è inclusa anche la special event Winter Field Day. Gli estratti di ricerca non riportano le date esatte giorno per giorno, quindi per operare è necessario verificare orari e regolamento sulle pagine ufficiali di ARRL/UBA/NAQP."
+    },
+    {
+      "titolo": "Kenwood lancia i mobili dual-band TM-D750 / TM-D750S con APRS e D-STAR direct",
+      "fonte": "jvckenwood.com (comunicato stampa); dempa-digital.com",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-07-30",
+      "brief": "JVCKENWOOD ha annunciato il 30 luglio 2026 i nuovi transceiver veicolari 144/430 MHz TM-D750 e TM-D750S, presentati come gamma alta della linea amatoriale, con GPS integrato per APRS, ricerca del ripetitore D-STAR più vicino e connessione WLAN per il D-STAR in modalità diretta. I modelli sono stati poi mostrati a Ham Fair 2026 (Tokyo, 29-30 agosto) nell'ambito dell'80° anniversario dell'azienda. Non risultano annunci Kenwood più recenti (dicembre 2026/gennaio 2027) nei risultati di ricerca disponibili."
+    },
+    {
+      "titolo": "ARRL: ordine FCC sui costi di licenza e problemi di elaborazione VEC a dicembre 2026",
+      "fonte": "arrl.org (ARRL Letter, edizioni 3 e 10 dicembre 2026)",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-03",
-      "brief": "La FCC ha adottato il 2 dicembre e pubblicato il 3 dicembre 2026 l'ordine biennale di adeguamento all'inflazione delle tasse sulle domande, basato sulla crescita del CPI da aprile 2021 ad aprile 2026. La tassa amatoriale attuale (35 dollari, fissata nel 2020) viene rivista; l'importo esatto del nuovo valore non è confermato nelle fonti consultate e va verificato sul testo dell'ordine. ARRL ha ripreso la notizia confermando l'adeguamento."
+      "brief": "La FCC ha pubblicato il 3 dicembre 2026 un ordine che adegua le fee di domanda all'inflazione, incluse quelle per le licenze radioamatoriali. ARRL VEC ha segnalato alla FCC problemi intermittenti di elaborazione a partire dal 1° dicembre 2026. Nello stesso periodo si è svolto l'ARRL 10-Meter Contest (12-13 dicembre) e l'attività speciale 'All States On Board' dal 23 al 31 dicembre 2026."
     },
     {
-      "titolo": "Campo geomagnetico quieto a fine dicembre, possibile breve tempesta minore G1",
-      "fonte": "ARRL Solar Update (bollettini 51-52) e Australian Bureau of Meteorology (Space Weather Services)",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-23",
-      "brief": "Gli aggiornamenti ARRL indicano per dicembre 2026 un campo geomagnetico perlopiù quieto o instabile, con possibilità di periodi attivi e una tempesta minore G1 indicata come probabile intorno al 25 dicembre. Il centro australiano BoM, al 23 dicembre, riportava condizioni di tempesta geomagnetica quiete e propagazione HF normale, con eventuali degradazioni solo alle alte latitudini."
-    },
-    {
-      "titolo": "DXpedition a Willis Island (VK9W/VK9WX): attività annunciata per dicembre, dati non coerenti tra le fonti",
-      "fonte": "DXZone e Wireless Institute of Australia (WIA)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-09-05",
-      "brief": "La WIA ha confermato il 5 settembre 2026 il ritorno dell'operatore Sands su Willis Island (nominativo VK9WX). DXZone elenca inoltre una DXpedition VK9W per l'intero dicembre 2026, ma la pagina segnala le date come stimate e aggiornate a luglio. Le fonti non coincidono su nominativi e periodo esatto: la notizia va considerata non ufficiale finché non arriva conferma diretta dal team (es. M0OXO)."
-    },
-    {
-      "titolo": "ARRL: evento speciale \"All States On Board\" per l'America250 Worked All States",
-      "fonte": "ARRL Letter (edizione del 10 dicembre 2026) e pagina ufficiale ARRL America250",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-12-10",
-      "brief": "ARRL ha annunciato l'attività \"All States On Board\", in corso dalle 0000 UTC del 23 dicembre alle 2359 UTC del 31 dicembre 2026, con stazioni W1AW/portable attive in tutti i 50 stati USA per il programma America250 Worked All States, basato sulle conferme Logbook of The World (LoTW)."
-    },
-    {
-      "titolo": "Straight Key Night ARRL, in programma il 1° gennaio 2027",
-      "fonte": "Calendario contest ARRL",
-      "affidabilita": "Primaria",
-      "data_fatto": "2027-01-01",
-      "brief": "Il consueto evento non competitivo Straight Key Night dell'ARRL si terrà per 24 ore a partire dal 1° gennaio 2027, seguito a breve distanza da Kids Day (3 gennaio) e dal RTTY Roundup (3-4 gennaio). Sono gli appuntamenti più imminenti nel calendario contest ufficiale ARRL rispetto alla data odierna."
-    },
-    {
-      "titolo": "Hamlib 4.7.2: nuovo rilascio con supporto a un modello Kenwood aggiuntivo",
-      "fonte": "Lista di distribuzione ufficiale Hamlib-developer (SourceForge), port FreeBSD, ICQ Podcast",
-      "affidabilita": "Primaria",
+      "titolo": "Hamlib 4.7.2 rilasciato e premiato come Amateur Radio Software Award 2026",
+      "fonte": "sourceforge.net (mailing list Hamlib-developer); icqpodcast.com; twiar.net",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-06-21",
-      "brief": "La libreria open source Hamlib, usata da molti software radioamatoriali per il controllo remoto delle radio, è arrivata alla versione 4.7.2 (21 giugno 2026), con aggiunta di un nuovo modello Kenwood, una correzione per i motori Skywatcher e fix di compilazione per C23. Lo sviluppo della futura versione 5.0, che romperà la compatibilità ABI, resta senza data certa. Hamlib ha inoltre ricevuto il premio 2026 Amateur Radio Software Award, riportato da ICQ Podcast."
+      "brief": "Il 21 giugno 2026 è uscita Hamlib 4.7.2, con supporto a un nuovo modello Kenwood (Hamgeek uSGX) e correzioni per Skywatcher e compilazione C23; a maggio 2026 Hamlib ha inoltre vinto l'Amateur Radio Software Award 2026. Gli sviluppatori discutono una futura versione 5.0 che romperà la ABI C, senza data certa (ipotesi 'entro il prossimo anno' secondo un commento informale). Nessun rilascio più recente risulta nei risultati di ricerca disponibili."
     },
     {
-      "titolo": "Kenwood prepara un TS-990 in edizione speciale per l'80° anniversario del marchio",
-      "fonte": "Phileweb (sito tecnologico giapponese)",
+      "titolo": "Italia: nessun decreto definitivo dopo la consultazione MIMIT sull'allegato 26 radioamatori",
+      "fonte": "mimit.gov.it",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-21",
-      "brief": "Secondo un solo articolo in lingua giapponese del 21 dicembre 2026, JVCKENWOOD starebbe preparando una seconda edizione commemorativa per l'80° anniversario del marchio Kenwood: un ricetrasmettitore HF TS-990 con il logo storico TRIO, già mostrato come esposizione di riferimento allo Ham Fair 2026. Le prenotazioni sarebbero previste per la primavera 2027, con vendita in estate 2027 ed eventuale sorteggio in caso di richieste superiori alla produzione limitata. Nessuna fonte in inglese o comunicato ufficiale internazionale conferma ancora la notizia."
+      "data_fatto": "2025-05-29",
+      "brief": "Il MIMIT aveva aperto il 29 maggio 2025 una consultazione pubblica sulle modifiche alla normativa tecnica radioamatoriale (allegato 26 al Codice delle comunicazioni elettroniche). Dai risultati di ricerca non emerge che il decreto ministeriale definitivo sia stato ancora adottato entro inizio 2027: resta quindi in vigore il quadro attuale (artt. 134-136 del Codice, DM 1 marzo 2021). Questo è un segnale debole perché non ci sono conferme di un atto normativo più recente di dicembre 2026/gennaio 2027."
     }
   ]
 }
