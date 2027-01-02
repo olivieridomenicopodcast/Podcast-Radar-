@@ -1,61 +1,29 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-02",
   "notizie": [
     {
-      "titolo": "Lucca Comics & Games 2026 chiude con 800.000 visitatori, annunciate le date 2027",
-      "fonte": "SenalNews, TabletopGaming.co.uk, Bleeding Cool",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-11-02",
-      "brief": "La 60ma edizione 'Diamond Edition' di Lucca Comics & Games si è chiusa con circa 800.000 visitatori. Gli organizzatori hanno annunciato che l'edizione 2027 si terrà dal 28 ottobre al 1 novembre.",
-      "rilevanza": "Lucca è il principale punto d'incontro annuale per creator italiani di fumetti, manga, giochi e cultura pop, e le date 2027 orientano già la programmazione dei contenuti dei creator per il prossimo autunno."
+      "titolo": "Zerocalcare a 'Più libri più liberi' e nuovo fumetto annunciato per il 2027",
+      "fonte": "L'Espresso; Artribune",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-12-08",
+      "brief": "L'8 dicembre 2026, nell'ultimo giorno della fiera romana 'Più libri più liberi', Zerocalcare ha tenuto un monologo sul cosiddetto 'patentino antifascista' discusso da parte della politica e della stampa italiana. Nello stesso periodo Artribune ha anticipato il suo nuovo fumetto, 'Dici che stiamo vincendo?', dedicato alla gioventù dell'autore tra scena punk e adolescenza, in uscita il 2 febbraio 2027 per BAO Publishing.",
+      "rilevanza": "Zerocalcare resta il fumettista-content creator italiano con la maggiore cassa di risonanza; ogni sua uscita pubblica o editoriale è un evento catalizzatore per la community fumetti/animazione italiana e per il dibattito politico-culturale che lo accompagna."
     },
     {
-      "titolo": "Forbes Italia assegna i Top Creators Awards 2026 a Milano",
-      "fonte": "Forbes Italia",
-      "affidabilita": "Primaria",
+      "titolo": "Twitch ha un nuovo CEO, Stephen Gillett: 'non voglio AI slop sulla piattaforma'",
+      "fonte": "Multiplayer.it; Dexerto; Tubefilter; Net Influencer",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-03",
+      "brief": "Twitch ha nominato il 3 dicembre 2026 Stephen Gillett nuovo CEO al posto di Dan Clancy, con passaggio di consegne a gennaio 2027. In una diretta sul suo canale Gillett ha detto di non volere che l'AI slop invada la piattaforma, restando però aperto a un uso dell'IA per la scoperta dei creator e pagamenti più rapidi.",
+      "rilevanza": "Twitch è una piattaforma di riferimento per streamer e creator nerd/gaming italiani; il cambio di leadership e la posizione sui contenuti IA incideranno su come la community italiana la userà nel 2027."
+    },
+    {
+      "titolo": "Agcom verso il registro completo degli influencer 'rilevanti' entro fine 2026",
+      "fonte": "ItaliaOggi; Money.it; Multiplayer.it",
+      "affidabilita": "Secondaria",
       "data_fatto": "2026-10-15",
-      "brief": "Forbes Italia ha tenuto a Milano la quarta edizione dei Top Creators Awards, assegnando 32 riconoscimenti a creator italiani con motivazioni editoriali oltre i semplici numeri. Conduzione affidata al caporedattore Daniel Settembre con l'attrice e content creator Giulia Bellu.",
-      "rilevanza": "È uno dei pochi eventi italiani che certifica e mette in luce pubblicamente i creator nerd/gaming italiani più rilevanti dell'anno, alimentando il dibattito su chi conta davvero nella creator economy italiana."
-    },
-    {
-      "titolo": "Zerocalcare torna su Netflix con 'Due Spicci', terza serie animata",
-      "fonte": "Netflix (about.netflix.com), Sky TG24, Multiplayer.it",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-05-27",
-      "brief": "'Due Spicci', la nuova serie animata creata, scritta e diretta da Zerocalcare per Netflix (con Valerio Mastandrea voce dell'Armadillo), è uscita il 27 maggio 2026. È la terza serie del fumettista per la piattaforma, dopo 'Strappare lungo i bordi' e 'Questo mondo non mi renderà cattivo'.",
-      "rilevanza": "Zerocalcare è il content creator/fumettista italiano con la maggiore cassa di risonanza internazionale; ogni sua uscita è un evento catalizzatore per la community fumetti/animazione italiana."
-    },
-    {
-      "titolo": "Kurolily: intervista su AI e community nel gaming italiano",
-      "fonte": "Forbes Italia",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-06-23",
-      "brief": "Forbes Italia ha intervistato Kurolily (Sara Stefanizzi), prima donna italiana a diventare Twitch Partner, sul tema del 'nuovo rinascimento del gaming' tra intelligenza artificiale e costruzione di community.",
-      "rilevanza": "Tocca un dibattito sentito nella community italiana: il ruolo delle creator donne nel gaming e l'impatto dell'AI sui contenuti e sulle dinamiche di community."
-    },
-    {
-      "titolo": "Gigaciao porta il podcast 'Casa Gigaciao Live' sul palco di Romics",
-      "fonte": "Romics.it (comunicato ufficiale), Tom's Hardware",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-04-11",
-      "brief": "Sio, Dado e Fraffrog, fondatori della casa editrice/studio creativo Gigaciao insieme a Giacomo Bevilacqua, hanno portato dal vivo il loro podcast sul palco di Romics a Roma, con uno show di comicità e improvvisazione.",
-      "rilevanza": "Mostra come alcuni dei principali fumettisti-content creator italiani (ex YouTuber Scottecs e colleghi) abbiano costruito un'impresa editoriale/podcast che fa da ponte tra fumetto, YouTube e eventi live."
-    },
-    {
-      "titolo": "Pow3r resta lo streamer italiano più seguito su Twitch",
-      "fonte": "Streamscharts, TwitchMetrics",
-      "affidabilita": "Secondaria",
-      "data_fatto": "2026-10-01",
-      "brief": "Secondo i dati aggregati di Streamscharts e TwitchMetrics relativi al 2026, Pow3r (Giorgio Calandrelli), ex pro player ed ex atleta Adidas, risulta lo streamer in lingua italiana con più follower su Twitch, circa 2 milioni.",
-      "rilevanza": "Conferma la leadership consolidata di Pow3r nella scena streaming italiana, un riferimento per chi segue classifiche e dinamiche di crescita dei canali Twitch italiani."
-    },
-    {
-      "titolo": "FavijTV mantiene un ritmo di pubblicazione intenso a dicembre 2026",
-      "fonte": "VidIQ (aggregatore statistiche YouTube)",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-23",
-      "brief": "Dati dell'aggregatore VidIQ indicano che il canale FavijTV ha pubblicato più video nel mese di dicembre 2026, incluso uno show satirico con oltre 100 minuti di durata datato 23 dicembre. Il dato proviene da una sola fonte non ufficiale e non è confermato da altre testate.",
-      "rilevanza": "FavijTV resta tra i canali gaming/intrattenimento italiani più longevi e seguiti; la continuità di pubblicazione è un segnale (debole) della sua tenuta nel panorama YouTube italiano, ma va verificato direttamente sul canale."
+      "brief": "Dopo le linee guida e il codice di condotta pubblicati da Agcom per gli influencer sopra certe soglie di follower/visualizzazioni, l'authority aggiorna l'elenco ogni sei mesi (ultimo aggiornamento confermato il 15 ottobre 2026) e punta a pubblicare online il registro completo entro la fine del 2026.",
+      "rilevanza": "Riguarda anche i content creator nerd italiani più seguiti (gaming, fumetti, giochi da tavolo): chi supera le soglie dovrà rispettare obblighi di trasparenza su branded content e sponsorizzazioni."
     }
   ]
 }

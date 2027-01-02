@@ -1,54 +1,47 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-02",
   "notizie": [
     {
-      "titolo": "Rivelato il sesto set Riftbound: Legacy",
-      "fonte": "Account X ufficiale @playriftbound; riftbound.zone; riftseeker.lol; riftwatch.gg; riftbound.gg",
+      "titolo": "Legacy, il sesto set Riftbound, sarà il primo pensato per sealed e draft",
+      "fonte": "nerdsnack.com; cardcosmos.de; articles.starcitygames.com",
+      "affidabilita": "Secondaria",
+      "data_fatto": "2026-12-15",
+      "rilevanza": "Secondo il roadmap diffuso dopo il Convergence Fest, Riftbound: Legacy (uscita 29 gennaio 2027, Pre-Rift nei negozi dal 22 al 28 gennaio) conterà 346 carte ed è il primo set della serie progettato esplicitamente per i formati sealed e draft, finora secondari nel gioco. Per chi gioca è un cambio di passo: i negozi italiani che organizzano eventi locali potrebbero iniziare a proporre draft night, finora rari per Riftbound."
+    },
+    {
+      "titolo": "Las Vegas Regional Championship: vince Kennen, battuto Sett in finale",
+      "fonte": "riftbound.leagueoflegends.com (recap ufficiale, 17 dicembre); sheepesports.com",
       "affidabilita": "Primaria",
       "data_fatto": "2026-12-13",
-      "rilevanza": "Durante il Convergence Fest di Las Vegas, Riot ha mostrato le prime 9 carte del sesto set 'Legacy' (uscita confermata per il 29 gennaio 2027, Pre-Rift dal 22 al 28 gennaio). Tra le novità: i Leggendari Singed e Lux, una nuova struttura dei booster (6 comuni invece di 7, con uno slot dedicato a Leggendario/Campo di Battaglia) e almeno 8 Leggendari su 12 già annunciati (Ashe, Garen, Heimerdinger, Illaoi, Karma, Lux, Tryndamere, Vladimir). Fonti secondarie concordano sui dettagli principali ma divergono sulle date esatte del Convergence Fest (11-13 o 13-15 dicembre)."
+      "rilevanza": "Al Regional Championship nordamericano di Las Vegas (373 giocatori), il giocatore 'ASC A Turtle' ha vinto con un mazzo Kennen, battendo in finale Collin K di 100 Thieves su Sett per 2-1, dopo un percorso di 12-1-2. È il torneo regionale più importante chiuso a dicembre e orienta le scelte dei mazzi per chi si prepara ai prossimi eventi."
     },
     {
-      "titolo": "L'ondata di ban del 23 novembre continua a pesare sul meta di dicembre",
-      "fonte": "Comunicato ufficiale Riot (riftbound.leagueoflegends.com/playriftbound.com, annuncio del 13 novembre); nacionale.com; senseos.gg; riftwatch.gg",
-      "affidabilita": "Primaria",
-      "data_fatto": "2026-11-23",
-      "rilevanza": "Riot ha bandito in Standard e 2v2 carte come Riven, Broken Blade, Zhonya's Hourglass, Nocturne, Rhasa the Sunderer e i campi di battaglia Emperor's Dais e Star Spring; Riven (unica carta di Radiance colpita) compariva nel 43% dei mazzi al Campionato Regionale Europeo secondo SenseOS. I tornei di fine dicembre (es. Showdown Mexico City) si giocano ancora su questa ban list, rendendola il riferimento competitivo attuale per chi costruisce mazzi."
-    },
-    {
-      "titolo": "Risultati Showdown Series di Mexico City: vittoria con Nasus",
-      "fonte": "riftwatch.gg; riftdecks.com; account X @riftdecks",
+      "titolo": "Riot promette unità 'a costo di Potere' più forti dal secondo anno di Riftbound",
+      "fonte": "IGN (intervista al designer Paulo Vitor Damo da Rosa, 20 dicembre); everythingedinburgh.com",
       "affidabilita": "Secondaria",
       "data_fatto": "2026-12-20",
-      "rilevanza": "Il torneo Showdown di Mexico City (19-20 dicembre, circa 518-519 giocatori) è stato vinto dal giocatore messicano 'Mudkip' con un mazzo Nasus, Curator of the Sands, in finale contro un avversario panamense su Irelia. I Top 8 mostravano sette Leggendari diversi, segno di un meta post-ban abbastanza variegato. Le fonti concordano sul vincitore e sul mazzo ma divergono su dettagli minori (numero esatto di giocatori e record del finalista)."
+      "rilevanza": "Il team di design ha dichiarato a IGN che nel 2027 rafforzerà le unità che costano Potere, perché finora chi le giocava restava indietro di tempo rispetto a chi puntava su campioni a costo zero come Draven, Kai'Sa, Riven e Vex. Per i giocatori è un segnale di dove andrà il power level delle prossime carte (Legacy compreso) e perché certi campioni attuali sono sembrati sproporzionati."
     },
     {
-      "titolo": "Gift of the Rift Bundle: il prodotto per il primo anniversario",
-      "fonte": "riftbound.zone; starcitygames.com; riftboundguide.com; tcgrumors.com; nerdsnack.com",
+      "titolo": "Aperte le iscrizioni per lo Showdown di Atene, 9 gennaio 2027",
+      "fonte": "riftdecks.com (calendario eventi); playriftbound.com",
       "affidabilita": "Secondaria",
-      "data_fatto": "2026-12-04",
-      "rilevanza": "Per il primo anniversario del gioco, un box da circa 110 dollari con 16 booster distribuiti tra i cinque set usciti nel 2026 (Origins, Spiritforged, Unleashed, Vendetta, Radiance), una promo alt-art di Akali, 36 rune foil e una scatola di storage da 2000 carte è arrivato in retail. Interessante per i collezionisti come prodotto celebrativo a larga distribuzione, ma non è stato trovato un comunicato ufficiale Riot che lo confermi direttamente: i dettagli vengono da rivenditori e siti di settore, con alcune discrepanze sul prezzo europeo."
+      "data_fatto": "2026-12-22",
+      "rilevanza": "Dopo Mexico City (19-20 dicembre), il prossimo appuntamento della Showdown Series europea è ad Atene il 9 gennaio 2027. È il primo grande evento competitivo Riftbound del nuovo anno e un riferimento per chi vuole testare un mazzo prima dell'arrivo di Legacy a fine mese."
     },
     {
-      "titolo": "Meta report del 28 dicembre: Sett, Rek'Sai e Fiora in cima al tier list ma senza vittorie",
-      "fonte": "riftbound.gg",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-28",
-      "rilevanza": "Secondo l'ultimo meta report di riftbound.gg, tre dei quattro Leggendari più valutati nel tier list post-ban (tra cui Sett, Rek'Sai e Fiora) non hanno vinto nessun torneo importante nel periodo considerato, un'apparente discrepanza tra 'potenza percepita' e risultati concreti che alimenta discussioni nella community sul reale stato del meta. Si tratta però di una singola fonte non ufficiale, quindi va presa come indicazione di tendenza più che come dato consolidato."
+      "titolo": "Ban pre-emptivo di 'Baited Hook' per blindare Legacy dal power creep",
+      "fonte": "icv2.com; gamesradar.com; playriftbound.com (comunicato ufficiale del 23 novembre)",
+      "affidabilita": "Primaria",
+      "data_fatto": "2026-11-23",
+      "rilevanza": "Nell'aggiornamento della banlist del 23 novembre (8 carte e 2 campi di battaglia banditi in Standard/2v2), il designer Dave Guskin ha spiegato che la carta 'Baited Hook' è stata bandita non perché problematica oggi, ma perché le carte in arrivo nei prossimi set, Legacy incluso, rischiavano di renderla troppo forte in combo. È un caso raro di ban preventivo, utile a chi segue le logiche di bilanciamento del gioco."
     },
     {
-      "titolo": "Aprono le vendite per lo Showdown di Malmö e annunciato un torneo Legacy a Cracovia",
-      "fonte": "riftbound.news",
+      "titolo": "Ai Showdown di Manila e Budapest il mazzo Mordekaiser non convince",
+      "fonte": "shonentcg.com (guida Mordekaiser)",
       "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-30",
-      "rilevanza": "Secondo riftbound.news, oggi (30 dicembre) sono aperte le vendite dei biglietti per un secondo Showdown a Malmö, mentre è stato calendarizzato un torneo Legacy a Cracovia per il 20 febbraio 2027. Utile per chi pianifica la partecipazione a eventi competitivi europei, ma essendo riportato da una sola fonte non ufficiale andrebbe verificato sul sito eventi di Riot/PlayRiftbound prima di acquistare biglietti."
-    },
-    {
-      "titolo": "Community in discussione sui simulatori non ufficiali di Riftbound",
-      "fonte": "riftbound.news",
-      "affidabilita": "Segnale debole",
-      "data_fatto": "2026-12-29",
-      "rilevanza": "Durante le feste sarebbero comparsi diversi simulatori digitali non ufficiali di Riftbound, scatenando discussioni nella community su se e quando Riot potrebbe intervenire per farli chiudere (questione di proprietà intellettuale, non confermata da Riot). È un'opinione/dibattito di community, non un fatto annunciato da Riot, e andrebbe trattato come tale finché non arriva una presa di posizione ufficiale."
+      "data_fatto": "2026-11-29",
+      "rilevanza": "Su 545 giocatori a Budapest e 513 a Manila, nessun mazzo Mordekaiser ha raggiunto il Top 16; il miglior piazzamento è stato un 18° posto (8-2-1) a Budapest. Segnale di community (una sola fonte) che indica come l'archetipo, pur popolare, resti sotto le aspettative nel meta di fine 2026 rispetto ai deck basati su campioni a costo zero."
     }
   ]
 }

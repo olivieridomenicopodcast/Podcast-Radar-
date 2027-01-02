@@ -1,31 +1,31 @@
 {
-  "generato_il": "2026-12-30",
+  "generato_il": "2027-01-02",
   "citta": "Pesaro",
-  "fonte": "WebSearch incrociato su più aggregatori (sicilianews24.it del 30/12/2026, corriereadriatico.it del 29/12/2026, meteo.it, meteoitalia24.com, ilmeteo.net, 3bmeteo.com, allertameteo.regione.marche.it); l'accesso diretto a questi siti via WebFetch è risultato bloccato nell'ambiente. Le fonti divergono sui valori numerici (scarti anche di 5-7°C tra una fonte e l'altra per lo stesso giorno); i valori riportati sono una stima di tendenza basata sulla fonte più recente e più citata (sicilianews24/Aeronautica Militare per il 30/12, corriereadriatico per il 31/12 e tendenza nazionale per l'1/1). Nessun bollettino di allerta colorato specifico è stato reperito per queste date: solo indicazioni generiche di rinforzo del vento. Grado di certezza: medio-basso per le temperature, medio per la tendenza (peggioramento con piogge deboli sparse e vento in rinforzo da sud-ovest tra la sera del 30/12 e il 31/12, variabilità residua l'1/1).",
+  "fonte": "WebSearch incrociato su più aggregatori e testate (meteo.it: articoli \"meteo primo weekend di gennaio 2027 con freddo e piogge\", \"meteo 2-3 gennaio con tempo in peggioramento\", \"meteo 3-4 gennaio fase dinamica/rapida perturbazione e venti forti\"; MeteoWeb.eu del 30-31/12/2026 su possibile ondata artica eccezionale 2-4 gennaio; Centrometeoitaliano.it del 29-30/12/2026; Quotidiano.net; allertameteo.regione.marche.it). L'accesso diretto a ilmeteo.it, 3bmeteo.com e meteo.it via WebFetch è risultato bloccato nell'ambiente (DNS non risolvibile), quindi i dati vengono da snippet di ricerca. Nessun bollettino con data certa 2/3/4 gennaio 2027 è stato reperito direttamente dal sito della Regione Marche (solo archivi di anni precedenti); la tendenza riportata è quella dei principali siti meteo nazionali, scritta tra il 28 e il 31 dicembre 2026, quindi può ancora cambiare nei dettagli. Grado di certezza: medio sul peggioramento e il calo termico, basso sui valori numerici esatti e su un'eventuale nevicata fino in costa.",
   "previsioni": [
     {
-      "data": "2026-12-30",
-      "temp_min_c": 3,
+      "data": "2027-01-02",
+      "temp_min_c": 4,
       "temp_max_c": 9,
-      "condizioni": "Cielo da poco nuvoloso a nuvoloso, tendenza a peggioramento con possibili piogge deboli sparse in serata",
-      "vento": "Debole/moderato, in rinforzo dalla sera da sud-sud/est lungo la costa, raffiche più forti sui rilievi",
-      "allerta": "Nessuna allerta attiva trovata"
+      "condizioni": "Cielo nuvoloso/instabile, possibili piogge deboli sparse in arrivo nella seconda parte della giornata",
+      "vento": "In rinforzo, tendente a burrasca tra sera e notte",
+      "allerta": "Nessuna allerta attiva trovata nelle fonti consultate; verificare su allertameteo.regione.marche.it"
     },
     {
-      "data": "2026-12-31",
-      "temp_min_c": 9,
-      "temp_max_c": 15,
-      "condizioni": "Deboli piogge sparse, foschia possibile, clima insolitamente mite per il periodo",
-      "vento": "Rinforzo dei venti da sud-ovest, più intenso sui settori montani; mare mosso/molto mosso sulla costa",
-      "allerta": "Nessuna allerta attiva trovata"
+      "data": "2027-01-03",
+      "temp_min_c": 1,
+      "temp_max_c": 6,
+      "condizioni": "Maltempo con piogge/rovesci, possibile neve sulle zone collinari interne; temperature in deciso calo",
+      "vento": "Forte, con raffiche oltre la soglia di burrasca, probabile componente settentrionale/bora sulla costa",
+      "allerta": "Nessuna allerta colorata specifica reperita; più fonti segnalano rischio idrogeologico/vento forte a livello nazionale per questi giorni"
     },
     {
-      "data": "2027-01-01",
-      "temp_min_c": 8,
-      "temp_max_c": 13,
-      "condizioni": "Variabile con possibili rovesci o piogge sparse, peggioramento atteso in serata su centro-nord con tendenza a graduale calo termico nei giorni successivi",
-      "vento": "Moderato, variabile con possibili rinforzi da sud-ovest",
-      "allerta": "Nessuna allerta attiva trovata"
+      "data": "2027-01-04",
+      "temp_min_c": -1,
+      "temp_max_c": 4,
+      "condizioni": "Fase di freddo intenso (possibile ondata artica eccezionale secondo alcune fonti), cielo molto nuvoloso con possibilità di neve anche a quote basse/costiere: dato da confermare, alta incertezza",
+      "vento": "Ancora sostenuto, in graduale attenuazione nel corso della giornata",
+      "allerta": "Nessuna allerta attiva trovata nelle fonti consultate; per un'ondata di freddo di questa entità è probabile l'emissione di un bollettino aggiornato dalla Regione Marche, da verificare direttamente"
     }
   ]
 }
